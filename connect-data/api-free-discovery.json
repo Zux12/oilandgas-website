@@ -3,73 +3,45 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:32:04+00:00",
+  "updated_at": "2026-12-04T20:32:50+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
   "pages_matched_this_run": 0,
-  "robots_or_access_disallowed": 1,
-  "page_errors": 0,
-  "new_links_queued": 12,
-  "queue_size": 29,
+  "robots_or_access_disallowed": 0,
+  "page_errors": 3,
+  "new_links_queued": 1,
+  "queue_size": 30,
   "result_count": 0,
   "results": [],
   "queue": [
-    {
-      "url": "https://www.petronas.com/",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://www.shell.com/",
-      "seed_host": "www.shell.com",
-      "company": "Shell",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://www.chevron.com/",
-      "seed_host": "www.chevron.com",
-      "company": "Chevron",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
     {
       "url": "https://www.pertamina.com/",
       "seed_host": "www.pertamina.com",
       "company": "Pertamina",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:32:50+00:00"
     },
     {
       "url": "https://www.adnoc.ae/",
       "seed_host": "www.adnoc.ae",
       "company": "ADNOC",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:32:50+00:00"
     },
     {
       "url": "https://www.aramco.com/",
       "seed_host": "www.aramco.com",
       "company": "Saudi Aramco",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:32:50+00:00"
     },
     {
       "url": "https://www.bp.com/",
       "seed_host": "www.bp.com",
       "company": "BP",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:32:50+00:00"
     },
     {
       "url": "https://totalenergies.com/",
@@ -215,6 +187,41 @@
       "url": "https://corporate.exxonmobil.com/news/news-releases",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.shell.com/",
+      "seed_host": "www.shell.com",
+      "company": "Shell",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.chevron.com/",
+      "seed_host": "www.chevron.com",
+      "company": "Chevron",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.pertamina.com/news/",
+      "seed_host": "www.pertamina.com",
+      "company": "Pertamina",
       "depth": 1,
       "checked_at": null
     }
