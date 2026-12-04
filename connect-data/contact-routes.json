@@ -172,6 +172,71 @@
       "contact_eligible": false,
       "reviewed_at": "2026-12-05",
       "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0014",
+      "company": "PETRONAS",
+      "market": "Malaysia",
+      "department": "Supplier service desk",
+      "channel": "department_email",
+      "value": "supplier.servicedesk@petronas.com",
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "scope": "Supplier/procurement platform support",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "published_company_contact"
+    },
+    {
+      "id": "ogc-route-0015",
+      "company": "Yokogawa",
+      "market": "Singapore",
+      "department": "ASEAN Test & Measurement",
+      "channel": "department_email",
+      "value": "TMI@sg.yokogawa.com",
+      "url": "https://cdn.tmi.yokogawa.com/8/8195/files/Calibration_Brochure_T%26M_2025.pdf",
+      "scope": "Test and measurement regional support",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "published_company_contact"
+    },
+    {
+      "id": "ogc-route-0016",
+      "company": "ADSI Industries",
+      "market": "Malaysia",
+      "department": "Instrumentation sales",
+      "channel": "department_email",
+      "value": "sales@adsii.com.my",
+      "url": "https://www.adsii.com.my/",
+      "scope": "Instrumentation valves, flow meters, pressure and temperature equipment",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "published_company_contact"
+    },
+    {
+      "id": "ogc-route-0017",
+      "company": "ELSO Technologies",
+      "market": "Malaysia",
+      "department": "Test and measurement sales",
+      "channel": "department_email",
+      "value": "sales@elsotech.com",
+      "url": "https://www.elsotech.com.my/",
+      "scope": "Test equipment and engineering supplies",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "published_company_contact"
+    },
+    {
+      "id": "ogc-route-0018",
+      "company": "Prosdata Engineering",
+      "market": "Malaysia",
+      "department": "Engineering sales",
+      "channel": "department_email",
+      "value": "sales@prosdata.com.my",
+      "url": "https://my.linkedin.com/in/muhammad-qayyum-1768101b0",
+      "scope": "Instrumentation and mechanical engineering solutions; public company promotion",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "published_company_contact"
     }
   ]
 }
