@@ -1,10 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:00:44+00:00",
+  "updated_at": "2026-12-04T21:10:45+00:00",
   "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
   "page_checks": [
+    {
+      "url": "https://corporate.exxonmobil.com/news/viewpoints",
+      "company": "ExxonMobil",
+      "candidate_count": 0
+    },
+    {
+      "url": "https://www.miscgroup.com/careers",
+      "company": "MISC",
+      "candidate_count": 0
+    },
     {
       "url": "https://www.pttplc.com/th/about/contactus",
       "company": "PTT",
@@ -18,16 +28,6 @@
     {
       "url": "https://www.miscgroup.com/",
       "company": "MISC",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.pttplc.com/",
-      "company": "PTT",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.conocophillips.com/",
-      "company": "ConocoPhillips",
       "candidate_count": 0
     }
   ],
