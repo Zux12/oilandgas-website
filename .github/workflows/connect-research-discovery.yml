@@ -1,5 +1,9 @@
 name: Oil & Gas Connect — research discovery
 on:
+  push:
+    paths:
+      - ".github/workflows/connect-research-discovery.yml"
+      - "scripts/connect_research_discovery.py"
   schedule:
     - cron: "35 1 * * 2,5"
   workflow_dispatch:
