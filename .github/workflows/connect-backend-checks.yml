@@ -1,0 +1,28 @@
+name: Oil & Gas Connect — backend and importer checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "connect-backend/**"
+      - "scripts/connect_mongo_sync.py"
+      - ".github/workflows/connect-backend-checks.yml"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify backend syntax (no deployment)
+        run: node --check connect-backend/server.mjs
+      - name: Validate importer without Atlas credentials
+        run: |
+          python -m py_compile scripts/connect_mongo_sync.py
+          python scripts/connect_mongo_sync.py --dry-run
