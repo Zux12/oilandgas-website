@@ -12,9 +12,9 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
 
 ## Automated public-source evidence checking
-The scheduled `scripts/connect_email_discovery.py` workflow searches only explicitly approved publicly available company contact pages for exact person/name and address co-occurrence. It does not scrape LinkedIn, use enrichment marketplaces, guess addresses, send messages, or invoke calendar APIs. Results in the public report contain only lead IDs, source IDs and status; extracted email values are discarded because this repository is public.
+The six-hourly scheduled `scripts/connect_email_discovery.py` workflow searches only explicitly approved publicly available company contact pages for exact person/name and address co-occurrence. It does not scrape LinkedIn, use enrichment marketplaces, guess addresses, send messages, or invoke calendar APIs. Results in the public report contain only lead IDs, source IDs and status; extracted email values are discarded because this repository is public.
 
-**Limitation:** Until a private backend is connected, the workflow cannot permanently save newly discovered addresses or make them available to subscribers. The existing manually seeded email dataset is legacy data and should be migrated privately before expansion.
+**Limitation:** Until a private backend is connected, the workflow cannot permanently save newly discovered addresses or make them available to subscribers. The existing manually seeded email dataset is legacy data and should be migrated privately before expansion. `connect.html` automatically reads the newest committed JSON on page load (the HTML source does not need to be rewritten on every cycle). GitHub Actions, not a visitor's browser, performs the checks while the owner is offline. This is periodic rechecking of approved source URLs, **not** a general internet-wide discovery engine. New source URLs require review before being added.
 
 ## Private backend (required next)
 Proposed collections:
