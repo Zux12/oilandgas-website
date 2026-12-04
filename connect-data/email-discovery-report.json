@@ -1,9 +1,467 @@
 {
   "schema_version": 1,
-  "updated_at": null,
+  "updated_at": "2026-12-04T19:37:17+00:00",
   "no_outreach": true,
-  "notice": "Automated source checks not yet confirmed. No personal emails stored or sent.",
-  "sources_checked": [],
-  "lead_statuses": [],
+  "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
+  "sources_checked": [
+    {
+      "source_id": "petronas-directory",
+      "company": "PETRONAS",
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "shell-malaysia-energy",
+      "company": "Shell",
+      "url": "https://www.shell.com.my/business/shell-energy-malaysia.html",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "yokogawa-my-contact",
+      "company": "Yokogawa",
+      "url": "https://tmi.yokogawa.com/my/contact/",
+      "status": "unavailable",
+      "reason": "ValueError"
+    }
+  ],
+  "lead_statuses": [
+    {
+      "professional_id": "ogc-op-lead-0001",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0002",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0003",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0004",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0005",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0006",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0007",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0008",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0009",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0010",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0011",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0012",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0013",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0014",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0015",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0016",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0017",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0018",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0019",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0020",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0021",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0022",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0023",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0024",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0025",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0026",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0027",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0028",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0029",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0030",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0031",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0032",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0033",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0034",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0035",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0036",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0037",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0038",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0039",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0040",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0041",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0042",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0043",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0044",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0045",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0046",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0047",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0048",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0049",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0050",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0051",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0052",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0053",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0054",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0055",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0056",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0057",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0058",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0059",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0060",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0061",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0062",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0063",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0064",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0065",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0066",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0067",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0068",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0069",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0070",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0071",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0072",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0073",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0074",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0075",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0076",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0077",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0078",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0079",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0080",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0081",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0082",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0083",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0084",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0085",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0086",
+      "status": "no_source_match",
+      "source_ids": []
+    },
+    {
+      "professional_id": "ogc-op-lead-0087",
+      "status": "no_source_match",
+      "source_ids": []
+    }
+  ],
   "found_count": 0
 }
