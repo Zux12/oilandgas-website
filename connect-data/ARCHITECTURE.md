@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v0.2)
+# Oil & Gas Connect — Data Architecture (v0.4)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -6,7 +6,7 @@ This repository is publicly readable. Only company information and explicitly ap
 ## Current sources
 - `connect-data/companies.json`: curated organisation candidates, official websites, categories and headquarters country.
 - `connect-data/professionals.json`: **empty until a secured review and publication process exists**. Never automatically fill from scraped profile sites.
-- `connect.html`: subscriber search and invitation-preview frontend. Demo professional profiles are fictitious and clearly labelled.
+- `connect.html`: company-first subscriber search and local invitation-preview frontend. No individual engineer results are claimed until verified professional records are available.
 
 ## Private backend (required next)
 Proposed collections:
@@ -19,6 +19,9 @@ Proposed collections:
 7. suppression: recipient identifier (hashed where appropriate), opt-out channel and timestamp.
 
 Never expose contacts or admin endpoints from a public GitHub Pages script.
+
+## Product boundary
+Oil & Gas Connect is for identifying company engineering personnel, vendor focal persons, technical decision-makers and arranging permitted meetings. It is not a publication or academic author discovery tool. Do not add publication-based discovery feeds to the subscriber interface.
 
 ## Ingestion pipeline
 Discover permitted sources → extract work-related information → record source URL and date → normalize and match company → deduplicate → check publication/communications permissions → manual review when uncertain → publish eligible fields → periodic recheck → honour removals and opt-outs.
