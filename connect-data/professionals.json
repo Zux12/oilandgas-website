@@ -731,6 +731,20 @@
       "role_status": "historical_publication_recheck_required",
       "id": "ogc-p-0052",
       "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0053",
+      "name": "Torbjørn Mikalsen",
+      "company": "Shell",
+      "market": "Norway",
+      "role": "Discipline Lead PACO Maintenance (job posting contact; current assignment to reconfirm)",
+      "discipline": "Instrumentation, process automation, metering, field instrumentation",
+      "source_url": "https://no.linkedin.com/jobs/view/maintenance-discipline-engineer-paco-at-shell-4079792302",
+      "source_type": "operator_recruitment_posting",
+      "email": "t.mikalsen@shell.com",
+      "published_contact_purpose": "Questions about a specific PACO maintenance vacancy; not blanket meeting permission",
+      "role_status": "historical_posting_recheck_required",
+      "contact_eligible": false
     }
   ]
 }
