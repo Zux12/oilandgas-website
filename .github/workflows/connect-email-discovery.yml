@@ -33,5 +33,6 @@ jobs:
           git add connect-data/email-discovery-report.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(connect): refresh public email discovery evidence"
+            git pull --rebase origin main
             git push
           fi
