@@ -3,15 +3,15 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:51:29+00:00",
+  "updated_at": "2026-12-04T20:53:20+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
   "pages_matched_this_run": 0,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 11,
-  "queue_size": 121,
+  "new_links_queued": 7,
+  "queue_size": 128,
   "result_count": 3,
   "results": [
     {
@@ -50,18 +50,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/careers/why-petronas",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:51:29+00:00"
-    },
-    {
       "url": "https://www.petronas.com/careers/lifepetronas",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:53:20+00:00"
     },
     {
       "url": "https://www.petronas.com/careers/career-opportunities",
@@ -75,14 +68,7 @@
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 1,
-      "checked_at": "2026-12-04T20:51:29+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:53:20+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases",
@@ -92,18 +78,11 @@
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:51:29+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:53:20+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies",
@@ -120,18 +99,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/operations/asia-pacific/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:51:29+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/operations/canada/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:53:20+00:00"
     },
     {
       "url": "https://www.conocophillips.com/operations/europe-middle-east-africa/",
@@ -624,6 +596,83 @@
       "checked_at": null
     },
     {
+      "url": "https://www.petronas.com/bm/careers/why-petronas",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/careers",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/who-we-are/contact-us",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/newsroom/en/",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/careers",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://careers.totalenergies.com/en/make-progress-us/get-ahead-your-career",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/news",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/news/news",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -820,77 +869,77 @@
       "checked_at": "2026-12-04T20:46:05+00:00"
     },
     {
-      "url": "https://www.petronas.com/bm/careers/why-petronas",
+      "url": "https://www.petronas.com/careers/why-petronas",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:51:29+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:51:29+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:51:29+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/asia-pacific/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:51:29+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/bm/careers/lifepetronas",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://www.petronas.com/careers",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/who-we-are/contact-us",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire",
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/newsroom/en/",
+      "url": "https://totalenergies.com/news/thematic-features",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/careers",
+      "url": "https://totalenergies.com/news/calendar",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://careers.totalenergies.com/en/make-progress-us/get-ahead-your-career",
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/news",
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/news/news",
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/renowed-expertise-oil-and-gas-production-lng-deep-offshore",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
