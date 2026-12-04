@@ -55,6 +55,15 @@ jobs:
           git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(connect): refresh public email discovery evidence"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3 4; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Concurrent update detected; retrying safe fast-forward push"
+              sleep $((attempt * 2))
+            done
+            echo "Unable to publish after retries"
+            exit 1
           fi
