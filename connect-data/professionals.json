@@ -689,6 +689,48 @@
       "published_contact_purpose": "Test and measurement sales for Albany",
       "role_status": "publicly_listed_role_not_independently_reconfirmed",
       "contact_eligible": false
+    },
+    {
+      "name": "Mohd Fallah Mohamed",
+      "company": "PETRONAS Carigali",
+      "market": "Malaysia",
+      "role": "Staff Instrumentation & Control Engineer (public profile description; current role to reconfirm)",
+      "discipline": "Field instrumentation, HART diagnostics, control valves, F&G",
+      "email": "fallah_mohamed@petronas.com.my",
+      "source_url": "https://my.linkedin.com/in/mohd-fallah-mohamed-013ab973",
+      "source_type": "self_published_linkedin_post",
+      "published_contact_purpose": "Historical public engineering recruitment enquiries; revalidate for any new introduction",
+      "role_status": "public_profile_role_not_reconfirmed",
+      "id": "ogc-p-0050",
+      "contact_eligible": false
+    },
+    {
+      "name": "Arunava Sasmal",
+      "company": "IndianOil Petronas",
+      "market": "India",
+      "role": "Manager (Instrumentation), LPG Import/Export Terminal, Haldia (2025 tender)",
+      "discipline": "Instrumentation / LPG terminal",
+      "email": "arunavasasmal@indianoilpetronas.in",
+      "source_url": "https://docs.primetenders.com/documents/tender/2025/08/07/8472723528277833006/Tendernotice_1.pdf",
+      "source_type": "operator_tender_notice_2025",
+      "published_contact_purpose": "Contact designated for a 2025 tender, not ongoing unsolicited meetings",
+      "role_status": "historical_publication_recheck_required",
+      "id": "ogc-p-0051",
+      "contact_eligible": false
+    },
+    {
+      "name": "Prithwish Chaudhuri",
+      "company": "IndianOil Petronas",
+      "market": "India",
+      "role": "Assistant Manager (Instrumentation), LPG Import/Export Terminal, Haldia (2025 tender)",
+      "discipline": "Instrumentation / LPG terminal",
+      "email": "prithwishchaudhuri@indianoilpetronas.in",
+      "source_url": "https://docs.primetenders.com/documents/tender/2025/08/07/8472723528277833006/Tendernotice_1.pdf",
+      "source_type": "operator_tender_notice_2025",
+      "published_contact_purpose": "Contact designated for a 2025 tender, not ongoing unsolicited meetings",
+      "role_status": "historical_publication_recheck_required",
+      "id": "ogc-p-0052",
+      "contact_eligible": false
     }
   ]
 }
