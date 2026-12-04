@@ -3,15 +3,15 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:39:55+00:00",
+  "updated_at": "2026-12-04T20:41:23+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 1,
-  "robots_or_access_disallowed": 2,
+  "pages_matched_this_run": 0,
+  "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 6,
-  "queue_size": 49,
+  "new_links_queued": 18,
+  "queue_size": 67,
   "result_count": 3,
   "results": [
     {
@@ -50,46 +50,18 @@
   ],
   "queue": [
     {
-      "url": "https://www.indianoilpetronas.in/",
-      "seed_host": "www.indianoilpetronas.in",
-      "company": "IndianOil Petronas",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:39:55+00:00"
-    },
-    {
-      "url": "https://www.miscgroup.com/",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:39:55+00:00"
-    },
-    {
-      "url": "https://www.prefchem.com/",
-      "seed_host": "www.prefchem.com",
-      "company": "PRefChem",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:39:55+00:00"
-    },
-    {
-      "url": "https://www.shell.com.my/",
-      "seed_host": "www.shell.com.my",
-      "company": "Shell MDS",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:39:55+00:00"
-    },
-    {
       "url": "https://smjenergy.com/",
       "seed_host": "smjenergy.com",
       "company": "SMJ Energy",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:41:23+00:00"
     },
     {
       "url": "https://www.petronas.com/media",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:41:23+00:00"
     },
     {
       "url": "https://www.petronas.com/media/media-releases",
@@ -131,7 +103,7 @@
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:41:23+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/publications/sustainability/safeguarding-people/respecting-human-rights",
@@ -173,7 +145,7 @@
       "seed_host": "www.pertamina.com",
       "company": "Pertamina",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:41:23+00:00"
     },
     {
       "url": "https://totalenergies.com/info/help-and-contact",
@@ -267,6 +239,48 @@
       "checked_at": null
     },
     {
+      "url": "https://www.miscgroup.com/media",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/careers",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/leadership-team",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/documents-and-publications",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -351,45 +365,157 @@
       "checked_at": "2026-12-04T20:33:28+00:00"
     },
     {
-      "url": "https://www.miscgroup.com/media",
+      "url": "https://www.indianoilpetronas.in/",
+      "seed_host": "www.indianoilpetronas.in",
+      "company": "IndianOil Petronas",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:39:55+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:39:55+00:00"
+    },
+    {
+      "url": "https://www.prefchem.com/",
+      "seed_host": "www.prefchem.com",
+      "company": "PRefChem",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:39:55+00:00"
+    },
+    {
+      "url": "https://www.shell.com.my/",
+      "seed_host": "www.shell.com.my",
+      "company": "Shell MDS",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:39:55+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/careers",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/about-us/contact-us",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/about-us/leadership-team",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
+      "url": "https://smjenergy.com/news-media/",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/about-us/contact-us",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
+      "url": "https://smjenergy.com/career/",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/media/documents-and-publications",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
       "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/careers/students-graduates",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/careers/people-petronas",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/careers/job-scams",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/bm/media",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/viewpoints",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/subscribe",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/media-contacts",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/careers",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/careers",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/careers",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
       "checked_at": null
     }
   ]
