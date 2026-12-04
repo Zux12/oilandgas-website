@@ -17,10 +17,10 @@ ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT/"connect-data/operator-email-documents.json"
 REPORT=ROOT/"connect-data/operator-document-email-report.json"
 AGENT="OilGasConnectResearchBot"
-PATTERN=re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\\.[A-Z]{2,18}",re.I)
+PATTERN=re.compile(r"[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,18}",re.I)
 
 def clean(s):
-    return re.sub(r"\\s+"," ",str(s or "")).strip().lower()
+    return re.sub(r"\s+"," ",str(s or "")).strip().lower()
 
 def named_emails(text,person):
     # Only the exact named paragraph/slide. Avoid crossing into another person's entry.
@@ -101,7 +101,7 @@ def main():
             record["status"]="scanned"
             record["complete_name_email_matches"]=len(matches)
             record["storage"]=store_private(matches,source)
-        except (ValueError,HTTPError,URLError,TimeoutError,OSError,Exception) as error:
+        except Exception as error:
             record["status"]="unavailable"
             record["reason"]=type(error).__name__
             record["complete_name_email_matches"]=0
@@ -116,7 +116,7 @@ def main():
         try:prior=json.loads(REPORT.read_text("utf-8"))
         except ValueError:pass
     if {k:v for k,v in prior.items() if k!="checked_at"}!={k:v for k,v in report.items() if k!="checked_at"}:
-        REPORT.write_text(json.dumps(report,indent=2)+"\\n","utf-8")
+        REPORT.write_text(json.dumps(report,indent=2)+"\n","utf-8")
     print("Archived operator PDFs:",len(items),"name/email matches",report["matched_count"],"no messages sent.")
     return 0
 
