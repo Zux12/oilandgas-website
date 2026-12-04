@@ -1,0 +1,30 @@
+name: Oil & Gas Connect — official source health
+on:
+  schedule:
+    - cron: "15 2 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oilgas-connect-source-health
+  cancel-in-progress: false
+jobs:
+  verify-source-links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check organisation source links (not professional profiles)
+        run: python3 scripts/connect_source_health.py
+      - name: Commit health report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add connect-data/source-health.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(connect): refresh official website source-health report"
+            git push
+          fi
