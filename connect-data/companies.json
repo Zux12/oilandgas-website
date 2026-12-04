@@ -1,0 +1,338 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "coverage": "Global headquarters with Malaysia-first professional discovery",
+  "disclaimer": "Directory candidates only. Not a list of partners or approved contacts. Headquarters country is not the country of a particular professional.",
+  "companies": [
+    {
+      "id": "ogc-0001",
+      "name": "PETRONAS",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.petronas.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0002",
+      "name": "ExxonMobil",
+      "category": "Operator",
+      "hq_country": "United States",
+      "website": "https://corporate.exxonmobil.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0003",
+      "name": "Shell",
+      "category": "Operator",
+      "hq_country": "United Kingdom",
+      "website": "https://www.shell.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0004",
+      "name": "Chevron",
+      "category": "Operator",
+      "hq_country": "United States",
+      "website": "https://www.chevron.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0005",
+      "name": "Pertamina",
+      "category": "Operator",
+      "hq_country": "Indonesia",
+      "website": "https://www.pertamina.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0006",
+      "name": "ADNOC",
+      "category": "Operator",
+      "hq_country": "United Arab Emirates",
+      "website": "https://www.adnoc.ae",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0007",
+      "name": "Saudi Aramco",
+      "category": "Operator",
+      "hq_country": "Saudi Arabia",
+      "website": "https://www.aramco.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0008",
+      "name": "BP",
+      "category": "Operator",
+      "hq_country": "United Kingdom",
+      "website": "https://www.bp.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0009",
+      "name": "TotalEnergies",
+      "category": "Operator",
+      "hq_country": "France",
+      "website": "https://totalenergies.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0010",
+      "name": "ConocoPhillips",
+      "category": "Operator",
+      "hq_country": "United States",
+      "website": "https://www.conocophillips.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0011",
+      "name": "PTT",
+      "category": "Operator",
+      "hq_country": "Thailand",
+      "website": "https://www.pttplc.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0012",
+      "name": "Honeywell",
+      "category": "Technology vendor",
+      "hq_country": "United States",
+      "website": "https://www.honeywell.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0013",
+      "name": "Emerson",
+      "category": "Technology vendor",
+      "hq_country": "United States",
+      "website": "https://www.emerson.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0014",
+      "name": "Yokogawa",
+      "category": "Technology vendor",
+      "hq_country": "Japan",
+      "website": "https://www.yokogawa.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0015",
+      "name": "ABB",
+      "category": "Technology vendor",
+      "hq_country": "Switzerland",
+      "website": "https://global.abb",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0016",
+      "name": "Siemens",
+      "category": "Technology vendor",
+      "hq_country": "Germany",
+      "website": "https://www.siemens.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0017",
+      "name": "Endress+Hauser",
+      "category": "Technology vendor",
+      "hq_country": "Switzerland",
+      "website": "https://www.endress.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0018",
+      "name": "KROHNE",
+      "category": "Technology vendor",
+      "hq_country": "Germany",
+      "website": "https://www.krohne.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0019",
+      "name": "Baker Hughes",
+      "category": "Technology vendor",
+      "hq_country": "United States",
+      "website": "https://www.bakerhughes.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0020",
+      "name": "Schneider Electric",
+      "category": "Technology vendor",
+      "hq_country": "France",
+      "website": "https://www.se.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0021",
+      "name": "SLB",
+      "category": "Technology vendor",
+      "hq_country": "United States",
+      "website": "https://www.slb.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0022",
+      "name": "Rotork",
+      "category": "Technology vendor",
+      "hq_country": "United Kingdom",
+      "website": "https://www.rotork.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0023",
+      "name": "Worley",
+      "category": "EPC / engineering",
+      "hq_country": "Australia",
+      "website": "https://www.worley.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0024",
+      "name": "Technip Energies",
+      "category": "EPC / engineering",
+      "hq_country": "France",
+      "website": "https://www.ten.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0025",
+      "name": "Wood",
+      "category": "EPC / engineering",
+      "hq_country": "United Kingdom",
+      "website": "https://www.woodplc.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0026",
+      "name": "Saipem",
+      "category": "EPC / engineering",
+      "hq_country": "Italy",
+      "website": "https://www.saipem.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0027",
+      "name": "SGS",
+      "category": "Inspection / services",
+      "hq_country": "Switzerland",
+      "website": "https://www.sgs.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0028",
+      "name": "Bureau Veritas",
+      "category": "Inspection / services",
+      "hq_country": "France",
+      "website": "https://group.bureauveritas.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0029",
+      "name": "Intertek",
+      "category": "Inspection / services",
+      "hq_country": "United Kingdom",
+      "website": "https://www.intertek.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0030",
+      "name": "TÜV SÜD",
+      "category": "Inspection / services",
+      "hq_country": "Germany",
+      "website": "https://www.tuvsud.com",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0031",
+      "name": "Universiti Teknologi PETRONAS",
+      "category": "Research",
+      "hq_country": "Malaysia",
+      "website": "https://www.utp.edu.my",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0032",
+      "name": "Universiti Teknologi Malaysia",
+      "category": "Research",
+      "hq_country": "Malaysia",
+      "website": "https://www.utm.my",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0033",
+      "name": "National Metrology Institute of Malaysia",
+      "category": "Research",
+      "hq_country": "Malaysia",
+      "website": "https://www.sirim.my",
+      "record_status": "candidate",
+      "source_type": "official_website",
+      "last_editorial_review": null
+    }
+  ]
+}
