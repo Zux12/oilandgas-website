@@ -9,6 +9,7 @@ on:
       - "scripts/connect_operator_email_match.py"
       - "scripts/connect_document_email_discovery.py"
       - "connect-data/operator-email-documents.json"
+      - "connect-data/operator-published-emails.json"
       - "scripts/test_connect_operator_email_match.py"
       - "scripts/test_connect_operator_extraction.py"
       - "connect-data/email-discovery-sources.json"
@@ -62,14 +63,14 @@ jobs:
           cp connect-data/email-discovery-report.json /tmp/connect-reports/
           cp connect-data/api-free-discovery.json /tmp/connect-reports/
           cp connect-data/operator-person-candidates.json /tmp/connect-reports/
-          cp connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json /tmp/connect-reports/
+          cp connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json connect-data/operator-published-emails.json /tmp/connect-reports/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/connect-reports/*.json connect-data/
-            git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json
+            git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json connect-data/operator-published-emails.json
             if git diff --cached --quiet; then
               echo "No new discovery evidence to publish."
               exit 0
