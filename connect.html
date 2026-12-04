@@ -47,6 +47,32 @@ function renderOperators(){
  $('operator-count').textContent=matches.length+' source-linked operator professionals';
  $('operator-results').innerHTML=matches.map(p=>'<article class="card"><div class="label">Public professional listing</div><h3>'+esc(p.name)+'</h3><strong>'+esc(p.role)+'</strong><div class="small muted">'+esc(p.company)+' · '+esc(p.market)+'</div><p class="small">'+esc(p.discipline)+'</p><p class="small muted">'+(p.email?'Published email: '+esc(p.email):p.email_status==='searched_no_complete_address'?'Email checked · No complete published work address':'Email search pending')+'</p><p class="small muted">Current role not independently confirmed · Meetings unavailable</p></article>').join('')||'<div class="empty">No operator professionals matched these filters. Try broader criteria.</div>';
 }
+async function loadSecureDirectoryIfConfigured(){
+  try {
+    const configResponse=await fetch('/connect-data/runtime-config.json',{cache:'no-store'});
+    if(!configResponse.ok)return;
+    const cfg=await configResponse.json();
+    const base=String(cfg.api_base_url||'').trim().replace(/\\/$/,'');
+    if(!/^https:\/\/[a-z0-9.-]+(?::[0-9]+)?$/i.test(base))return;
+    let items=[];
+    for(let offset=0;offset<500;offset+=50){
+      const response=await fetch(base+'/api/connect/professionals?limit=50&offset='+offset,{cache:'no-store',mode:'cors',credentials:'omit'});
+      if(!response.ok)throw Error('Secure directory unavailable');
+      const page=await response.json();
+      if(!Array.isArray(page.results))throw Error('Unexpected directory format');
+      items.push(...page.results);
+      if(page.results.length<50)break;
+    }
+    if(!items.length)return;
+    operatorLeads=items.filter(p=>p.name&&p.company&&p.record_type==='operator_discovery_lead').map(p=>({
+      ...p,email:null,email_status:p.contact_status==='published_email_recorded'?'published_business_contact':'not_publicly_listed'
+    }));
+    $('operator-directory-source').textContent='Database-backed directory · No direct email access';
+    renderOperators();
+  } catch(e){
+    $('operator-directory-source').textContent='Static directory · database API unavailable';
+  }
+}
 async function loadOperatorLeads(){
  try{
   const response=await fetch('/connect-data/operator-ic-review-queue.json',{cache:'no-store'});
@@ -162,7 +188,7 @@ async function loadWebDiscoveryStatus(){
  }catch(e){$('web-discovery-summary').textContent='Web search discovery status unavailable.';}
 }
 render();
-loadCompanyCatalog().then(async()=>{await Promise.all([loadContacts(),loadOperatorLeads()]);renderOperators();});
+loadCompanyCatalog().then(async()=>{await Promise.all([loadContacts(),loadOperatorLeads()]);renderOperators();await loadSecureDirectoryIfConfigured();});
 loadSourceHealth();
 loadEmailDiscoveryReport();
 loadWebDiscoveryStatus();
