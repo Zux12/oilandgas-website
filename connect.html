@@ -56,7 +56,7 @@ function render(){
  $('results-count').textContent=matched.length+' matching companies';
  renderContacts();
  $('no-results').hidden=matched.length>0;
- $('results').innerHTML=matched.map(([name,type,hq,website])=>'<article class="card"><div class="label">'+esc(type)+'</div><h3>'+esc(name)+'</h3><div class="small muted">Headquarters: '+esc(hq)+'</div><p class="small">Target market: <strong>'+esc(country||'Any')+'</strong><br>Discipline: <strong>'+esc(discipline||'Any')+'</strong><br>Target role: <strong>'+esc(level||'Any')+'</strong></p><p class="small muted">Engineer records: pending verification · No direct contact available</p><div class="actions">'+(website?'<a class="btn light" href="'+esc(website)+'" target="_blank" rel="noopener noreferrer">Official company website ↗</a>':'')+'</div></article>').join('');
+ $('results').innerHTML=matched.map(([name,type,hq,website])=>'<article class="card"><div class="label">'+esc(type)+'</div><h3>'+esc(name)+'</h3><div class="small muted">Headquarters: '+esc(hq)+'</div><p class="small">Target market: <strong>'+esc(country||'Any')+'</strong><br>Discipline: <strong>'+esc(discipline||'Any')+'</strong><br>Target role: <strong>'+esc(level||'Any')+'</strong></p><p class="small muted">Engineer records: pending verification · No direct contact available</p></article>').join('');
 }
 ['q','cat','company','country','discipline','level'].forEach(k=>$(k).addEventListener(k==='q'?'input':'change',render));
 $('reset').addEventListener('click',()=>{['q','cat','company','country','discipline','level'].forEach(k=>$(k).value='');render()});
