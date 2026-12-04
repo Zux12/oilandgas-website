@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v0.6)
+# Oil & Gas Connect — Data Architecture (v0.7)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -11,10 +11,12 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect-data/email-discovery-report.json`: automated scan status, with no new email addresses.
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
 
-## Broad search-index discovery
-`scripts/connect_web_discovery.py` is launched by the existing five-minute GitHub Actions schedule. It calls the documented Brave Web Search API only when the repository secret `BRAVE_SEARCH_API_KEY` is configured. It rotates combinations of operator names and I&C disciplines, with a 36-query-per-day cap to control costs and API usage. The output file `connect-data/web-discovery-index.json` contains *search evidence candidates*, not verified professional identities, email addresses, or meeting eligibility. Search snippets have email addresses removed, and URLs are de-tracked. Source results require review before becoming subscriber contacts. Without the API key, the process records `requires_api_key` and does not claim to search the internet.
+## API-free operator source discovery (active)
+`scripts/connect_api_free_discovery.py` runs in the 5-minute GitHub Actions discovery workflow. It starts from the official websites of all operator-category companies in `connect-data/companies.json`, deduplicates hostnames, obeys publicly accessible robots.txt rules, follows relevant internal links (maximum depth 2), and fetches up to four pages per run. It never logs in, scrapes LinkedIn, calls a search API, generates email addresses, or sends emails/invitations.
 
-The API secret must remain in GitHub Actions secrets, never in HTML or committed files. This process never sends outbound emails or calendar invites.
+`connect-data/api-free-discovery.json` persists the crawl queue and **unverified public source-page evidence**. `connect.html` reads this file automatically and offers a Source Discoveries view plus admin status. Sources are not verified personnel, and their snippets are scrubbed of email addresses and phone-like strings. A later, separate human-reviewed extraction step is needed before linking people or publishing contact details. The crawler cannot discover all websites on the internet: its reach is limited to discoverable links on seeded, permitted sites. GitHub schedule timing is best-effort.
+
+The optional Brave Search integration has been removed from the scheduled workflow. It is not needed for Option A. The previous `web-discovery-index.json` is a legacy inactive artifact.
 
 ## Automated public-source evidence checking
 The six-hourly scheduled `scripts/connect_email_discovery.py` workflow searches only explicitly approved publicly available company contact pages for exact person/name and address co-occurrence. It does not scrape LinkedIn, use enrichment marketplaces, guess addresses, send messages, or invoke calendar APIs. Results in the public report contain only lead IDs, source IDs and status; extracted email values are discarded because this repository is public.
