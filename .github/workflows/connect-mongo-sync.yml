@@ -20,6 +20,8 @@ jobs:
   sync:
     runs-on: ubuntu-latest
     timeout-minutes: 12
+    env:
+      MONGO_SYNC_ENABLED: ${{ vars.MONGO_SYNC_ENABLED }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -32,11 +34,8 @@ jobs:
       - name: Install MongoDB driver
         if: ${{ env.MONGO_SYNC_ENABLED == 'true' }}
         run: python -m pip install "pymongo>=4.8,<5"
-        env:
-          MONGO_SYNC_ENABLED: ${{ vars.MONGO_SYNC_ENABLED }}
       - name: Import curated records (only if explicitly configured)
         if: ${{ env.MONGO_SYNC_ENABLED == 'true' }}
         env:
-          MONGO_SYNC_ENABLED: ${{ vars.MONGO_SYNC_ENABLED }}
           MONGODB_URI: ${{ secrets.OILGAS_CONNECT_MONGODB_URI }}
         run: python scripts/connect_mongo_sync.py
