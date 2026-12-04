@@ -92,6 +92,17 @@ def store_private(matches,source):
     return "stored"
 
 def main():
+    prior={}
+    if REPORT.is_file():
+        try:prior=json.loads(REPORT.read_text("utf-8"))
+        except ValueError:pass
+    last=prior.get("checked_at")
+    if last:
+        try:
+            if (datetime.now(timezone.utc)-datetime.fromisoformat(last)).total_seconds()<21600:
+                print("PDF evidence refresh not due.")
+                return 0
+        except ValueError:pass
     src=json.loads(SOURCE.read_text("utf-8"))["sources"]
     items=[]
     for source in src:
@@ -111,10 +122,6 @@ def main():
             "source_count":len(items),"matched_count":sum(x["complete_name_email_matches"] for x in items),
             "sources":items,
             "notice":"Historical published work email evidence. Current delivery unconfirmed. No addresses in public report. No outreach."}
-    prior={}
-    if REPORT.is_file():
-        try:prior=json.loads(REPORT.read_text("utf-8"))
-        except ValueError:pass
     if {k:v for k,v in prior.items() if k!="checked_at"}!={k:v for k,v in report.items() if k!="checked_at"}:
         REPORT.write_text(json.dumps(report,indent=2)+"\n","utf-8")
     print("Archived operator PDFs:",len(items),"name/email matches",report["matched_count"],"no messages sent.")
