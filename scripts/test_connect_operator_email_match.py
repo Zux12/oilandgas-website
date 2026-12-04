@@ -15,7 +15,7 @@ def person(name,company,role,email):
 
 class TestOperatorEmail(unittest.TestCase):
     def setUp(self):
-        self.people=[{"id":"p1","name":"Mary Example","company":"Example Operator"}]
+        self.people=[{"id":"p1","name":"Mary Example","company":"Example Operator","role":"Principal Metering Engineer"}]
     def matched(self,html):
         return match_named_contacts(named_contacts_html(html,"Example Operator"),self.people,"Example Operator")
     def test_explicit_technical_person(self):
@@ -36,6 +36,11 @@ class TestOperatorEmail(unittest.TestCase):
     def test_reject_ambiguous_card(self):
         html='<article><p>Name: Mary Example</p><p>Role: Instrument Engineer</p><p>Company: Example Operator</p><p>Email: mary@example.org</p><p>Other email: another@example.org</p></article>'
         self.assertEqual(self.matched(html),[])
+    def test_named_contact_without_repeated_role(self):
+        html='<article><p>Name: Mary Example</p><p>Company: Example Operator</p><p>Email: mary@example.org</p></article>'
+        results=self.matched(html)
+        self.assertEqual(len(results),1)
+        self.assertEqual(results[0]["professional_id"],"p1")
     def test_reject_masked_email(self):
         html=person("Mary Example","Example Operator","Instrument Engineer","m***@example.org")
         self.assertEqual(self.matched(html),[])
