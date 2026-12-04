@@ -48,22 +48,31 @@ jobs:
         run: python3 scripts/connect_operator_email_match.py
       - name: Check approved company directories — no email sending
         run: python3 scripts/connect_email_discovery.py
-      - name: Publish contact-free discovery status
+      - name: Publish contact-free discovery status (concurrency-safe)
         run: |
+          mkdir -p /tmp/connect-reports
+          cp connect-data/email-discovery-report.json /tmp/connect-reports/
+          cp connect-data/api-free-discovery.json /tmp/connect-reports/
+          cp connect-data/operator-person-candidates.json /tmp/connect-reports/
+          cp connect-data/operator-email-evidence.json /tmp/connect-reports/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(connect): refresh public email discovery evidence"
-            for attempt in 1 2 3 4; do
-              git fetch origin main
-              git rebase origin/main
-              if git push origin HEAD:main; then
-                exit 0
-              fi
-              echo "Concurrent update detected; retrying safe fast-forward push"
-              sleep $((attempt * 2))
-            done
-            echo "Unable to publish after retries"
-            exit 1
-          fi
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            cp /tmp/connect-reports/*.json connect-data/
+            git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json
+            if git diff --cached --quiet; then
+              echo "No new discovery evidence to publish."
+              exit 0
+            fi
+            git commit -m "chore(connect): refresh public discovery evidence"
+            if git push origin HEAD:main; then
+              echo "Published discovery evidence."
+              exit 0
+            fi
+            echo "Concurrent GitHub update; retrying reports against new main."
+            sleep $((attempt * 2))
+          done
+          echo "Unable to publish after safe retries"
+          exit 1
