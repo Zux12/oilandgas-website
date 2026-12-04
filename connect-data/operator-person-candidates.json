@@ -1,9 +1,25 @@
 {
   "schema_version": 1,
-  "updated_at": null,
-  "notice": "Source-attributed structured technical personnel candidates only. No emails or invitations.",
+  "updated_at": "2026-12-04T20:40:00+00:00",
+  "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
-  "page_checks": [],
+  "page_checks": [
+    {
+      "url": "https://www.miscgroup.com/",
+      "company": "MISC",
+      "candidate_count": 0
+    },
+    {
+      "url": "https://www.pttplc.com/",
+      "company": "PTT",
+      "candidate_count": 0
+    },
+    {
+      "url": "https://www.conocophillips.com/",
+      "company": "ConocoPhillips",
+      "candidate_count": 0
+    }
+  ],
   "candidates": []
 }

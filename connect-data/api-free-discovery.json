@@ -3,17 +3,28 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:33:28+00:00",
+  "updated_at": "2026-12-04T20:39:55+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 2,
-  "robots_or_access_disallowed": 0,
-  "page_errors": 1,
-  "new_links_queued": 13,
-  "queue_size": 43,
-  "result_count": 2,
+  "pages_matched_this_run": 1,
+  "robots_or_access_disallowed": 2,
+  "page_errors": 0,
+  "new_links_queued": 6,
+  "queue_size": 49,
+  "result_count": 3,
   "results": [
+    {
+      "id": "e19ffa145147b70cf3ce",
+      "url": "https://www.miscgroup.com/",
+      "title": "MISC Group | Energy Shipping & Maritime Solutions",
+      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
+      "searched_company": "MISC",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T20:39:55+00:00",
+      "last_seen_at": "2026-12-04T20:39:55+00:00",
+      "review_status": "unverified_public_page"
+    },
     {
       "id": "f6c0c9639ab4ff9c8b4c",
       "url": "https://www.pttplc.com/",
@@ -39,60 +50,32 @@
   ],
   "queue": [
     {
-      "url": "https://totalenergies.com/",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:33:28+00:00"
-    },
-    {
-      "url": "https://www.conocophillips.com/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:33:28+00:00"
-    },
-    {
-      "url": "https://www.pttplc.com/",
-      "seed_host": "www.pttplc.com",
-      "company": "PTT",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:33:28+00:00"
-    },
-    {
-      "url": "https://www.pttep.com/",
-      "seed_host": "www.pttep.com",
-      "company": "Carigali-PTTEPI Operating Company",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:33:28+00:00"
-    },
-    {
       "url": "https://www.indianoilpetronas.in/",
       "seed_host": "www.indianoilpetronas.in",
       "company": "IndianOil Petronas",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:39:55+00:00"
     },
     {
       "url": "https://www.miscgroup.com/",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:39:55+00:00"
     },
     {
       "url": "https://www.prefchem.com/",
       "seed_host": "www.prefchem.com",
       "company": "PRefChem",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:39:55+00:00"
     },
     {
       "url": "https://www.shell.com.my/",
       "seed_host": "www.shell.com.my",
       "company": "Shell MDS",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:39:55+00:00"
     },
     {
       "url": "https://smjenergy.com/",
@@ -193,62 +176,6 @@
       "checked_at": null
     },
     {
-      "url": "https://www.petronas.com/",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://www.shell.com/",
-      "seed_host": "www.shell.com",
-      "company": "Shell",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://www.chevron.com/",
-      "seed_host": "www.chevron.com",
-      "company": "Chevron",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:04+00:00"
-    },
-    {
-      "url": "https://www.pertamina.com/",
-      "seed_host": "www.pertamina.com",
-      "company": "Pertamina",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.adnoc.ae/",
-      "seed_host": "www.adnoc.ae",
-      "company": "ADNOC",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.aramco.com/",
-      "seed_host": "www.aramco.com",
-      "company": "Saudi Aramco",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.bp.com/",
-      "seed_host": "www.bp.com",
-      "company": "BP",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
       "url": "https://totalenergies.com/info/help-and-contact",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
@@ -336,6 +263,132 @@
       "url": "https://www.pttplc.com/th/about/contactus",
       "seed_host": "www.pttplc.com",
       "company": "PTT",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.petronas.com/",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.shell.com/",
+      "seed_host": "www.shell.com",
+      "company": "Shell",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.chevron.com/",
+      "seed_host": "www.chevron.com",
+      "company": "Chevron",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:04+00:00"
+    },
+    {
+      "url": "https://www.pertamina.com/",
+      "seed_host": "www.pertamina.com",
+      "company": "Pertamina",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.adnoc.ae/",
+      "seed_host": "www.adnoc.ae",
+      "company": "ADNOC",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.aramco.com/",
+      "seed_host": "www.aramco.com",
+      "company": "Saudi Aramco",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.bp.com/",
+      "seed_host": "www.bp.com",
+      "company": "BP",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:33:28+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:33:28+00:00"
+    },
+    {
+      "url": "https://www.pttplc.com/",
+      "seed_host": "www.pttplc.com",
+      "company": "PTT",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:33:28+00:00"
+    },
+    {
+      "url": "https://www.pttep.com/",
+      "seed_host": "www.pttep.com",
+      "company": "Carigali-PTTEPI Operating Company",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:33:28+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/media",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/careers",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/leadership-team",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/documents-and-publications",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
       "depth": 1,
       "checked_at": null
     }
