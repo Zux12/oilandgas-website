@@ -4,6 +4,7 @@ on:
     paths:
       - ".github/workflows/connect-email-discovery.yml"
       - "scripts/connect_email_discovery.py"
+      - "scripts/connect_web_discovery.py"
       - "connect-data/email-discovery-sources.json"
       - "connect-data/operator-ic-review-queue.json"
   schedule:
@@ -25,13 +26,19 @@ jobs:
           python-version: "3.12"
       - name: Validate script syntax
         run: python3 -m py_compile scripts/connect_email_discovery.py
+      - name: Validate web-discovery script
+        run: python3 -m py_compile scripts/connect_web_discovery.py
+      - name: Search web for operator engineering sources — read only
+        env:
+          BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+        run: python3 scripts/connect_web_discovery.py
       - name: Check approved company directories — no email sending
         run: python3 scripts/connect_email_discovery.py
       - name: Publish contact-free discovery status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add connect-data/email-discovery-report.json
+          git add connect-data/email-discovery-report.json connect-data/web-discovery-index.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(connect): refresh public email discovery evidence"
             git pull --rebase origin main
