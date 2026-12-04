@@ -1,0 +1,42 @@
+name: Oil & Gas Connect — optional private MongoDB sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+  push:
+    paths:
+      - "scripts/connect_mongo_sync.py"
+      - "connect-data/companies.json"
+      - "connect-data/professionals.json"
+      - "connect-data/operator-ic-review-queue.json"
+      - "connect-data/contact-routes.json"
+      - "connect-data/email-discovery-sources.json"
+permissions:
+  contents: read
+concurrency:
+  group: oilgas-connect-mongodb-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate and preview record sync (no database required)
+        run: |
+          python -m py_compile scripts/connect_mongo_sync.py
+          python scripts/connect_mongo_sync.py --dry-run
+      - name: Install MongoDB driver
+        if: ${{ env.MONGO_SYNC_ENABLED == 'true' }}
+        run: python -m pip install "pymongo>=4.8,<5"
+        env:
+          MONGO_SYNC_ENABLED: ${{ vars.MONGO_SYNC_ENABLED }}
+      - name: Import curated records (only if explicitly configured)
+        if: ${{ env.MONGO_SYNC_ENABLED == 'true' }}
+        env:
+          MONGO_SYNC_ENABLED: ${{ vars.MONGO_SYNC_ENABLED }}
+          MONGODB_URI: ${{ secrets.OILGAS_CONNECT_MONGODB_URI }}
+        run: python scripts/connect_mongo_sync.py
