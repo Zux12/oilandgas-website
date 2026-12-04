@@ -1,6 +1,63 @@
 {
   "schema_version": 1,
   "notice": "Explicitly published operator professional work email addresses, matched to named technical personnel and source, are stored here. No private mailboxes, guesses or invitations.",
-  "contact_count": 0,
-  "contacts": []
+  "contact_count": 4,
+  "contacts": [
+    {
+      "id": "ogc-archive-ogc-p-archive-2014-01",
+      "professional_id": "ogc-p-archive-2014-01",
+      "name": "Musreen Azwan Mustafa",
+      "company": "PETRONAS",
+      "role": "Instrumentation Engineer",
+      "discipline": "Instrumentation & control / automation",
+      "email": "musreen_azwan@petronas.com.my",
+      "source_url": "https://cdn.osisoft.com/corp/en/media/presentations/2014/UsersConference2014/PDF/UC2014_PETRONAS_Azwan_EnhancingRealtimeProcessandOperationMonitoring_v2.pdf",
+      "source_year": 2014,
+      "source_type": "published_technical_conference_presentation",
+      "email_status": "historical_published_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-archive-ogc-p-archive-2014-02",
+      "professional_id": "ogc-p-archive-2014-02",
+      "name": "Nurhazlin Mat Musak",
+      "company": "PETRONAS",
+      "role": "Instrumentation Engineer",
+      "discipline": "Instrumentation & control / automation",
+      "email": "nurhazlin_musak@petronas.com.my",
+      "source_url": "https://cdn.osisoft.com/corp/en/media/presentations/2014/UsersConference2014/PDF/UC2014_PETRONAS_Azwan_EnhancingRealtimeProcessandOperationMonitoring_v2.pdf",
+      "source_year": 2014,
+      "source_type": "published_technical_conference_presentation",
+      "email_status": "historical_published_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-archive-ogc-p-archive-2022-01",
+      "professional_id": "ogc-p-archive-2022-01",
+      "name": "Mohd Aminudin Bin Mohd Nasir",
+      "company": "PETRONAS Gas",
+      "role": "Executive (Production Optimisation)",
+      "discipline": "Instrumentation & control / automation",
+      "email": "maminudin.mnasir@petronas.com",
+      "source_url": "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-San-Francisco/UC22NA-02OG80-Petronas-Nasir-Automate-Utility-System.pdf",
+      "source_year": 2022,
+      "source_type": "published_technical_conference_presentation",
+      "email_status": "historical_published_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-archive-ogc-p-archive-2022-02",
+      "professional_id": "ogc-p-archive-2022-02",
+      "name": "M Bukhari B A Halim",
+      "company": "PETRONAS Gas",
+      "role": "Executive (Process Control and Automation)",
+      "discipline": "Instrumentation & control / automation",
+      "email": "bukhari_halim@petronas.com",
+      "source_url": "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-San-Francisco/UC22NA-02OG80-Petronas-Nasir-Automate-Utility-System.pdf",
+      "source_year": 2022,
+      "source_type": "published_technical_conference_presentation",
+      "email_status": "historical_published_unverified",
+      "contact_eligible": false
+    }
+  ]
 }
