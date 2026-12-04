@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "note": "Public presentations used for source-grounded operator contact evidence; names and roles listed for matching. Do not place email addresses in this public file.",
+  "sources": [
+    {
+      "id": "petronas-2014-osisoft",
+      "operator": "PETRONAS",
+      "year": 2014,
+      "url": "https://cdn.osisoft.com/corp/en/media/presentations/2014/UsersConference2014/PDF/UC2014_PETRONAS_Azwan_EnhancingRealtimeProcessandOperationMonitoring_v2.pdf",
+      "people": [
+        {
+          "id": "ogc-p-archive-2014-01",
+          "name": "Musreen Azwan Mustafa",
+          "role": "Instrumentation Engineer"
+        },
+        {
+          "id": "ogc-p-archive-2014-02",
+          "name": "Nurhazlin Mat Musak",
+          "role": "Instrumentation Engineer"
+        }
+      ]
+    },
+    {
+      "id": "petronas-gas-2022-aveva",
+      "operator": "PETRONAS Gas",
+      "year": 2022,
+      "url": "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-San-Francisco/UC22NA-02OG80-Petronas-Nasir-Automate-Utility-System.pdf",
+      "people": [
+        {
+          "id": "ogc-p-archive-2022-01",
+          "name": "Mohd Aminudin Bin Mohd Nasir",
+          "role": "Executive (Production Optimisation)"
+        },
+        {
+          "id": "ogc-p-archive-2022-02",
+          "name": "M Bukhari B A Halim",
+          "role": "Executive (Process Control and Automation)"
+        }
+      ]
+    }
+  ]
+}
