@@ -1,9 +1,2304 @@
 {
   "schema_version": 1,
-  "generated_at": null,
+  "generated_at": "2026-12-04T18:39:02+00:00",
   "source": "OpenAlex public publication metadata",
-  "description": "Publication bylines only. Not verified current roles, contact details or invitation eligibility.",
-  "work_count": 0,
-  "contributor_count": 0,
-  "contributors": []
+  "description": "Publication bylines only. Not verified current employment, engineering licenses, contact details or invitation eligibility.",
+  "topics": [
+    "Custody transfer and ultrasonic flow metering",
+    "Oil and gas instrumentation",
+    "Process and functional safety",
+    "Asset integrity and reliability",
+    "Refinery automation"
+  ],
+  "source_errors": [],
+  "work_count": 59,
+  "contributor_count": 100,
+  "contributors": [
+    {
+      "id": "https://openalex.org/A5093564447",
+      "name": "Adedayo Adefemi",
+      "profile_url": "https://openalex.org/A5093564447",
+      "publication_affiliations": [
+        "Chevron Nigeria Limited, Nigeria",
+        "Chevron Nigeria Limited"
+      ],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4392966000",
+          "title": "Integrating artificial intelligence into engineering processes for improved efficiency and safety in oil and gas operations",
+          "year": 2024,
+          "url": "https://doi.org/10.53022/oarjet.2024.6.1.0012"
+        },
+        {
+          "work_id": "https://openalex.org/W4392967336",
+          "title": "Predictive maintenance in oil and gas facilities, leveraging ai for asset integrity management",
+          "year": 2024,
+          "url": "https://doi.org/10.53294/ijfetr.2024.6.1.0026"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5096199401",
+      "name": "Ayemere Ukato",
+      "profile_url": "https://openalex.org/A5096199401",
+      "publication_affiliations": [
+        "Independent Researcher , Port Harcourt , Nigeria",
+        "Independent Researcher, Port Harcourt,  Nigeria"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7168078286",
+          "title": "Enhancing oil and gas production through advanced instrumentation and control systems",
+          "year": 2024,
+          "url": "https://doi.org/10.30574/gscarr.2024.19.2.0166"
+        },
+        {
+          "work_id": "https://openalex.org/W4399442313",
+          "title": "Leveraging machine learning to enhance instrumentation accuracy in oil and gas extraction",
+          "year": 2024,
+          "url": "https://doi.org/10.51594/csitrj.v5i6.1200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5096115065",
+      "name": "Bozorov Azamat",
+      "profile_url": "https://openalex.org/A5096115065",
+      "publication_affiliations": [
+        "Chief Specialist of the Educational and Methodological  Department at the Silk Road International University"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation",
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7202282020",
+          "title": "METHODS FOR IMPROVING ENERGY EFFICIENCY IN OIL AND GAS PROCESSING ENTERPRISES",
+          "year": 2026,
+          "url": "https://doi.org/10.5281/zenodo.21906609"
+        },
+        {
+          "work_id": "https://openalex.org/W7202204650",
+          "title": "ENSURING ENVIRONMENTAL SAFETY IN OIL AND GAS PRODUCT PROCESSING",
+          "year": 2026,
+          "url": "https://doi.org/10.5281/zenodo.21892370"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5093965832",
+      "name": "Chuka Anthony Arinze",
+      "profile_url": "https://openalex.org/A5093965832",
+      "publication_affiliations": [
+        "Independent Researcher , Port Harcourt , Rivers State . Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4392966000",
+          "title": "Integrating artificial intelligence into engineering processes for improved efficiency and safety in oil and gas operations",
+          "year": 2024,
+          "url": "https://doi.org/10.53022/oarjet.2024.6.1.0012"
+        },
+        {
+          "work_id": "https://openalex.org/W4392967336",
+          "title": "Predictive maintenance in oil and gas facilities, leveraging ai for asset integrity management",
+          "year": 2024,
+          "url": "https://doi.org/10.53294/ijfetr.2024.6.1.0026"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5093750201",
+      "name": "Cosmas Dominic Daudu",
+      "profile_url": "https://openalex.org/A5093750201",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4392966000",
+          "title": "Integrating artificial intelligence into engineering processes for improved efficiency and safety in oil and gas operations",
+          "year": 2024,
+          "url": "https://doi.org/10.53022/oarjet.2024.6.1.0012"
+        },
+        {
+          "work_id": "https://openalex.org/W4392967336",
+          "title": "Predictive maintenance in oil and gas facilities, leveraging ai for asset integrity management",
+          "year": 2024,
+          "url": "https://doi.org/10.53294/ijfetr.2024.6.1.0026"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5093802769",
+      "name": "Daniel Edet Isong",
+      "profile_url": "https://openalex.org/A5093802769",
+      "publication_affiliations": [
+        "Independent Researcher, Port Harcourt, Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4392966000",
+          "title": "Integrating artificial intelligence into engineering processes for improved efficiency and safety in oil and gas operations",
+          "year": 2024,
+          "url": "https://doi.org/10.53022/oarjet.2024.6.1.0012"
+        },
+        {
+          "work_id": "https://openalex.org/W4392967336",
+          "title": "Predictive maintenance in oil and gas facilities, leveraging ai for asset integrity management",
+          "year": 2024,
+          "url": "https://doi.org/10.53294/ijfetr.2024.6.1.0026"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5096171639",
+      "name": "Dazok Donald Jambol",
+      "profile_url": "https://openalex.org/A5096171639",
+      "publication_affiliations": [
+        "Independent Researcher ; Nigeria",
+        "Independent Researcher, Nigeria"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7168078286",
+          "title": "Enhancing oil and gas production through advanced instrumentation and control systems",
+          "year": 2024,
+          "url": "https://doi.org/10.30574/gscarr.2024.19.2.0166"
+        },
+        {
+          "work_id": "https://openalex.org/W4399442313",
+          "title": "Leveraging machine learning to enhance instrumentation accuracy in oil and gas extraction",
+          "year": 2024,
+          "url": "https://doi.org/10.51594/csitrj.v5i6.1200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5115561236",
+      "name": "Ekene Cynthia Onukwulu",
+      "profile_url": "https://openalex.org/A5115561236",
+      "publication_affiliations": [
+        "Independent Researcher , Nigeria",
+        "TotalEnergies , Lagos , Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4406379905",
+          "title": "Redefining contractor safety management in oil and gas: A new process-driven model",
+          "year": 2024,
+          "url": "https://doi.org/10.54660/.ijmrge.2024.5.5.970-983"
+        },
+        {
+          "work_id": "https://openalex.org/W4407102768",
+          "title": "A Conceptual Model for Predictive Asset Integrity Management Using Data Analytics to Enhance Maintenance and Reliability in Oil & Gas Operations",
+          "year": 2021,
+          "url": "https://doi.org/10.54660/.ijmrge.2021.2.1.534-541"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5021483777",
+      "name": "El Khaldi Jihen",
+      "profile_url": "https://openalex.org/A5021483777",
+      "publication_affiliations": [
+        "University of Carthage"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4285325422",
+          "title": "Methodology of Automation and Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.246046"
+        },
+        {
+          "work_id": "https://openalex.org/W4294095974",
+          "title": "Methodology of Automation Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.256805"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5114693424",
+      "name": "Friday Emmanuel Adikwu",
+      "profile_url": "https://openalex.org/A5114693424",
+      "publication_affiliations": [
+        "Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety",
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4404485430",
+          "title": "Advancing process safety management systems in the oil and gas industry: Strategies for risk mitigation",
+          "year": 2024,
+          "url": "https://doi.org/10.53346/wjetr.2024.3.2.0058"
+        },
+        {
+          "work_id": "https://openalex.org/W4405335537",
+          "title": "Advancements in the integration and optimization of control systems: Overcoming challenges in DCS, SIS, and PLC deployments for refinery automation",
+          "year": 2022,
+          "url": "https://doi.org/10.53022/oarjms.2022.4.2.0095"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5070195208",
+      "name": "Khorchani Oussama",
+      "profile_url": "https://openalex.org/A5070195208",
+      "publication_affiliations": [
+        "University of Carthage"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4285325422",
+          "title": "Methodology of Automation and Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.246046"
+        },
+        {
+          "work_id": "https://openalex.org/W4294095974",
+          "title": "Methodology of Automation Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.256805"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5070795606",
+      "name": "Lotfi Bouslimi",
+      "profile_url": "https://openalex.org/A5070795606",
+      "publication_affiliations": [
+        "University of Carthage"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4285325422",
+          "title": "Methodology of Automation and Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.246046"
+        },
+        {
+          "work_id": "https://openalex.org/W4294095974",
+          "title": "Methodology of Automation Supervision of an Industrial System",
+          "year": 2021,
+          "url": "https://doi.org/10.21608/ijaiet.2021.256805"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5150607675",
+      "name": "Mohammed Juned Nijami",
+      "profile_url": "https://openalex.org/A5150607675",
+      "publication_affiliations": [
+        "Independent Researcher"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7211868037",
+          "title": "Smart Instrumentation and Advanced Process Control for Improving Reliability and Operational Efficiency in Saudi Oil and Gas Facilities under Vision 2030",
+          "year": 2026,
+          "url": "https://doi.org/10.64388/irev10i3-1722785"
+        },
+        {
+          "work_id": "https://openalex.org/W7212309645",
+          "title": "Enhancing Process Safety in Smart Oil and Gas Facilities through Integrated SIS, DCS and Real-Time Instrumentation Analytics",
+          "year": 2026,
+          "url": "https://doi.org/10.36348/gajeb.2026.v08i05.004"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5041143193",
+      "name": "Vincent Onuegbu Izionworu",
+      "profile_url": "https://openalex.org/A5041143193",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Process and functional safety",
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4392966000",
+          "title": "Integrating artificial intelligence into engineering processes for improved efficiency and safety in oil and gas operations",
+          "year": 2024,
+          "url": "https://doi.org/10.53022/oarjet.2024.6.1.0012"
+        },
+        {
+          "work_id": "https://openalex.org/W4392967336",
+          "title": "Predictive maintenance in oil and gas facilities, leveraging ai for asset integrity management",
+          "year": 2024,
+          "url": "https://doi.org/10.53294/ijfetr.2024.6.1.0026"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5122412260",
+      "name": "Worldly Knowledge Publishing Centre",
+      "profile_url": "https://openalex.org/A5122412260",
+      "publication_affiliations": [
+        "Worldly Knowledge Publishing Centre"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation",
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7202282020",
+          "title": "METHODS FOR IMPROVING ENERGY EFFICIENCY IN OIL AND GAS PROCESSING ENTERPRISES",
+          "year": 2026,
+          "url": "https://doi.org/10.5281/zenodo.21906609"
+        },
+        {
+          "work_id": "https://openalex.org/W7202204650",
+          "title": "ENSURING ENVIRONMENTAL SAFETY IN OIL AND GAS PRODUCT PROCESSING",
+          "year": 2026,
+          "url": "https://doi.org/10.5281/zenodo.21892370"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5013159347",
+      "name": "Віталій Роман",
+      "profile_url": "https://openalex.org/A5013159347",
+      "publication_affiliations": [
+        "Lviv Polytechnic National University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313302410",
+          "title": "Software for Calculating the Location Coordinates and Weighting Coefficients of Acoustic Paths of Ultrasonic Flow Meters",
+          "year": 2022,
+          "url": "https://doi.org/10.23939/jeecs2022.02.098"
+        },
+        {
+          "work_id": "https://openalex.org/W4413353291",
+          "title": "Methodology of artificial neural networks application for the enhancement ultrasonic flow meters accuracy (Ukr)",
+          "year": 2025,
+          "url": "https://doi.org/10.31649/2307-5376-2025-2-1-10"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5162160520",
+      "name": "Abhilash Singh",
+      "profile_url": "https://openalex.org/A5162160520",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7217991029",
+          "title": "Industrial Automation System and Its Effect on Position of Laborers and Their Consciousness",
+          "year": 2023,
+          "url": "https://openalex.org/W7217991029"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5098245963",
+      "name": "Abhinaya Srinivas Bhasuru",
+      "profile_url": "https://openalex.org/A5098245963",
+      "publication_affiliations": [
+        "Pandit Deendayal Energy University"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4410187541",
+          "title": "Corrosion Detection Techniques for Asset Integrity and Maintenance in the Oil and Gas Industry: A Review",
+          "year": 2025,
+          "url": "https://doi.org/10.63278/1493"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5107740027",
+      "name": "Adeoye Taofik Aderamo",
+      "profile_url": "https://openalex.org/A5107740027",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4404485430",
+          "title": "Advancing process safety management systems in the oil and gas industry: Strategies for risk mitigation",
+          "year": 2024,
+          "url": "https://doi.org/10.53346/wjetr.2024.3.2.0058"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5135255760",
+      "name": "Agim Takon",
+      "profile_url": "https://openalex.org/A5135255760",
+      "publication_affiliations": [
+        "Novation Ltd"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7204709454",
+          "title": "Data Science Approaches to Asset Integrity Management in Offshore and Onshore Oil and Gas Operations",
+          "year": 2024,
+          "url": "https://doi.org/10.65923/vgh0gt52"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5120052553",
+      "name": "Ahmad Lawal",
+      "profile_url": "https://openalex.org/A5120052553",
+      "publication_affiliations": [
+        "De Montfort University"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4391454469",
+          "title": "Machine Learning in Oil and Gas Exploration: A Review",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/access.2023.3349216"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5029559938",
+      "name": "Ahsan Murtaza",
+      "profile_url": "https://openalex.org/A5029559938",
+      "publication_affiliations": [
+        "Qurtuba University of Science and Information Technology"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7213560106",
+          "title": "Impact of Technological Innovation, Risk Management, and Regulatory Compliance on Asset Integrity in Kuwait’s Oil and Gas Sector",
+          "year": 2024,
+          "url": "https://doi.org/10.61503/jhhss.2.3.2024.50"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5056149778",
+      "name": "Akaninyene Edet Ekong",
+      "profile_url": "https://openalex.org/A5056149778",
+      "publication_affiliations": [
+        "The Nigerian Institution of Safety Engineers (NISafetyE), Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4390339832",
+          "title": "Impact of Process Safety Culture on Employee Safety Motivation in Selected Oil and Gas Industries in Nigeria",
+          "year": 2023,
+          "url": "https://doi.org/10.9734/jsrr/2023/v29i121816"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5114743514",
+      "name": "Aladdin Humaida Eltayeb",
+      "profile_url": "https://openalex.org/A5114743514",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4404600394",
+          "title": "UPGRADE OF CUSTODY TRANSFER METERING SYSTEM AT PETROLINES COMPANY (PETCO), MARINE TERMINAL",
+          "year": 2024,
+          "url": "https://doi.org/10.33564/ijeast.2024.v09i02.002"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5001006876",
+      "name": "Alfin Sahrin",
+      "profile_url": "https://openalex.org/A5001006876",
+      "publication_affiliations": [
+        "Politeknik Energi dan Mineral Akamigas"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4320035726",
+          "title": "ANALISA DESAIN METER PADA METERING AND REGULATING STATION CUSTODY TRANSFER UNTUK PT XX",
+          "year": 2022,
+          "url": "https://doi.org/10.53026/sntem.v2i1.796"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5114039480",
+      "name": "Ali M. Al Shahrani",
+      "profile_url": "https://openalex.org/A5114039480",
+      "publication_affiliations": [
+        "Arab Open University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5007200883",
+      "name": "Ali Rizwan",
+      "profile_url": "https://openalex.org/A5007200883",
+      "publication_affiliations": [
+        "King Abdulaziz University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5015123158",
+      "name": "Ali Sayghe",
+      "profile_url": "https://openalex.org/A5015123158",
+      "publication_affiliations": [
+        "Royal Commission for Jubail and Yanbu",
+        "Yanbu Industrial College"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7129589040",
+          "title": "Physics-Informed Adaptive Drift Compensation Framework for Machine Learning-Based Instrumentation Transmitter Calibration in Oil and Gas Industry",
+          "year": 2026,
+          "url": "https://doi.org/10.1109/access.2026.3665823"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5099121919",
+      "name": "Andrew Emuobosa Esiri",
+      "profile_url": "https://openalex.org/A5099121919",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4404485430",
+          "title": "Advancing process safety management systems in the oil and gas industry: Strategies for risk mitigation",
+          "year": 2024,
+          "url": "https://doi.org/10.53346/wjetr.2024.3.2.0058"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5136410256",
+      "name": "Andrii Stetsenko",
+      "profile_url": "https://openalex.org/A5136410256",
+      "publication_affiliations": [
+        "Energoflow AG , Olten , Switzerland,"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7213707521",
+          "title": "Overview of current trends in the development of ultrasonic gas flow meters. Challenges and prospects for replacing rotary and turbine gas meters",
+          "year": 2024,
+          "url": "https://openalex.org/W7213707521"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5054808825",
+      "name": "Angga Hendra Prasetiawan",
+      "profile_url": "https://openalex.org/A5054808825",
+      "publication_affiliations": [
+        "Politeknik Energi dan Mineral Akamigas"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4320035726",
+          "title": "ANALISA DESAIN METER PADA METERING AND REGULATING STATION CUSTODY TRANSFER UNTUK PT XX",
+          "year": 2022,
+          "url": "https://doi.org/10.53026/sntem.v2i1.796"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5045531002",
+      "name": "Anil Vanalkar",
+      "profile_url": "https://openalex.org/A5045531002",
+      "publication_affiliations": [
+        "Rashtrasant Tukadoji Maharaj Nagpur University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4317852602",
+          "title": "Block Chain Scada Quality Control for in Industrial Automation",
+          "year": 2023,
+          "url": "https://doi.org/10.22214/ijraset.2023.48705"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5139597311",
+      "name": "Anna Emelyanova",
+      "profile_url": "https://openalex.org/A5139597311",
+      "publication_affiliations": [
+        "Academy of the State Fire Service EMERCOM of Russia"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7168289951",
+          "title": "IMPROVING THE SAFETY OF TECHNOLOGICAL PROCESSES IN THE OIL AND GAS COMPLEX UNDER CRYOGENIC CONDITIONS",
+          "year": 2026,
+          "url": "https://doi.org/10.61260/2304-0130-2026-2-33-37"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5058536518",
+      "name": "Anna L. Hodshire",
+      "profile_url": "https://openalex.org/A5058536518",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7163871069",
+          "title": "Downwind quantification of methane emissions: models uncertainties and variability across oil and gas and non-oil-and-gas sources",
+          "year": 2026,
+          "url": "https://doi.org/10.25675/3.027200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5035291956",
+      "name": "Anzhelina Kutsan",
+      "profile_url": "https://openalex.org/A5035291956",
+      "publication_affiliations": [
+        "Lviv Polytechnic National University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313302410",
+          "title": "Software for Calculating the Location Coordinates and Weighting Coefficients of Acoustic Paths of Ultrasonic Flow Meters",
+          "year": 2022,
+          "url": "https://doi.org/10.23939/jeecs2022.02.098"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5066152761",
+      "name": "Arya Bhaskara Adiprabowo",
+      "profile_url": "https://openalex.org/A5066152761",
+      "publication_affiliations": [
+        "Badan Pengkajian dan Penerapan Teknologi"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3035498050",
+          "title": "APPLICATION OF INSTRUMENTATION AND CONTROL SYSTEM FOR BIOGAS POWER GENERATION COMMISSIONING AT PTPN V KAMPAR PALM OIL MILL",
+          "year": 2023,
+          "url": "https://doi.org/10.29122/mipi.v14i1.3865"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5013644046",
+      "name": "Asepta Surya Wardhana",
+      "profile_url": "https://openalex.org/A5013644046",
+      "publication_affiliations": [
+        "Politeknik Energi dan Mineral Akamigas"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4320035726",
+          "title": "ANALISA DESAIN METER PADA METERING AND REGULATING STATION CUSTODY TRANSFER UNTUK PT XX",
+          "year": 2022,
+          "url": "https://doi.org/10.53026/sntem.v2i1.796"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5152055674",
+      "name": "Ateeq Ur Rehman",
+      "profile_url": "https://openalex.org/A5152055674",
+      "publication_affiliations": [
+        "Electrical Engineer, Cathodic Protection Specialist, Al Hamaad Sons Co.W.L.L, Kuwait"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7213560106",
+          "title": "Impact of Technological Innovation, Risk Management, and Regulatory Compliance on Asset Integrity in Kuwait’s Oil and Gas Sector",
+          "year": 2024,
+          "url": "https://doi.org/10.61503/jhhss.2.3.2024.50"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5119964618",
+      "name": "Augustine Ibochi",
+      "profile_url": "https://openalex.org/A5119964618",
+      "publication_affiliations": [
+        "ROV Pilot Hydro-deep , Port Harcourt Nigeria"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4415099193",
+          "title": "The Role of Remote Operated Vehicles (ROVs) in Offshore Renewable and Oil & Gas Asset Integrity",
+          "year": 2024,
+          "url": "https://doi.org/10.54660/.ijmrge.2024.5.2.1155-1170"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5158812222",
+      "name": "Azhar Yousuf",
+      "profile_url": "https://openalex.org/A5158812222",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7238725939",
+          "title": "DIGITAL TRANSFORMATION OF ELECTRICAL AND INSTRUMENTATION INSPECTION, TESTING AND COMMISSIONING IN SAUDI OIL AND GAS PROJECTS",
+          "year": 2026,
+          "url": "https://doi.org/10.21474/ijar01/24534"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5116110565",
+      "name": "Babatunde Adebisi",
+      "profile_url": "https://openalex.org/A5116110565",
+      "publication_affiliations": [
+        "NLNG , Bonny Island , Nigeria"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4407102768",
+          "title": "A Conceptual Model for Predictive Asset Integrity Management Using Data Analytics to Enhance Maintenance and Reliability in Oil & Gas Operations",
+          "year": 2021,
+          "url": "https://doi.org/10.54660/.ijmrge.2021.2.1.534-541"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5099355369",
+      "name": "Babatunde Michael Ogunbanwo",
+      "profile_url": "https://openalex.org/A5099355369",
+      "publication_affiliations": [
+        "University of Port Harcourt"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4390339832",
+          "title": "Impact of Process Safety Culture on Employee Safety Motivation in Selected Oil and Gas Industries in Nigeria",
+          "year": 2023,
+          "url": "https://doi.org/10.9734/jsrr/2023/v29i121816"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5027250386",
+      "name": "Bagus Satrio Utomo",
+      "profile_url": "https://openalex.org/A5027250386",
+      "publication_affiliations": [
+        "International University Fachhochschule"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4220933278",
+          "title": "Data Processing for IoT in Oil and Gas Refineries",
+          "year": 2022,
+          "url": "https://doi.org/10.33795/jartel.v12i1.300"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5040347420",
+      "name": "Bambang Muharto",
+      "profile_url": "https://openalex.org/A5040347420",
+      "publication_affiliations": [
+        "Badan Pengkajian dan Penerapan Teknologi"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3035498050",
+          "title": "APPLICATION OF INSTRUMENTATION AND CONTROL SYSTEM FOR BIOGAS POWER GENERATION COMMISSIONING AT PTPN V KAMPAR PALM OIL MILL",
+          "year": 2023,
+          "url": "https://doi.org/10.29122/mipi.v14i1.3865"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5130993709",
+      "name": "Baskaran T",
+      "profile_url": "https://openalex.org/A5130993709",
+      "publication_affiliations": [
+        "Annamalai University"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7143477916",
+          "title": "Process Safety Challenges in Offshore Oil and Gas Industries and Measures to Mitigate",
+          "year": 2026,
+          "url": "https://doi.org/10.55041/ijsrem58568"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5098525347",
+      "name": "Bayu Samodra",
+      "profile_url": "https://openalex.org/A5098525347",
+      "publication_affiliations": [
+        "Badan Pengkajian dan Penerapan Teknologi"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3035498050",
+          "title": "APPLICATION OF INSTRUMENTATION AND CONTROL SYSTEM FOR BIOGAS POWER GENERATION COMMISSIONING AT PTPN V KAMPAR PALM OIL MILL",
+          "year": 2023,
+          "url": "https://doi.org/10.29122/mipi.v14i1.3865"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5057555412",
+      "name": "Bhisham Sharma",
+      "profile_url": "https://openalex.org/A5057555412",
+      "publication_affiliations": [
+        "Chitkara University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5161810869",
+      "name": "Bilal Ahmed",
+      "profile_url": "https://openalex.org/A5161810869",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7226038586",
+          "title": "DIGITAL MODERNIZATION OF GAS TURBINE CONTROL SYSTEMS FOR IMPROVING RELIABILITY AND OPERATIONAL PERFORMANCE IN OIL AND GAS PIPELINE INFRASTRUCTURE",
+          "year": 2026,
+          "url": "https://doi.org/10.21474/ijar01/24488"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5074154929",
+      "name": "Bodo Mickan",
+      "profile_url": "https://openalex.org/A5074154929",
+      "publication_affiliations": [
+        "Physikalisch-Technische Bundesanstalt"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4401732031",
+          "title": "Experimental evaluation of various flow meters using gaseous CO2",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.flowmeasinst.2024.102672"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5098735408",
+      "name": "Chinwe Ozowe",
+      "profile_url": "https://openalex.org/A5098735408",
+      "publication_affiliations": [
+        "Shell Nigeria"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4399442313",
+          "title": "Leveraging machine learning to enhance instrumentation accuracy in oil and gas extraction",
+          "year": 2024,
+          "url": "https://doi.org/10.51594/csitrj.v5i6.1200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5011126117",
+      "name": "Daniel  J. Zimmerle",
+      "profile_url": "https://openalex.org/A5011126117",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7163871069",
+          "title": "Downwind quantification of methane emissions: models uncertainties and variability across oil and gas and non-oil-and-gas sources",
+          "year": 2026,
+          "url": "https://doi.org/10.25675/3.027200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5004381713",
+      "name": "Daniel Kurian",
+      "profile_url": "https://openalex.org/A5004381713",
+      "publication_affiliations": [
+        "University of Alberta"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3203591925",
+          "title": "A theoretical framework for data-driven artificial intelligence decision making for enhancing the asset integrity management system in the oil & gas sector",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.jlp.2021.104648"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5065130096",
+      "name": "Dawn Sivan",
+      "profile_url": "https://openalex.org/A5065130096",
+      "publication_affiliations": [
+        "Universiti Malaysia Pahang Al-Sultan Abdullah"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4413325272",
+          "title": "Application of artificial intelligence for asset integrity management of offshore oil and gas pipelines",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s41872-025-00353-2"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5018209214",
+      "name": "Deddy Kurniadi",
+      "profile_url": "https://openalex.org/A5018209214",
+      "publication_affiliations": [
+        "Bandung Institute of Technology"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4385420879",
+          "title": "The development of simultaneous transducer ultrasonic with dual-transducer to measure flow velocity in the pipe",
+          "year": 2023,
+          "url": "https://doi.org/10.21303/2461-4262.2023.002761"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5116045293",
+      "name": "Duncan Mwakipesile",
+      "profile_url": "https://openalex.org/A5116045293",
+      "publication_affiliations": [
+        "St. Joseph University In Tanzania"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7106842093",
+          "title": "Integrated Ultrasonic Flow Meter and Microwave Sensing Technology for Wet Gas Measurement: Development and Validation of Over‐Reading Correction Models",
+          "year": 2025,
+          "url": "https://doi.org/10.1049/smt2.70039"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5066689891",
+      "name": "Dwi Husodo Prasetyo",
+      "profile_url": "https://openalex.org/A5066689891",
+      "publication_affiliations": [
+        "Badan Pengkajian dan Penerapan Teknologi"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3035498050",
+          "title": "APPLICATION OF INSTRUMENTATION AND CONTROL SYSTEM FOR BIOGAS POWER GENERATION COMMISSIONING AT PTPN V KAMPAR PALM OIL MILL",
+          "year": 2023,
+          "url": "https://doi.org/10.29122/mipi.v14i1.3865"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5087897211",
+      "name": "Eddison Jaggernauth",
+      "profile_url": "https://openalex.org/A5087897211",
+      "publication_affiliations": [
+        "University of the West Indies"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4249859796",
+          "title": "Effectiveness of Paired Next Generation Firewalls in Securing Industrial Automation and Control Systems",
+          "year": 2021,
+          "url": "https://doi.org/10.47412/marq2173"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5116133844",
+      "name": "Edward Aigbedion",
+      "profile_url": "https://openalex.org/A5116133844",
+      "publication_affiliations": [
+        "NLNG , CHO Port-Harcourt , Rivers State , Nigeria"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4407102768",
+          "title": "A Conceptual Model for Predictive Asset Integrity Management Using Data Analytics to Enhance Maintenance and Reliability in Oil & Gas Operations",
+          "year": 2021,
+          "url": "https://doi.org/10.54660/.ijmrge.2021.2.1.534-541"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5051653800",
+      "name": "Efrilia Marifatul Khusna",
+      "profile_url": "https://openalex.org/A5051653800",
+      "publication_affiliations": [
+        "Politeknik Negeri Semarang"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4220933278",
+          "title": "Data Processing for IoT in Oil and Gas Refineries",
+          "year": 2022,
+          "url": "https://doi.org/10.33795/jartel.v12i1.300"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5114743515",
+      "name": "Elhassan Bashir agab",
+      "profile_url": "https://openalex.org/A5114743515",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4404600394",
+          "title": "UPGRADE OF CUSTODY TRANSFER METERING SYSTEM AT PETROLINES COMPANY (PETCO), MARINE TERMINAL",
+          "year": 2024,
+          "url": "https://doi.org/10.33564/ijeast.2024.v09i02.002"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5138105930",
+      "name": "Ellison EC Carter",
+      "profile_url": "https://openalex.org/A5138105930",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7163871069",
+          "title": "Downwind quantification of methane emissions: models uncertainties and variability across oil and gas and non-oil-and-gas sources",
+          "year": 2026,
+          "url": "https://doi.org/10.25675/3.027200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5086627845",
+      "name": "Fedir D. Matiko",
+      "profile_url": "https://openalex.org/A5086627845",
+      "publication_affiliations": [
+        "Lviv Polytechnic National University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313302410",
+          "title": "Software for Calculating the Location Coordinates and Weighting Coefficients of Acoustic Paths of Ultrasonic Flow Meters",
+          "year": 2022,
+          "url": "https://doi.org/10.23939/jeecs2022.02.098"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5010040864",
+      "name": "Fereshteh Sattari",
+      "profile_url": "https://openalex.org/A5010040864",
+      "publication_affiliations": [
+        "University of Alberta"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3203591925",
+          "title": "A theoretical framework for data-driven artificial intelligence decision making for enhancing the asset integrity management system in the oil & gas sector",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.jlp.2021.104648"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5115551007",
+      "name": "Fidelis Othuke Onyeke",
+      "profile_url": "https://openalex.org/A5115551007",
+      "publication_affiliations": [
+        "Shell Petroleum and Development Company (SPDC) , Port Harcourt"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4405335537",
+          "title": "Advancements in the integration and optimization of control systems: Overcoming challenges in DCS, SIS, and PLC deployments for refinery automation",
+          "year": 2022,
+          "url": "https://doi.org/10.53022/oarjms.2022.4.2.0095"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5056774675",
+      "name": "Gabriela Jiménez Pérez",
+      "profile_url": "https://openalex.org/A5056774675",
+      "publication_affiliations": [
+        "Universidad de Cartagena"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7242132010",
+          "title": "Process-Model-Informed Inherent Safety Assessment of Gas Oil Hydrocracking with Hydrogen and Unconverted-Oil Recycling: NuDIST-Based Priorities for Safety-Oriented Optimization",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/pr14233893"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5035876696",
+      "name": "Gabriele Chinello",
+      "profile_url": "https://openalex.org/A5035876696",
+      "publication_affiliations": [
+        "TÜV SÜD (United Kingdom)"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4401732031",
+          "title": "Experimental evaluation of various flow meters using gaseous CO2",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.flowmeasinst.2024.102672"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5130985718",
+      "name": "Ganesh B",
+      "profile_url": "https://openalex.org/A5130985718",
+      "publication_affiliations": [
+        "Annamalai University"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7143477916",
+          "title": "Process Safety Challenges in Offshore Oil and Gas Industries and Measures to Mitigate",
+          "year": 2026,
+          "url": "https://doi.org/10.55041/ijsrem58568"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5130913890",
+      "name": "Govindarasu R",
+      "profile_url": "https://openalex.org/A5130913890",
+      "publication_affiliations": [
+        "Annamalai University"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7143477916",
+          "title": "Process Safety Challenges in Offshore Oil and Gas Industries and Measures to Mitigate",
+          "year": 2026,
+          "url": "https://doi.org/10.55041/ijsrem58568"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5102787414",
+      "name": "Grether Lucía Real Pérez",
+      "profile_url": "https://openalex.org/A5102787414",
+      "publication_affiliations": [
+        "Universidad Técnica de Manabí"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4408201482",
+          "title": "Design of the automation system for the chemical water treatment plant of the oil refinery in Santiago de Cuba",
+          "year": 2025,
+          "url": "https://doi.org/10.12928/telkomnika.v23i2.26009"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5062098443",
+      "name": "Guanwei Jia",
+      "profile_url": "https://openalex.org/A5062098443",
+      "publication_affiliations": [
+        "Henan University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4389054342",
+          "title": "Ultrasonic gas flow metering in hydrogen-mixed natural gas using Lamb waves",
+          "year": 2023,
+          "url": "https://doi.org/10.1063/5.0172477"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5028529729",
+      "name": "Hana Nabila Anindita",
+      "profile_url": "https://openalex.org/A5028529729",
+      "publication_affiliations": [
+        "Badan Pengkajian dan Penerapan Teknologi"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3035498050",
+          "title": "APPLICATION OF INSTRUMENTATION AND CONTROL SYSTEM FOR BIOGAS POWER GENERATION COMMISSIONING AT PTPN V KAMPAR PALM OIL MILL",
+          "year": 2023,
+          "url": "https://doi.org/10.29122/mipi.v14i1.3865"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5020000412",
+      "name": "Hongmei He",
+      "profile_url": "https://openalex.org/A5020000412",
+      "publication_affiliations": [
+        "University of Salford"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4391454469",
+          "title": "Machine Learning in Oil and Gas Exploration: A Review",
+          "year": 2024,
+          "url": "https://doi.org/10.1109/access.2023.3349216"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5043497241",
+      "name": "Hutama Arif Bramantyo",
+      "profile_url": "https://openalex.org/A5043497241",
+      "publication_affiliations": [
+        "Politeknik Negeri Semarang"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4220933278",
+          "title": "Data Processing for IoT in Oil and Gas Refineries",
+          "year": 2022,
+          "url": "https://doi.org/10.33795/jartel.v12i1.300"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5131062353",
+      "name": "Igor Sorokin",
+      "profile_url": "https://openalex.org/A5131062353",
+      "publication_affiliations": [
+        "Academy of the State Fire Service EMERCOM of Russia"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7168289951",
+          "title": "IMPROVING THE SAFETY OF TECHNOLOGICAL PROCESSES IN THE OIL AND GAS COMPLEX UNDER CRYOGENIC CONDITIONS",
+          "year": 2026,
+          "url": "https://doi.org/10.61260/2304-0130-2026-2-33-37"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5115688864",
+      "name": "Ikiomoworio Nicholas Dienagha",
+      "profile_url": "https://openalex.org/A5115688864",
+      "publication_affiliations": [
+        "Shell Petroleum Development Company , Lagos Nigeria"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4406379905",
+          "title": "Redefining contractor safety management in oil and gas: A new process-driven model",
+          "year": 2024,
+          "url": "https://doi.org/10.54660/.ijmrge.2024.5.5.970-983"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5018840210",
+      "name": "Iryna Gryshanova",
+      "profile_url": "https://openalex.org/A5018840210",
+      "publication_affiliations": [
+        "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4200066457",
+          "title": "ULTRASONIC MEASUREMENT TECHNOLOGY IN AUTOMATED CONTROL OF WATER RESOURCES",
+          "year": 2021,
+          "url": "https://doi.org/10.20535/1970.62(2).2021.249193"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5116045291",
+      "name": "Ishigita Lucas Shunashu",
+      "profile_url": "https://openalex.org/A5116045291",
+      "publication_affiliations": [
+        "Mbeya University of Science and Technology"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7106842093",
+          "title": "Integrated Ultrasonic Flow Meter and Microwave Sensing Technology for Wet Gas Measurement: Development and Validation of Over‐Reading Correction Models",
+          "year": 2025,
+          "url": "https://doi.org/10.1049/smt2.70039"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5159961052",
+      "name": "J. Smith",
+      "profile_url": "https://openalex.org/A5159961052",
+      "publication_affiliations": [
+        "University of California System"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7142530485",
+          "title": "A Survey of Sensor Network Applications in Industrial Automation",
+          "year": 2023,
+          "url": "https://doi.org/10.71465/ajsnwc.3182"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5086151947",
+      "name": "José Ricardo Núñez Álvarez",
+      "profile_url": "https://openalex.org/A5086151947",
+      "publication_affiliations": [
+        "Universidad de la Costa"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4408201482",
+          "title": "Design of the automation system for the chemical water treatment plant of the oil refinery in Santiago de Cuba",
+          "year": 2025,
+          "url": "https://doi.org/10.12928/telkomnika.v23i2.26009"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5076544651",
+      "name": "Judy Feder",
+      "profile_url": "https://openalex.org/A5076544651",
+      "publication_affiliations": [
+        "JPT Technology Editor"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3171008261",
+          "title": "JIP Drives New Ways of Managing Integrity of Floating Oil and Gas Assets",
+          "year": 2021,
+          "url": "https://doi.org/10.2118/0421-0037-jpt"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5117134924",
+      "name": "Julius Olatunde Omisola",
+      "profile_url": "https://openalex.org/A5117134924",
+      "publication_affiliations": [
+        "Platform Petroleum Limited, Nigeria"
+      ],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7203483293",
+          "title": "Future Directions in Advanced Instrumentation for the Oil and Gas Industry: A Conceptual Analysis",
+          "year": 2026,
+          "url": "https://doi.org/10.56201/ijssmr.vol.11no4.2025.pg555.569"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5009875518",
+      "name": "K. Kavire",
+      "profile_url": "https://openalex.org/A5009875518",
+      "publication_affiliations": [
+        "Vishwakarma Institute of Technology"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3160668673",
+          "title": "Validation of installation effects of an ultrasonic flow meter on butterfly valve using numerical analysis",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.matpr.2021.04.164"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5100615294",
+      "name": "K. Satheesh Kumar",
+      "profile_url": "https://openalex.org/A5100615294",
+      "publication_affiliations": [
+        "Kerala University of Digital Sciences, Innovation and Technology"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4413325272",
+          "title": "Application of artificial intelligence for asset integrity management of offshore oil and gas pipelines",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s41872-025-00353-2"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5088383776",
+      "name": "Khaled N. Alqahtani",
+      "profile_url": "https://openalex.org/A5088383776",
+      "publication_affiliations": [
+        "Taibah University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5053644376",
+      "name": "Krishnaswamy Kumar",
+      "profile_url": "https://openalex.org/A5053644376",
+      "publication_affiliations": [
+        "Central Water and Power Research Station"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3160668673",
+          "title": "Validation of installation effects of an ultrasonic flow meter on butterfly valve using numerical analysis",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.matpr.2021.04.164"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5006583783",
+      "name": "Kuok Ho Daniel Tang",
+      "profile_url": "https://openalex.org/A5006583783",
+      "publication_affiliations": [
+        "Beijing Normal-Hong Kong Baptist University",
+        "Hong Kong Baptist University"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3128600572",
+          "title": "A Case Study of Asset Integrity and Process Safety Management of Major Oil and Gas Companies in Malaysia",
+          "year": 2021,
+          "url": "https://doi.org/10.9734/jerr/2021/v20i217260"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5025549660",
+      "name": "Lalu Febrian Wiranata",
+      "profile_url": "https://openalex.org/A5025549660",
+      "publication_affiliations": [
+        "Bandung Institute of Technology",
+        "Politeknik Negeri Bali"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4385420879",
+          "title": "The development of simultaneous transducer ultrasonic with dual-transducer to measure flow velocity in the pipe",
+          "year": 2023,
+          "url": "https://doi.org/10.21303/2461-4262.2023.002761"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5001233779",
+      "name": "Lianne Lefsrud",
+      "profile_url": "https://openalex.org/A5001233779",
+      "publication_affiliations": [
+        "University of Alberta"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W3203591925",
+          "title": "A theoretical framework for data-driven artificial intelligence decision making for enhancing the asset integrity management system in the oil & gas sector",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.jlp.2021.104648"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5061537231",
+      "name": "Ligia Gaigher Franco",
+      "profile_url": "https://openalex.org/A5061537231",
+      "publication_affiliations": [
+        "Universidade Federal do Espírito Santo"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4323658867",
+          "title": "ON THE USE OF SOUND SPEED FOR EVALUATION OF THE PERFORMANCE OF LIQUID ULTRASONIC FLOW METER IN ZERO FLOW CONDITIONS",
+          "year": 2023,
+          "url": "https://doi.org/10.5380/reterm.v21i3.89665"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5055334876",
+      "name": "M. B. Kiran",
+      "profile_url": "https://openalex.org/A5055334876",
+      "publication_affiliations": [
+        "Pandit Deendayal Energy University"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4410187541",
+          "title": "Corrosion Detection Techniques for Asset Integrity and Maintenance in the Oil and Gas Industry: A Review",
+          "year": 2025,
+          "url": "https://doi.org/10.63278/1493"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5119360550",
+      "name": "M. I. Buhaichuk",
+      "profile_url": "https://openalex.org/A5119360550",
+      "publication_affiliations": [
+        "Lviv Polytechnic National University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4413353291",
+          "title": "Methodology of artificial neural networks application for the enhancement ultrasonic flow meters accuracy (Ukr)",
+          "year": 2025,
+          "url": "https://doi.org/10.31649/2307-5376-2025-2-1-10"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5113972418",
+      "name": "M. I. Petra",
+      "profile_url": "https://openalex.org/A5113972418",
+      "publication_affiliations": [
+        "Universiti Brunei Darussalam"
+      ],
+      "research_topics": [
+        "Asset integrity and reliability"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4413325272",
+          "title": "Application of artificial intelligence for asset integrity management of offshore oil and gas pipelines",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s41872-025-00353-2"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5008914202",
+      "name": "M. Sucharitha",
+      "profile_url": "https://openalex.org/A5008914202",
+      "publication_affiliations": [
+        "VIT-AP University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7171409059",
+          "title": "Enhancing Security in Industrial Automation Using Zero Trust Architecture and Streaming Data Analytics",
+          "year": 2026,
+          "url": "https://doi.org/10.1134/s0005117925601071"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5019395522",
+      "name": "Madani Abdu Alomar",
+      "profile_url": "https://openalex.org/A5019395522",
+      "publication_affiliations": [
+        "King Abdulaziz University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5030887117",
+      "name": "Maolin Cai",
+      "profile_url": "https://openalex.org/A5030887117",
+      "publication_affiliations": [
+        "Beihang University"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4389054342",
+          "title": "Ultrasonic gas flow metering in hydrogen-mixed natural gas using Lamb waves",
+          "year": 2023,
+          "url": "https://doi.org/10.1063/5.0172477"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5005270569",
+      "name": "Marcel Workamp",
+      "profile_url": "https://openalex.org/A5005270569",
+      "publication_affiliations": [
+        "VSL National Metrology Institute"
+      ],
+      "research_topics": [
+        "Custody transfer and ultrasonic flow metering"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4401732031",
+          "title": "Experimental evaluation of various flow meters using gaseous CO2",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.flowmeasinst.2024.102672"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5057447816",
+      "name": "Mercy Mbua",
+      "profile_url": "https://openalex.org/A5057447816",
+      "publication_affiliations": [],
+      "research_topics": [
+        "Oil and gas instrumentation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7163871069",
+          "title": "Downwind quantification of methane emissions: models uncertainties and variability across oil and gas and non-oil-and-gas sources",
+          "year": 2026,
+          "url": "https://doi.org/10.25675/3.027200"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5116540327",
+      "name": "Mirlenis Montoya Alayo",
+      "profile_url": "https://openalex.org/A5116540327",
+      "publication_affiliations": [
+        "Universidad de Oriente"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4408201482",
+          "title": "Design of the automation system for the chemical water treatment plant of the oil refinery in Santiago de Cuba",
+          "year": 2025,
+          "url": "https://doi.org/10.12928/telkomnika.v23i2.26009"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5084848672",
+      "name": "Mohammed Salem Basingab",
+      "profile_url": "https://openalex.org/A5084848672",
+      "publication_affiliations": [
+        "King Abdulaziz University"
+      ],
+      "research_topics": [
+        "Refinery automation"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W4313328480",
+          "title": "Machine Learning-Enabled Smart Industrial Automation Systems Using Internet of Things",
+          "year": 2022,
+          "url": "https://doi.org/10.3390/s23010324"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    },
+    {
+      "id": "https://openalex.org/A5130959901",
+      "name": "Mohan S K",
+      "profile_url": "https://openalex.org/A5130959901",
+      "publication_affiliations": [
+        "Annamalai University"
+      ],
+      "research_topics": [
+        "Process and functional safety"
+      ],
+      "evidence": [
+        {
+          "work_id": "https://openalex.org/W7143477916",
+          "title": "Process Safety Challenges in Offshore Oil and Gas Industries and Measures to Mitigate",
+          "year": 2026,
+          "url": "https://doi.org/10.55041/ijsrem58568"
+        }
+      ],
+      "contact_eligible": false,
+      "contact_status": "not_collected",
+      "verification_status": "publication_only"
+    }
+  ]
 }
