@@ -62,7 +62,7 @@ def named_contacts_html(body,company):
         for item in walk(block):
             if not is_person(item):continue
             role=str(item.get("jobTitle") or "").strip()
-            if not TECHNICAL.search(role) or not ROLE.search(role):continue
+            if role and (not TECHNICAL.search(role) or not ROLE.search(role)):continue
             works=item.get("worksFor")
             affiliates=item.get("affiliation")
             orgs=[]
@@ -84,10 +84,10 @@ def named_contacts_html(body,company):
         name=LABEL_NAME.search(block)
         role=LABEL_ROLE.search(block)
         employer=LABEL_ORG.search(block)
-        if not (name and role and employer):continue
+        if not (name and employer):continue
         if normalized(employer.group(1))!=normalized(company):continue
-        job=role.group(1).strip()
-        if not TECHNICAL.search(job) or not ROLE.search(job):continue
+        job=role.group(1).strip() if role else ''
+        if job and (not TECHNICAL.search(job) or not ROLE.search(job)):continue
         emails=sorted({m.group(1).lower() for m in CONTACT_EMAIL.finditer(block) if email_ok(m.group(1))})
         # Ambiguous staff card with multiple addresses is never assigned.
         if len(emails)!=1:continue
@@ -105,6 +105,8 @@ def match_named_contacts(contacts,people,company):
         matches=byname.get(normalized(row["name"]),[])
         if len(matches)!=1:continue
         p=matches[0]
+        technical_role=str(p.get('role') or '')
+        if not TECHNICAL.search(technical_role) or not ROLE.search(technical_role):continue
         if not email_ok(row["email"]):continue
         accepted.append({"professional_id":p.get("id"),"company":company,
                         "name":row["name"],"email":row["email"],
