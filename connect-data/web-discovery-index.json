@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "provider": "Brave Search API",
+  "provider_status": "not_configured",
+  "run_status": "not_started",
+  "notice": "Public web search evidence only; no emails are stored or sent.",
+  "queries_today": 0,
+  "query_day": null,
+  "last_query": null,
+  "last_search_at": null,
+  "results": [],
+  "result_count": 0
+}
