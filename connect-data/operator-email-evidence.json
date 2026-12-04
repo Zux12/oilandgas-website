@@ -1,21 +1,9 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:10:54+00:00",
+  "updated_at": "2026-12-04T21:12:28+00:00",
   "outreach_enabled": false,
   "pages_attempted": 4,
   "pages": [
-    {
-      "company": "PTT",
-      "url": "https://www.pttplc.com/",
-      "status": "scanned",
-      "matching_people": 0
-    },
-    {
-      "company": "PTT",
-      "url": "https://www.pttplc.com/th/about/contactus",
-      "status": "scanned",
-      "matching_people": 0
-    },
     {
       "company": "ConocoPhillips",
       "url": "https://www.conocophillips.com/",
@@ -27,11 +15,23 @@
       "url": "https://corporate.exxonmobil.com/news/viewpoints",
       "status": "scanned",
       "matching_people": 0
+    },
+    {
+      "company": "MISC",
+      "url": "https://www.miscgroup.com/",
+      "status": "scanned",
+      "matching_people": 0
+    },
+    {
+      "company": "MISC",
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "status": "scanned",
+      "matching_people": 0
     }
   ],
   "source_backed_email_matches_this_run": 0,
   "storage_status": "published_business_contacts_in_github",
   "new_emails_saved_this_run": 0,
-  "total_published_operator_emails_saved": 0,
+  "total_published_operator_emails_saved": 4,
   "notice": "Only explicitly published named professional business emails are stored in public GitHub with source URLs. No guessed addresses, personal inboxes, emails or calendar delivery."
 }

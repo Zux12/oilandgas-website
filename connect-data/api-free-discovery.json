@@ -3,17 +3,28 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T21:10:29+00:00",
+  "updated_at": "2026-12-04T21:12:12+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 2,
+  "pages_matched_this_run": 1,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 1,
+  "new_links_queued": 0,
   "queue_size": 152,
-  "result_count": 7,
+  "result_count": 8,
   "results": [
+    {
+      "id": "1be29efd973a65f6e23a",
+      "url": "https://www.miscgroup.com/about-us/contact-us",
+      "title": "Contact MISC Group | Business & Corporate Enquiries",
+      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
+      "searched_company": "MISC",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T21:12:12+00:00",
+      "last_seen_at": "2026-12-04T21:12:12+00:00",
+      "review_status": "unverified_public_page"
+    },
     {
       "id": "94b8a979f8905160407f",
       "url": "https://corporate.exxonmobil.com/news/viewpoints",
@@ -94,18 +105,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.miscgroup.com/careers",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 1,
-      "checked_at": "2026-12-04T21:10:29+00:00"
-    },
-    {
       "url": "https://www.miscgroup.com/about-us/contact-us",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:12:12+00:00"
     },
     {
       "url": "https://www.miscgroup.com/about-us/leadership-team",
@@ -133,14 +137,7 @@
       "seed_host": "smjenergy.com",
       "company": "SMJ Energy",
       "depth": 1,
-      "checked_at": "2026-12-04T21:10:29+00:00"
-    },
-    {
-      "url": "https://smjenergy.com/leadership",
-      "seed_host": "smjenergy.com",
-      "company": "SMJ Energy",
-      "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:12:12+00:00"
     },
     {
       "url": "https://smjenergy.com/leadership",
@@ -171,18 +168,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.petronas.com/careers/students-graduates",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-04T21:10:29+00:00"
-    },
-    {
       "url": "https://www.petronas.com/careers/people-petronas",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:12:12+00:00"
     },
     {
       "url": "https://www.petronas.com/careers/job-scams",
@@ -213,18 +203,11 @@
       "checked_at": null
     },
     {
-      "url": "https://corporate.exxonmobil.com/news/viewpoints",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-04T21:10:29+00:00"
-    },
-    {
       "url": "https://corporate.exxonmobil.com/news/subscribe",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:12:12+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/media-contacts",
@@ -843,6 +826,13 @@
       "checked_at": null
     },
     {
+      "url": "https://www.miscgroup.com/careers/talent-excellence",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -1151,11 +1141,32 @@
       "checked_at": "2026-12-04T21:00:38+00:00"
     },
     {
-      "url": "https://www.miscgroup.com/careers/talent-excellence",
+      "url": "https://www.miscgroup.com/careers",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
+      "depth": 1,
+      "checked_at": "2026-12-04T21:10:29+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 1,
+      "checked_at": "2026-12-04T21:10:29+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/careers/students-graduates",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:10:29+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/viewpoints",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-04T21:10:29+00:00"
     }
   ]
 }
