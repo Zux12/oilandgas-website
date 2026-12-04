@@ -112,6 +112,20 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 opener = build_opener(NoRedirect())
+class CompanyRedirect(HTTPRedirectHandler):
+    def redirect_request(self, request, fp, code, msg, headers, newurl):
+        target=normalized_url(newurl)
+        source=urlsplit(request.full_url).hostname or ""
+        if not target:
+            return None
+        new_host=urlsplit(target).hostname or ""
+        if not same_domain(new_host,source):
+            return None
+        # Re-check target robots policies before following a same-company redirect.
+        if not robots_allowed(target):
+            return None
+        return super().redirect_request(request,fp,code,msg,headers,target)
+page_opener = build_opener(CompanyRedirect())
 robot_cache = {}
 def robots_allowed(url):
     host=urlsplit(url).hostname
@@ -129,7 +143,7 @@ def robots_allowed(url):
     return robot is not None and robot.can_fetch(AGENT,url)
 
 def fetch(url):
-    response=opener.open(Request(url,headers={
+    response=page_opener.open(Request(url,headers={
         "User-Agent":AGENT+" (public industry source indexing)",
         "Accept":"text/html"
     }),timeout=12)
