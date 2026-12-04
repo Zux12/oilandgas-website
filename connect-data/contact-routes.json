@@ -237,6 +237,71 @@
       "contact_eligible": false,
       "reviewed_at": "2026-12-05",
       "verification_status": "published_company_contact"
+    },
+    {
+      "id": "ogc-route-0019",
+      "company": "ABB",
+      "market": "Malaysia",
+      "department": "Malaysia automation and engineering contact center",
+      "channel": "department_email",
+      "value": "contact.center@my.abb.com",
+      "url": "https://new.abb.com/my/about/contact-center",
+      "scope": "Sales, service, process automation and technical support",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0020",
+      "company": "Endress+Hauser",
+      "market": "Malaysia",
+      "department": "Malaysia measurement sales and support",
+      "channel": "department_email",
+      "value": "infomy.my@endress.com",
+      "url": "https://www.my.endress.com/en/contact",
+      "scope": "Measurement, flow, level and process instrumentation",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0021",
+      "company": "OEG",
+      "market": "Malaysia",
+      "department": "Asia-Pacific offshore cargo logistics enquiries",
+      "channel": "department_email",
+      "value": "enquiries.apac@oeg.group",
+      "url": "https://www.oeg.group/asia-pacific",
+      "scope": "Offshore equipment, containers and tanks",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0022",
+      "company": "Yokogawa",
+      "market": "United Kingdom",
+      "department": "UK Test and Measurement enquiries",
+      "channel": "department_email",
+      "value": "mtu.uk@yokogawa.com",
+      "url": "https://tmi.yokogawa.com/uk/contact/",
+      "scope": "Test and measurement technical sales",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0023",
+      "company": "ABB",
+      "market": "Malaysia",
+      "department": "ABB Robotics customer service",
+      "channel": "department_email",
+      "value": "contact.center.my@abbrobotics.com",
+      "url": "https://www.abb.com/global/en/areas/robotics/contact-us",
+      "scope": "Robotics only, separate from process automation",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
     }
   ]
 }
