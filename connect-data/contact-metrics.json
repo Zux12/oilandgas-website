@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-05",
+  "named_business_emails_seeded": 53,
+  "additional_private_archival_named_emails": 4,
+  "total_named_email_records": 57,
+  "department_email_routes": 14,
+  "total_email_records": 71,
+  "source_note": "4 archival operator technical work email records from public 2014 and 2022 presentations were added to isolated MongoDB on 2026-12-05. Historical publication is not current-role or deliverability confirmation. Current web-wide automated extraction added 0.",
+  "automatic_new_emails_since_activation": 0,
+  "development_outreach_enabled": false
+}
