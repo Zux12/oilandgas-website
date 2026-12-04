@@ -5,6 +5,7 @@ on:
       - ".github/workflows/connect-email-discovery.yml"
       - "scripts/connect_email_discovery.py"
       - "scripts/connect_api_free_discovery.py"
+      - "scripts/connect_operator_extraction.py"
       - "connect-data/email-discovery-sources.json"
       - "connect-data/operator-ic-review-queue.json"
   schedule:
@@ -30,13 +31,17 @@ jobs:
         run: python3 -m py_compile scripts/connect_api_free_discovery.py
       - name: Discover relevant operator I&C web pages — no API or outreach
         run: python3 scripts/connect_api_free_discovery.py
+      - name: Validate operator personnel extractor
+        run: python3 -m py_compile scripts/connect_operator_extraction.py
+      - name: Extract technical operator personnel from permitted public sources
+        run: python3 scripts/connect_operator_extraction.py
       - name: Check approved company directories — no email sending
         run: python3 scripts/connect_email_discovery.py
       - name: Publish contact-free discovery status
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json
+          git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(connect): refresh public email discovery evidence"
             git pull --rebase origin main
