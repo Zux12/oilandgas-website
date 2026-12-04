@@ -1236,6 +1236,26 @@
       "email_status": "not_publicly_listed",
       "employment_status": "public_profile_not_independently_verified",
       "contact_eligible": false
+    },
+    {
+      "id": "ogc-op-lead-0087",
+      "name": "Mohd Fallah Mohamed",
+      "company": "PETRONAS Carigali",
+      "market": "Malaysia",
+      "role": "Staff Engineer, Instrumentation & Control (profile description)",
+      "discipline": "Instrumentation, HART diagnostics and control valves",
+      "source_url": "https://my.linkedin.com/in/mohd-fallah-mohamed-013ab973",
+      "source_type": "self_published_professional_post",
+      "email": "fallah_mohamed@petronas.com.my",
+      "email_status": "published_work_email_found",
+      "email_discovery": {
+        "last_checked": "2026-12-05",
+        "result": "complete_work_email_published",
+        "source_url": "https://my.linkedin.com/in/mohd-fallah-mohamed-013ab973",
+        "note": "Address explicitly included in author's older recruitment post; current deliverability and contact purpose not confirmed"
+      },
+      "employment_status": "profile_claim_not_independently_verified",
+      "contact_eligible": false
     }
   ],
   "updated_at": "2026-12-05",
