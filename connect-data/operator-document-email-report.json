@@ -1,8 +1,27 @@
 {
   "schema_version": 1,
-  "checked_at": null,
-  "source_count": 0,
+  "checked_at": "2026-12-04T21:00:59+00:00",
+  "source_count": 2,
   "matched_count": 0,
-  "sources": [],
-  "notice": "Historical work emails from allowed technical documents; no public addresses and no outreach."
+  "sources": [
+    {
+      "source_id": "petronas-2014-osisoft",
+      "operator": "PETRONAS",
+      "source_year": 2014,
+      "status": "unavailable",
+      "reason": "ValueError",
+      "complete_name_email_matches": 0,
+      "storage": "not_attempted"
+    },
+    {
+      "source_id": "petronas-gas-2022-aveva",
+      "operator": "PETRONAS Gas",
+      "source_year": 2022,
+      "status": "unavailable",
+      "reason": "ValueError",
+      "complete_name_email_matches": 0,
+      "storage": "not_attempted"
+    }
+  ],
+  "notice": "Historical published work email evidence. Current delivery unconfirmed. No addresses in public report. No outreach."
 }

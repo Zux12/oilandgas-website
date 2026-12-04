@@ -3,17 +3,39 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:59:39+00:00",
+  "updated_at": "2026-12-04T21:00:38+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 0,
+  "pages_matched_this_run": 2,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 8,
-  "queue_size": 136,
-  "result_count": 3,
+  "new_links_queued": 15,
+  "queue_size": 151,
+  "result_count": 5,
   "results": [
+    {
+      "id": "8ef19c0f2d910254f0b2",
+      "url": "https://www.pttplc.com/th/about/contactus",
+      "title": "บริษัท ปตท. จำกัด (มหาชน)",
+      "description": "ภาวดีรังสิต แขวงจตุจักร เขตจตุจักร กรุงเทพฯ 10900 PTT News WE LOVE PTT GODJI PTT GROUP PTTPLC PTT Official PTT_Official pttplc_official บริษัท ปตท. จำกัด (มหาชน)",
+      "searched_company": "PTT",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T21:00:38+00:00",
+      "last_seen_at": "2026-12-04T21:00:38+00:00",
+      "review_status": "unverified_public_page"
+    },
+    {
+      "id": "68d1bd2d989e2a126728",
+      "url": "https://www.miscgroup.com/media",
+      "title": "MISC Group News | Media Releases & Stories",
+      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
+      "searched_company": "MISC",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T21:00:38+00:00",
+      "last_seen_at": "2026-12-04T21:00:38+00:00",
+      "review_status": "unverified_public_page"
+    },
     {
       "id": "e19ffa145147b70cf3ce",
       "url": "https://www.miscgroup.com/",
@@ -50,60 +72,32 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/careers/career-opportunities",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:59:39+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:59:39+00:00"
-    },
-    {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:59:39+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/committed-future-bioenergies",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 1,
-      "checked_at": null
-    },
-    {
-      "url": "https://www.conocophillips.com/operations/europe-middle-east-africa/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:59:39+00:00"
+      "checked_at": "2026-12-04T21:00:38+00:00"
     },
     {
       "url": "https://www.conocophillips.com/operations/lower48/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:00:38+00:00"
     },
     {
       "url": "https://www.pttplc.com/th/about/contactus",
       "seed_host": "www.pttplc.com",
       "company": "PTT",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:00:38+00:00"
     },
     {
       "url": "https://www.miscgroup.com/media",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T21:00:38+00:00"
     },
     {
       "url": "https://www.miscgroup.com/careers",
@@ -694,6 +688,62 @@
       "checked_at": null
     },
     {
+      "url": "https://www.petronas.com/bm/careers/career-opportunities",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies/solar-energy-and-wind-energy",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/sustainability/sustainability-news/story/celebrating-10-years-of-the-global-water-sustainability-center/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -946,58 +996,135 @@
       "checked_at": "2026-12-04T20:53:20+00:00"
     },
     {
-      "url": "https://www.petronas.com/bm/careers/career-opportunities",
+      "url": "https://www.petronas.com/careers/career-opportunities",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": null
+      "depth": 1,
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+      "url": "https://corporate.exxonmobil.com/news/news-releases",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
+      "depth": 1,
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
+      "url": "https://www.conocophillips.com/operations/europe-middle-east-africa/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:59:39+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/engages-pour-lavenir-des-bioenergies",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/engages-pour-lavenir-des-bioenergies",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies/solar-energy-and-wind-energy",
+      "url": "https://totalenergies.com/newsroom/total-starts-la-mede-biorefinery",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
+      "url": "https://www.conocophillips.com/operations/lower48/common-carrier-pipelines/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/sustainability/sustainability-news/story/celebrating-10-years-of-the-global-water-sustainability-center/",
+      "url": "https://www.conocophillips.com/operations/lower48/hse-policies/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/permian-basin/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/common-carrier-pipelines/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/hse-policies/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/permian-basin/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/our-solutions/marine-and-heavy-engineering",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/misc-integrated-annual-report",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.miscgroup.com/media/misc-integrated-annual-report",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
       "depth": 2,
       "checked_at": null
     }
