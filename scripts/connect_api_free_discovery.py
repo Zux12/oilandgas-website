@@ -225,7 +225,10 @@ def main():
             queue.append({"url":link,"seed_host":seed_host,"company":entry["company"],
                           "depth":int(entry.get("depth",0))+1,"checked_at":None})
             known_queue.add(link);added+=1
-    queue=queue[-MAX_QUEUE:]
+    if len(queue)>MAX_QUEUE:
+        unseen=[e for e in queue if not e.get("checked_at")]
+        checked=[e for e in queue if e.get("checked_at")]
+        queue=(unseen+checked[-max(0,MAX_QUEUE-len(unseen)):])[:MAX_QUEUE]
     result_list=sorted(results.values(), key=lambda x:(x.get("last_seen_at",""),x["id"]),reverse=True)[:MAX_RECORDS]
     state={
         "schema_version":1,
@@ -245,6 +248,9 @@ def main():
         "results":result_list,
         "queue":queue,
     }
+    if scanned == 0:
+        print("No eligible pages due for checking; preserving previous index.")
+        return 0
     # Avoid needless commits if no crawl work (GitHub Actions concurrency).
     before={k:v for k,v in previous.items() if k!="updated_at"}
     after={k:v for k,v in state.items() if k!="updated_at"}
