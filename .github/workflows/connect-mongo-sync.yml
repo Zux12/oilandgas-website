@@ -9,6 +9,7 @@ on:
       - "connect-data/companies.json"
       - "connect-data/professionals.json"
       - "connect-data/operator-ic-review-queue.json"
+      - "connect-data/operator-person-candidates.json"
       - "connect-data/contact-routes.json"
       - "connect-data/email-discovery-sources.json"
 permissions:
