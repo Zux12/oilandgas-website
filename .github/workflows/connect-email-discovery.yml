@@ -69,7 +69,7 @@ jobs:
             git fetch origin main
             git reset --hard origin/main
             cp /tmp/connect-reports/*.json connect-data/
-            git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json
+            git add connect-data/email-discovery-report.json connect-data/api-free-discovery.json connect-data/operator-person-candidates.json connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json
             if git diff --cached --quiet; then
               echo "No new discovery evidence to publish."
               exit 0
