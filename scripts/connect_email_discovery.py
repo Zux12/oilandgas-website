@@ -7,9 +7,9 @@ Extracts already published person/email pairs from those pages. Does not crawl
 LinkedIn, SignalHire, mail domains, login pages, or search engines; never
 generates addresses or calls mail/calendar APIs.
 
-Outputs a NON-SENSITIVE report with source attribution and match states.
-Full addresses are intentionally NOT committed to the public GitHub Pages repo.
-Use a private backend before enabling automatic contact imports.
+Outputs a summary report and saves only complete explicitly published
+professional business emails, source-linked to named operator leads, into the
+public GitHub operator contact directory. No outreach.
 """
 from __future__ import annotations
 
@@ -115,7 +115,7 @@ def run(offline=False):
     sources=json.loads(SOURCE_LIST.read_text("utf-8"))
     leads=json.loads(LEADS.read_text("utf-8"))["leads"]
     now=datetime.now(timezone.utc).isoformat(timespec="seconds")
-    checked=[]; candidates={}
+    checked=[]; candidates={}; public_matches=[]
     all_sources=[x for x in sources.get("sources",[]) if x.get("enabled") and x.get("kind")=="company_named_contact_page"]
     batch_size=4
     slot=int(datetime.now(timezone.utc).timestamp()//300)
@@ -135,13 +135,34 @@ def run(offline=False):
             else:
                 body=read_page(url,domains)
             matches=find_pairs(body,leads,company)
+            from connect_operator_email_match import email_ok
             for lead_id,email in matches:
                 candidates.setdefault(lead_id,[]).append({"email":email,"source_id":source["id"]})
+                if email_ok(email):
+                    lead=next((p for p in leads if p.get("id")==lead_id),None)
+                    if lead:
+                        public_matches.append({
+                            "professional_id":lead_id,
+                            "company":lead.get("company",company),
+                            "name":lead.get("name",""),
+                            "role":lead.get("role",""),
+                            "email":email,
+                            "source_url":url,
+                            "evidence_type":"curated_operator_contact_page"
+                        })
             record["status"]="scanned";record["matched_professionals"]=len(matches)
         except (HTTPError, URLError, ValueError, TimeoutError, OSError) as exc:
             record["status"]="unavailable";record["reason"]=type(exc).__name__
         checked.append(record)
-    # Public report contains NO email values. Multiple conflicts are not accepted.
+    # Never publish conflicts: when multiple emails appear for one person,
+    # retain the review count but do not assume any one address is correct.
+    from connect_operator_email_match import persist_published_business_emails
+    lead_map={p["id"]:p for p in leads}
+    ambiguous={lead_id for lead_id,items in candidates.items()
+               if len({v["email"].casefold() for v in items})>1}
+    publishable=[x for x in public_matches if x["professional_id"] not in ambiguous]
+    github_new,github_total=persist_published_business_emails(publishable,leads)
+    # Report displays counts and source metadata, not address values.
     statuses=[]
     for p in leads:
         entries=candidates.get(p["id"],[])
@@ -151,9 +172,11 @@ def run(offline=False):
     report={"schema_version":1,"updated_at":now,"no_outreach":True,
        "notice":"Public metadata only. No personal email addresses stored in this report, no messages sent.",
        "sources_checked":checked,"lead_statuses":statuses,
+       "new_published_work_emails_saved":github_new,
+       "total_operator_work_emails_in_github":github_total,
        "found_count":sum(x["status"]=="found_in_public_source_pending_private_import" for x in statuses)}
     REPORT.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n","utf-8")
-    print(f"Checked {len(checked)} approved sources. Candidates {report['found_count']}. Email values not persisted.")
+    print(f"Checked {len(checked)} approved sources. Candidates {report['found_count']}. Published work email matches saved to GitHub directory.")
     return report
 
 if __name__=="__main__":
