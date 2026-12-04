@@ -7,6 +7,8 @@ on:
       - "scripts/connect_api_free_discovery.py"
       - "scripts/connect_operator_extraction.py"
       - "scripts/connect_operator_email_match.py"
+      - "scripts/connect_document_email_discovery.py"
+      - "connect-data/operator-email-documents.json"
       - "scripts/test_connect_operator_email_match.py"
       - "scripts/test_connect_operator_extraction.py"
       - "connect-data/email-discovery-sources.json"
@@ -46,6 +48,12 @@ jobs:
         run: python3 scripts/test_connect_operator_email_match.py
       - name: Match operator I&C emails from permitted public pages
         run: python3 scripts/connect_operator_email_match.py
+      - name: Install PDF text reader
+        run: python -m pip install "pypdf>=5.0,<7"
+      - name: Validate public technical PDF email matcher
+        run: python -m py_compile scripts/connect_document_email_discovery.py
+      - name: Extract operator technical contacts from archived PDF evidence
+        run: python scripts/connect_document_email_discovery.py
       - name: Check approved company directories — no email sending
         run: python3 scripts/connect_email_discovery.py
       - name: Publish contact-free discovery status (concurrency-safe)
@@ -54,7 +62,7 @@ jobs:
           cp connect-data/email-discovery-report.json /tmp/connect-reports/
           cp connect-data/api-free-discovery.json /tmp/connect-reports/
           cp connect-data/operator-person-candidates.json /tmp/connect-reports/
-          cp connect-data/operator-email-evidence.json /tmp/connect-reports/
+          cp connect-data/operator-email-evidence.json connect-data/operator-document-email-report.json /tmp/connect-reports/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3 4 5; do
