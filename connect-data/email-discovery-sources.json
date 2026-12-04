@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "note": "Only explicitly approved, publicly accessible company directories that list named contacts alongside addresses. Do not add LinkedIn, lead-enrichment sites, search results or arbitrary targets. No user data or mail actions.",
+  "sources": [
+    {
+      "id": "petronas-directory",
+      "company": "PETRONAS",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "approved_domains": [
+        "petronas.com"
+      ]
+    },
+    {
+      "id": "shell-malaysia-energy",
+      "company": "Shell",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.shell.com.my/business/shell-energy-malaysia.html",
+      "approved_domains": [
+        "shell.com.my"
+      ]
+    },
+    {
+      "id": "yokogawa-my-contact",
+      "company": "Yokogawa",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://tmi.yokogawa.com/my/contact/",
+      "approved_domains": [
+        "yokogawa.com"
+      ]
+    }
+  ]
+}
