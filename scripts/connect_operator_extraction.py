@@ -121,14 +121,14 @@ class StaffCards(HTMLParser):
         if self.ignore:return
         if self.active and self.active[-1][0]==tag:
             _,parts=self.active.pop()
-            value=re.sub(r"\\s+"," "," ".join(parts)).strip()
+            value=re.sub(r"\s+"," "," ".join(parts)).strip()
             if 20<=len(value)<=500:self.blocks.append(value)
             if self.active:self.active[-1][1].append(value)
 
-LABEL_NAME=re.compile(r"(?:^|[|;])\\s*(?:name|contact person)\\s*:\\s*([A-Za-z][A-Za-z.' -]{4,85})\\s*(?=\\||;|$)",re.I)
-LABEL_ROLE=re.compile(r"(?:^|[|;])\\s*(?:job title|position|role|designation)\\s*:\\s*([^|;]{6,140})(?=\\||;|$)",re.I)
-LABEL_ORG=re.compile(r"(?:^|[|;])\\s*(?:company|employer|organisation|organization)\\s*:\\s*([^|;]{3,100})(?=\\||;|$)",re.I)
-ROW=re.compile(r"^([A-Z][A-Za-z.'-]+(?:\\s+[A-Z][A-Za-z.'-]+){1,4})\\s+[—–]\\s+([^|—–]{8,130})\\s+[—–]\\s+([^|—–]{3,100})$")
+LABEL_NAME=re.compile(r"(?:^|[|;])\s*(?:name|contact person)\s*:\s*([A-Za-z][A-Za-z.' -]{4,85})\s*(?=\||;|$)",re.I)
+LABEL_ROLE=re.compile(r"(?:^|[|;])\s*(?:job title|position|role|designation)\s*:\s*([^|;]{6,140})(?=\||;|$)",re.I)
+LABEL_ORG=re.compile(r"(?:^|[|;])\s*(?:company|employer|organisation|organization)\s*:\s*([^|;]{3,100})(?=\||;|$)",re.I)
+ROW=re.compile(r"^([A-Z][A-Za-z.'-]+(?:\s+[A-Z][A-Za-z.'-]+){1,4})\s+[—–]\s+([^|—–]{8,130})\s+[—–]\s+([^|—–]{3,100})$")
 STOP_NAMES={"contact us","read more","our people","technical services","get in touch"}
 def unstructured_candidates(body,url,company,aliases):
     parser=StaffCards();parser.feed(body)
