@@ -116,7 +116,11 @@ def run(offline=False):
     leads=json.loads(LEADS.read_text("utf-8"))["leads"]
     now=datetime.now(timezone.utc).isoformat(timespec="seconds")
     checked=[]; candidates={}
-    for source in sources.get("sources",[]):
+    all_sources=[x for x in sources.get("sources",[]) if x.get("enabled") and x.get("kind")=="company_named_contact_page"]
+    batch_size=4
+    slot=int(datetime.now(timezone.utc).timestamp()//300)
+    start=(slot % max(1,(len(all_sources)+batch_size-1)//batch_size))*batch_size
+    for source in all_sources[start:start+batch_size]:
         if not source.get("enabled") or source.get("kind")!="company_named_contact_page":
             continue
         url=source["url"]; company=source["company"]
