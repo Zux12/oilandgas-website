@@ -146,6 +146,32 @@
       "contact_eligible": false,
       "reviewed_at": "2026-12-05",
       "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0012",
+      "company": "Rotork",
+      "market": "Malaysia",
+      "department": "Malaysia sales enquiries",
+      "channel": "department_email",
+      "value": "sales.malaysia@rotork.com",
+      "url": "https://www.rotork.com/en/global-directory/malaysia",
+      "scope": "Industrial actuator sales and product enquiries",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
+    },
+    {
+      "id": "ogc-route-0013",
+      "company": "Rotork",
+      "market": "Malaysia",
+      "department": "Malaysia service enquiries",
+      "channel": "department_email",
+      "value": "service.malaysia@rotork.com",
+      "url": "https://www.rotork.com/en/global-directory/malaysia",
+      "scope": "Service and aftermarket support",
+      "contact_eligible": false,
+      "reviewed_at": "2026-12-05",
+      "verification_status": "official_source_listed"
     }
   ]
 }
