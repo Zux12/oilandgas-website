@@ -1,7 +1,7 @@
-# Oil & Gas Connect — Data Architecture (v1.1)
+# Oil & Gas Connect — Data Architecture (v1.2)
 
 ## Scope
-This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
+This repository is publicly readable. Only company information and explicitly public professional business directory contacts may appear here. User-authorized, source-attributed, already-published operator work emails can be saved to the GitHub directory. Never commit personal/private mailbox addresses, inferred emails, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
 
 ## Current sources
 - `connect-data/companies.json`: curated organisation candidates, official websites, categories and headquarters country.
@@ -16,7 +16,12 @@ A discovery pass confirmed four complete named operator work email records in tw
 
 The API-free `scripts/connect_document_email_discovery.py` supports curated historical PDF source rechecks, but the conference CDN's automated access/robots checks currently report **unavailable**. Its public report stores source statuses/counts only, never individual email values. It is not responsible for the four manually sourced private records. Adding more historical PDFs does not imply unlimited cross-web discovery.
 
-The aggregate `connect-data/contact-metrics.json` presently reports 53 existing named email records plus four private historical entries (57 in all). It is a development snapshot, not a live MongoDB counting API, and requires a guarded backend sync before automatic counters become accurate.
+The aggregate `connect-data/contact-metrics.json` presently reports 53 existing named email records plus four private historical entries (57 in all). It is a development snapshot, not a live MongoDB counting API. The new operator-published-emails.json file is separately committed and has its own live records, and aggregate counters are not automatically synchronized.
+
+## GitHub publishing of public operator business email records (user-authorized)
+`scripts/connect_operator_email_match.py` now writes complete, explicitly published operator technical **professional work** emails into `connect-data/operator-published-emails.json`. Each record includes name, operator, technical role, email address, exact source URL and uncertainty status. Existing entries are deduplicated by the professional ID and email. Emails on consumer/personal mailbox domains, masked or guessed addresses, generic shared inboxes, and ambiguous matches are not published. The GitHub Actions workflow commits this file after each relevant run. The static JSON is publicly readable because the repository is public.
+
+The four previously researched historical PETRONAS/PETRONAS Gas presentation contacts were also explicitly added to this file, with source year and unverified historical status. No email is sent. Publication in GitHub is different from a permission to contact or a guarantee of deliverability.
 
 ## Operator engineer email evidence (development)
 The five-minute workflow now runs `scripts/connect_operator_email_match.py` after personnel/source discovery. On robots-permitted operator pages it extracts complete addresses only when an explicit Schema.org Person entry or a self-contained staff card states the same person's name, technical I&C/metrology role, and employer. The name must match a known operator lead/candidate exactly. Generic department inboxes, masked addresses, ambiguous multi-address cards, and guessed company address patterns are rejected.
