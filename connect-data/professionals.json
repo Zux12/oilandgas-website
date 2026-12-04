@@ -1,6 +1,50 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
-  "notice": "Only publish professional records with documented permission and contact eligibility. Sensitive or nonpublic contact data belongs in a secure private backend.",
-  "professionals": []
+  "review_date": "2026-12-05",
+  "data_type": "publicly_designated_business_contacts",
+  "notice": "Named people published as business contacts by their own company. Employment and role need reconfirmation. Not approved for automated outreach or calendar invitations.",
+  "professionals": [
+    {
+      "id": "ogc-p-0001",
+      "name": "Rafe Ramli",
+      "company": "PETRONAS",
+      "market": "Malaysia",
+      "role": "Business Development (Global), PETRONAS Marine",
+      "discipline": "Marine fuels and business development",
+      "source_url": "https://www.petronas.com/global-directory-contact-us",
+      "source_type": "official_company_directory",
+      "email": "rafe.ramli@petronas.com",
+      "published_contact_purpose": "PETRONAS Marine LNG fuel business development",
+      "role_status": "publicly_listed_not_reconfirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0002",
+      "name": "Firdaus Kamilrudin",
+      "company": "PETRONAS",
+      "market": "Malaysia",
+      "role": "Commercial (Asia), PETRONAS Marine",
+      "discipline": "Marine fuels and commercial",
+      "source_url": "https://www.petronas.com/global-directory-contact-us",
+      "source_type": "official_company_directory",
+      "email": "firdaus_kamilrudin@petronas.com",
+      "published_contact_purpose": "PETRONAS Marine commercial Asia",
+      "role_status": "publicly_listed_not_reconfirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0003",
+      "name": "Amos Ho",
+      "company": "Yokogawa",
+      "market": "Singapore",
+      "role": "Product Marketing & Channel Sales Manager (Test & Measurement)",
+      "discipline": "Test and measurement, optical instrumentation",
+      "source_url": "https://tmi.yokogawa.com/sg/contact/",
+      "source_type": "official_company_directory",
+      "email": "Amos.Ho@yokogawa.com",
+      "published_contact_purpose": "Test & measurement / optical equipment enquiries",
+      "role_status": "publicly_listed_not_reconfirmed",
+      "contact_eligible": false
+    }
+  ]
 }
