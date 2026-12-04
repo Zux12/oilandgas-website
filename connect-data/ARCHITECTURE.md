@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v1.0)
+# Oil & Gas Connect — Data Architecture (v1.1)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -10,6 +10,13 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect-data/email-discovery-sources.json`: allowlisted company-published pages approved for checking.
 - `connect-data/email-discovery-report.json`: automated scan status, with no new email addresses.
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
+
+## Historical public technical presentation emails
+A discovery pass confirmed four complete named operator work email records in two public technical presentations (PETRONAS, June 2014; PETRONAS Gas, November 2022). Those four were imported directly to the **isolated private MongoDB** `contacts` collection with source and date, each marked `published_historical_unconfirmed` and `contact_eligible=false`. They are *not* claimed to be currently deliverable, and no emails were sent.
+
+The API-free `scripts/connect_document_email_discovery.py` supports curated historical PDF source rechecks, but the conference CDN's automated access/robots checks currently report **unavailable**. Its public report stores source statuses/counts only, never individual email values. It is not responsible for the four manually sourced private records. Adding more historical PDFs does not imply unlimited cross-web discovery.
+
+The aggregate `connect-data/contact-metrics.json` presently reports 53 existing named email records plus four private historical entries (57 in all). It is a development snapshot, not a live MongoDB counting API, and requires a guarded backend sync before automatic counters become accurate.
 
 ## Operator engineer email evidence (development)
 The five-minute workflow now runs `scripts/connect_operator_email_match.py` after personnel/source discovery. On robots-permitted operator pages it extracts complete addresses only when an explicit Schema.org Person entry or a self-contained staff card states the same person's name, technical I&C/metrology role, and employer. The name must match a known operator lead/candidate exactly. Generic department inboxes, masked addresses, ambiguous multi-address cards, and guessed company address patterns are rejected.
