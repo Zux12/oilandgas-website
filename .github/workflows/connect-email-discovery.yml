@@ -22,6 +22,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Validate script syntax
+        run: python3 -m py_compile scripts/connect_email_discovery.py
       - name: Check approved company directories — no email sending
         run: python3 scripts/connect_email_discovery.py
       - name: Publish contact-free discovery status
