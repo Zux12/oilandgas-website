@@ -193,7 +193,7 @@ async function loadOperatorEmailMatches(){
   const data=await response.json();
   const matched=Number(data.source_backed_email_matches_this_run||0);
   const checked=Number(data.pages_attempted||0);
-  $('operator-email-matches').textContent='Operator I&C email discovery: '+checked+' operator pages examined; '+matched+' complete name-and-work-email matches in the last run. '+(data.private_storage_status==='stored_in_private_db'?'Matches stored in private MongoDB.':'Private email storage not active; no addresses published.')+' No messages sent.';
+  $('operator-email-matches').textContent='Operator I&C email discovery: '+checked+' operator pages examined; '+matched+' complete name-and-work-email matches in the last run. '+'New matches saved to GitHub this run: '+Number(data.new_emails_saved_this_run||0)+'. Total saved in public operator contact directory: '+Number(data.total_published_operator_emails_saved||0)+'.'+' No messages sent.';
  }catch(e){$('operator-email-matches').textContent='Operator I&C email discovery report unavailable.';}
 }
 async function loadEmailDiscoveryReport(){
