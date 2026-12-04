@@ -647,6 +647,48 @@
       "published_contact_purpose": "Northeastern United States instrumentation sales",
       "role_status": "publicly_listed_role_not_independently_reconfirmed",
       "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0047",
+      "name": "Jason Goldfarb",
+      "company": "HGA New England",
+      "market": "United States",
+      "role": "Regional Test & Measurement Sales Representative",
+      "discipline": "Test instruments for New England",
+      "source_url": "https://tmi.yokogawa.com/us/contact/",
+      "source_type": "manufacturer_published_representative_directory",
+      "email": "jason@hgane.com",
+      "published_contact_purpose": "Test instruments for New England",
+      "role_status": "publicly_listed_role_not_independently_reconfirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0048",
+      "name": "Chris Henson",
+      "company": "TAE Technologies Sales Representatives",
+      "market": "United States",
+      "role": "Regional Test & Measurement Sales Representative",
+      "discipline": "Test and measurement sales for Rochester and Syracuse",
+      "source_url": "https://tmi.yokogawa.com/us/contact/",
+      "source_type": "manufacturer_published_representative_directory",
+      "email": "chris.henson@taerep.com",
+      "published_contact_purpose": "Test and measurement sales for Rochester and Syracuse",
+      "role_status": "publicly_listed_role_not_independently_reconfirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-p-0049",
+      "name": "Robert LaBombard",
+      "company": "TAE Technologies Sales Representatives",
+      "market": "United States",
+      "role": "Regional Test & Measurement Sales Representative",
+      "discipline": "Test and measurement sales for Albany",
+      "source_url": "https://tmi.yokogawa.com/us/contact/",
+      "source_type": "manufacturer_published_representative_directory",
+      "email": "robert.labombard@taerep.com",
+      "published_contact_purpose": "Test and measurement sales for Albany",
+      "role_status": "publicly_listed_role_not_independently_reconfirmed",
+      "contact_eligible": false
     }
   ]
 }
