@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Extract source-attributed operator I&C personnel *candidates* from company pages.
 
-Only structured Schema.org Person records with an explicit technical job title
-and declared operator affiliation are accepted. No inferred employer, email
+Structured Person records and explicitly labelled staff cards with a technical
+job title and declared operator affiliation are accepted. No inferred employer, email
 guessing, mailto harvesting, third-party lead aggregators or outreach.
 Record names/roles with source; hold for review before customer publication.
 """
@@ -103,6 +103,57 @@ def candidates_from_html(body, url, company, aliases):
             })
     return output
 
+class StaffCards(HTMLParser):
+    BLOCKS={"article","li","tr"}
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.active=[]; self.blocks=[]; self.ignore=0
+    def handle_starttag(self,tag,attrs):
+        if tag in ("script","style","noscript","svg"): self.ignore+=1
+        if self.ignore:return
+        if tag in self.BLOCKS:self.active.append([tag,[]])
+        elif tag in ("br","p","h2","h3","h4","td") and self.active:self.active[-1][1].append(" | ")
+    def handle_data(self,value):
+        if not self.ignore and self.active:self.active[-1][1].append(value)
+    def handle_endtag(self,tag):
+        if tag in ("script","style","noscript","svg") and self.ignore:
+            self.ignore-=1;return
+        if self.ignore:return
+        if self.active and self.active[-1][0]==tag:
+            _,parts=self.active.pop()
+            value=re.sub(r"\\s+"," "," ".join(parts)).strip()
+            if 20<=len(value)<=500:self.blocks.append(value)
+            if self.active:self.active[-1][1].append(value)
+
+LABEL_NAME=re.compile(r"(?:^|[|;])\\s*(?:name|contact person)\\s*:\\s*([A-Za-z][A-Za-z.' -]{4,85})\\s*(?=\\||;|$)",re.I)
+LABEL_ROLE=re.compile(r"(?:^|[|;])\\s*(?:job title|position|role|designation)\\s*:\\s*([^|;]{6,140})(?=\\||;|$)",re.I)
+LABEL_ORG=re.compile(r"(?:^|[|;])\\s*(?:company|employer|organisation|organization)\\s*:\\s*([^|;]{3,100})(?=\\||;|$)",re.I)
+ROW=re.compile(r"^([A-Z][A-Za-z.'-]+(?:\\s+[A-Z][A-Za-z.'-]+){1,4})\\s+[—–]\\s+([^|—–]{8,130})\\s+[—–]\\s+([^|—–]{3,100})$")
+STOP_NAMES={"contact us","read more","our people","technical services","get in touch"}
+def unstructured_candidates(body,url,company,aliases):
+    parser=StaffCards();parser.feed(body)
+    matches={}
+    for block in parser.blocks:
+        a,b,c=LABEL_NAME.search(block),LABEL_ROLE.search(block),LABEL_ORG.search(block)
+        if a and b and c:name,role,org=a.group(1),b.group(1),c.group(1)
+        else:
+            row=ROW.fullmatch(block)
+            if not row:continue
+            name,role,org=row.groups()
+        name=" ".join(name.split()).strip(" .:-")
+        role=" ".join(role.split()).strip(" .:-")
+        if not SAFE_NAME.fullmatch(name) or not 2<=len(name.split())<=6 or name.lower() in STOP_NAMES:continue
+        if not TECHNICAL.search(role) or not ROLE.search(role) or normalized(org) not in aliases:continue
+        ident=hashlib.sha256((normalized(name)+"|"+normalized(company)).encode()).hexdigest()[:24]
+        matches[ident]={
+            "id":"operator-schema-"+ident,"name":name,"company":company,
+            "role":role[:160],"market":"Not established","discipline":"I&C / metering / analysers",
+            "source_url":url,"source_type":"operator_explicit_staff_card",
+            "review_status":"candidate_not_employment_verified",
+            "email_status":"not_collected","contact_eligible":False
+        }
+    return list(matches.values())
+
 def main():
     import argparse
     parser=argparse.ArgumentParser()
@@ -112,7 +163,7 @@ def main():
     args=parser.parse_args()
     if args.fixture:
         body=Path(args.fixture).read_text("utf-8")
-        hits=candidates_from_html(body,args.url,args.company,{normalized(args.company)})
+        hits=candidates_from_html(body,args.url,args.company,{normalized(args.company)})+unstructured_candidates(body,args.url,args.company,{normalized(args.company)})
         print(json.dumps({"candidates":hits},indent=2))
         return 0
 
@@ -140,7 +191,7 @@ def main():
             # The crawler's fetch validates URL, HTML and domain redirect rules.
             # Preserve only schema.org data, never emails from the HTML.
             page_html=fetch_raw(url)
-            found=candidates_from_html(page_html,url,company,{normalized(company)})
+            found=candidates_from_html(page_html,url,company,{normalized(company)})+unstructured_candidates(page_html,url,company,{normalized(company)})
             checks.append({"url":url,"company":company,"candidate_count":len(found)})
             for p in found:
                 if p["id"] not in existing:
