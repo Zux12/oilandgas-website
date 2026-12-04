@@ -3,73 +3,68 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:32:50+00:00",
+  "updated_at": "2026-12-04T20:33:28+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 0,
+  "pages_matched_this_run": 2,
   "robots_or_access_disallowed": 0,
-  "page_errors": 3,
-  "new_links_queued": 1,
-  "queue_size": 30,
-  "result_count": 0,
-  "results": [],
+  "page_errors": 1,
+  "new_links_queued": 13,
+  "queue_size": 43,
+  "result_count": 2,
+  "results": [
+    {
+      "id": "f6c0c9639ab4ff9c8b4c",
+      "url": "https://www.pttplc.com/",
+      "title": "บริษัท ปตท. จำกัด (มหาชน)",
+      "description": "ภาวดีรังสิต แขวงจตุจักร เขตจตุจักร กรุงเทพฯ 10900 PTT News WE LOVE PTT GODJI PTT GROUP PTTPLC PTT Official PTT_Official pttplc_official",
+      "searched_company": "PTT",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T20:33:28+00:00",
+      "last_seen_at": "2026-12-04T20:33:28+00:00",
+      "review_status": "unverified_public_page"
+    },
+    {
+      "id": "5ea0e356ad928dce07f2",
+      "url": "https://www.conocophillips.com/",
+      "title": "Oil & Natural Gas, Exploration & Production ConocoPhillips",
+      "description": "inted CFO News Release August 6, 2026 Operational excellence / Safety and precision guide maintenance on Australia Pacific LNG Train 2 SpiritNow | Feature Stories September 28, 2026 Starting strong / Developing the next generation of technical talent SpiritNow | Feature Stories August 27, 2026 Company reports & resourc",
+      "searched_company": "ConocoPhillips",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T20:33:28+00:00",
+      "last_seen_at": "2026-12-04T20:33:28+00:00",
+      "review_status": "unverified_public_page"
+    }
+  ],
   "queue": [
-    {
-      "url": "https://www.pertamina.com/",
-      "seed_host": "www.pertamina.com",
-      "company": "Pertamina",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.adnoc.ae/",
-      "seed_host": "www.adnoc.ae",
-      "company": "ADNOC",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.aramco.com/",
-      "seed_host": "www.aramco.com",
-      "company": "Saudi Aramco",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
-    {
-      "url": "https://www.bp.com/",
-      "seed_host": "www.bp.com",
-      "company": "BP",
-      "depth": 0,
-      "checked_at": "2026-12-04T20:32:50+00:00"
-    },
     {
       "url": "https://totalenergies.com/",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:33:28+00:00"
     },
     {
       "url": "https://www.conocophillips.com/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:33:28+00:00"
     },
     {
       "url": "https://www.pttplc.com/",
       "seed_host": "www.pttplc.com",
       "company": "PTT",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:33:28+00:00"
     },
     {
       "url": "https://www.pttep.com/",
       "seed_host": "www.pttep.com",
       "company": "Carigali-PTTEPI Operating Company",
       "depth": 0,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:33:28+00:00"
     },
     {
       "url": "https://www.indianoilpetronas.in/",
@@ -191,6 +186,13 @@
       "checked_at": null
     },
     {
+      "url": "https://www.pertamina.com/news/",
+      "seed_host": "www.pertamina.com",
+      "company": "Pertamina",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -219,9 +221,121 @@
       "checked_at": "2026-12-04T20:32:04+00:00"
     },
     {
-      "url": "https://www.pertamina.com/news/",
+      "url": "https://www.pertamina.com/",
       "seed_host": "www.pertamina.com",
       "company": "Pertamina",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.adnoc.ae/",
+      "seed_host": "www.adnoc.ae",
+      "company": "ADNOC",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.aramco.com/",
+      "seed_host": "www.aramco.com",
+      "company": "Saudi Aramco",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://www.bp.com/",
+      "seed_host": "www.bp.com",
+      "company": "BP",
+      "depth": 0,
+      "checked_at": "2026-12-04T20:32:50+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/info/help-and-contact",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/committed-future-bioenergies",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/alaska/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/asia-pacific/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/canada/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/europe-middle-east-africa/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": null
+    },
+    {
+      "url": "https://www.pttplc.com/th/about/contactus",
+      "seed_host": "www.pttplc.com",
+      "company": "PTT",
       "depth": 1,
       "checked_at": null
     }
