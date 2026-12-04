@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v0.7)
+# Oil & Gas Connect — Data Architecture (v0.8)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -10,6 +10,13 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect-data/email-discovery-sources.json`: allowlisted company-published pages approved for checking.
 - `connect-data/email-discovery-report.json`: automated scan status, with no new email addresses.
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
+
+## Operator personnel extraction (source-grounded review stage)
+`scripts/connect_operator_extraction.py` checks up to five recently discovered, robots-allowed operator pages per run. It extracts **only** explicit schema.org `Person` entries with a technical I&C, metering or analyser job title **and** an explicit `worksFor` or `affiliation` matching the operator. No inference from generic page keywords, historical publications or employee directories is promoted to a confirmed employee.
+
+Candidate records are saved to `connect-data/operator-person-candidates.json` with name, role, company, source URL and review status; **no email or phone fields**. The new `professional_candidates` collection in the isolated `oilandgas_connect` database is prepared to receive them via the optional MongoDB importer. Its credential-based scheduled writes are still disabled. Candidates are shown in the development Source Discoveries tab, not in meeting-ready contact results.
+
+Zero candidates is a valid result when source pages don't explicitly name technical personnel. The system must not manufacture engineer identities or email addresses.
 
 ## API-free operator source discovery (active)
 `scripts/connect_api_free_discovery.py` runs in the 5-minute GitHub Actions discovery workflow. It starts from the official websites of all operator-category companies in `connect-data/companies.json`, deduplicates hostnames, obeys publicly accessible robots.txt rules, follows relevant internal links (maximum depth 2), and fetches up to four pages per run. It never logs in, scrapes LinkedIn, calls a search API, generates email addresses, or sends emails/invitations.
