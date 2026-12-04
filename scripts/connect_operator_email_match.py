@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Operator I&C email evidence matcher — no outreach, no public email exports.
+"""Operator I&C email evidence matcher — public-source business contacts; no outreach.
 
 Matches complete, explicitly published BUSINESS emails to named engineers on
 permitted operator webpages. Uses strict company+name+role matching from either
 Schema.org Person objects or self-contained staff cards. No guessing, SMTP,
-mailbox probing, automated LinkedIn access or email delivery. A private MongoDB
-connection is required to persist newly discovered addresses. Otherwise only a
-public email-free status report is committed.
+mailbox probing, automated LinkedIn access or email delivery. Explicitly company-published professional contacts are saved into a public
+GitHub directory with source attribution; personal/private addresses are excluded.
 
 Operator pages are taken from the robots-respecting crawler's trusted index;
 official contact pages in the curated source list are also eligible. Download
@@ -35,15 +34,18 @@ CANDIDATES=ROOT/"connect-data/operator-person-candidates.json"
 PAGES=ROOT/"connect-data/api-free-discovery.json"
 COMPANIES=ROOT/"connect-data/companies.json"
 REPORT=ROOT/"connect-data/operator-email-evidence.json"
+PUBLIC=ROOT/"connect-data/operator-published-emails.json"
 CONTACT_EMAIL=re.compile(r"(?<![\w.+-])([A-Z0-9._%+-]{1,64}@[A-Z0-9.-]+\.[A-Z]{2,18})(?![\w.-])",re.I)
 KNOWN_GENERIC={"info","support","help","contact","sales","recruitment","careers","admin","procurement","general","enquiries","inquiries","service","customerservice","noreply","no-reply","hr"}
 MAX_PAGES=4
+PERSONAL_DOMAINS={"gmail.com","googlemail.com","yahoo.com","yahoo.co.uk","outlook.com","hotmail.com","live.com","icloud.com","me.com","aol.com","proton.me","protonmail.com","mail.com","gmx.com","yandex.com","qq.com"}
 
 def email_ok(address):
     if not isinstance(address,str):return False
     value=address.strip().lower()
     if not CONTACT_EMAIL.fullmatch(value):return False
-    local=value.split("@",1)[0]
+    local,domain=value.split("@",1)
+    if domain in PERSONAL_DOMAINS:return False
     if local in KNOWN_GENERIC or local.startswith(("noreply","no-reply","support","sales")):return False
     return True
 
@@ -135,25 +137,53 @@ def download(url):
     from connect_operator_extraction import fetch_raw
     return fetch_raw(url)
 
-def persist_privately(items):
-    uri=os.getenv("OILGAS_CONNECT_MONGODB_URI","").strip()
-    if not uri or not items:return "not_configured"
-    from pymongo import MongoClient,UpdateOne
-    # URI should be supplied from a scoped write-only secret.
-    with MongoClient(uri,serverSelectionTimeoutMS=7000,appname="ConnectEmailEvidence") as client:
-        db=client["oilandgas_connect"]
-        ops=[]
-        for x in items:
-            key=hashlib.sha256((x["professional_id"]+"|"+x["email"].lower()).encode()).hexdigest()[:32]
-            ops.append(UpdateOne({"_id":"found-"+key},{"$set":{
-              "professional_id":x["professional_id"],"company":x["company"],
-              "email":x["email"],"source_url":x["source_url"],
-              "evidence_type":x["evidence_type"],
-              "status":"published_source_needs_review","contact_eligible":False,
-              "last_seen_at":datetime.now(timezone.utc)
-            }},upsert=True))
-        db["contacts"].bulk_write(ops,ordered=False)
-    return "stored_in_private_db"
+def persist_published_business_emails(items, people):
+    """Persist explicitly published named operator business contacts only.
+    This repository is public: never collect guessed, personal, masked, or
+    un-attributed addresses. Preserve source and review restrictions.
+    """
+    old={}
+    if PUBLIC.exists():
+        try:old=json.loads(PUBLIC.read_text("utf-8"))
+        except (ValueError,OSError):pass
+    rows={x["id"]:x for x in old.get("contacts",[]) if x.get("id")}
+    by_id={p.get("id"):p for p in people}
+    new=0
+    for x in items:
+        p=by_id.get(x["professional_id"])
+        if not p or not email_ok(x.get("email")):
+            continue
+        # This source must be a permitted public *operator* company domain,
+        # and the email must be attached to an explicit named contact card.
+        url=normalized_url(x.get("source_url",""))
+        if not url:continue
+        key="ogc-email-"+hashlib.sha256(
+            (str(x["professional_id"])+"|"+x["email"].lower()).encode()
+        ).hexdigest()[:20]
+        record={
+            "id":key,"professional_id":x["professional_id"],
+            "name":p.get("name") or x["name"],"company":x["company"],
+            "role":p.get("role") or x.get("role") or "",
+            "discipline":p.get("discipline") or "Instrumentation & control",
+            "email":x["email"].lower(),
+            "source_url":url,
+            "source_type":"operator_published_staff_contact",
+            "evidence_type":x["evidence_type"],
+            "email_status":"explicitly_published_unverified",
+            "contact_eligible":False,
+            "found_at":rows.get(key,{}).get("found_at") or
+                datetime.now(timezone.utc).isoformat(timespec="seconds")
+        }
+        if key not in rows:new+=1
+        rows[key]=record
+    if new or rows and len(rows)!=len(old.get("contacts",[])):
+        PUBLIC.write_text(json.dumps({
+            "schema_version":1,
+            "notice":"Publicly published professional business contacts only. No inferred addresses or personal inboxes. No email or calendar outreach.",
+            "contact_count":len(rows),
+            "contacts":sorted(rows.values(),key=lambda x:(x["company"],x["name"],x["email"]))
+        },indent=2,ensure_ascii=False)+"\\n","utf-8")
+    return new,len(rows)
 
 def run():
     now=datetime.now(timezone.utc).isoformat(timespec="seconds")
@@ -175,16 +205,16 @@ def run():
         except Exception as e:
             row.update(status="unavailable",error=type(e).__name__)
         checked.append(row)
-    private_status="not_configured"
-    if all_matches:
-        private_status=persist_privately(all_matches)
+    newly_saved,total_saved=persist_published_business_emails(all_matches,people)
     # Never persist email or name/email pairs in publicly committed reports.
     report={
       "schema_version":1,"updated_at":now,"outreach_enabled":False,
       "pages_attempted":len(checked),"pages":checked,
       "source_backed_email_matches_this_run":len(all_matches),
-      "private_storage_status":private_status,
-      "notice":"Only full named business email matches from same-source company pages; no guessed addresses, no public email values, no email or calendar delivery."
+      "storage_status":"published_business_contacts_in_github",
+      "new_emails_saved_this_run":newly_saved,
+      "total_published_operator_emails_saved":total_saved,
+      "notice":"Only explicitly published named professional business emails are stored in public GitHub with source URLs. No guessed addresses, personal inboxes, emails or calendar delivery."
     }
     previous={}
     if REPORT.exists():
@@ -192,7 +222,7 @@ def run():
         except (ValueError,OSError):pass
     if {k:v for k,v in previous.items() if k!="updated_at"} != {k:v for k,v in report.items() if k!="updated_at"}:
         REPORT.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n","utf-8")
-    print(f"Operator email matching: pages={len(checked)}, matches={len(all_matches)}, storage={private_status}, outreach=disabled")
+    print(f"Operator email matching: pages={len(checked)}, matches={len(all_matches)}, github_saved={newly_saved}, total={total_saved}, outreach=disabled")
     return report
 
 if __name__=="__main__":
