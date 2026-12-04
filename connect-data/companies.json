@@ -603,6 +603,46 @@
       "record_status": "candidate",
       "source_type": "operator_company_website",
       "last_editorial_review": "2026-12-05"
+    },
+    {
+      "id": "ogc-0061",
+      "name": "PRefChem",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.prefchem.com",
+      "record_status": "candidate",
+      "source_type": "professional_directory_employer_discovery",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0062",
+      "name": "PTTEP",
+      "category": "Operator",
+      "hq_country": "Thailand",
+      "website": "https://www.pttep.com",
+      "record_status": "candidate",
+      "source_type": "professional_directory_employer_discovery",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0063",
+      "name": "PTTEP JDX & PC JDA Joint Operations",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.pttep.com",
+      "record_status": "candidate",
+      "source_type": "professional_directory_employer_discovery",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0064",
+      "name": "Shell MDS",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.shell.com.my",
+      "record_status": "candidate",
+      "source_type": "professional_directory_employer_discovery",
+      "last_editorial_review": null
     }
   ]
 }
