@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v0.8)
+# Oil & Gas Connect — Data Architecture (v0.9)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -12,7 +12,7 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
 
 ## Operator personnel extraction (source-grounded review stage)
-`scripts/connect_operator_extraction.py` checks up to five recently discovered, robots-allowed operator pages per run. It extracts **only** explicit schema.org `Person` entries with a technical I&C, metering or analyser job title **and** an explicit `worksFor` or `affiliation` matching the operator. No inference from generic page keywords, historical publications or employee directories is promoted to a confirmed employee.
+`scripts/connect_operator_extraction.py` checks up to five recently discovered, robots-allowed operator pages per run. It extracts explicit schema.org `Person` entries, **plus short staff-card/list entries with an explicitly labelled name, technical role and operator affiliation**. Both forms require a technical I&C, metering or analyser job title and matching operator affiliation. Ambiguous free text, unrelated prose and generic job adverts do not qualify. No inference from generic page keywords, historical publications or employee directories is promoted to a confirmed employee.
 
 Candidate records are saved to `connect-data/operator-person-candidates.json` with name, role, company, source URL and review status; **no email or phone fields**. The new `professional_candidates` collection in the isolated `oilandgas_connect` database is prepared to receive them via the optional MongoDB importer. Its credential-based scheduled writes are still disabled. Candidates are shown in the development Source Discoveries tab, not in meeting-ready contact results.
 
