@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "provider": "API-free public website crawler",
+  "provider_status": "configured",
+  "run_status": "not_started",
+  "updated_at": null,
+  "notice": "Public company page evidence only. No personal emails, messages or invitations.",
+  "sources_total": 0,
+  "pages_attempted_this_run": 0,
+  "pages_matched_this_run": 0,
+  "robots_or_access_disallowed": 0,
+  "page_errors": 0,
+  "new_links_queued": 0,
+  "queue_size": 0,
+  "result_count": 0,
+  "results": [],
+  "queue": []
+}
