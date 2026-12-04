@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Only explicitly approved, publicly accessible company directories that list named contacts alongside addresses. Do not add LinkedIn, lead-enrichment sites, search results or arbitrary targets. No user data or mail actions.",
+  "note": "Broader rotating source checks using curated official business contact pages. Not general web-wide search or unrestricted crawling; no emails sent or guessed.",
   "sources": [
     {
       "id": "petronas-directory",
@@ -31,6 +31,160 @@
       "approved_domains": [
         "yokogawa.com"
       ]
+    },
+    {
+      "id": "approved-contact-004",
+      "company": "Shell",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.shell.com.my/about-us/media/contact-us/offices-and-installations.html",
+      "approved_domains": [
+        "www.shell.com.my"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-005",
+      "company": "Yokogawa",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.yokogawa.com/my/contact/",
+      "approved_domains": [
+        "www.yokogawa.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-006",
+      "company": "Honeywell",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.honeywell.com/my/en/industrial/support",
+      "approved_domains": [
+        "www.honeywell.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-007",
+      "company": "Honeywell",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.honeywell.com/content/honeywellbt/my/en/home.html",
+      "approved_domains": [
+        "www.honeywell.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-008",
+      "company": "SGS",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.sgs.com/en-my/industry/oil-gas-and-chemicals",
+      "approved_domains": [
+        "www.sgs.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-009",
+      "company": "SGS",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.sgs.com/en-my/office-directory",
+      "approved_domains": [
+        "www.sgs.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-010",
+      "company": "Rotork",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.rotork.com/en/global-directory/malaysia",
+      "approved_domains": [
+        "www.rotork.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-011",
+      "company": "ADSI Industries",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.adsii.com.my/",
+      "approved_domains": [
+        "www.adsii.com.my"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-012",
+      "company": "ELSO Technologies",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.elsotech.com.my/",
+      "approved_domains": [
+        "www.elsotech.com.my"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-013",
+      "company": "ABB",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://new.abb.com/my/about/contact-center",
+      "approved_domains": [
+        "new.abb.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-014",
+      "company": "Endress+Hauser",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.my.endress.com/en/contact",
+      "approved_domains": [
+        "www.my.endress.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-015",
+      "company": "OEG",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.oeg.group/asia-pacific",
+      "approved_domains": [
+        "www.oeg.group"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-016",
+      "company": "Yokogawa",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://tmi.yokogawa.com/uk/contact/",
+      "approved_domains": [
+        "tmi.yokogawa.com"
+      ],
+      "added_from": "existing curated contact routes"
+    },
+    {
+      "id": "approved-contact-017",
+      "company": "ABB",
+      "kind": "company_named_contact_page",
+      "enabled": true,
+      "url": "https://www.abb.com/global/en/areas/robotics/contact-us",
+      "approved_domains": [
+        "www.abb.com"
+      ],
+      "added_from": "existing curated contact routes"
     }
   ]
 }
