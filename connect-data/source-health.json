@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "checked_at": null,
+  "note": "Initial status: checks are scheduled but have not yet been confirmed to execute. Website link availability is not a professional verification or contact eligibility signal.",
+  "results": [
+    {
+      "company_id": "ogc-0001",
+      "website": "https://www.petronas.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0002",
+      "website": "https://corporate.exxonmobil.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0003",
+      "website": "https://www.shell.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0004",
+      "website": "https://www.chevron.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0005",
+      "website": "https://www.pertamina.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0006",
+      "website": "https://www.adnoc.ae",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0007",
+      "website": "https://www.aramco.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0008",
+      "website": "https://www.bp.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0009",
+      "website": "https://totalenergies.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0010",
+      "website": "https://www.conocophillips.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0011",
+      "website": "https://www.pttplc.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0012",
+      "website": "https://www.honeywell.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0013",
+      "website": "https://www.emerson.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0014",
+      "website": "https://www.yokogawa.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0015",
+      "website": "https://global.abb",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0016",
+      "website": "https://www.siemens.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0017",
+      "website": "https://www.endress.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0018",
+      "website": "https://www.krohne.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0019",
+      "website": "https://www.bakerhughes.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0020",
+      "website": "https://www.se.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0021",
+      "website": "https://www.slb.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0022",
+      "website": "https://www.rotork.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0023",
+      "website": "https://www.worley.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0024",
+      "website": "https://www.ten.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0025",
+      "website": "https://www.woodplc.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0026",
+      "website": "https://www.saipem.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0027",
+      "website": "https://www.sgs.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0028",
+      "website": "https://group.bureauveritas.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0029",
+      "website": "https://www.intertek.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0030",
+      "website": "https://www.tuvsud.com",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0031",
+      "website": "https://www.utp.edu.my",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0032",
+      "website": "https://www.utm.my",
+      "status": "not_checked",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0033",
+      "website": "https://www.sirim.my",
+      "status": "not_checked",
+      "http_status": null
+    }
+  ]
+}
