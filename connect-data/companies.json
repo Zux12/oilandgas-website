@@ -643,6 +643,36 @@
       "record_status": "candidate",
       "source_type": "professional_directory_employer_discovery",
       "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0065",
+      "name": "PETRONAS Technical Services",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.petronas.com",
+      "record_status": "candidate",
+      "source_type": "public_company_profile",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0066",
+      "name": "SMJ Energy",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://smjenergy.com",
+      "record_status": "candidate",
+      "source_type": "public_company_profile",
+      "last_editorial_review": null
+    },
+    {
+      "id": "ogc-0067",
+      "name": "PETRONAS Chemicals Glycols",
+      "category": "Operator",
+      "hq_country": "Malaysia",
+      "website": "https://www.petronas.com/pcg",
+      "record_status": "candidate",
+      "source_type": "public_company_profile",
+      "last_editorial_review": null
     }
   ]
 }
