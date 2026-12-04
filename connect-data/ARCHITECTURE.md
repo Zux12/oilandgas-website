@@ -1,4 +1,4 @@
-# Oil & Gas Connect — Data Architecture (v0.9)
+# Oil & Gas Connect — Data Architecture (v1.0)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
@@ -10,6 +10,13 @@ This repository is publicly readable. Only company information and explicitly ap
 - `connect-data/email-discovery-sources.json`: allowlisted company-published pages approved for checking.
 - `connect-data/email-discovery-report.json`: automated scan status, with no new email addresses.
 - `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
+
+## Operator engineer email evidence (development)
+The five-minute workflow now runs `scripts/connect_operator_email_match.py` after personnel/source discovery. On robots-permitted operator pages it extracts complete addresses only when an explicit Schema.org Person entry or a self-contained staff card states the same person's name, technical I&C/metrology role, and employer. The name must match a known operator lead/candidate exactly. Generic department inboxes, masked addresses, ambiguous multi-address cards, and guessed company address patterns are rejected.
+
+The public `connect-data/operator-email-evidence.json` contains only page-status and aggregate match counts, not extracted addresses. When a scoped `OILGAS_CONNECT_MONGODB_URI` runtime secret is available, source-backed email values can be upserted into the **private** `contacts` collection as `published_source_needs_review` and `contact_eligible=false`. Otherwise they are NOT retained across runs. **The secret and network path are not configured, so automatic persistence is currently inactive**. This cannot silently be called a working email database.
+
+`scripts/test_connect_operator_email_match.py` validates identity binding, employer matching, masked-email rejection, generic inbox rejection, and ambiguous cards. No emails or calendar events are sent.
 
 ## Operator personnel extraction (source-grounded review stage)
 `scripts/connect_operator_extraction.py` checks up to five recently discovered, robots-allowed operator pages per run. It extracts explicit schema.org `Person` entries, **plus short staff-card/list entries with an explicitly labelled name, technical role and operator affiliation**. Both forms require a technical I&C, metering or analyser job title and matching operator affiliation. Ambiguous free text, unrelated prose and generic job adverts do not qualify. No inference from generic page keywords, historical publications or employee directories is promoted to a confirmed employee.
