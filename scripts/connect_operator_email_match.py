@@ -182,7 +182,7 @@ def persist_published_business_emails(items, people):
             "notice":"Publicly published professional business contacts only. No inferred addresses or personal inboxes. No email or calendar outreach.",
             "contact_count":len(rows),
             "contacts":sorted(rows.values(),key=lambda x:(x["company"],x["name"],x["email"]))
-        },indent=2,ensure_ascii=False)+"\\n","utf-8")
+        },indent=2,ensure_ascii=False)+"\n","utf-8")
     return new,len(rows)
 
 def run():
