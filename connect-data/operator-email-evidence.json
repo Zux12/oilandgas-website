@@ -1,9 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:12:28+00:00",
+  "updated_at": "2026-12-04T21:13:26+00:00",
   "outreach_enabled": false,
   "pages_attempted": 4,
   "pages": [
+    {
+      "company": "PTT",
+      "url": "https://www.pttplc.com/th/about/contactus",
+      "status": "scanned",
+      "matching_people": 0
+    },
     {
       "company": "ConocoPhillips",
       "url": "https://www.conocophillips.com/",
@@ -19,12 +25,6 @@
     {
       "company": "MISC",
       "url": "https://www.miscgroup.com/",
-      "status": "scanned",
-      "matching_people": 0
-    },
-    {
-      "company": "MISC",
-      "url": "https://www.miscgroup.com/about-us/contact-us",
       "status": "scanned",
       "matching_people": 0
     }

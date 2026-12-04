@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:12:33+00:00",
+  "updated_at": "2026-12-04T21:13:31+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
@@ -470,5 +470,7 @@
       "source_ids": []
     }
   ],
+  "new_published_work_emails_saved": 0,
+  "total_operator_work_emails_in_github": 4,
   "found_count": 0
 }

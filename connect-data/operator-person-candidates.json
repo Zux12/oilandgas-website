@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T21:12:21+00:00",
+  "updated_at": "2026-12-04T21:13:20+00:00",
   "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
   "page_checks": [
+    {
+      "url": "https://www.miscgroup.com/about-us/leadership-team",
+      "company": "MISC",
+      "candidate_count": 0
+    },
     {
       "url": "https://www.miscgroup.com/about-us/contact-us",
       "company": "MISC",
@@ -23,11 +28,6 @@
     {
       "url": "https://www.pttplc.com/th/about/contactus",
       "company": "PTT",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.miscgroup.com/media",
-      "company": "MISC",
       "candidate_count": 0
     }
   ],
