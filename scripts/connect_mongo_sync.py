@@ -24,6 +24,7 @@ def docs():
     contacts=load("connect-data/professionals.json","professionals")
     routes=load("connect-data/contact-routes.json","records")
     sources=load("connect-data/email-discovery-sources.json","sources")
+    candidates=load("connect-data/operator-person-candidates.json","candidates")
     data={
       "companies":[{"_id":x["id"],**{k:v for k,v in x.items() if k!="id"}} for x in companies],
       "professionals":[
@@ -37,7 +38,9 @@ def docs():
         *[{"_id":"route-"+x["id"],"record_type":"department_route",**{k:v for k,v in x.items() if k!="id"}} for x in routes]
       ],
       "discovery_sources":[{"_id":x["id"],**{k:v for k,v in x.items() if k!="id"}} for x in sources],
+      "professional_candidates":[{"_id":x["id"],**{k:v for k,v in x.items() if k!="id"}} for x in candidates],
     }
+    # Structured candidates remain in a separate review collection and are NOT published as contacts.
     # Manual contact evidence from leads is not merged without a dedicated review.
     return data
 
