@@ -1,12 +1,20 @@
-# Oil & Gas Connect — Data Architecture (v0.4)
+# Oil & Gas Connect — Data Architecture (v0.5)
 
 ## Scope
 This repository is publicly readable. Only company information and explicitly approved public directory profiles may appear here. Do not commit personal email addresses, invitation histories, subscriber records, consent evidence, access tokens, or API credentials.
 
 ## Current sources
 - `connect-data/companies.json`: curated organisation candidates, official websites, categories and headquarters country.
-- `connect-data/professionals.json`: **empty until a secured review and publication process exists**. Never automatically fill from scraped profile sites.
-- `connect.html`: company-first subscriber search and local invitation-preview frontend. No individual engineer results are claimed until verified professional records are available.
+- `connect-data/professionals.json`: existing manually curated, company-published business contact seed data. This is currently in a public repository and must be migrated to a secure backend before commercial launch; do not add new sensitive data here through automation.
+- `connect-data/operator-ic-review-queue.json`: public professional discovery names, roles and source URLs (without guessed emails).
+- `connect-data/email-discovery-sources.json`: allowlisted company-published pages approved for checking.
+- `connect-data/email-discovery-report.json`: automated scan status, with no new email addresses.
+- `connect.html`: company-first subscriber discovery and local-only meeting-preview frontend. No outbound invitations.
+
+## Automated public-source evidence checking
+The scheduled `scripts/connect_email_discovery.py` workflow searches only explicitly approved publicly available company contact pages for exact person/name and address co-occurrence. It does not scrape LinkedIn, use enrichment marketplaces, guess addresses, send messages, or invoke calendar APIs. Results in the public report contain only lead IDs, source IDs and status; extracted email values are discarded because this repository is public.
+
+**Limitation:** Until a private backend is connected, the workflow cannot permanently save newly discovered addresses or make them available to subscribers. The existing manually seeded email dataset is legacy data and should be migrated privately before expansion.
 
 ## Private backend (required next)
 Proposed collections:
