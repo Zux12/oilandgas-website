@@ -3,15 +3,15 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T20:53:20+00:00",
+  "updated_at": "2026-12-04T20:59:39+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
   "pages_matched_this_run": 0,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 7,
-  "queue_size": 128,
+  "new_links_queued": 8,
+  "queue_size": 136,
   "result_count": 3,
   "results": [
     {
@@ -50,46 +50,25 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/careers/lifepetronas",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:53:20+00:00"
-    },
-    {
       "url": "https://www.petronas.com/careers/career-opportunities",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 1,
-      "checked_at": null
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:53:20+00:00"
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 1,
-      "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:53:20+00:00"
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/committed-future-bioenergies",
@@ -99,18 +78,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/operations/canada/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 1,
-      "checked_at": "2026-12-04T20:53:20+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/operations/europe-middle-east-africa/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-04T20:59:39+00:00"
     },
     {
       "url": "https://www.conocophillips.com/operations/lower48/",
@@ -673,6 +645,55 @@
       "checked_at": null
     },
     {
+      "url": "https://www.petronas.com/bm/careers/lifepetronas",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/news/thematic-features",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/news/calendar",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/renowed-expertise-oil-and-gas-production-lng-deep-offshore",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
       "url": "https://www.petronas.com/",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
@@ -897,51 +918,86 @@
       "checked_at": "2026-12-04T20:51:29+00:00"
     },
     {
-      "url": "https://www.petronas.com/bm/careers/lifepetronas",
+      "url": "https://www.petronas.com/careers/lifepetronas",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:53:20+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:53:20+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:53:20+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/canada/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 1,
+      "checked_at": "2026-12-04T20:53:20+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/bm/careers/career-opportunities",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/news/thematic-features",
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/news/calendar",
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/renewable-energies/solar-energy-and-wind-energy",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
+      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/renowed-expertise-oil-and-gas-production-lng-deep-offshore",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
+      "url": "https://www.conocophillips.com/sustainability/sustainability-news/story/celebrating-10-years-of-the-global-water-sustainability-center/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": null
     }
