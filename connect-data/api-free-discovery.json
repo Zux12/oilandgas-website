@@ -3,11 +3,11 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-05T04:26:00+00:00",
+  "updated_at": "2026-12-05T04:29:19+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 1,
+  "pages_matched_this_run": 0,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
   "new_links_queued": 0,
@@ -149,18 +149,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/bm/media/media-releases",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:26:00+00:00"
-    },
-    {
       "url": "https://www.petronas.com/media/press-release",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:29:19+00:00"
     },
     {
       "url": "https://www.petronas.com/media/media-releases/petronas-marks-30-years-turkmenistan-new-agreements-advance-strategic-growth",
@@ -191,18 +184,11 @@
       "checked_at": null
     },
     {
-      "url": "https://corporate.exxonmobil.com/careers/benefits",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:26:00+00:00"
-    },
-    {
       "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:29:19+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/publications/sustainability/safeguarding-people/statement-on-labor-and-the-workplace",
@@ -233,18 +219,11 @@
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/company/energy-expertise/transform-develop",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:26:00+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/transform-develop/electricity",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:29:19+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/transform-develop/refining-petrochemicals",
@@ -268,18 +247,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/news-media/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:26:00+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/news-media/archive/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:29:19+00:00"
     },
     {
       "url": "https://www.conocophillips.com/news-media/media-contacts/",
@@ -1225,6 +1197,34 @@
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": "2026-12-05T04:25:13+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/bm/media/media-releases",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:26:00+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/careers/benefits",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:26:00+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/transform-develop",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:26:00+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/news-media/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:26:00+00:00"
     }
   ]
 }
