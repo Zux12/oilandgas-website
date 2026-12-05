@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 263,
-    "unique_email_addresses": 263,
+    "named_emails": 273,
+    "unique_email_addresses": 273,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -18,7 +18,8 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch7.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch8.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch9.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch10.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch10.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch11-petronas.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -74,5 +75,12 @@
       2025
     ],
     "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
+  },
+  "latest_petronas_ic_batch": {
+    "new_unique_emails": 10,
+    "unique_people": 9,
+    "core_ic": 1,
+    "ic_related": 9,
+    "notes": "PETRONAS LNG/GTS, INSTEP, PD&T and historic UTP papers; 2 addresses for the same person, not all are operator I&C engineers; source years 2010-2025."
   }
 }
