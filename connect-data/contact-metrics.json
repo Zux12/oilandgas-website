@@ -3,13 +3,14 @@
   "as_of": "2026-12-05",
   "named_business_emails_seeded": 53,
   "additional_private_archival_named_emails": 4,
-  "total_named_email_records": 78,
+  "total_named_email_records": 96,
   "department_email_routes": 14,
-  "total_email_records": 92,
-  "source_note": "53 original named professional records + 25 in the source-attributed operator-group GitHub contact directory. The 25 contain four archived technical contacts plus 21 subsequently researched contacts. Several entries are technical training, engineering data management, HR/recruitment and research contacts, not plant instrumentation engineers. Addresses are published but delivery is untested.",
+  "total_email_records": 110,
+  "source_note": "53 original named professional records plus 43 separate published operator-group work emails in the GitHub directory (4 historical initial contacts and 39 subsequently researched). Latest batch added 18: 4 ExxonMobil plant business contacts, 8 PETRONAS/PETRONAS Research technical authors, 3 PTTEP technical authors, 3 ExxonMobil engineering/research authors. Historical published work emails, not checked for deliverability. Training, research, procurement and other non-I&C roles are labelled separately from operational I&C personnel.",
   "automatic_new_emails_since_activation": 0,
   "development_outreach_enabled": false,
-  "new_manual_work_emails_2026_12_05": 21,
-  "additional_published_operator_group_emails": 21,
-  "public_operator_email_file_records": 25
+  "new_manual_work_emails_2026_12_05": 39,
+  "additional_published_operator_group_emails": 39,
+  "public_operator_email_file_records": 43,
+  "new_manual_emails_latest_batch": 18
 }
