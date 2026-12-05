@@ -1,13 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T04:29:38+00:00",
+  "updated_at": "2026-12-05T04:30:27+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
     {
-      "source_id": "approved-contact-017",
-      "company": "ABB",
-      "url": "https://www.abb.com/global/en/areas/robotics/contact-us",
+      "source_id": "petronas-directory",
+      "company": "PETRONAS",
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "shell-malaysia-energy",
+      "company": "Shell",
+      "url": "https://www.shell.com.my/business/shell-energy-malaysia.html",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "yokogawa-my-contact",
+      "company": "Yokogawa",
+      "url": "https://tmi.yokogawa.com/my/contact/",
+      "status": "unavailable",
+      "reason": "ValueError"
+    },
+    {
+      "source_id": "approved-contact-004",
+      "company": "Shell",
+      "url": "https://www.shell.com.my/about-us/media/contact-us/offices-and-installations.html",
       "status": "scanned",
       "matched_professionals": 0
     }
@@ -450,6 +471,6 @@
     }
   ],
   "new_published_work_emails_saved": 0,
-  "total_operator_work_emails_in_github": 29,
+  "total_operator_work_emails_in_github": 37,
   "found_count": 0
 }
