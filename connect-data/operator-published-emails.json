@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "notice": "Explicitly published operator professional work email addresses, matched to named technical personnel and source, are stored here. No private mailboxes, guesses or invitations.",
-  "contact_count": 57,
+  "contact_count": 60,
   "contacts": [
     {
       "id": "ogc-archive-ogc-p-archive-2014-01",
@@ -891,6 +891,45 @@
       "source_type": "published_process_monitoring_research_paper",
       "record_category": "operator_group_process_monitoring_research",
       "email_status": "published_professional_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-recovered-verified-20261205-1",
+      "name": "Nurul Huda Radzali",
+      "company": "INSTEP / PETRONAS",
+      "role": "Training programme contact — technical certification",
+      "discipline": "Technical training coordination",
+      "email": "nurulhuda.radzali@petronas.com.my",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "source_year": 2025,
+      "source_type": "public_learning_calendar",
+      "email_status": "historical_published_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-recovered-verified-20261205-2",
+      "name": "Ismail Mat Jusoh",
+      "company": "INSTEP / PETRONAS",
+      "role": "Training programme contact — civil, structural and pipeline engineering",
+      "discipline": "Technical training coordination",
+      "email": "ismail_mjusoh@petronas.com",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "source_year": 2025,
+      "source_type": "public_learning_calendar",
+      "email_status": "historical_published_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-recovered-verified-20261205-3",
+      "name": "Muhammad Zikry Bin Ahmad Shah",
+      "company": "INSTEP / PETRONAS",
+      "role": "Training programme contact — project planning / technical certification",
+      "discipline": "Technical training coordination",
+      "email": "mzikry.ahmadshah@petronas.com.my",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "source_year": 2025,
+      "source_type": "public_learning_calendar",
+      "email_status": "historical_published_unverified_delivery",
       "contact_eligible": false
     }
   ]
