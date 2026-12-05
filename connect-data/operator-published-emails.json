@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "notice": "Explicitly published operator professional work email addresses, matched to named technical personnel and source, are stored here. No private mailboxes, guesses or invitations.",
-  "contact_count": 25,
+  "contact_count": 29,
   "contacts": [
     {
       "id": "ogc-archive-ogc-p-archive-2014-01",
@@ -398,6 +398,70 @@
       "source_type": "public_exxonmobil_instrument_engineer_job_announcement",
       "record_category": "operator_recruitment_contact_historical",
       "email_status": "explicitly_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-exxon-baytown-2018-01",
+      "professional_id": "ogc-exxon-baytown-person-01",
+      "name": "Mark Brower",
+      "company": "ExxonMobil Chemical Company",
+      "role": "Instrumentation Planner — Baytown Olefins",
+      "email": "mark.j.brower@exxonmobil.com",
+      "discipline": "Instrumentation planning and maintenance",
+      "record_category": "operator_plant_instrumentation_contact",
+      "source_url": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+      "source_year": 2018,
+      "source_page": 1,
+      "source_type": "public_plant_operator_contacts_directory_pdf",
+      "email_status": "historical_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-exxon-baytown-2018-02",
+      "professional_id": "ogc-exxon-baytown-person-02",
+      "name": "Matt Reeves",
+      "company": "ExxonMobil Chemical Company",
+      "role": "Engineering Manager / Capital Projects Manager — Baytown Olefins",
+      "email": "matt.reeves@exxonmobil.com",
+      "discipline": "Plant engineering and capital projects",
+      "record_category": "operator_plant_engineering_contact",
+      "source_url": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+      "source_year": 2018,
+      "source_page": 2,
+      "source_type": "public_plant_operator_contacts_directory_pdf",
+      "email_status": "historical_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-exxon-baytown-2018-03",
+      "professional_id": "ogc-exxon-baytown-person-03",
+      "name": "Jeff Kovacs",
+      "company": "ExxonMobil Chemical Company",
+      "role": "Environmental, Health & Safety Manager — Baytown Olefins",
+      "email": "jeffrey.k.kovacs@exxonmobil.com",
+      "discipline": "Plant EHS and process safety",
+      "record_category": "operator_plant_ehs_contact",
+      "source_url": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+      "source_year": 2018,
+      "source_page": 2,
+      "source_type": "public_plant_operator_contacts_directory_pdf",
+      "email_status": "historical_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-exxon-baytown-2018-04",
+      "professional_id": "ogc-exxon-baytown-person-04",
+      "name": "Sarah Mondier",
+      "company": "ExxonMobil Chemical Company",
+      "role": "Purchasing Manager — Baytown Olefins",
+      "email": "sarah.f.mondier@exxonmobil.com",
+      "discipline": "Plant purchasing and procurement",
+      "record_category": "operator_plant_procurement_contact",
+      "source_url": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+      "source_year": 2018,
+      "source_page": 2,
+      "source_type": "public_plant_operator_contacts_directory_pdf",
+      "email_status": "historical_published_work_email_unverified_delivery",
       "contact_eligible": false
     }
   ]
