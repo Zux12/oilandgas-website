@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-05T06:53:01+00:00",
+  "updated_at": "2026-12-05T10:34:29+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -149,25 +149,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/bm/media/reports",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-05T06:53:01+00:00"
-    },
-    {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1123-exxonmobil-announces-pricing-terms-expiration-and-results-of-cash-tender-offers",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": "2026-12-05T06:53:01+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1123-exxonmobil-announces-pricing-terms-expiration-and-results-of-cash-tender-offers",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T10:34:29+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-starts-production-at-uaru",
@@ -196,20 +182,13 @@
       "company": "ExxonMobil",
       "depth": 2,
       "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/company/energy-expertise/ship-market/our-trading-and-shipping-operations",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-05T06:53:01+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/ship-market/products-services",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T10:34:29+00:00"
     },
     {
       "url": "https://totalenergies.com/sustainability/people-well-being",
@@ -233,18 +212,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/about-us/people/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-05T06:53:01+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/about-us/leadership/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T10:34:29+00:00"
     },
     {
       "url": "https://www.conocophillips.com/sustainability/people-and-communities/global-giving/",
@@ -279,7 +251,7 @@
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T10:34:29+00:00"
     },
     {
       "url": "https://www.petronas.com/careers",
@@ -1225,6 +1197,34 @@
       "company": "TotalEnergies",
       "depth": 2,
       "checked_at": "2026-12-05T04:49:15+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/bm/media/reports",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-05T06:53:01+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1123-exxonmobil-announces-pricing-terms-expiration-and-results-of-cash-tender-offers",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-05T06:53:01+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/ship-market/our-trading-and-shipping-operations",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-05T06:53:01+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/about-us/people/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-05T06:53:01+00:00"
     }
   ]
 }
