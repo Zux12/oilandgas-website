@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 234,
-    "unique_email_addresses": 234,
+    "named_emails": 239,
+    "unique_email_addresses": 239,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -13,14 +13,15 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch2.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch3.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch4.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch5.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch5.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch6.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 19,
-    "note": "253 is a historical conversation tally. The current 234 includes newly found contacts beyond that tally; 19 is only a numerical difference, not a verified missing-address count."
+    "claimed_unreconciled_difference": 14,
+    "note": "253 was a historic conversation discovery count, not a verified unique-address target. Current 239 includes new addresses found after that original tally."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -56,5 +57,15 @@
       "Universiti Malaysia Pahang Al-Sultan Abdullah": 4,
       "Universiti Kuala Lumpur": 4
     }
+  },
+  "latest_core_ic_batch": {
+    "count": 5,
+    "source_backed": 5,
+    "source_years": [
+      2013,
+      2023
+    ],
+    "core_ic": 3,
+    "related": 2
   }
 }
