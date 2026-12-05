@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 247,
-    "unique_email_addresses": 247,
+    "named_emails": 249,
+    "unique_email_addresses": 249,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -16,14 +16,15 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch5.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch6.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch7.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch8.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch8.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch9.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 6,
-    "note": "The 253 prior tally was not an audited unique-address target. Current 247 includes newly discovered records outside that prior tally; arithmetic difference is not a historical backlog figure."
+    "claimed_unreconciled_difference": 4,
+    "note": "253 is a former conversation tally and not an audited benchmark. 249 represents unique email strings saved across referenced GitHub files; 4 is arithmetic comparison only."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -61,15 +62,11 @@
     }
   },
   "latest_core_ic_batch": {
-    "count": 8,
-    "core_ic": 4,
-    "related": 3,
-    "needs_role_verification": 1,
-    "source_backed": 8,
-    "source_years": [
-      2015,
-      2020
-    ],
-    "notes": "6 names/emails from public 2020 process automation report, 2 from historical professional CV/referee section (2015); historical contacts only."
+    "count": 2,
+    "core_ic": 1,
+    "related": 1,
+    "source_backed": 2,
+    "source_type": "third_party_public_professional_reference",
+    "notes": "Two Shell business email contacts recorded from publicly listed CV references. Historical attribution; employment and deliverability unverified."
   }
 }
