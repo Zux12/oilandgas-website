@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 249,
-    "unique_email_addresses": 249,
+    "named_emails": 263,
+    "unique_email_addresses": 263,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -17,14 +17,15 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch6.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch7.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch8.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch9.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch9.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch10.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 4,
-    "note": "253 is a former conversation tally and not an audited benchmark. 249 represents unique email strings saved across referenced GitHub files; 4 is arithmetic comparison only."
+    "claimed_unreconciled_difference": 0,
+    "note": "Historical 253 discovery tally is surpassed numerically. Current 263 includes additional newly identified contacts; does not establish whether all originally reported 253 are reconciled."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -62,11 +63,16 @@
     }
   },
   "latest_core_ic_batch": {
-    "count": 2,
-    "core_ic": 1,
-    "related": 1,
-    "source_backed": 2,
-    "source_type": "third_party_public_professional_reference",
-    "notes": "Two Shell business email contacts recorded from publicly listed CV references. Historical attribution; employment and deliverability unverified."
+    "count": 14,
+    "core_ic": 8,
+    "related": 6,
+    "source_backed": 14,
+    "source_years": [
+      2016,
+      2019,
+      2021,
+      2025
+    ],
+    "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
   }
 }
