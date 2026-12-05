@@ -4,19 +4,21 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 162,
-    "unique_email_addresses": 162,
+    "named_emails": 191,
+    "unique_email_addresses": 191,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
-      "connect-data/manual-recovered-emails-2026-12-05.json"
+      "connect-data/manual-recovered-emails-2026-12-05.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch2.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch3.json"
     ],
-    "notice": "162 unique syntactically complete addresses stored in GitHub, of which 52 are in a separate historical recovery archive. This does not mean 162 independently source-verified contacts."
+    "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 91,
-    "note": "253 is the prior conversation running tally, not a fully deduplicated audited 253-address dataset. 52 missing unique addresses recovered and saved in archival form; difference of 91 may include other unrecovered addresses and duplicate counting."
+    "claimed_unreconciled_difference": 62,
+    "note": "253 was a historical running tally, not an independently deduplicated target; the difference includes newly sourced emails and must not be interpreted as an exact count of missing historical records."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -35,5 +37,11 @@
     "new_unique_business_email_addresses_saved": 52,
     "independently_source_confirmed_records": 3,
     "chat_history_only_records_needing_public_revalidation": 49
+  },
+  "new_public_source_batches": {
+    "first": 14,
+    "second": 15,
+    "organization": "Universiti Teknologi PETRONAS",
+    "source_type": "official_university_website"
   }
 }
