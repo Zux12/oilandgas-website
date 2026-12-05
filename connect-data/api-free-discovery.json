@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-05T04:30:11+00:00",
+  "updated_at": "2026-12-05T04:31:23+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -149,18 +149,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/media/media-releases/petronas-marks-30-years-turkmenistan-new-agreements-advance-strategic-growth",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:30:11+00:00"
-    },
-    {
       "url": "https://www.petronas.com/media/media-releases/petronas-acquire-interest-bay-du-nord",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:31:23+00:00"
     },
     {
       "url": "https://www.petronas.com/media/media-releases/petronas-acquire-interest-bay-du-nord",
@@ -177,18 +170,11 @@
       "checked_at": null
     },
     {
-      "url": "https://corporate.exxonmobil.com/publications/sustainability/safeguarding-people/statement-on-labor-and-the-workplace",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:30:11+00:00"
-    },
-    {
       "url": "https://corporate.exxonmobil.com/who-we-are/technology-and-collaborations/energy-technologies/risk-management-and-safety/operations-integrity-management-system",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:31:23+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/community/investing-in-people/enable-employees-to-reach-their-full-potential",
@@ -205,18 +191,11 @@
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/company/energy-expertise/transform-develop/refining-petrochemicals",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:30:11+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/transform-develop/polymers",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:31:23+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/ship-market",
@@ -226,18 +205,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/news-media/media-contacts/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:30:11+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/news-media/media-resources/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:31:23+00:00"
     },
     {
       "url": "https://www.conocophillips.com/news-media/multimedia-gallery/",
@@ -1225,6 +1197,34 @@
       "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": "2026-12-05T04:29:19+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/media/media-releases/petronas-marks-30-years-turkmenistan-new-agreements-advance-strategic-growth",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:30:11+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/publications/sustainability/safeguarding-people/statement-on-labor-and-the-workplace",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:30:11+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/transform-develop/refining-petrochemicals",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:30:11+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/news-media/media-contacts/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:30:11+00:00"
     }
   ]
 }
