@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 239,
-    "unique_email_addresses": 239,
+    "named_emails": 247,
+    "unique_email_addresses": 247,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -14,14 +14,16 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch3.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch4.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch5.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch6.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch6.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch7.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch8.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 14,
-    "note": "253 was a historic conversation discovery count, not a verified unique-address target. Current 239 includes new addresses found after that original tally."
+    "claimed_unreconciled_difference": 6,
+    "note": "The 253 prior tally was not an audited unique-address target. Current 247 includes newly discovered records outside that prior tally; arithmetic difference is not a historical backlog figure."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -59,13 +61,15 @@
     }
   },
   "latest_core_ic_batch": {
-    "count": 5,
-    "source_backed": 5,
+    "count": 8,
+    "core_ic": 4,
+    "related": 3,
+    "needs_role_verification": 1,
+    "source_backed": 8,
     "source_years": [
-      2013,
-      2023
+      2015,
+      2020
     ],
-    "core_ic": 3,
-    "related": 2
+    "notes": "6 names/emails from public 2020 process automation report, 2 from historical professional CV/referee section (2015); historical contacts only."
   }
 }
