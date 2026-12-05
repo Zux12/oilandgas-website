@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-05",
+  "scope": "Oil & Gas Connect manual email discovery reconciliation",
+  "status": "incomplete_source_recovery",
+  "verified_git_storage": {
+    "named_emails": 110,
+    "unique_email_addresses": 110,
+    "files": [
+      "connect-data/professionals.json",
+      "connect-data/operator-published-emails.json"
+    ]
+  },
+  "previous_conversation_claim": {
+    "named_emails_reported": 253,
+    "claimed_unreconciled_difference": 143,
+    "note": "253 is a past conversation running tally, not a verified set of 253 distinct email addresses. The 143 difference cannot be saved until their individual addresses and sources are retrieved; do not treat it as a validated missing-address dataset."
+  },
+  "latest_batch_check": {
+    "names_checked": 6,
+    "already_represented_in_operator_published_emails": 6,
+    "new_unique_emails_added": 0,
+    "note": "All six latest named contacts are already represented in GitHub, including M Nazmi Mizan with an alternate documented domain spelling; do not duplicate them."
+  },
+  "next_steps": [
+    "Recover the individual name, organisation, email and source-url records for earlier manual batches.",
+    "Deduplicate by normalized email before updating the stored directory.",
+    "Do not change the scheduled crawler."
+  ],
+  "outreach_enabled": false
+}
