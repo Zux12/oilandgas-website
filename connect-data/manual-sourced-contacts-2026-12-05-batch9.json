@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "record_count": 2,
+  "notice": "Historical public business email references from a third-party professional CV. These are not independently verified current contacts. No outreach made.",
+  "records": [
+    {
+      "id": "ogc-manual-sourced-20261205-b9-01",
+      "name": "Jason Look Yee",
+      "company": "Shell Trinidad and Tobago",
+      "email": "jason.lookyee@shell.com",
+      "role": "Controls & Instrument Specialist (public professional reference)",
+      "discipline": "Instrumentation and control",
+      "classification": "Core I&C",
+      "source_url": "https://tt.bold.pro/my/60c3-260103155639",
+      "source_type": "public_professional_reference_listing",
+      "source_context": "Third-party published CV references; role and contact not independently reconfirmed",
+      "email_status": "publicly_listed_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b9-02",
+      "name": "Justin Rahamut",
+      "company": "Shell Trinidad and Tobago",
+      "email": "justin.rahamut@shell.com",
+      "role": "Engineering Manager (public professional reference)",
+      "discipline": "Oil and gas plant engineering management; I&C specialty not established",
+      "classification": "I&C-Related",
+      "source_url": "https://tt.bold.pro/my/60c3-260103155639",
+      "source_type": "public_professional_reference_listing",
+      "source_context": "Third-party published CV references; role and contact not independently reconfirmed",
+      "email_status": "publicly_listed_unverified_current",
+      "contact_eligible": false
+    }
+  ]
+}
