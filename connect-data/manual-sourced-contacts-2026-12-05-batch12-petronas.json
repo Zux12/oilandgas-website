@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "record_count": 4,
+  "notice": "Named public work emails from self-published or official organisation public posts. These contacts relate to industry technology coordination, not independently verified Core I&C engineering roles. No outreach.",
+  "records": [
+    {
+      "id": "ogc-manual-petronas-20261205-b12-01",
+      "name": "M Haziq Hashim",
+      "company": "Malaysian Refining Company / PETRONAS",
+      "email": "mhaziq.hashim@petronas.com",
+      "role": "Public invitation for vendors to present technology for refinery operations",
+      "discipline": "Refinery technology adoption / automation vendor engagement",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/haziqhashim_technology-petronas-oilandgas-activity-6987975794878763008-S1yU",
+      "source_year": 2022,
+      "source_type": "self_published_professional_linkedin_post",
+      "email_status": "historically_published_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-petronas-20261205-b12-02",
+      "name": "Tengku Azizah",
+      "company": "INSTEP / PETRONAS",
+      "email": "tengkuazizahnurain.t@petronas.com",
+      "role": "Contact for MTCP 2023 Technology Innovation in Oil & Gas Industry",
+      "discipline": "Open process automation and technology innovation programme coordination",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/instep-my_instepenriches-petronas-mtcp2023-activity-7075002040829022208-h9LL",
+      "source_year": 2023,
+      "source_type": "official_instep_linkedin_post",
+      "email_status": "historically_published_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-petronas-20261205-b12-03",
+      "name": "Muhammad Zawawi",
+      "company": "INSTEP / PETRONAS",
+      "email": "zawawi.zani@petronas.com",
+      "role": "Contact for MTCP 2023 Technology Innovation in Oil & Gas Industry",
+      "discipline": "Open process automation and technology innovation programme coordination",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/instep-my_instepenriches-petronas-mtcp2023-activity-7075002040829022208-h9LL",
+      "source_year": 2023,
+      "source_type": "official_instep_linkedin_post",
+      "email_status": "historically_published_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-petronas-20261205-b12-04",
+      "name": "Raja Idzam Shah",
+      "company": "INSTEP / PETRONAS",
+      "email": "idzamshah@petronas.com",
+      "role": "Contact for MTCP 2023 Technology Innovation in Oil & Gas Industry",
+      "discipline": "Open process automation and technology innovation programme coordination",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/instep-my_instepenriches-petronas-mtcp2023-activity-7075002040829022208-h9LL",
+      "source_year": 2023,
+      "source_type": "official_instep_linkedin_post",
+      "email_status": "historically_published_unverified_delivery",
+      "contact_eligible": false
+    }
+  ]
+}
