@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-05T04:49:15+00:00",
+  "updated_at": "2026-12-05T06:53:01+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -149,39 +149,18 @@
   ],
   "queue": [
     {
-      "url": "https://www.petronas.com/media/media-releases/petronas-kiskadee-1-oil-discovery-marks-ninth-successful-well-suriname",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:49:15+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/community/investing-in-people",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:49:15+00:00"
-    },
-    {
-      "url": "https://www.conocophillips.com/owner-relations/contact-us/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:49:15+00:00"
-    },
-    {
       "url": "https://www.petronas.com/bm/media/reports",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T06:53:01+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1123-exxonmobil-announces-pricing-terms-expiration-and-results-of-cash-tender-offers",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T06:53:01+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1123-exxonmobil-announces-pricing-terms-expiration-and-results-of-cash-tender-offers",
@@ -217,20 +196,13 @@
       "company": "ExxonMobil",
       "depth": 2,
       "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/fr/compagnie/expertise-energies",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:49:15+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/ship-market/our-trading-and-shipping-operations",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T06:53:01+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/ship-market/products-services",
@@ -265,7 +237,7 @@
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T06:53:01+00:00"
     },
     {
       "url": "https://www.conocophillips.com/about-us/leadership/",
@@ -1225,6 +1197,34 @@
       "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": "2026-12-05T04:34:53+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/media/media-releases/petronas-kiskadee-1-oil-discovery-marks-ninth-successful-well-suriname",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:49:15+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/community/investing-in-people",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:49:15+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/owner-relations/contact-us/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:49:15+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/fr/compagnie/expertise-energies",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:49:15+00:00"
     }
   ]
 }
