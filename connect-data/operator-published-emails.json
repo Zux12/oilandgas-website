@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "notice": "Explicitly published operator professional work email addresses, matched to named technical personnel and source, are stored here. No private mailboxes, guesses or invitations.",
-  "contact_count": 22,
+  "contact_count": 25,
   "contacts": [
     {
       "id": "ogc-archive-ogc-p-archive-2014-01",
@@ -351,6 +351,53 @@
       "source_year": 2026,
       "email_status": "explicitly_published_work_email_unverified_delivery",
       "record_category": "operator_engineering_recruitment_contact",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-20261205-c-01",
+      "professional_id": "ogc-person-20261205-c-01",
+      "name": "Adam B Yusof",
+      "company": "PETRONAS Technical Training (INSTEP)",
+      "role": "Event Maestro — Metering Personnel Certification (2025)",
+      "discipline": "Custody metering certification and tank calibration training coordination",
+      "email": "adam.yusof@petronas.com.my",
+      "source_url": "https://www.instep.my/wp-content/uploads/2024/10/ILC2025-Public-Edition.pdf",
+      "source_year": 2025,
+      "source_page": 22,
+      "source_type": "published_instep_metering_certification_calendar",
+      "record_category": "operator_group_training_contact_not_plant_engineer",
+      "email_status": "explicitly_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-20261205-c-02",
+      "professional_id": "ogc-person-20261205-c-02",
+      "name": "Atina Ghazi",
+      "company": "PRefChem",
+      "role": "Senior Executive — Employee Relations; published engineering internship recruitment contact",
+      "discipline": "Recruitment contact for instrumentation and rotating engineering internships",
+      "email": "nuratina.mohammedgh@prefchem.com.my",
+      "source_url": "https://my.linkedin.com/in/atina-ghazi-07-011996",
+      "source_year": 2024,
+      "source_type": "published_professional_recruitment_post",
+      "record_category": "operator_hr_recruitment_contact",
+      "email_status": "explicitly_published_work_email_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-20261205-c-03",
+      "professional_id": "ogc-person-20261205-c-03",
+      "name": "Sandra Jurkova",
+      "company": "ExxonMobil",
+      "role": "Published recruitment contact — Instrument Engineer, Augusta Refinery (2018)",
+      "discipline": "Recruitment contact for refinery instrumentation engineering position",
+      "email": "sandra.jurkova@exxonmobil.com",
+      "source_url": "https://www.careerservice.unict.it/sites/default/files/files/Instrument%20Engineer%20-%20NEW.PDF",
+      "source_year": 2018,
+      "source_page": 1,
+      "source_type": "public_exxonmobil_instrument_engineer_job_announcement",
+      "record_category": "operator_recruitment_contact_historical",
+      "email_status": "explicitly_published_work_email_unverified_delivery",
       "contact_eligible": false
     }
   ]
