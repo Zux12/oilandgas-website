@@ -4,21 +4,22 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 191,
-    "unique_email_addresses": 191,
+    "named_emails": 211,
+    "unique_email_addresses": 211,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
       "connect-data/manual-recovered-emails-2026-12-05.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch2.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch3.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch3.json",
+      "connect-data/manual-sourced-contacts-2026-12-05-batch4.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 62,
-    "note": "253 was a historical running tally, not an independently deduplicated target; the difference includes newly sourced emails and must not be interpreted as an exact count of missing historical records."
+    "claimed_unreconciled_difference": 42,
+    "note": "253 was a historical running tally, not an independently deduplicated target. Current 211 includes newly sourced emails not necessarily present in that older running tally; the arithmetic difference is not a verified historical backlog."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -42,6 +43,11 @@
     "first": 14,
     "second": 15,
     "organization": "Universiti Teknologi PETRONAS",
-    "source_type": "official_university_website"
+    "source_type": "official_university_website",
+    "third": 20,
+    "third_batch_organizations": {
+      "Universiti Teknologi Malaysia": 15,
+      "Universiti Teknologi PETRONAS": 5
+    }
   }
 }
