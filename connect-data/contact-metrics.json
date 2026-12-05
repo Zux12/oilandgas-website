@@ -3,10 +3,13 @@
   "as_of": "2026-12-05",
   "named_business_emails_seeded": 53,
   "additional_private_archival_named_emails": 4,
-  "total_named_email_records": 57,
+  "total_named_email_records": 68,
   "department_email_routes": 14,
-  "total_email_records": 71,
-  "source_note": "4 archival operator technical work email records from public 2014 and 2022 presentations were added to isolated MongoDB on 2026-12-05. Historical publication is not current-role or deliverability confirmation. Current web-wide automated extraction added 0.",
+  "total_email_records": 82,
+  "source_note": "53 original named contacts + 4 archived PETRONAS technical contacts + 6 INSTEP technical training contacts + 3 PETRONAS engineering data management contacts + 2 PETRONAS reliability/digital paper authors. The additional 11 were verified by public source documents manually on 2026-12-05. Training and data management roles are not represented as operator I&C plant engineers. Delivery has not been tested.",
   "automatic_new_emails_since_activation": 0,
-  "development_outreach_enabled": false
+  "development_outreach_enabled": false,
+  "new_manual_work_emails_2026_12_05": 11,
+  "additional_published_operator_group_emails": 11,
+  "public_operator_email_file_records": 15
 }
