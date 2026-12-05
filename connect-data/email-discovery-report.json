@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T04:35:16+00:00",
+  "updated_at": "2026-12-05T04:49:30+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
     {
-      "source_id": "approved-contact-005",
+      "source_id": "approved-contact-013",
+      "company": "ABB",
+      "url": "https://new.abb.com/my/about/contact-center",
+      "status": "unavailable",
+      "reason": "TimeoutError"
+    },
+    {
+      "source_id": "approved-contact-014",
+      "company": "Endress+Hauser",
+      "url": "https://www.my.endress.com/en/contact",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "approved-contact-015",
+      "company": "OEG",
+      "url": "https://www.oeg.group/asia-pacific",
+      "status": "scanned",
+      "matched_professionals": 0
+    },
+    {
+      "source_id": "approved-contact-016",
       "company": "Yokogawa",
-      "url": "https://www.yokogawa.com/my/contact/",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-006",
-      "company": "Honeywell",
-      "url": "https://www.honeywell.com/my/en/industrial/support",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-007",
-      "company": "Honeywell",
-      "url": "https://www.honeywell.com/content/honeywellbt/my/en/home.html",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-008",
-      "company": "SGS",
-      "url": "https://www.sgs.com/en-my/industry/oil-gas-and-chemicals",
-      "status": "scanned",
-      "matched_professionals": 0
+      "url": "https://tmi.yokogawa.com/uk/contact/",
+      "status": "unavailable",
+      "reason": "ValueError"
     }
   ],
   "lead_statuses": [
@@ -471,6 +471,6 @@
     }
   ],
   "new_published_work_emails_saved": 0,
-  "total_operator_work_emails_in_github": 50,
+  "total_operator_work_emails_in_github": 57,
   "found_count": 0
 }
