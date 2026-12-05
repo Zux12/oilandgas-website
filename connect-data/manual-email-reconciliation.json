@@ -2,19 +2,21 @@
   "schema_version": 1,
   "audit_date": "2026-12-05",
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
-  "status": "incomplete_source_recovery",
+  "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 110,
-    "unique_email_addresses": 110,
+    "named_emails": 162,
+    "unique_email_addresses": 162,
     "files": [
       "connect-data/professionals.json",
-      "connect-data/operator-published-emails.json"
-    ]
+      "connect-data/operator-published-emails.json",
+      "connect-data/manual-recovered-emails-2026-12-05.json"
+    ],
+    "notice": "162 unique syntactically complete addresses stored in GitHub, of which 52 are in a separate historical recovery archive. This does not mean 162 independently source-verified contacts."
   },
   "previous_conversation_claim": {
     "named_emails_reported": 253,
-    "claimed_unreconciled_difference": 143,
-    "note": "253 is a past conversation running tally, not a verified set of 253 distinct email addresses. The 143 difference cannot be saved until their individual addresses and sources are retrieved; do not treat it as a validated missing-address dataset."
+    "claimed_unreconciled_difference": 91,
+    "note": "253 is the prior conversation running tally, not a fully deduplicated audited 253-address dataset. 52 missing unique addresses recovered and saved in archival form; difference of 91 may include other unrecovered addresses and duplicate counting."
   },
   "latest_batch_check": {
     "names_checked": 6,
@@ -23,9 +25,15 @@
     "note": "All six latest named contacts are already represented in GitHub, including M Nazmi Mizan with an alternate documented domain spelling; do not duplicate them."
   },
   "next_steps": [
-    "Recover the individual name, organisation, email and source-url records for earlier manual batches.",
-    "Deduplicate by normalized email before updating the stored directory.",
-    "Do not change the scheduled crawler."
+    "Recover remaining specific records from prior manual batches when accessible.",
+    "Check supporting published sources and mark historical chat-only records as source-verified where justified.",
+    "Do not modify scheduled crawler."
   ],
-  "outreach_enabled": false
+  "outreach_enabled": false,
+  "recovered_archive": {
+    "path": "connect-data/manual-recovered-emails-2026-12-05.json",
+    "new_unique_business_email_addresses_saved": 52,
+    "independently_source_confirmed_records": 3,
+    "chat_history_only_records_needing_public_revalidation": 49
+  }
 }
