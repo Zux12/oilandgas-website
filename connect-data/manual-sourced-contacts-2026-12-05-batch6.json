@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "record_count": 5,
+  "notice": "Historical publicly published named work contacts from source PDFs (2023 and 2013). Current role or deliverability unverified; no outreach performed.",
+  "records": [
+    {
+      "id": "ogc-manual-sourced-20261205-b6-01",
+      "name": "Nurhidayah Kamarudin",
+      "company": "PRefChem",
+      "email": "nurhidayah.kamarudi@prefchem.com.my",
+      "role": "Engineer (APC, PIMS & OTS)",
+      "discipline": "Advanced Process Control, Process Information Management System, Operator Training Simulator",
+      "classification": "Core I&C",
+      "source_url": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf",
+      "source_year": 2023,
+      "source_type": "published_technical_presentation_or_industry_article",
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b6-02",
+      "name": "M Agus Magga",
+      "company": "PRefChem",
+      "email": "magus.magga@prefchem.com.my",
+      "role": "Manager (Energy & Utilities)",
+      "discipline": "Process monitoring, flow measurement and PI System analytics",
+      "classification": "I&C-Related",
+      "source_url": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf",
+      "source_year": 2023,
+      "source_type": "published_technical_presentation_or_industry_article",
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b6-03",
+      "name": "Bob Sherven",
+      "company": "Shell International Exploration & Production",
+      "email": "bob.sherven@shell.com",
+      "role": "Control and Automation Engineer; Technical Authority",
+      "discipline": "Instrumentation, process control, wellhead automation, SCADA",
+      "classification": "Core I&C",
+      "source_url": "https://www.emerson.com/is/content/emerson/en/systems-and-software/shared-assets/documents/oilgasjournalapril2013.pdf",
+      "source_year": 2013,
+      "source_type": "published_technical_presentation_or_industry_article",
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b6-04",
+      "name": "David Mudry",
+      "company": "Vinson Process Controls",
+      "email": "david.mudry@vinsonprocess.com",
+      "role": "Applications Specialist",
+      "discipline": "Production automation and control systems",
+      "classification": "Core I&C",
+      "source_url": "https://www.emerson.com/is/content/emerson/en/systems-and-software/shared-assets/documents/oilgasjournalapril2013.pdf",
+      "source_year": 2013,
+      "source_type": "published_technical_presentation_or_industry_article",
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b6-05",
+      "name": "Al Majek",
+      "company": "Emerson",
+      "email": "al.majek@emerson.com",
+      "role": "Oil & Gas Production Area Technical Manager",
+      "discipline": "Remote automation control systems",
+      "classification": "I&C-Related",
+      "source_url": "https://www.emerson.com/is/content/emerson/en/systems-and-software/shared-assets/documents/oilgasjournalapril2013.pdf",
+      "source_year": 2013,
+      "source_type": "published_technical_presentation_or_industry_article",
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    }
+  ]
+}
