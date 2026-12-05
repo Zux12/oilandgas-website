@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T04:24:00+00:00",
+  "updated_at": "2026-12-05T04:26:04+00:00",
   "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
   "page_checks": [
+    {
+      "url": "https://www.conocophillips.com/news-media/",
+      "company": "ConocoPhillips",
+      "candidate_count": 0
+    },
     {
       "url": "https://corporate.exxonmobil.com/careers",
       "company": "ExxonMobil",
@@ -23,11 +28,6 @@
     {
       "url": "https://www.miscgroup.com/about-us/leadership-team",
       "company": "MISC",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/viewpoints",
-      "company": "ExxonMobil",
       "candidate_count": 0
     }
   ],

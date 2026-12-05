@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-05T04:25:13+00:00",
+  "updated_at": "2026-12-05T04:26:00+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -12,8 +12,19 @@
   "page_errors": 0,
   "new_links_queued": 0,
   "queue_size": 154,
-  "result_count": 11,
+  "result_count": 12,
   "results": [
+    {
+      "id": "138faa93b8b1cdf4f13c",
+      "url": "https://www.conocophillips.com/news-media/",
+      "title": "News & Media | ConocoPhillips",
+      "description": "es The craft behind the aircraft / Seven technicians set the standard for Global Aviation maintenance spiritnow | Feature Stories November 19, 2026 Historic FlightSafety achievement highlights technical excellence supporting safe, reliable ERJ-145XR Air Shuttle operations Highlight ConocoPhillips announces agreement to",
+      "searched_company": "ConocoPhillips",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-05T04:26:00+00:00",
+      "last_seen_at": "2026-12-05T04:26:00+00:00",
+      "review_status": "unverified_public_page"
+    },
     {
       "id": "9eb46fa287bfc1140c35",
       "url": "https://corporate.exxonmobil.com/careers",
@@ -138,32 +149,11 @@
   ],
   "queue": [
     {
-      "url": "https://smjenergy.com/leadership",
-      "seed_host": "smjenergy.com",
-      "company": "SMJ Energy",
-      "depth": 1,
-      "checked_at": "2026-12-05T04:25:13+00:00"
-    },
-    {
-      "url": "https://www.petronas.com/global-directory-contact-us",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:25:13+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/careers",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:25:13+00:00"
-    },
-    {
       "url": "https://www.petronas.com/bm/media/media-releases",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:26:00+00:00"
     },
     {
       "url": "https://www.petronas.com/media/press-release",
@@ -205,7 +195,7 @@
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:26:00+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/careers/internship-opportunities",
@@ -243,18 +233,11 @@
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/fr/info/aide-contact",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-05T04:25:13+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/transform-develop",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:26:00+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/transform-develop/electricity",
@@ -289,7 +272,7 @@
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T04:26:00+00:00"
     },
     {
       "url": "https://www.conocophillips.com/news-media/archive/",
@@ -1214,6 +1197,34 @@
       "company": "ExxonMobil",
       "depth": 2,
       "checked_at": "2026-12-05T04:23:54+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 1,
+      "checked_at": "2026-12-05T04:25:13+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/global-directory-contact-us",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:25:13+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/careers",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:25:13+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/fr/info/aide-contact",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-05T04:25:13+00:00"
     }
   ]
 }
