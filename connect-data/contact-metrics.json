@@ -3,14 +3,15 @@
   "as_of": "2026-12-05",
   "named_business_emails_seeded": 53,
   "additional_private_archival_named_emails": 4,
-  "total_named_email_records": 103,
+  "total_named_email_records": 110,
   "department_email_routes": 14,
-  "total_email_records": 117,
-  "source_note": "53 original named professional email records and 50 distinct source-attributed operator-group published work email records, including 7 new ExxonMobil/Shell measurement, analyzer, process monitoring and related technical author/presenter addresses this batch. Historical source publication years included; work email deliverability not tested. Technical research records are distinct from plant operating I&C engineer contacts.",
+  "total_email_records": 124,
+  "source_note": "53 original named professional records and 57 published operator-group email address records (110 unique addresses; 109 unique normalized names because Musreen Azwan Mustafa has two different published work email addresses). Latest 7: two 2019 PETRONAS conference addresses, one Shell process automation 2022 research contact, four ExxonMobil process-control/research/automation contacts. No email deliverability verification or messages sent.",
   "automatic_new_emails_since_activation": 0,
   "development_outreach_enabled": false,
-  "new_manual_work_emails_2026_12_05": 46,
-  "additional_published_operator_group_emails": 46,
-  "public_operator_email_file_records": 50,
-  "new_manual_emails_latest_batch": 7
+  "new_manual_work_emails_2026_12_05": 53,
+  "additional_published_operator_group_emails": 53,
+  "public_operator_email_file_records": 57,
+  "new_manual_emails_latest_batch": 7,
+  "distinct_named_professionals": 109
 }
