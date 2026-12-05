@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "record_count": 2,
+  "notice": "Older publicly posted professional work contacts. No verification of current employment or delivery; no outreach.",
+  "records": [
+    {
+      "id": "ogc-manual-sourced-20261205-b8-01",
+      "name": "Soon Fuan Yong",
+      "company": "Sarawak Shell Berhad",
+      "email": "Soon-Fuan.Yong@shell.com",
+      "role": "Control & Automation Engineer (historical CV reference); later public profile lists Reliability & ICE Manager",
+      "discipline": "Control and automation, instrumentation reliability, PACO",
+      "classification": "Core I&C",
+      "source_url": "https://www.slideshare.net/slideshow/khlau-rev0-150701/50328322",
+      "secondary_source_url": "https://www.signalhire.com/profiles/soon-fuan-yong%27s-email/174998641",
+      "source_type": "publicly_posted_professional_referee_business_email",
+      "source_year": 2015,
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-manual-sourced-20261205-b8-02",
+      "name": "Yew Kek Lian",
+      "company": "INEAX Engineering Sdn. Bhd.",
+      "email": "klyew@ineax.com",
+      "role": "Technical Manager (historical CV reference)",
+      "discipline": "Engineering technical management; precise I&C scope unverified",
+      "classification": "Needs role verification",
+      "source_url": "https://www.slideshare.net/slideshow/khlau-rev0-150701/50328322",
+      "source_type": "publicly_posted_professional_referee_business_email",
+      "source_year": 2015,
+      "email_status": "historical_publicly_published_unverified_current",
+      "contact_eligible": false
+    }
+  ]
+}
