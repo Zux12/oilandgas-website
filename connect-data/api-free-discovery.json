@@ -3,26 +3,26 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-04T21:13:13+00:00",
+  "updated_at": "2026-12-05T02:06:22+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 1,
+  "pages_matched_this_run": 2,
   "robots_or_access_disallowed": 0,
   "page_errors": 0,
-  "new_links_queued": 0,
-  "queue_size": 152,
-  "result_count": 9,
+  "new_links_queued": 2,
+  "queue_size": 154,
+  "result_count": 10,
   "results": [
     {
-      "id": "4cc7ad89de9885c39aad",
-      "url": "https://www.miscgroup.com/about-us/leadership-team",
-      "title": "Board of Directors and Management Team",
-      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
-      "searched_company": "MISC",
+      "id": "9eb46fa287bfc1140c35",
+      "url": "https://corporate.exxonmobil.com/careers",
+      "title": "Career opportunities | ExxonMobil",
+      "description": "at ExxonMobil Explore careers Search job openings by location or career field: business, engineering, research, operations, and many more. Who we are ExxonMobil, one of the world’s largest publicly traded energy providers and chemical manufacturers, develops and applies next-generation technologies to help safely and",
+      "searched_company": "ExxonMobil",
       "searched_topic": "I&C / metering / analysers",
-      "found_at": "2026-12-04T21:13:13+00:00",
-      "last_seen_at": "2026-12-04T21:13:13+00:00",
+      "found_at": "2026-12-05T02:06:22+00:00",
+      "last_seen_at": "2026-12-05T02:06:22+00:00",
       "review_status": "unverified_public_page"
     },
     {
@@ -33,7 +33,18 @@
       "searched_company": "MISC",
       "searched_topic": "I&C / metering / analysers",
       "found_at": "2026-12-04T21:12:12+00:00",
-      "last_seen_at": "2026-12-04T21:12:12+00:00",
+      "last_seen_at": "2026-12-05T02:06:22+00:00",
+      "review_status": "unverified_public_page"
+    },
+    {
+      "id": "4cc7ad89de9885c39aad",
+      "url": "https://www.miscgroup.com/about-us/leadership-team",
+      "title": "Board of Directors and Management Team",
+      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
+      "searched_company": "MISC",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-04T21:13:13+00:00",
+      "last_seen_at": "2026-12-04T21:13:13+00:00",
       "review_status": "unverified_public_page"
     },
     {
@@ -116,18 +127,11 @@
   ],
   "queue": [
     {
-      "url": "https://www.miscgroup.com/about-us/leadership-team",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 1,
-      "checked_at": "2026-12-04T21:13:13+00:00"
-    },
-    {
       "url": "https://www.miscgroup.com/about-us/contact-us",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-05T02:06:22+00:00"
     },
     {
       "url": "https://www.miscgroup.com/media/documents-and-publications",
@@ -137,18 +141,11 @@
       "checked_at": null
     },
     {
-      "url": "https://smjenergy.com/leadership",
-      "seed_host": "smjenergy.com",
-      "company": "SMJ Energy",
-      "depth": 1,
-      "checked_at": "2026-12-04T21:13:13+00:00"
-    },
-    {
       "url": "https://smjenergy.com/news-media/",
       "seed_host": "smjenergy.com",
       "company": "SMJ Energy",
       "depth": 1,
-      "checked_at": null
+      "checked_at": "2026-12-05T02:06:22+00:00"
     },
     {
       "url": "https://smjenergy.com/career/",
@@ -165,18 +162,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.petronas.com/careers/job-scams",
-      "seed_host": "www.petronas.com",
-      "company": "PETRONAS",
-      "depth": 2,
-      "checked_at": "2026-12-04T21:13:13+00:00"
-    },
-    {
       "url": "https://www.petronas.com/global-directory-contact-us",
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T02:06:22+00:00"
     },
     {
       "url": "https://www.petronas.com/bm/media",
@@ -193,18 +183,11 @@
       "checked_at": null
     },
     {
-      "url": "https://corporate.exxonmobil.com/news/media-contacts",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-04T21:13:13+00:00"
-    },
-    {
       "url": "https://corporate.exxonmobil.com/careers",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-05T02:06:22+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/careers",
@@ -1178,6 +1161,48 @@
       "company": "ExxonMobil",
       "depth": 2,
       "checked_at": "2026-12-04T21:12:12+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/about-us/leadership-team",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 1,
+      "checked_at": "2026-12-04T21:13:13+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/leadership",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 1,
+      "checked_at": "2026-12-04T21:13:13+00:00"
+    },
+    {
+      "url": "https://www.petronas.com/careers/job-scams",
+      "seed_host": "www.petronas.com",
+      "company": "PETRONAS",
+      "depth": 2,
+      "checked_at": "2026-12-04T21:13:13+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/media-contacts",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-04T21:13:13+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/smje-group-corporate-social-responsibility-and-team-building/",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 2,
+      "checked_at": null
+    },
+    {
+      "url": "https://smjenergy.com/smje-group-corporate-social-responsibility-and-team-building/",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 2,
+      "checked_at": null
     }
   ]
 }
