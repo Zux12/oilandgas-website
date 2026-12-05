@@ -1,0 +1,532 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05",
+  "purpose": "Recover exact previously reported manual email contact rows; preserve historical discoveries without treating them as currently verified or consented for outreach.",
+  "scope": "Business email addresses only. No private email access, sends or calendar invitations.",
+  "total_recovered_unique_new": 52,
+  "previously_saved_matched": 0,
+  "source_notes": "Rows recovered from prior Plan Something chat batches 222, 235, 247 and 253. Public INSTEP 2025 calendar independently confirms the three marked records. Other rows retain chat-only provenance and require independent public source confirmation.",
+  "records": [
+    {
+      "name": "Ulrich Schmitz",
+      "organization": "Shell",
+      "email": "ulrich.schmitz@shell.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Rodney K. Bane",
+      "organization": "ExxonMobil",
+      "email": "rodney.k.bane@exxonmobil.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Chris Horan",
+      "organization": "ExxonMobil",
+      "email": "chris.horan@exxonmobil.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Robert I. Botto",
+      "organization": "ExxonMobil",
+      "email": "bob.i.botto@exxonmobil.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Aqilah Amir Jamalullail",
+      "organization": "PETRONAS",
+      "email": "aqilah_amir@petronas.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Ong Swee Keong",
+      "organization": "PETRONAS",
+      "email": "ongsweekeong@petronas.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Nik Ruzaimi Akmal Nik Ruhadi",
+      "organization": "PETRONAS",
+      "email": "nikruzaimi@petronas.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Tengku Mohd Syazwan Tengku Hassan",
+      "organization": "PETRONAS",
+      "email": "tmsyazwan@petronas.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Detchai Ittharat",
+      "organization": "PTTEP",
+      "email": "detchaii@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Phalaphoom Thamniyom",
+      "organization": "PTTEP",
+      "email": "phalaphoomt@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Suphawich Thanudamrong",
+      "organization": "PTTEP",
+      "email": "suphawicht@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Krongrath Suwannasri",
+      "organization": "PTTEP",
+      "email": "krongraths@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Phakhachon Hoonsuwan",
+      "organization": "PTTEP",
+      "email": "phakhachonh@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Wisit Promrak",
+      "organization": "PTTEP",
+      "email": "wisitp@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Seehapol Utitsan",
+      "organization": "PTTEP",
+      "email": "SeehapolU@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Vitoon Chaisomboonpan",
+      "organization": "PTTEP",
+      "email": "vitoon@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Helge Ivar Sognnes",
+      "organization": "PTTEP",
+      "email": "HelgeS@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Chris K. Morley",
+      "organization": "PTTEP",
+      "email": "ChristopherK@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Orapan Limpornpipat",
+      "organization": "PTTEP",
+      "email": "Orapanli@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Kanjana Krisadasima",
+      "organization": "PTTEP",
+      "email": "KANJANAK@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Suwit Pabchanda",
+      "organization": "PTTEP",
+      "email": "suwitp@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Puntira Henglai",
+      "organization": "PTTEP",
+      "email": "puntirah@pttep.com",
+      "first_recovered_from_batch": "222",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "M Nazmi Mizan",
+      "organization": "INSTEP / PETRONAS",
+      "email": "mnazmi.mizan@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Hasif Sheikh Ali",
+      "organization": "PETRONAS",
+      "email": "hasif.sheikhali@petronas.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Ahmad Yusuf Hussain",
+      "organization": "PETRONAS",
+      "email": "yusuf.hussain@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Ahmad Yusuf Hussain",
+      "organization": "PETRONAS",
+      "email": "yusuf.hussain@petronas.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "M Naim Abu",
+      "organization": "PETRONAS",
+      "email": "mnaim.abu@petronas.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Siti Suhaili Shuib",
+      "organization": "PETRONAS",
+      "email": "sitisuhaili.shuib@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Nor Nisha Athirah Binti Azmi",
+      "organization": "PETRONAS",
+      "email": "nornishaathirah.azmi@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Nurul Alia Diyana Binti Alias",
+      "organization": "PETRONAS",
+      "email": "nurulaliadiyana.alias@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Suhaili Hamah Muding-Muhamad",
+      "organization": "PETRONAS",
+      "email": "suhaili.hamahmuding@petronas.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Siti Aishah Aina Binti Ahmad Shafri",
+      "organization": "PETRONAS",
+      "email": "sitiaishahaina.ahma@petronas.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Fadhil Aizad Ismail",
+      "organization": "PRefChem",
+      "email": "fadhilaizad.ismail@prefchem.com.my",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Dr Chan Kok Meng",
+      "organization": "PETRONAS",
+      "email": "chan.kokmeng@petronas.com",
+      "first_recovered_from_batch": "235",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Riaz Khan",
+      "organization": "PETRONAS",
+      "email": "riaz.khan@petronas.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Idzham Fauzi M Ariff",
+      "organization": "PETRONAS",
+      "email": "idzhamfauzi_mariff@petronas.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Mohd Riduan Mohd Shariff",
+      "organization": "PETRONAS",
+      "email": "riduan_shariff@petronas.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Hamzali Azizan",
+      "organization": "PETRONAS",
+      "email": "hamzali_azizan@petronas.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Nathan Markham",
+      "organization": "ExxonMobil",
+      "email": "nathan.markham@exxonmobil.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Kelly K. Keim",
+      "organization": "ExxonMobil",
+      "email": "kelly.k.keim@exxonmobil.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Scott W. Ostrowski",
+      "organization": "ExxonMobil",
+      "email": "scott.w.ostrowski@exxonmobil.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Faruk O. Alpak",
+      "organization": "Shell",
+      "email": "Omer.Alpak@shell.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Jonathan W. N. Smith",
+      "organization": "Shell",
+      "email": "jonathan.w.smith@shell.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "W. A. Mulder",
+      "organization": "Shell",
+      "email": "Wim.Mulder@shell.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "M. Golombok",
+      "organization": "Shell",
+      "email": "Michael.Golombok@shell.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Mao Ueda",
+      "organization": "Shell",
+      "email": "m.ueda@shell.com",
+      "first_recovered_from_batch": "247",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Wan Adri Syafi Wan Mahadi",
+      "organization": "INSTEP / PETRONAS",
+      "email": "wanadrisyafi.wanmah@petronas.com",
+      "first_recovered_from_batch": "253",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Nurul Huda Radzali",
+      "organization": "INSTEP / PETRONAS",
+      "email": "nurulhuda.radzali@petronas.com.my",
+      "first_recovered_from_batch": "253",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "verification_status": "confirmed_in_public_INSTEP_2025_calendar",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Musliha Mustafa",
+      "organization": "INSTEP / PETRONAS",
+      "email": "musliha.mustafa@petronas.com.my",
+      "first_recovered_from_batch": "253",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Mohamad Nazri Zawawi",
+      "organization": "INSTEP / PETRONAS",
+      "email": "mohamadnazri.zawawi@petronas.com.my",
+      "first_recovered_from_batch": "253",
+      "source_url": null,
+      "verification_status": "previous_chat_report_only_source_not_revalidated",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Ismail Mat Jusoh",
+      "organization": "INSTEP / PETRONAS",
+      "email": "ismail_mjusoh@petronas.com",
+      "first_recovered_from_batch": "253",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "verification_status": "confirmed_in_public_INSTEP_2025_calendar",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    },
+    {
+      "name": "Muhammad Zikry Ahmad Shah",
+      "organization": "INSTEP / PETRONAS",
+      "email": "mzikry.ahmadshah@petronas.com.my",
+      "first_recovered_from_batch": "253",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/04/INSTEP-Learning-Calendar-2025-Rev-1-Public.pdf.pdf",
+      "verification_status": "confirmed_in_public_INSTEP_2025_calendar",
+      "email_status": "historical_unverified_delivery",
+      "contact_eligible": false
+    }
+  ],
+  "already_saved_matches": []
+}
