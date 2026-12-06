@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-06T00:41:07+00:00",
+  "updated_at": "2026-12-06T08:11:47+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -149,11 +149,11 @@
   ],
   "queue": [
     {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-starts-production-at-uaru",
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-cash-tender-offers-to-purchase-certain-outstanding-notes",
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": "2026-12-06T00:41:07+00:00"
+      "checked_at": "2026-12-06T08:11:47+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-cash-tender-offers-to-purchase-certain-outstanding-notes",
@@ -161,41 +161,20 @@
       "company": "ExxonMobil",
       "depth": 2,
       "checked_at": null
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-cash-tender-offers-to-purchase-certain-outstanding-notes",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://totalenergies.com/sustainability/people-well-being/health-and-safety",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-06T00:41:07+00:00"
     },
     {
       "url": "https://totalenergies.com/sustainability/people-well-being/responsible-employer",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://www.conocophillips.com/sustainability/people-and-communities/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-06T00:41:07+00:00"
+      "checked_at": "2026-12-06T08:11:47+00:00"
     },
     {
       "url": "https://www.conocophillips.com/spiritnow/story/kerry-harris-alaska-internship-leads-to-supply-chain-career/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-06T08:11:47+00:00"
     },
     {
       "url": "https://www.conocophillips.com/contact-us/",
@@ -247,13 +226,6 @@
       "checked_at": null
     },
     {
-      "url": "https://careers.totalenergies.com/en/make-progress-us/get-ahead-your-career",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-06T00:41:07+00:00"
-    },
-    {
       "url": "https://totalenergies.com/news",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
@@ -272,7 +244,7 @@
       "seed_host": "www.petronas.com",
       "company": "PETRONAS",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-06T08:11:47+00:00"
     },
     {
       "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
@@ -1225,6 +1197,34 @@
       "company": "PETRONAS",
       "depth": 2,
       "checked_at": "2026-12-05T18:54:58+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1116-exxonmobil-starts-production-at-uaru",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-06T00:41:07+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/sustainability/people-well-being/health-and-safety",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-06T00:41:07+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/sustainability/people-and-communities/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-06T00:41:07+00:00"
+    },
+    {
+      "url": "https://careers.totalenergies.com/en/make-progress-us/get-ahead-your-career",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-06T00:41:07+00:00"
     }
   ]
 }
