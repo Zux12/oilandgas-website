@@ -1,10 +1,20 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T04:26:04+00:00",
+  "updated_at": "2026-12-06T23:15:55+00:00",
   "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
   "page_checks": [
+    {
+      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
+      "company": "ConocoPhillips",
+      "candidate_count": 0
+    },
+    {
+      "url": "https://www.miscgroup.com/our-solutions/marine-and-heavy-engineering",
+      "company": "MISC",
+      "candidate_count": 0
+    },
     {
       "url": "https://www.conocophillips.com/news-media/",
       "company": "ConocoPhillips",
@@ -17,16 +27,6 @@
     },
     {
       "url": "https://www.miscgroup.com/media/documents-and-publications",
-      "company": "MISC",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.miscgroup.com/about-us/contact-us",
-      "company": "MISC",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.miscgroup.com/about-us/leadership-team",
       "company": "MISC",
       "candidate_count": 0
     }
