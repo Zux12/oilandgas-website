@@ -1,34 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:12:04+00:00",
+  "updated_at": "2026-12-06T17:05:56+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
     {
-      "source_id": "approved-contact-009",
-      "company": "SGS",
-      "url": "https://www.sgs.com/en-my/office-directory",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-010",
-      "company": "Rotork",
-      "url": "https://www.rotork.com/en/global-directory/malaysia",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-011",
-      "company": "ADSI Industries",
-      "url": "https://www.adsii.com.my/",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-012",
-      "company": "ELSO Technologies",
-      "url": "https://www.elsotech.com.my/",
+      "source_id": "approved-contact-017",
+      "company": "ABB",
+      "url": "https://www.abb.com/global/en/areas/robotics/contact-us",
       "status": "scanned",
       "matched_professionals": 0
     }
