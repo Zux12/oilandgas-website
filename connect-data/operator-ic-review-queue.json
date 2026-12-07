@@ -163,9 +163,10 @@
       "discipline": "Instrumentation & SIS",
       "source_url": "https://www.signalhire.com/profiles/mosab-elnour/222731623",
       "email": null,
-      "email_status": "masked_or_unavailable",
+      "email_status": "owner_private_email_stored",
       "employment_status": "not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-op-lead-0012",
@@ -345,9 +346,10 @@
       "discipline": "Instrumentation & control",
       "source_url": "https://www.signalhire.com/profiles/ashraf-azri-aziz%27s-email/181741701",
       "email": null,
-      "email_status": "masked_or_unavailable",
+      "email_status": "owner_private_email_stored",
       "employment_status": "not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-op-lead-0025",
@@ -630,9 +632,10 @@
       "source_url": "https://my.linkedin.com/in/saiful-b-a-ee-1a064672",
       "source_type": "public_professional_profile",
       "email": null,
-      "email_status": "not_publicly_listed",
+      "email_status": "owner_private_email_stored",
       "employment_status": "profile_claim_not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-op-lead-0045",
@@ -986,9 +989,10 @@
       "source_url": "https://my.linkedin.com/in/gowdie-palmer-derai-398936146",
       "source_type": "public_professional_profile",
       "email": null,
-      "email_status": "not_publicly_listed",
+      "email_status": "owner_private_email_stored",
       "employment_status": "public_profile_not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-op-lead-0070",
