@@ -77,7 +77,7 @@ function pillClass(type){return type==='Core I&C'?'core':type==='I&C-Related'?'r
 function priority(r){return (r.email?10:0)+(r.classification==='Core I&C'?8:r.classification==='I&C-Related'?4:0)}
 function personMatches(r){
  const q=norm($('q').value),org=$('org-filter').value,cls=$('class-filter').value,em=$('email-filter').value;
- return (!q||[r.name,r.company,r.role,r.discipline,r.email].some(v=>norm(v).includes(q)))&&(!org||r.company===org)&&(!cls||r.classification===cls)&&(!em||(em==='available'?!!r.email:em==='private'?(!r.email&&privateRecord(r)):(!r.email&&!privateRecord(r))));
+ return (!q||[r.name,r.company,r.role,r.discipline,r.email,r.search_terms].some(v=>norm(v).includes(q))||(q.length>=4&&matchName(r.name).includes(matchName(q)))||(q.length>=4&&matchName(r.search_terms).includes(matchName(q))))&&(!org||r.company===org)&&(!cls||r.classification===cls)&&(!em||(em==='available'?!!r.email:em==='private'?(!r.email&&privateRecord(r)):(!r.email&&!privateRecord(r))));
 }
 function renderPeople(){
  let list=records.filter(personMatches);const sort=$('sort-filter').value;
@@ -165,7 +165,7 @@ async function loadDirectory(){
     }else{
      if(seenPeople.has(pkey)||publicPeople.has(matchName(v.name)+'|'+companyGroup(v.company||v.organization))){diagnostics.duplicates++;continue}
      seenPeople.add(pkey);
-     people.push({id:'lead-'+people.length,name:v.name,company:v.company||v.organization,role:v.role||v.reported_specialty||'',discipline:v.discipline||v.reported_specialty||'',email:null,classification:v.classification||(v.role_verification==='user_report_only'?'Needs role verification':describeType(v)),source_url:v.source_url||v.linkedin_url||'',source_year:'',email_status:v.email_status||'No published email; role not independently reconfirmed'});
+     people.push({id:'lead-'+people.length,name:v.name,company:v.company||v.organization,role:v.role||v.reported_specialty||'',discipline:v.discipline||v.reported_specialty||'',email:null,classification:v.classification||(v.role_verification==='user_report_only'?'Needs role verification':describeType(v)),source_url:v.source_url||v.linkedin_url||'',source_year:'',email_status:v.email_status||'No published email; role not independently reconfirmed',search_terms:(v.search_aliases||[]).join(' ')});
     }
    }
   }
