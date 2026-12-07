@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 5,
+  "notice": "Five named business addresses published in 2020-2021 technical research. Roles and inboxes may no longer be current. No outreach sent; source links included.",
+  "records": [
+    {
+      "id": "ogc-petronas-20261207-b17-01",
+      "name": "Vikneswaran Analagan",
+      "company": "Malaysia LNG / PETRONAS",
+      "email": "vikneswaran.analagan@petronas.com",
+      "role": "Technical Services — Advanced Process Control (publication affiliation)",
+      "discipline": "DCS level control, APC and LNG process stability",
+      "classification": "Core I&C",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/52/38/97",
+      "source_year": 2021,
+      "source_type": "published_technical_research_email",
+      "email_status": "historical_publication_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b17-02",
+      "name": "Izyan Farhana A Kaher",
+      "company": "Malaysia LNG / PETRONAS",
+      "email": "farhana.akaher@petronas.com",
+      "role": "Technical Services — Advanced Process Control (publication affiliation)",
+      "discipline": "APC, multivariable predictive control, LNG fractionation",
+      "classification": "Core I&C",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/51/37/95",
+      "source_year": 2021,
+      "source_type": "published_technical_research_email",
+      "email_status": "historical_publication_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b17-03",
+      "name": "Benjamin Kueh Wei Bin",
+      "company": "PETRONAS LNG Complex",
+      "email": "benjaminkueh.wei@petronas.com",
+      "role": "Loss Prevention Asia research author",
+      "discipline": "Instrumented Protective Functions, alarm monitoring, control loop performance",
+      "classification": "I&C-Related",
+      "source_url": "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf",
+      "source_year": 2021,
+      "source_type": "published_technical_research_email",
+      "email_status": "historical_publication_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b17-04",
+      "name": "Mohd Yusop Nurida",
+      "company": "PETRONAS Research",
+      "email": "nuridayusof@petronas.com",
+      "role": "Research corresponding author",
+      "discipline": "FT-NIR spectroscopy for solvent process monitoring and analyzer research",
+      "classification": "I&C-Related",
+      "source_url": "https://www.researchgate.net/publication/339108856_Monitoring_of_CO_2_Absorption_Solvent_in_Natural_Gas_Process_Using_Fourier_Transform_Near-Infrared_Spectrometry",
+      "source_year": 2020,
+      "source_type": "published_technical_research_email",
+      "email_status": "historical_publication_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b17-05",
+      "name": "Abdul Rahim Norman",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "rahim.norman@petronas.com",
+      "role": "Process Department research corresponding author",
+      "discipline": "Dynamic simulation, steam system operational analysis",
+      "classification": "I&C-Related",
+      "source_url": "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant",
+      "source_year": 2021,
+      "source_type": "published_technical_research_email",
+      "email_status": "historical_publication_unverified_current",
+      "contact_eligible": false
+    }
+  ]
+}
