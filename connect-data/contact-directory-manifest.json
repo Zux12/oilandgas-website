@@ -1,8 +1,22 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
-  "purpose": "Unified Oil & Gas Connect directory source manifest; browser consolidates records by email and research leads by person+organisation.",
+  "updated_at": "2026-12-08",
+  "purpose": "Public, searchable directory of user-authorized professional contact emails, with historical/unverified provenance and deduplication by email.",
   "email_source_files": [
+    "connect-data/authorized-historical-contacts-2026-12-08-part01.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part02.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part03.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part04.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part05.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part06.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part07.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part08.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part09.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part10.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part11.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part12.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part13.json",
+    "connect-data/authorized-historical-contacts-2026-12-08-part14.json",
     "connect-data/professionals.json",
     "connect-data/operator-published-emails.json",
     "connect-data/manual-recovered-emails-2026-12-05.json",
@@ -48,5 +62,5 @@
   ],
   "classification_file": "connect-data/ic-discipline-classification-2026-12-05.json",
   "company_file": "connect-data/companies.json",
-  "note": "When a new manually researched batch is committed, add its path here to have the directory display it. Records are historical public directory data; emails not tested."
+  "note": "User confirmed authorization to publish supplied professional emails on 2026-12-08. Historical addresses are not current-deliverability verified; no invitations are sent. Site reads all 14 authorized historical source chunks plus existing public sources."
 }
