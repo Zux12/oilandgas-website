@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 309,
-    "unique_email_addresses": 309,
+    "named_emails": 313,
+    "unique_email_addresses": 313,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -25,7 +25,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch14-petronas-process-control.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch15-petronas-instep.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch16-petronas.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch17-petronas-ic.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch17-petronas-ic.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch18-petronas.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -83,10 +84,12 @@
     "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
   },
   "latest_petronas_ic_batch": {
-    "new_unique_emails": 5,
-    "unique_people": 5,
-    "core_ic": 2,
+    "new_unique_emails": 4,
+    "new_people": 2,
+    "alternate_emails_for_existing_people": 2,
+    "core_ic": 0,
     "ic_related": 3,
-    "notes": "Historical publications (2020-2021), from Malaysia LNG, PETRONAS LNG Complex, PETRONAS Research and GTS; no email verification or outreach."
+    "other": 1,
+    "notes": "UTP process-control author, PETRONAS GTS digital/APC author, and two historical INSTEP programme contacts. No delivery verification or outreach."
   }
 }
