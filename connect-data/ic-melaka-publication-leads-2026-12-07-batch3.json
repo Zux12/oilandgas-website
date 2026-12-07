@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "lead_count": 4,
   "notice": "Names and refinery I&C roles sourced from industry publications / public profile. No complete work emails. Some refinery affiliation is historic or not attributable to one refinery company; do not assume current employment. No outreach.",
   "leads": [
@@ -12,10 +12,11 @@
       "source_url": "https://petrocontrol.com/wp-content/uploads/2020/07/2020_MelakaCDU-DHT_APC_PTQ.pdf",
       "source_year": 2020,
       "email": null,
-      "email_status": "no_complete_published_work_email_found",
+      "email_status": "owner_private_email_stored",
       "source_type": "published_industry_technical_paper",
       "reported_employment_status": "historical_or_not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-melaka-publication-lead-b3-02",
@@ -51,10 +52,11 @@
       "source_url": "https://petrocontrol.com/wp-content/uploads/2020/07/2004-Petronas_CDU2_ERTC.pdf",
       "source_year": 2004,
       "email": null,
-      "email_status": "no_complete_published_work_email_found",
+      "email_status": "owner_private_email_stored",
       "source_type": "published_industry_technical_paper",
       "reported_employment_status": "historical_or_not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     }
   ]
 }
