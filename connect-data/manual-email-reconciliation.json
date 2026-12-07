@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 333,
-    "unique_email_addresses": 333,
+    "named_emails": 335,
+    "unique_email_addresses": 335,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -30,7 +30,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch19-utp-measurement.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch20-petronas-technical.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch21-petronas-process-safety.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch22-petronas.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch22-petronas.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch23-petronas-analytics.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -88,10 +89,10 @@
     "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
   },
   "latest_petronas_ic_batch": {
-    "new_unique_emails": 3,
-    "unique_people": 3,
+    "new_unique_emails": 2,
+    "unique_people": 2,
     "core_ic": 0,
-    "ic_related": 3,
-    "notes": "2021 and 2025 PETRONAS PD&T/GTS academic correspondence; no evidence of current inbox deliverability or dedicated Core I&C positions."
+    "ic_related": 2,
+    "notes": "2023 publicly published refinery analytical chemistry contact; 2024 PETRONAS Research predictive analytics preprint author. Current employment and inbox deliverability unverified."
   }
 }
