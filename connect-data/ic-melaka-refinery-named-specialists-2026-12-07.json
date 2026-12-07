@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "lead_count": 3,
+  "notice": "Three additional project-owner-named refinery research leads. Feizal work email is stored owner-private in MongoDB only, not exposed in this public JSON. Divakaran conference affiliation historically verified; Aminudin's name/role not independently disambiguated. Historical status, no outreach.",
+  "leads": [
+    {
+      "id": "ogc-melaka-feizal-ghazali-2026",
+      "name": "M. Feizal M. Ghazali",
+      "company": "PETRONAS GTS (formerly PPMSB)",
+      "role": "Custodian / Group Technical Authority, Instrumentation & Control (historical)",
+      "discipline": "Instrumentation & Control, measurement and refinery technology",
+      "reported_specialty": "Historical PPMSB I&C engineer and later PETRONAS GTS Custodian I&C",
+      "email": null,
+      "email_status": "owner_private_email_stored",
+      "private_contact_record_id": "contact-melaka-author-feizal-2026",
+      "source_url": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
+      "role_verification": "historical_company_and_conference_record",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-divakaran-shanmugam-2026",
+      "name": "Divakaran Shanmugam",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB) — historical",
+      "role": "Principal Engineer, Instrumentation & Control (2022)",
+      "discipline": "Instrumentation & Control, actuator reliability",
+      "reported_specialty": "MRCSB Principal I&C engineer and 2022 ICREEM technical presenter",
+      "email": null,
+      "email_status": "complete_work_email_not_found",
+      "source_url": "https://estcon.utp.edu.my/icreem/programme/programme",
+      "role_verification": "historical_technical_conference_record",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-aminudin-noh-2026",
+      "name": "Aminudin Noh",
+      "company": "MRCSB / PPMSB (user-reported association; entity unverified)",
+      "role": "Specific I&C or measurement role not independently verified",
+      "discipline": "Not confirmed",
+      "reported_specialty": "Named refinery professional supplied by project owner; independent matching not established",
+      "email": null,
+      "email_status": "identity_and_work_email_not_verified",
+      "source_url": null,
+      "role_verification": "user_report_only",
+      "contact_eligible": false
+    }
+  ]
+}
