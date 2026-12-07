@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 3,
+  "notice": "Published PPMSB professional contact addresses from UTM employer directory. Roles not all I&C. Historical and current employment/validity unverified. No outreach. ISA Malaysia author networking leads excluded because no complete public addresses found.",
+  "records": [
+    {
+      "id": "ogc-ppmsb-utm-20261207-1",
+      "name": "Mohd Rafiq bin Ramlee",
+      "email": "rafiq.ramlee@petronas.com.my",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "role": "Analytical Technology Services Department",
+      "discipline": "Analyzer / analytical technology-related; not verified instrument engineer",
+      "classification": "I&C-Related",
+      "source_url": "https://science.utm.my/undergraduate/list-of-employers/",
+      "source_type": "university_public_industry_employer_directory",
+      "source_year": null,
+      "email_status": "historical_publication_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-ppmsb-utm-20261207-2",
+      "name": "Siddiq Hafiz bin Hassan",
+      "email": "siddiq_hafiz@petronas.com.my",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "role": "PPMSB university placement contact",
+      "discipline": "Department/discipline not verified",
+      "classification": "Unclassified",
+      "source_url": "https://science.utm.my/undergraduate/list-of-employers/",
+      "source_type": "university_public_industry_employer_directory",
+      "source_year": null,
+      "email_status": "historical_publication_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-ppmsb-utm-20261207-3",
+      "name": "Nadiah binti Ab Wahab",
+      "email": "nadiah.abwahab@petronas.com",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "role": "PPMSB university placement contact",
+      "discipline": "Department/discipline not verified",
+      "classification": "Unclassified",
+      "source_url": "https://science.utm.my/undergraduate/list-of-employers/",
+      "source_type": "university_public_industry_employer_directory",
+      "source_year": null,
+      "email_status": "historical_publication_current_deliverability_unverified",
+      "contact_eligible": false
+    }
+  ]
+}
