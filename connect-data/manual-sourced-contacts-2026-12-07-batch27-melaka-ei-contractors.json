@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 2,
+  "notice": "Two publicly published contractor recruitment business addresses for MRCSB-site E&I work. These are NOT confirmed MRCSB or PPMSB employees. Contact identities are first-name identifiers from published addresses only. February 2025 vacancy is expired. No outreach.",
+  "records": [
+    {
+      "id": "ogc-melaka-contractor-20261207-01",
+      "name": "Aizzuddin (published contact identifier)",
+      "company": "Dominant Energy Sdn Bhd",
+      "email": "aizzuddin@dominantenergy.com.my",
+      "role": "Published recruitment contact for Project Engineer, Electrical & Instrumentation — MRCSB site",
+      "discipline": "E&I project recruitment (external contractor); not a refinery employee",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/dominant-energy_job-vacancy-position-project-engineer-activity-7295733712984453121-WuIj",
+      "source_year": 2025,
+      "source_type": "company_published_project_recruitment_post",
+      "email_status": "historical_expired_job_post_unverified_current",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-contractor-20261207-02",
+      "name": "Atiqah (published contact identifier)",
+      "company": "Dominant Energy Sdn Bhd",
+      "email": "atiqah@dominantenergy.com.my",
+      "role": "Published CC recruitment contact for Project Engineer, Electrical & Instrumentation — MRCSB site",
+      "discipline": "E&I project recruitment (external contractor); not a refinery employee",
+      "classification": "I&C-Related",
+      "source_url": "https://www.linkedin.com/posts/dominant-energy_job-vacancy-position-project-engineer-activity-7295733712984453121-WuIj",
+      "source_year": 2025,
+      "source_type": "company_published_project_recruitment_post",
+      "email_status": "historical_expired_job_post_unverified_current",
+      "contact_eligible": false
+    }
+  ]
+}
