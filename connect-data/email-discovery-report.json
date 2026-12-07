@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T04:18:46+00:00",
+  "updated_at": "2026-12-07T15:41:53+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
     {
-      "source_id": "approved-contact-013",
-      "company": "ABB",
-      "url": "https://new.abb.com/my/about/contact-center",
-      "status": "unavailable",
-      "reason": "TimeoutError"
-    },
-    {
-      "source_id": "approved-contact-014",
-      "company": "Endress+Hauser",
-      "url": "https://www.my.endress.com/en/contact",
+      "source_id": "petronas-directory",
+      "company": "PETRONAS",
+      "url": "https://www.petronas.com/global-directory-contact-us",
       "status": "scanned",
       "matched_professionals": 0
     },
     {
-      "source_id": "approved-contact-015",
-      "company": "OEG",
-      "url": "https://www.oeg.group/asia-pacific",
+      "source_id": "shell-malaysia-energy",
+      "company": "Shell",
+      "url": "https://www.shell.com.my/business/shell-energy-malaysia.html",
       "status": "scanned",
       "matched_professionals": 0
     },
     {
-      "source_id": "approved-contact-016",
+      "source_id": "yokogawa-my-contact",
       "company": "Yokogawa",
-      "url": "https://tmi.yokogawa.com/uk/contact/",
+      "url": "https://tmi.yokogawa.com/my/contact/",
       "status": "unavailable",
       "reason": "ValueError"
+    },
+    {
+      "source_id": "approved-contact-004",
+      "company": "Shell",
+      "url": "https://www.shell.com.my/about-us/media/contact-us/offices-and-installations.html",
+      "status": "scanned",
+      "matched_professionals": 0
     }
   ],
   "lead_statuses": [
