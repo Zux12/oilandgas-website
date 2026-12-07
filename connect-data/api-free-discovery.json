@@ -3,17 +3,28 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-06T23:15:45+00:00",
+  "updated_at": "2026-12-07T04:18:31+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 2,
+  "pages_matched_this_run": 1,
   "robots_or_access_disallowed": 0,
-  "page_errors": 1,
+  "page_errors": 0,
   "new_links_queued": 0,
   "queue_size": 154,
-  "result_count": 14,
+  "result_count": 15,
   "results": [
+    {
+      "id": "0791259077478ac3b6c5",
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "title": "Media Releases | Maritime Solutions",
+      "description": "ions and services. Find out more Petroleum and Product Shipping Offshore Marine and Heavy Engineering Maritime Education and Training Marine Services Gas Assets and Solutions New Energy and Decarbonisation Providing a safe and healthy environment for employees, contractors and the community. Find out more Close Sustain",
+      "searched_company": "MISC",
+      "searched_topic": "I&C / metering / analysers",
+      "found_at": "2026-12-07T04:18:31+00:00",
+      "last_seen_at": "2026-12-07T04:18:31+00:00",
+      "review_status": "unverified_public_page"
+    },
     {
       "id": "ad9d79a3577237fa39e6",
       "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
@@ -175,14 +186,7 @@
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": "2026-12-06T23:15:45+00:00"
-    },
-    {
-      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T04:18:31+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/who-we-are/contact-us",
@@ -192,18 +196,11 @@
       "checked_at": null
     },
     {
-      "url": "https://totalenergies.com/newsroom/en/",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-06T23:15:45+00:00"
-    },
-    {
       "url": "https://totalenergies.com/careers",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T04:18:31+00:00"
     },
     {
       "url": "https://totalenergies.com/news",
@@ -297,18 +294,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-06T23:15:45+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/sustainability/sustainability-news/story/celebrating-10-years-of-the-global-water-sustainability-center/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T04:18:31+00:00"
     },
     {
       "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/engages-pour-lavenir-des-bioenergies",
@@ -374,18 +364,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.miscgroup.com/our-solutions/marine-and-heavy-engineering",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 2,
-      "checked_at": "2026-12-06T23:15:45+00:00"
-    },
-    {
       "url": "https://www.miscgroup.com/media/media-releases",
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T04:18:31+00:00"
     },
     {
       "url": "https://www.miscgroup.com/media/media-releases",
@@ -1247,6 +1230,34 @@
       "company": "PETRONAS",
       "depth": 2,
       "checked_at": "2026-12-06T17:05:35+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1112-exxonmobil-advances-next-phase-of-guyana-development-with-longtail",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-06T23:15:45+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/newsroom/en/",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-06T23:15:45+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-06T23:15:45+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/our-solutions/marine-and-heavy-engineering",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": "2026-12-06T23:15:45+00:00"
     }
   ]
 }

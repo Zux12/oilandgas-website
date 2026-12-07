@@ -1,10 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T23:15:55+00:00",
+  "updated_at": "2026-12-07T04:18:34+00:00",
   "notice": "Source-attributed structured technical personnel candidates only. Not verified employees. No work emails extracted or published; no outreach.",
   "candidate_count": 0,
   "new_count": 0,
   "page_checks": [
+    {
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "company": "MISC",
+      "candidate_count": 0
+    },
     {
       "url": "https://www.conocophillips.com/spiritnow/story/teesside-50-years-of-operations-with-exceptional-uptime/",
       "company": "ConocoPhillips",
@@ -23,11 +28,6 @@
     {
       "url": "https://corporate.exxonmobil.com/careers",
       "company": "ExxonMobil",
-      "candidate_count": 0
-    },
-    {
-      "url": "https://www.miscgroup.com/media/documents-and-publications",
-      "company": "MISC",
       "candidate_count": 0
     }
   ],
