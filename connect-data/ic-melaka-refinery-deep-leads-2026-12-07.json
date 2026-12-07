@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "lead_count": 5,
+  "notice": "MRCSB/PPMSB I&C and measurement public-profile research leads, including explicitly distinguished former employees and project vendors. No complete emails found for these leads, no guessing or outreach.",
+  "leads": [
+    {
+      "id": "ogc-melaka-deep-20261207-01",
+      "name": "Muhammad Syazwan Mohamad Tajolli",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrument Technician, public profile lists role from March 2018",
+      "source_url": "https://www.signalhire.com/profiles/muhammad-syazwan-mohamad-tajolli/208934350",
+      "classification": "Core I&C lead",
+      "email_status": "masked",
+      "email": null,
+      "contact_eligible": false,
+      "employment_status": "source_published_historical_or_unverified"
+    },
+    {
+      "id": "ogc-melaka-deep-20261207-02",
+      "name": "Ir Ts Muhammad Lukman Al Hakim Muhammad",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB) — former",
+      "reported_specialty": "Former Staff Engineer I&C, specialist and instrumentation planning manager; reported Aramco from October 2025",
+      "source_url": "https://www.signalhire.com/profiles/ir-ts-muhammad-lukman-al-hakim%27s-email/174604324",
+      "classification": "Core I&C lead — former employee",
+      "email_status": "masked",
+      "email": null,
+      "contact_eligible": false,
+      "employment_status": "source_published_historical_or_unverified"
+    },
+    {
+      "id": "ogc-melaka-deep-20261207-03",
+      "name": "Abd Rahman Husin",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "reported_specialty": "Petroleum inspector, static and dynamic measurement",
+      "source_url": "https://my.linkedin.com/in/abd-rahman-husin-6662a24b",
+      "classification": "Core Measurement lead",
+      "email_status": "not_published",
+      "email": null,
+      "contact_eligible": false,
+      "employment_status": "source_published_historical_or_unverified"
+    },
+    {
+      "id": "ogc-melaka-deep-20261207-04",
+      "name": "Wong Kok Ling",
+      "company": "Emerson Process Management (M) Sdn Bhd — PPMSB project",
+      "reported_specialty": "ULSD custody metering and blend-to-ship QMI flow-computer systems contractor/project experience",
+      "source_url": "https://my.linkedin.com/in/wong-kok-ling-9b65a2111",
+      "classification": "Core Measurement external vendor lead",
+      "email_status": "not_published",
+      "email": null,
+      "contact_eligible": false,
+      "employment_status": "source_published_historical_or_unverified"
+    },
+    {
+      "id": "ogc-melaka-deep-20261207-05",
+      "name": "Amer A.",
+      "company": "External analyzer engineering contractor — PPMSB project",
+      "reported_specialty": "PPMSB Total Analyzer System Knowledge (PTASK), AMADAS, FTNIR and Honeywell DCS integration (historical project)",
+      "source_url": "https://my.linkedin.com/in/amer-a-515753167",
+      "classification": "Core Analyzer external vendor lead",
+      "email_status": "not_published",
+      "email": null,
+      "contact_eligible": false,
+      "employment_status": "source_published_historical_or_unverified"
+    }
+  ]
+}
