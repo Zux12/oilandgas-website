@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "lead_count": 6,
   "notice": "Publicly indexed refinery I&C roles; all email addresses masked. Does not represent current verified employment and no complete addresses were collected. Mohd Faez Zulkepli is already a separately known operator-discovery lead and was not duplicated.",
   "leads": [
@@ -60,9 +60,10 @@
       "source_url": "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
       "source_type": "public_professional_directory",
       "email": null,
-      "email_status": "masked_no_complete_public_email",
+      "email_status": "owner_private_email_stored",
       "reported_employment_status": "third_party_directory_not_independently_confirmed",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-mrcsb-20261207-lead-06",
