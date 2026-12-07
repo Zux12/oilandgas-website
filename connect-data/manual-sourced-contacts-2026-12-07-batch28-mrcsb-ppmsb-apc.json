@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 3,
+  "mrcsb_count": 1,
+  "ppmsb_count": 2,
+  "notice": "Three expressly printed professional work email addresses for historic PPMSB process control personnel (2012) and MRCSB vibration research (2019). Does not establish current employment or email deliverability. No outreach.",
+  "records": [
+    {
+      "id": "ogc-melaka-published-20261207-b28-01",
+      "name": "Azura Binti Azahar",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "email": "azuraa@petronas.com.my",
+      "role": "Process Control Staff Engineer, 2012; later author of Melaka refinery APC paper",
+      "discipline": "Advanced Process Control, refinery optimization, RMPCT, crude-distillation and diesel hydrotreating process control",
+      "classification": "Core I&C",
+      "source_url": "https://cdn.osisoft.com/corp/sg/media/presentation/2012/RegionalSeminars/Asia/PDF/2012_Asia_Petronas_Syazwan_Delivering_extraordinary_value_in_refinery_Operations.pdf",
+      "source_year": 2012,
+      "secondary_source_url": "https://petrocontrol.com/wp-content/uploads/2020/07/2020_MelakaCDU-DHT_APC_PTQ.pdf",
+      "source_type": "publicly_published_technical_presentation_or_journal_correspondence",
+      "email_status": "historical_publication_not_currently_verified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-published-20261207-b28-02",
+      "name": "Mohd Syazwan Kamarunzaman",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "email": "syazwan_kamarunzaman@petronas.com.my",
+      "role": "Process Control Engineer, 2012 OSIsoft refinery presentation",
+      "discipline": "PI System, refinery control performance, plant operations and process monitoring",
+      "classification": "Core I&C",
+      "source_url": "https://cdn.osisoft.com/corp/sg/media/presentation/2012/RegionalSeminars/Asia/PDF/2012_Asia_Petronas_Syazwan_Delivering_extraordinary_value_in_refinery_Operations.pdf",
+      "source_year": 2012,
+      "source_type": "publicly_published_technical_presentation_or_journal_correspondence",
+      "email_status": "historical_publication_not_currently_verified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-published-20261207-b28-03",
+      "name": "Abdul Razak Abdul Rahman",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "email": "arazak_arahmand@petronas.com.my",
+      "role": "Corresponding author of 2019 MRCSB refinery vibration measurement and monitoring paper",
+      "discipline": "Vibration measurements, sulphur-recovery-unit condition monitoring; no custody-metering or dedicated I&C role verified",
+      "classification": "I&C-Related",
+      "source_url": "https://www.akademiabaru.com/doc/ARFMTSV56_N1_P78_87.pdf",
+      "source_year": 2019,
+      "source_type": "publicly_published_technical_presentation_or_journal_correspondence",
+      "email_status": "historical_publication_not_currently_verified",
+      "contact_eligible": false
+    }
+  ]
+}
