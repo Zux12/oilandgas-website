@@ -141,10 +141,11 @@ async function getJSON(path){if(!/^connect-data\/[a-zA-Z0-9._-]+\.json$/.test(pa
 async function loadDirectory(){
  try{
   const manifest=await getJSON('connect-data/contact-directory-manifest.json');
-  const [classResult,catalogResult,instrumentResult]=await Promise.allSettled([getJSON(manifest.classification_file),getJSON(manifest.company_file),getJSON(manifest.instrument_override_file)]);
+  const [classResult,catalogResult,instrumentResult,gtsResult]=await Promise.allSettled([getJSON(manifest.classification_file),getJSON(manifest.company_file),getJSON(manifest.instrument_override_file),getJSON(manifest.gts_ic_override_file)]);
   companies=catalogResult.status==='fulfilled'?(catalogResult.value.companies||[]):[];
   const classMap=new Map(classResult.status==='fulfilled'?(classResult.value.records||[]).map(r=>[norm(r.email),r.classification]):[]);
   const instrumentEmails=new Set(instrumentResult.status==='fulfilled'?(instrumentResult.value.emails||[]).map(norm):[]);
+  if(gtsResult.status==='fulfilled')for(const email of (gtsResult.value.emails||[]))instrumentEmails.add(norm(email));
   const mailFiles=manifest.email_source_files||[],leadFiles=manifest.lead_source_files||[];
   const paths=mailFiles.concat(leadFiles);
   const outcomes=await Promise.allSettled(paths.map(getJSON));const seen=new Set(),seenPeople=new Set(),publicPeople=new Set();const people=[];
