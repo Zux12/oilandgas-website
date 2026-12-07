@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 327,
-    "unique_email_addresses": 327,
+    "named_emails": 330,
+    "unique_email_addresses": 330,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -28,7 +28,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch17-petronas-ic.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch18-petronas.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch19-utp-measurement.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch20-petronas-technical.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch20-petronas-technical.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch21-petronas-process-safety.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -86,10 +87,10 @@
     "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
   },
   "latest_petronas_ic_batch": {
-    "new_unique_emails": 13,
-    "unique_people": 13,
-    "core_ic": 1,
-    "ic_related": 12,
-    "notes": "One 2026 published PETRONAS GTS Instrument & Control author; eight 2023 PETRONAS GTS electrical digital twin and electric drive authors; four 2021 PETRONAS research process-model authors. Historic email deliverability unverified."
+    "new_unique_emails": 3,
+    "unique_people": 3,
+    "core_ic": 0,
+    "ic_related": 3,
+    "notes": "2022 published PETRONAS process safety capability paper authors; not confirmed I&C roles, no current employer or delivery verification."
   }
 }
