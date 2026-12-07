@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 2,
+  "notice": "Two named published work emails: oil refinery analytical chemistry instrumentation and PETRONAS Research predictive monitoring. Historical sources and unverified current inboxes. No outreach or crawler changes.",
+  "records": [
+    {
+      "id": "ogc-petronas-20261207-b23-01",
+      "name": "Anita Jefrydin",
+      "company": "Petronas Penapisan (Terengganu) Sdn Bhd",
+      "email": "anita_j@petronas.com",
+      "role": "Principal Chemist (2023 presentation)",
+      "discipline": "Ion chromatography; analytical instrumentation and chloride measurement",
+      "classification": "I&C-Related",
+      "source_url": "https://pureportal.spbu.ru/files/121339542/Asianalysis_Book_of_Abstracts_05102023.pdf",
+      "source_year": 2023,
+      "source_type": "published_conference_abstract_corresponding_email",
+      "email_status": "historically_published_current_delivery_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b23-02",
+      "name": "Mohamad Taufik Mohd Sallehud-din",
+      "company": "PETRONAS Research Sdn Bhd",
+      "email": "mohdtaufik@petronas.com",
+      "role": "PETRONAS Research co-author (2024 preprint)",
+      "discipline": "Oil and gas predictive analytics and monitoring; SCADA applications discussed in research review",
+      "classification": "I&C-Related",
+      "source_url": "https://www.researchgate.net/publication/380472169_Predictive_Analytics_Performance_on_Oil_and_Gas_A_Significant_Review",
+      "source_year": 2024,
+      "source_type": "public_research_preprint_author_email",
+      "email_status": "historically_published_current_delivery_unverified",
+      "contact_eligible": false
+    }
+  ]
+}
