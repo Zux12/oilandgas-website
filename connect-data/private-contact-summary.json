@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "as_of": "2026-12-08",
-  "unique_email_addresses": 6180,
+  "unique_email_addresses": 6230,
   "visibility": "aggregate_only",
   "source": "private_oilandgas_connect_contacts",
   "note": "Snapshot only; this public file contains no individual private contacts. Refreshed manually after approved database updates; not a live database connection."
