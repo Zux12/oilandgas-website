@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 1,
+  "new_unique_people": 0,
+  "notice": "Historical UTP measurement research author's alternate publicly printed work email; not a PETRONAS operating-company I&C engineer. No outreach.",
+  "records": [
+    {
+      "id": "ogc-utp-measurement-20261207-b19-01",
+      "name": "Mohd Noh Karsiti",
+      "company": "Universiti Teknologi PETRONAS",
+      "email": "nohka@petronas.com.my",
+      "role": "Published electrical and electronics research author",
+      "discipline": "Electrical capacitance tomography and gas-liquid two-phase flow measurement",
+      "classification": "I&C-Related",
+      "source_url": "https://www.researchgate.net/publication/251991410_Study_of_bubble_flow_in_an_air-water_two-phase_flow_by_using_Electrical_Capacitance_Tomography",
+      "source_year": 2010,
+      "source_type": "technical_conference_paper_explicit_author_email",
+      "email_status": "historical_unverified_current",
+      "contact_eligible": false,
+      "notice": "Second documented address for person already saved as nohka@utp.edu.my; not an additional unique professional"
+    }
+  ]
+}
