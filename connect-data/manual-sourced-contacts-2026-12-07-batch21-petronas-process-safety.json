@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 3,
+  "notice": "Named published work emails in 2022 process safety symposium proceedings; no indication they are current I&C engineers. Current jobs and address deliverability are unverified; no outreach.",
+  "records": [
+    {
+      "id": "ogc-petronas-20261207-b21-01",
+      "name": "Mohamad Fazaly Mohamad Ali",
+      "email": "fazaly_ali@petronas.com",
+      "company": "PETRONAS",
+      "role": "Published author — process safety capability acquisition",
+      "discipline": "Process safety competency and engineering risk management; I&C role not established",
+      "classification": "I&C-Related",
+      "source_url": "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf",
+      "source_page": 29,
+      "source_year": 2022,
+      "source_type": "conference_proceedings_presenter_email",
+      "email_status": "historical_publication_not_deliverability_verified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b21-02",
+      "name": "Ng Lim Zheng",
+      "email": "ng_limzheng@petronas.com",
+      "company": "PETRONAS",
+      "role": "Published author — process safety capability acquisition",
+      "discipline": "Process safety competency and engineering risk management; I&C role not established",
+      "classification": "I&C-Related",
+      "source_url": "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf",
+      "source_page": 29,
+      "source_year": 2022,
+      "source_type": "conference_proceedings_presenter_email",
+      "email_status": "historical_publication_not_deliverability_verified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b21-03",
+      "name": "Ashwene Gengadharan",
+      "email": "ashwene.g@petronas.com",
+      "company": "PETRONAS",
+      "role": "Published author — process safety capability acquisition",
+      "discipline": "Process safety competency and engineering risk management; I&C role not established",
+      "classification": "I&C-Related",
+      "source_url": "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf",
+      "source_page": 29,
+      "source_year": 2022,
+      "source_type": "conference_proceedings_presenter_email",
+      "email_status": "historical_publication_not_deliverability_verified",
+      "contact_eligible": false
+    }
+  ]
+}
