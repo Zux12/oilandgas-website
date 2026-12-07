@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-08",
   "notice": "I&C leads from public search listings; complete email addresses not available. No email inference or outbound contact. Listings may be stale.",
   "count": 21,
   "leads": [
@@ -154,9 +154,10 @@
       "reported_specialty": "Senior Executive Measurement",
       "source_url": "https://www.signalhire.com/profiles/mohamad-syukri-suhaili%27s-email/172024445",
       "email": null,
-      "email_status": "masked_at_source_not_collected",
+      "email_status": "owner_private_email_stored",
       "reported_employment_status": "unverified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-ic-research-lead-b3-15",
