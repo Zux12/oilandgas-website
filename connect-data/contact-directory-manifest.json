@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "purpose": "Unified Oil & Gas Connect directory source manifest; browser consolidates records by email and research leads by person+organisation.",
+  "email_source_files": [
+    "connect-data/professionals.json",
+    "connect-data/operator-published-emails.json",
+    "connect-data/manual-recovered-emails-2026-12-05.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch2.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch3.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch4.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch5.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch6.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch7.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch8.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch9.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch10.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch11-petronas.json",
+    "connect-data/manual-sourced-contacts-2026-12-05-batch12-petronas.json",
+    "connect-data/manual-sourced-contacts-2026-12-07-batch13-petronas.json"
+  ],
+  "lead_source_files": [
+    "connect-data/operator-ic-review-queue.json",
+    "connect-data/ic-linkedin-leads-2026-12-05.json",
+    "connect-data/ic-linkedin-leads-2026-12-05-batch2.json",
+    "connect-data/ic-public-leads-2026-12-05-batch3.json"
+  ],
+  "classification_file": "connect-data/ic-discipline-classification-2026-12-05.json",
+  "company_file": "connect-data/companies.json",
+  "note": "When a new manually researched batch is committed, add its path here to have the directory display it. Records are historical public directory data; emails not tested."
+}
