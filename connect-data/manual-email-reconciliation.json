@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 330,
-    "unique_email_addresses": 330,
+    "named_emails": 333,
+    "unique_email_addresses": 333,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -29,7 +29,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch18-petronas.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch19-utp-measurement.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch20-petronas-technical.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch21-petronas-process-safety.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch21-petronas-process-safety.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch22-petronas.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -91,6 +92,6 @@
     "unique_people": 3,
     "core_ic": 0,
     "ic_related": 3,
-    "notes": "2022 published PETRONAS process safety capability paper authors; not confirmed I&C roles, no current employer or delivery verification."
+    "notes": "2021 and 2025 PETRONAS PD&T/GTS academic correspondence; no evidence of current inbox deliverability or dedicated Core I&C positions."
   }
 }
