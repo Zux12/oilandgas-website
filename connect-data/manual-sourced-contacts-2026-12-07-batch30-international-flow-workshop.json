@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 2,
+  "notice": "Published business emails transcribed from 2022 Global Flow Measurement Workshop presentation. PETRONAS measurement professionals; MRCSB/PPMSB employment not verified. Historical addresses; no deliverability testing or outreach. User-supplied M. Feizal email deliberately not published in this repository.",
+  "records": [
+    {
+      "id": "ogc-20261207-b30-01",
+      "name": "Wan Adrie B W Ahmad",
+      "company": "PETRONAS (specific MRCSB/PPMSB affiliation not established)",
+      "email": "adrieahmad@petronas.com.my",
+      "role": "Global Flow Measurement Workshop 2022 presenter",
+      "discipline": "Flow measurement, oil allocation and net oil calculation",
+      "classification": "Core I&C / Measurement related",
+      "source_url": "https://www.tuvsud.com/en-gb/-/media/regions/uk/pdf-files/event-documents/gfmw22/papers/14_d2_s3-petronas-gan.pdf",
+      "source_year": 2022,
+      "email_status": "published_historical_not_currently_verified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-20261207-b30-02",
+      "name": "Gan Denson",
+      "company": "PETRONAS (specific MRCSB/PPMSB affiliation not established)",
+      "email": "gan.Denson@petronas.com.my",
+      "role": "Global Flow Measurement Workshop 2022 presenter",
+      "discipline": "Flow measurement, oil allocation and net oil calculation",
+      "classification": "Core I&C / Measurement related",
+      "source_url": "https://www.tuvsud.com/en-gb/-/media/regions/uk/pdf-files/event-documents/gfmw22/papers/14_d2_s3-petronas-gan.pdf",
+      "source_year": 2022,
+      "email_status": "published_historical_not_currently_verified",
+      "contact_eligible": false
+    }
+  ]
+}
