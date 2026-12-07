@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-08",
   "notice": "Public LinkedIn search-derived named I&C leads only; employment and titles may change. No private email obtained or inferred. No outreach sent.",
   "lead_count": 23,
   "leads": [
@@ -13,11 +13,12 @@
       "linkedin_url": "https://my.linkedin.com/in/adibahsalleh",
       "source_type": "public_linkedin_profile_search",
       "email": null,
-      "email_status": "not_discovered",
+      "email_status": "owner_private_email_stored",
       "profile_status": "publicly_listed_current_employment_unverified",
       "discipline_classification": "Core I&C lead",
       "contact_eligible": false,
-      "existing_email_directory_name_match": false
+      "existing_email_directory_name_match": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-linkedin-ic-20261205-b2-02",
@@ -43,11 +44,12 @@
       "linkedin_url": "https://my.linkedin.com/in/ezzahsyahirah",
       "source_type": "public_linkedin_profile_search",
       "email": null,
-      "email_status": "not_discovered",
+      "email_status": "owner_private_email_stored",
       "profile_status": "publicly_listed_current_employment_unverified",
       "discipline_classification": "Core I&C lead",
       "contact_eligible": false,
-      "existing_email_directory_name_match": false
+      "existing_email_directory_name_match": false,
+      "private_email_source": "historical_owner_supplied_contact_record"
     },
     {
       "id": "ogc-linkedin-ic-20261205-b2-04",
