@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 4,
+  "new_people": 2,
+  "known_people_alternate_email_addresses": 2,
+  "notice": "4 new unique published email strings, 2 additional names and 2 alternative addresses for existing INSTEP contacts. No inbox verification or outreach.",
+  "records": [
+    {
+      "id": "ogc-petronas-b18-01",
+      "name": "Nooryusmiza Yusoff",
+      "company": "Universiti Teknologi PETRONAS",
+      "email": "nooryus@petronas.com.my",
+      "role": "Published researcher, integrated scheduling and real-time optimization",
+      "discipline": "Model predictive control, PI controllers and process optimization",
+      "classification": "I&C-Related",
+      "source_url": "https://www.researchgate.net/publication/26842049_Integrated_Scheduling_and_RTO_of_RGP_with_MPC_and_PI_Controllers",
+      "source_year": 2009,
+      "source_type": "published_conference_author_email",
+      "email_status": "historical_published_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-b18-02",
+      "name": "Zalina Harun",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "zalina_harun@petronas.com",
+      "role": "Technical article author — HAR Digital 1.0",
+      "discipline": "LNG digital predictive analytics, IIoT and DCS/APC integration",
+      "classification": "I&C-Related",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/48/34/89",
+      "source_year": 2021,
+      "source_type": "published_industrial_technical_author_email",
+      "email_status": "historical_published_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-b18-03",
+      "name": "Nurul Nadia Mohamad Sabry",
+      "company": "INSTEP / PETRONAS Technical Training",
+      "email": "nurulnadia.mohamads@petronas.com",
+      "role": "TCS Instrumentation training contact (2023)",
+      "discipline": "Metering validation and calibration competency training coordination",
+      "classification": "I&C-Related",
+      "source_url": "https://www.instep.my/wp-content/uploads/2023/03/PETRONAS-Group-Learning-Calendar-2023-Revision-1.pdf",
+      "source_year": 2023,
+      "source_type": "published_official_instep_programme_contact",
+      "note": "Alternate work email for existing name; not a new person",
+      "email_status": "historical_published_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-b18-04",
+      "name": "Nur Akmal Asyraf Muda",
+      "company": "INSTEP / PETRONAS Technical Training",
+      "email": "nrakmalasyraf.muda@petronas.com.my",
+      "role": "SKG16 Process Operations training contact (2026)",
+      "discipline": "Process operations programme coordination",
+      "classification": "Other Disciplines",
+      "source_url": "https://www.instep.my/wp-content/uploads/2025/12/ILC2026-PETRONAS-Edition-compressed-web.pdf",
+      "source_year": 2026,
+      "source_type": "published_official_instep_programme_contact",
+      "note": "Alternate work email for existing name; not a new person",
+      "email_status": "historical_published_current_deliverability_unverified",
+      "contact_eligible": false
+    }
+  ]
+}
