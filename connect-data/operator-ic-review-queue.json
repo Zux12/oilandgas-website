@@ -45,7 +45,7 @@
       "discipline": "Custody metering",
       "source_url": "https://www.signalhire.com/profiles/mizy-shamirul-masrulhisham%27s-email/152018313",
       "email": null,
-      "email_status": "searched_no_complete_address",
+      "email_status": "owner_private_email_stored",
       "employment_status": "not_independently_verified",
       "contact_eligible": false,
       "email_discovery": {
@@ -53,7 +53,8 @@
         "result": "no_complete_work_email",
         "source_url": "https://www.signalhire.com/profiles/mizy-shamirul-masrulhisham%27s-email/152018313",
         "note": "Email remains masked on the accessible contact listing"
-      }
+      },
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-op-lead-0004",
@@ -135,9 +136,10 @@
       "discipline": "Field instrumentation",
       "source_url": "https://www.signalhire.com/profiles/ahmad-faiz-abd-latib%27s-email/157978814",
       "email": null,
-      "email_status": "masked_or_unavailable",
+      "email_status": "owner_private_email_stored",
       "employment_status": "not_independently_verified",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-op-lead-0010",
@@ -200,7 +202,7 @@
       "discipline": "Measurement / analyser",
       "source_url": "https://www.signalhire.com/profiles/mohd-faez-zulkepli%27s-email/181666753",
       "email": null,
-      "email_status": "searched_no_complete_address",
+      "email_status": "owner_private_email_stored",
       "employment_status": "not_independently_verified",
       "contact_eligible": false,
       "email_discovery": {
@@ -208,7 +210,8 @@
         "result": "no_complete_work_email",
         "source_url": "https://www.signalhire.com/profiles/mohd-faez-zulkepli%27s-email/181666753",
         "note": "Work email masked; full address not available"
-      }
+      },
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-op-lead-0015",
@@ -1258,6 +1261,6 @@
       "contact_eligible": false
     }
   ],
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-08",
   "email_discovery_policy": "Do not invent or reconstruct masked addresses. Only retain a complete work address when explicitly published with attributable professional identity and permitted purpose. No emails sent in development."
 }
