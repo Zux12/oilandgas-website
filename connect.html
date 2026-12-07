@@ -113,7 +113,7 @@ function rebuildOrgs(){
  const map=new Map();
  for(const r of records){let v=map.get(r.company);if(!v){v={name:r.company,category:fromCatalog.get(norm(r.company))||'Other / unspecified',count:0,emails:0};map.set(r.company,v)}v.count++;if(r.email)v.emails++;}
  orgs=[...map.values()].sort((a,b)=>b.emails-a.emails||b.count-a.count||a.name.localeCompare(b.name));
- const sel=$('org-filter');let previous=sel.value;sel.innerHTML='<option value="">All organisations</option>'+orgs.map(o=>'<option value="'+esc(o.name)+'">'+esc(o.name)+'</option>').join('');sel.value=previous;
+ const sel=$('org-filter');let previous=sel.value;sel.innerHTML='<option value="">All organisations</option>'+[...orgs].sort((a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:'base'})).map(o=>'<option value="'+esc(o.name)+'">'+esc(o.name)+'</option>').join('');sel.value=previous;
  renderOrgs();
 }
 function detailField(label,value,allowHTML){return '<div class="detail"><div class="dlabel">'+esc(label)+'</div><div class="dvalue">'+(allowHTML?value:esc(value||'Not recorded'))+'</div></div>'}
