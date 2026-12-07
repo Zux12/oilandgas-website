@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "lead_count": 8,
+  "notice": "Public professional identity and MRCSB technical-specialty research leads only. Masked addresses not reconstructed; no personal email or telephone stored. No email delivery test or outreach. Review duplicates before importing into primary database.",
+  "leads": [
+    {
+      "id": "ogc-mrcsb-b31-01",
+      "name": "Ahmad Humaizi",
+      "role": "Senior Instrument Technician",
+      "discipline": "Analyzer, custody metering, online analyzers",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-humaizi%27s-email/181479292",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-02",
+      "name": "Hafizudin Fikri Khairudin",
+      "role": "Instrument Executive (Fire and Gas)",
+      "discipline": "Fire and gas, safeguarding",
+      "source_url": "https://www.signalhire.com/profiles/hafizudin-fikri-khairudin/225859582",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-03",
+      "name": "Muhammad Ikram",
+      "role": "Instrument Analyzer Technician",
+      "discipline": "Process analyzers",
+      "source_url": "https://www.signalhire.com/profiles/muhammad-ikram-email/284117478",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-04",
+      "name": "Muhammad Syazwan Mohamad Tajolli",
+      "role": "Instrument Technician",
+      "discipline": "Field instrumentation",
+      "source_url": "https://www.signalhire.com/profiles/muhammad-syazwan-mohamad-tajolli/208934350",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-05",
+      "name": "Ahmad Fahmi Azizan",
+      "role": "Instrumentation Technician",
+      "discipline": "Control valve maintenance, calibration",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-fahmi-azizan%27s-email/167923829",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-06",
+      "name": "Ir. Mohd Ezzuan",
+      "role": "Instrument and Control Staff Engineer; refinery project experience",
+      "discipline": "DCS, process analyzer, functional safety",
+      "source_url": "https://my.linkedin.com/in/ir-mohd-ezzuan-66b292194",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-07",
+      "name": "Ahmad Sharman Sharif",
+      "role": "Former Head Instrument & Control at MRCSB; former PPMSB Principal Measurement Engineer",
+      "discipline": "I&C leadership, measurement",
+      "source_url": "https://contactout.com/ahmad-sharman-sharif-93928",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-b31-08",
+      "name": "Fadillah Abdul Hamid",
+      "role": "Former MRCSB process control engineer; later PETRONAS GTS",
+      "discipline": "APC, ARC, base layer control",
+      "source_url": "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/oil-gas-and-energy-transition/events/30-10-2025-apc-remote-monitoring-and-downtime-reduction/",
+      "email": null,
+      "email_status": "no_complete_public_business_email_found",
+      "source_type": "public_professional_profile_or_conference",
+      "contact_eligible": false
+    }
+  ]
+}
