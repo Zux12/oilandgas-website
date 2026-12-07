@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 337,
-    "unique_email_addresses": 337,
+    "named_emails": 338,
+    "unique_email_addresses": 338,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -32,7 +32,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch21-petronas-process-safety.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch22-petronas.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch23-petronas-analytics.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch24-petronas-analyzers.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch24-petronas-analyzers.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch25-melaka-refineries.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -95,5 +96,13 @@
     "core_ic": 1,
     "ic_related": 1,
     "notes": "2021 PETRONAS GTS Wobbe analyzer combustion control and FTNIR automated blending papers, current role and inbox deliverability unverified."
+  },
+  "latest_melaka_refinery_batch": {
+    "new_unique_emails": 3,
+    "ppmsb": 3,
+    "mrcsb": 0,
+    "ic_related": 1,
+    "other_disciplines": 2,
+    "notes": "UTM published employer contacts. No direct current I&C engineer email established; current employment and deliverability unverified."
   }
 }
