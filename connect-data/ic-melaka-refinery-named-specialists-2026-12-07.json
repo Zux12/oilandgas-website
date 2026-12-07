@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "lead_count": 3,
-  "notice": "Three additional project-owner-named refinery research leads. Feizal work email is stored owner-private in MongoDB only, not exposed in this public JSON. Divakaran conference affiliation historically verified; Aminudin's name/role not independently disambiguated. Historical status, no outreach.",
+  "notice": "Three additional project-owner-named refinery research leads. Historical work emails are stored privately in MongoDB, not exposed in this public file. Identity matches reflect supplied historical Outlook headers, not current employment or deliverability.",
   "leads": [
     {
       "id": "ogc-melaka-feizal-ghazali-2026",
@@ -16,7 +16,8 @@
       "private_contact_record_id": "contact-melaka-author-feizal-2026",
       "source_url": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
       "role_verification": "historical_company_and_conference_record",
-      "contact_eligible": false
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-melaka-divakaran-shanmugam-2026",
@@ -26,23 +27,25 @@
       "discipline": "Instrumentation & Control, actuator reliability",
       "reported_specialty": "MRCSB Principal I&C engineer and 2022 ICREEM technical presenter",
       "email": null,
-      "email_status": "complete_work_email_not_found",
+      "email_status": "owner_private_email_stored",
       "source_url": "https://estcon.utp.edu.my/icreem/programme/programme",
-      "role_verification": "historical_technical_conference_record",
-      "contact_eligible": false
+      "role_verification": "historical_technical_conference_and_owner_supplied_email_header",
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-melaka-aminudin-noh-2026",
-      "name": "Aminudin Noh",
-      "company": "MRCSB / PPMSB (user-reported association; entity unverified)",
-      "role": "Specific I&C or measurement role not independently verified",
-      "discipline": "Not confirmed",
-      "reported_specialty": "Named refinery professional supplied by project owner; independent matching not established",
+      "name": "Aminuddin B Noh",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB) — historical",
+      "role": "Engineering / MRCSB (2023 correspondence)",
+      "discipline": "Instrumentation & Control — historical contact record",
+      "reported_specialty": "Name and address confirmed in user-supplied 2023 MRCSB instrumentation correspondence; present-day role unverified",
       "email": null,
-      "email_status": "identity_and_work_email_not_verified",
+      "email_status": "owner_private_email_stored",
       "source_url": null,
-      "role_verification": "user_report_only",
-      "contact_eligible": false
+      "role_verification": "user_supplied_historical_mrcsb_header",
+      "contact_eligible": false,
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     }
   ]
 }
