@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "lead_count": 5,
   "notice": "MRCSB/PPMSB I&C and measurement public-profile research leads, including explicitly distinguished former employees and project vendors. No complete emails found for these leads, no guessing or outreach.",
   "leads": [
@@ -23,10 +23,11 @@
       "reported_specialty": "Former Staff Engineer I&C, specialist and instrumentation planning manager; reported Aramco from October 2025",
       "source_url": "https://www.signalhire.com/profiles/ir-ts-muhammad-lukman-al-hakim%27s-email/174604324",
       "classification": "Core I&C lead — former employee",
-      "email_status": "masked",
+      "email_status": "owner_private_email_stored",
       "email": null,
       "contact_eligible": false,
-      "employment_status": "source_published_historical_or_unverified"
+      "employment_status": "source_published_historical_or_unverified",
+      "private_email_source": "historical_outlook_verified_in_owner_private_database"
     },
     {
       "id": "ogc-melaka-deep-20261207-03",
