@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 3,
+  "notice": "Three explicit professional correspondence emails from UTP Press articles dated 2021 and 2025. I&C-adjacent technical work only, not confirmed core I&C engineering roles. No outreach.",
+  "records": [
+    {
+      "id": "ogc-petronas-20261207-b22-01",
+      "name": "Muadz M Zain",
+      "company": "PETRONAS Project Delivery & Technology",
+      "email": "muadz_mzain@petronas.com",
+      "role": "Published author, PETRONAS–UTP 5G Lab Development",
+      "discipline": "Industrial 5G, IoT, OT connectivity and dynamic modelling",
+      "classification": "I&C-Related",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/115/92/207",
+      "source_year": 2025,
+      "source_type": "published_research_corresponding_author",
+      "email_status": "historically_published_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b22-02",
+      "name": "Azleen Azna Mohd Khairil Hing",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "azleen.khairil@petronas.com",
+      "role": "Published technical author, gas processing and utility optimisation",
+      "discipline": "Gas processing optimisation, digital production planning and plant simulation",
+      "classification": "I&C-Related",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/50/36/93",
+      "source_year": 2021,
+      "source_type": "published_research_corresponding_author",
+      "email_status": "historically_published_current_deliverability_unverified",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-petronas-20261207-b22-03",
+      "name": "Farah Syamim Anwar",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "farah_syamim@petronas.com",
+      "role": "Published technical author, Process Department",
+      "discipline": "Industrial process data analytics, reactor optimisation and PIMS",
+      "classification": "I&C-Related",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/59/45/111",
+      "source_year": 2021,
+      "source_type": "published_research_corresponding_author",
+      "email_status": "historically_published_current_deliverability_unverified",
+      "contact_eligible": false
+    }
+  ]
+}
