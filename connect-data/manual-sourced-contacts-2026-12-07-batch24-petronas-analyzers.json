@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 2,
+  "notice": "Explicit email addresses in 2021 PETRONAS GTS technical articles. Classification based on topics, not verified present job title. No contact made.",
+  "records": [
+    {
+      "name": "Chua Kien Kek",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "chuakienkek@petronas.com.my",
+      "role": "Corresponding technical author — Wobbe Index analyzer combustion control",
+      "discipline": "Process analyzers, Wobbe Index, oxygen trim, combustion control",
+      "classification": "Core I&C",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/43/29/79",
+      "source_year": 2021,
+      "id": "ogc-petronas-20261207-b24-01",
+      "source_type": "published_UTP_PJST_conference_technical_author",
+      "email_status": "historical_published_not_currently_verified",
+      "contact_eligible": false
+    },
+    {
+      "name": "Zainab Kayat",
+      "company": "PETRONAS Group Technical Solutions",
+      "email": "zainaky@petronas.com.my",
+      "role": "Corresponding technical author — Smart Product Blending System",
+      "discipline": "FT-NIR online spectroscopy, blend property controller, DCS integration",
+      "classification": "I&C-Related",
+      "source_url": "https://pressjournal.utp.edu.my/index.php/PJST/article/download/57/43/107",
+      "source_year": 2021,
+      "id": "ogc-petronas-20261207-b24-02",
+      "source_type": "published_UTP_PJST_conference_technical_author",
+      "email_status": "historical_published_not_currently_verified",
+      "contact_eligible": false
+    }
+  ]
+}
