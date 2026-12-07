@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "count": 4,
+  "notice": "Targeted refinery instrumentation and measurement leads with source evidence. No complete work emails discovered, inferred or stored. Some affiliations are historical or entity-unspecified. No outreach.",
+  "leads": [
+    {
+      "id": "ogc-melaka-refinery-focus-20261207-01",
+      "name": "Azmi Hashim",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Principal Engineer (Instrumentation & Control), 2024 conference speaker",
+      "source_url": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "source_year": 2024,
+      "email": null,
+      "email_status": "not_publicly_available",
+      "role_verification": "historical_conference_or_public_profile",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-refinery-focus-20261207-02",
+      "name": "Ts. Zulkarnain B Mokhtar",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Staff Engineer (Measurement), 2024 tank gauging presentation",
+      "source_url": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "source_year": 2024,
+      "email": null,
+      "email_status": "not_publicly_available",
+      "role_verification": "historical_conference_or_public_profile",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-refinery-focus-20261207-03",
+      "name": "Muhammad Aiman Haziq",
+      "company": "PETRONAS — Melaka site; MRCSB/PPMSB entity not confirmed",
+      "reported_specialty": "Instrumentation & Control Maintenance Engineer, Melaka",
+      "source_url": "https://my.linkedin.com/in/aimanhaziqazizol",
+      "source_year": 2026,
+      "email": null,
+      "email_status": "not_publicly_available",
+      "role_verification": "historical_conference_or_public_profile",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-melaka-refinery-focus-20261207-04",
+      "name": "Ahmad Sharman Sharif",
+      "company": "Former MRCSB and PPMSB; reported PRefChem role",
+      "reported_specialty": "Former MRCSB Head I&C; former PPMSB Principal Measurement Engineer. Historic affiliations only",
+      "source_url": "https://contactout.com/ahmad-sharman-sharif-93928",
+      "source_year": 2026,
+      "email": null,
+      "email_status": "not_publicly_available",
+      "role_verification": "historical_conference_or_public_profile",
+      "contact_eligible": false
+    }
+  ]
+}
