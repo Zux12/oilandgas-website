@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "record_count": 1,
+  "notice": "Published work email printed by corresponding author in 2015 journal PDF; historical PPMSB affiliation, later MRCSB/GTS involvement documented in 2024. Current PETRONAS mailbox status not verified. User-provided private correspondence contacts of other coauthors are NOT included in this public GitHub file.",
+  "records": [
+    {
+      "id": "ogc-ppmsb-author-2015-m-zurix-mohamed",
+      "name": "Dr. Ir. M. Zurix Mohamed",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB) — historical",
+      "email": "mohdzurix@petronas.com.my",
+      "role": "Instrumentation & Control (Measurement) Custodian; earlier refinery I&C engineering author",
+      "discipline": "Custody metering, measurement, field instrumentation, PLC and process control",
+      "classification": "Core I&C",
+      "source_url": "https://www.arpnjournals.org/jeas/research_papers/rp_2015/jeas_1015_2769.pdf",
+      "secondary_source_url": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "source_year": 2015,
+      "source_type": "public_journal_corresponding_author_email",
+      "email_status": "historical_published_no_current_delivery_verification",
+      "contact_eligible": false
+    }
+  ]
+}
