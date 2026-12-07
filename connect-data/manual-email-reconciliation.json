@@ -4,8 +4,8 @@
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 349,
-    "unique_email_addresses": 349,
+    "named_emails": 352,
+    "unique_email_addresses": 352,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -35,7 +35,8 @@
       "connect-data/manual-sourced-contacts-2026-12-07-batch24-petronas-analyzers.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch25-melaka-refineries.json",
       "connect-data/manual-sourced-contacts-2026-12-07-batch26-mrcsb-ppmsb-deep.json",
-      "connect-data/manual-sourced-contacts-2026-12-07-batch27-melaka-ei-contractors.json"
+      "connect-data/manual-sourced-contacts-2026-12-07-batch27-melaka-ei-contractors.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch28-mrcsb-ppmsb-apc.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -100,10 +101,12 @@
     "notes": "2021 PETRONAS GTS Wobbe analyzer combustion control and FTNIR automated blending papers, current role and inbox deliverability unverified."
   },
   "latest_melaka_refinery_batch": {
-    "new_unique_emails": 2,
-    "operator_employee_emails": 0,
-    "contractor_project_emails": 2,
-    "new_leads": 5,
-    "notes": "Two contractor E&I recruiting addresses published for a February 2025 MRCSB site role (expired); five additional MRCSB/PPMSB and external vendor profile leads without complete email. No new directly published operator I&C engineer emails verified."
+    "new_unique_emails": 3,
+    "mrcsb": 1,
+    "ppmsb": 2,
+    "core_ic": 2,
+    "ic_related": 1,
+    "new_unemailed_leads": 4,
+    "notes": "2012 OSIsoft presentation gives complete PPMSB process control engineer emails; 2019 journal paper gives MRCSB vibration measurement corresponding author email. Four additional paper/profile leads lack complete work addresses. Historic, current deliverability and employment unverified."
   }
 }
