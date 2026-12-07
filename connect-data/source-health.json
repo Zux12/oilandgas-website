@@ -1,205 +1,409 @@
 {
   "schema_version": 1,
-  "checked_at": null,
-  "note": "Initial status: checks are scheduled but have not yet been confirmed to execute. Website link availability is not a professional verification or contact eligibility signal.",
+  "checked_at": "2026-12-07T11:30:25Z",
+  "note": "Automated link-health signals only. A blocked HEAD request does not imply a company or website is unavailable.",
   "results": [
     {
       "company_id": "ogc-0001",
       "website": "https://www.petronas.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0002",
       "website": "https://corporate.exxonmobil.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0003",
       "website": "https://www.shell.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0004",
       "website": "https://www.chevron.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0005",
       "website": "https://www.pertamina.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 405
     },
     {
       "company_id": "ogc-0006",
       "website": "https://www.adnoc.ae",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0007",
       "website": "https://www.aramco.com",
-      "status": "not_checked",
+      "status": "unconfirmed",
       "http_status": null
     },
     {
       "company_id": "ogc-0008",
       "website": "https://www.bp.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0009",
       "website": "https://totalenergies.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0010",
       "website": "https://www.conocophillips.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0011",
       "website": "https://www.pttplc.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0012",
       "website": "https://www.honeywell.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0013",
       "website": "https://www.emerson.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0014",
       "website": "https://www.yokogawa.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0015",
       "website": "https://global.abb",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0016",
       "website": "https://www.siemens.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0017",
       "website": "https://www.endress.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0018",
       "website": "https://www.krohne.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0019",
       "website": "https://www.bakerhughes.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0020",
       "website": "https://www.se.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0021",
       "website": "https://www.slb.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0022",
       "website": "https://www.rotork.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0023",
       "website": "https://www.worley.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0024",
       "website": "https://www.ten.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0025",
       "website": "https://www.woodplc.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0026",
       "website": "https://www.saipem.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0027",
       "website": "https://www.sgs.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0028",
       "website": "https://group.bureauveritas.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0029",
       "website": "https://www.intertek.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0030",
       "website": "https://www.tuvsud.com",
-      "status": "not_checked",
-      "http_status": null
+      "status": "unconfirmed",
+      "http_status": 403
     },
     {
       "company_id": "ogc-0031",
       "website": "https://www.utp.edu.my",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0032",
       "website": "https://www.utm.my",
-      "status": "not_checked",
-      "http_status": null
+      "status": "reachable",
+      "http_status": 200
     },
     {
       "company_id": "ogc-0033",
       "website": "https://www.sirim.my",
-      "status": "not_checked",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0034",
+      "website": "https://www.elsotech.com.my",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0035",
+      "website": "https://www.adsii.com.my",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0036",
+      "website": "https://www.prosdata.com.my",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0037",
+      "website": "https://www.oeg.group",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0038",
+      "website": "https://www.teracomm.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0039",
+      "website": "https://www.tmssales.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0040",
+      "website": "https://www.smainc.net",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0041",
+      "website": "https://www.triteksolutions.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0042",
+      "website": "https://www.warddavis.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0043",
+      "website": "https://www.tec-rep.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0044",
+      "website": "https://www.meas-inst.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0045",
+      "website": "https://www.testequity.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0046",
+      "website": "https://www.taerep.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0047",
+      "website": "https://www.hgane.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0048",
+      "website": "https://www.scotia-instrumentation.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0049",
+      "website": "https://www.lambdaphoto.co.uk",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0050",
+      "website": "https://www.sjelectronics.co.uk",
+      "status": "check_failed",
+      "http_status": 307
+    },
+    {
+      "company_id": "ogc-0051",
+      "website": "https://www.ppm.co.uk",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0052",
+      "website": "https://www.ttid.co.uk",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0053",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0054",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0055",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0056",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0057",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0058",
+      "website": "https://www.pttep.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0059",
+      "website": "https://www.indianoilpetronas.in",
+      "status": "unconfirmed",
       "http_status": null
+    },
+    {
+      "company_id": "ogc-0060",
+      "website": "https://www.miscgroup.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0061",
+      "website": "https://www.prefchem.com",
+      "status": "unconfirmed",
+      "http_status": null
+    },
+    {
+      "company_id": "ogc-0062",
+      "website": "https://www.pttep.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0063",
+      "website": "https://www.pttep.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0064",
+      "website": "https://www.shell.com.my",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0065",
+      "website": "https://www.petronas.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0066",
+      "website": "https://smjenergy.com",
+      "status": "reachable",
+      "http_status": 200
+    },
+    {
+      "company_id": "ogc-0067",
+      "website": "https://www.petronas.com/pcg",
+      "status": "reachable",
+      "http_status": 200
     }
   ]
 }
