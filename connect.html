@@ -80,7 +80,7 @@ function renderPeople(){
  list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):sort==='company'?a.company.localeCompare(b.company)||a.name.localeCompare(b.name):priority(b)-priority(a)||a.name.localeCompare(b.name));
  const count=list.length,pages=Math.max(1,Math.ceil(count/PAGE_SIZE));pPage=Math.min(pPage,pages-1);
  const sliced=list.slice(pPage*PAGE_SIZE,(pPage+1)*PAGE_SIZE);
- $('people-body').innerHTML=sliced.map(p=>'<tr><td><button class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button></td><td>'+esc(p.company)+'</td><td><span class="secondary" title="'+esc(p.role||p.discipline)+'">'+esc(p.role||p.discipline||'Role not recorded')+'</span></td><td><span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span></td><td>'+(p.email?'<span class="pill core">Available</span>':'<span class="pill missing">Not found</span>')+'</td><td><button class="btn ghost" data-person="'+esc(p.id)+'">Details</button></td></tr>').join('')||'<tr><td colspan="6" class="empty">No matching professionals. Try clearing one of the filters.</td></tr>';
+ $('people-body').innerHTML=sliced.map(p=>'<tr><td><button class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button></td><td>'+esc(p.company)+'</td><td><span class="secondary" title="'+esc(p.role||p.discipline)+'">'+esc(p.role||p.discipline||'Role not recorded')+'</span></td><td><span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span></td><td>'+(p.email?'<span class="pill core">Available</span>':(p.email_status==='owner_private_email_stored'?'<span class="pill related">Private record</span>':'<span class="pill missing">Not found</span>'))+'</td><td><button class="btn ghost" data-person="'+esc(p.id)+'">Details</button></td></tr>').join('')||'<tr><td colspan="6" class="empty">No matching professionals. Try clearing one of the filters.</td></tr>';
  $('filter-summary').textContent=count+' matching records · '+list.filter(p=>p.email).length+' published emails';
  $('people-page-status').textContent=count?'Showing '+(pPage*PAGE_SIZE+1)+'–'+Math.min((pPage+1)*PAGE_SIZE,count)+' of '+count+' records':'No records';
  $('people-page-number').textContent=(pPage+1)+' / '+pages;$('people-prev').disabled=pPage===0;$('people-next').disabled=pPage>=pages-1;
@@ -115,7 +115,7 @@ function detailField(label,value,allowHTML){return '<div class="detail"><div cla
 function openPerson(id){
  const p=records.find(x=>x.id===id);if(!p)return;
  activeEmail=p.email||null;$('detail-name').textContent=p.name;$('detail-org').textContent=p.company;
- $('detail-fields').innerHTML=detailField('Role',p.role||'Not recorded')+detailField('Technical discipline',p.discipline||'Not recorded')+detailField('I&C classification',p.classification)+detailField('Published email',p.email||'No complete address found')+detailField('Source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed');
+ $('detail-fields').innerHTML=detailField('Role',p.role||'Not recorded')+detailField('Technical discipline',p.discipline||'Not recorded')+detailField('I&C classification',p.classification)+detailField('Published email',p.email||(p.email_status==='owner_private_email_stored'?'Held privately; not displayed on this public page':'No complete published address found'))+detailField('Source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed');
  $('detail-copy').hidden=!p.email;const u=safeURL(p.source_url);$('detail-source').hidden=!u;if(u)$('detail-source').href=u;else $('detail-source').removeAttribute('href');
  $('drawer').hidden=false;$('drawer-back').hidden=false;$('drawer-close').focus();document.body.style.overflow='hidden';
 }
@@ -156,7 +156,7 @@ async function loadDirectory(){
     }else{
      if(seenPeople.has(pkey)){diagnostics.duplicates++;continue}
      seenPeople.add(pkey);
-     people.push({id:'lead-'+people.length,name:v.name,company:v.company||v.organization,role:v.role||v.reported_specialty||'',discipline:v.discipline||v.reported_specialty||'',email:null,classification:'Core I&C',source_url:v.source_url||v.linkedin_url||'',source_year:'',email_status:'No published email; role not independently reconfirmed'});
+     people.push({id:'lead-'+people.length,name:v.name,company:v.company||v.organization,role:v.role||v.reported_specialty||'',discipline:v.discipline||v.reported_specialty||'',email:null,classification:v.classification||(v.role_verification==='user_report_only'?'Needs role verification':'Core I&C'),source_url:v.source_url||v.linkedin_url||'',source_year:'',email_status:v.email_status||'No published email; role not independently reconfirmed'});
     }
    }
   }
