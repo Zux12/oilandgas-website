@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "lead_count": 6,
+  "notice": "Publicly indexed refinery I&C roles; all email addresses masked. Does not represent current verified employment and no complete addresses were collected. Mohd Faez Zulkepli is already a separately known operator-discovery lead and was not duplicated.",
+  "leads": [
+    {
+      "id": "ogc-mrcsb-20261207-lead-01",
+      "name": "Ahmad Bisyrun",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrument Engineer",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-bisyrun%27s-email/181501123",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-20261207-lead-02",
+      "name": "Hafizudin Fikri Khairudin",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrument Executive — Fire & Gas",
+      "source_url": "https://www.signalhire.com/profiles/hafizudin-fikri-khairudin/225859582",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-20261207-lead-03",
+      "name": "Ahmad Humaizi",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Senior Instrument Technician — analyzer, custody metering",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-humaizi%27s-email/181479292",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-20261207-lead-04",
+      "name": "Muhammad Ikram",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrument Analyzer Technician",
+      "source_url": "https://www.signalhire.com/profiles/muhammad-ikram-email/284117478",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-20261207-lead-05",
+      "name": "Ammar Zulfadhli Bin Sotiman",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrumentation and Control Engineer",
+      "source_url": "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    },
+    {
+      "id": "ogc-mrcsb-20261207-lead-06",
+      "name": "Fazly Abd Rahman",
+      "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
+      "reported_specialty": "Instrumentation and Control Engineer",
+      "source_url": "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+      "source_type": "public_professional_directory",
+      "email": null,
+      "email_status": "masked_no_complete_public_email",
+      "reported_employment_status": "third_party_directory_not_independently_confirmed",
+      "contact_eligible": false
+    }
+  ]
+}
