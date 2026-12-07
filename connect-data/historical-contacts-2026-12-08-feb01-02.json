@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08",
+  "record_count": 4,
+  "records": [
+    {
+      "name": "Amir Aminuddin Azland Azaluddin",
+      "email": "amiraminuddin.azland@petronas.com.my",
+      "company": "PETRONAS Group Digital",
+      "role": "ED-DEL/DIGITAL",
+      "discipline": "Digital (historical department)",
+      "classification": "I&C-Related",
+      "source_year": "2023",
+      "email_status": "Historical email — current deliverability unverified",
+      "contact_eligible": false
+    },
+    {
+      "name": "M Termidzi Mahmod",
+      "email": "mtermidzi.mahmo@petronas.com.my",
+      "company": "PETRONAS Group Digital",
+      "role": "ED-DEL/DIGITAL",
+      "discipline": "Digital (historical department)",
+      "classification": "I&C-Related",
+      "source_year": "2023",
+      "email_status": "Historical email — current deliverability unverified",
+      "contact_eligible": false
+    },
+    {
+      "name": "Sudesh Padmanathan",
+      "email": "sudesh.padmanathan@petronas.com.my",
+      "company": "PETRONAS Group Digital",
+      "role": "EXT/DIGITAL",
+      "discipline": "Digital (historical department)",
+      "classification": "I&C-Related",
+      "source_year": "2023",
+      "email_status": "Historical email — current deliverability unverified",
+      "contact_eligible": false
+    },
+    {
+      "name": "Siti Nur Shahidah Zaman Shah",
+      "email": "sitinurshahidah.zama@petronas.com.my",
+      "company": "MRCSB",
+      "role": "ENG/MRCSB",
+      "discipline": "Instrumentation (user classified)",
+      "classification": "Core I&C",
+      "source_year": "2023",
+      "email_status": "Historical email — current deliverability unverified",
+      "contact_eligible": false
+    }
+  ]
+}
