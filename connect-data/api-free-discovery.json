@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-07T15:41:32+00:00",
+  "updated_at": "2026-12-07T17:28:26+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 4,
@@ -22,7 +22,7 @@
       "searched_company": "MISC",
       "searched_topic": "I&C / metering / analysers",
       "found_at": "2026-12-07T04:18:31+00:00",
-      "last_seen_at": "2026-12-07T15:41:32+00:00",
+      "last_seen_at": "2026-12-07T17:28:26+00:00",
       "review_status": "unverified_public_page"
     },
     {
@@ -182,25 +182,11 @@
   ],
   "queue": [
     {
-      "url": "https://corporate.exxonmobil.com/who-we-are/contact-us",
-      "seed_host": "corporate.exxonmobil.com",
-      "company": "ExxonMobil",
-      "depth": 2,
-      "checked_at": "2026-12-07T15:41:32+00:00"
-    },
-    {
-      "url": "https://totalenergies.com/news",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-07T15:41:32+00:00"
-    },
-    {
       "url": "https://totalenergies.com/news/news",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T17:28:26+00:00"
     },
     {
       "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
@@ -249,7 +235,7 @@
       "seed_host": "corporate.exxonmobil.com",
       "company": "ExxonMobil",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T17:28:26+00:00"
     },
     {
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
@@ -301,18 +287,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/operations/lower48/common-carrier-pipelines/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-07T15:41:32+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/operations/lower48/hse-policies/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T17:28:26+00:00"
     },
     {
       "url": "https://www.conocophillips.com/operations/lower48/permian-basin/",
@@ -347,14 +326,7 @@
       "seed_host": "www.miscgroup.com",
       "company": "MISC",
       "depth": 2,
-      "checked_at": "2026-12-07T15:41:32+00:00"
-    },
-    {
-      "url": "https://www.miscgroup.com/media/media-releases",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-07T17:28:26+00:00"
     },
     {
       "url": "https://www.miscgroup.com/media/misc-integrated-annual-report",
@@ -1258,6 +1230,34 @@
       "company": "MISC",
       "depth": 2,
       "checked_at": "2026-12-07T04:18:31+00:00"
+    },
+    {
+      "url": "https://corporate.exxonmobil.com/who-we-are/contact-us",
+      "seed_host": "corporate.exxonmobil.com",
+      "company": "ExxonMobil",
+      "depth": 2,
+      "checked_at": "2026-12-07T15:41:32+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/news",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-07T15:41:32+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/common-carrier-pipelines/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-07T15:41:32+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/media/media-releases",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": "2026-12-07T15:41:32+00:00"
     }
   ]
 }
