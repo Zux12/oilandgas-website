@@ -31,7 +31,8 @@
     "connect-data/manual-sourced-contacts-2026-12-07-batch24-petronas-analyzers.json",
     "connect-data/manual-sourced-contacts-2026-12-07-batch25-melaka-refineries.json",
     "connect-data/manual-sourced-contacts-2026-12-07-batch26-mrcsb-ppmsb-deep.json",
-    "connect-data/manual-sourced-contacts-2026-12-07-batch27-melaka-ei-contractors.json"
+    "connect-data/manual-sourced-contacts-2026-12-07-batch27-melaka-ei-contractors.json",
+    "connect-data/manual-sourced-contacts-2026-12-07-batch28-mrcsb-ppmsb-apc.json"
   ],
   "lead_source_files": [
     "connect-data/operator-ic-review-queue.json",
@@ -40,7 +41,8 @@
     "connect-data/ic-public-leads-2026-12-05-batch3.json",
     "connect-data/ic-mrcsb-leads-2026-12-07.json",
     "connect-data/ic-melaka-refinery-leads-2026-12-07-batch2.json",
-    "connect-data/ic-melaka-refinery-deep-leads-2026-12-07.json"
+    "connect-data/ic-melaka-refinery-deep-leads-2026-12-07.json",
+    "connect-data/ic-melaka-publication-leads-2026-12-07-batch3.json"
   ],
   "classification_file": "connect-data/ic-discipline-classification-2026-12-05.json",
   "company_file": "connect-data/companies.json",
