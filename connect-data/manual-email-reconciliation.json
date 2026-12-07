@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "audit_date": "2026-12-05",
+  "audit_date": "2026-12-07",
   "scope": "Oil & Gas Connect manual email discovery reconciliation",
   "status": "partially_recovered_and_saved",
   "verified_git_storage": {
-    "named_emails": 277,
-    "unique_email_addresses": 277,
+    "named_emails": 284,
+    "unique_email_addresses": 284,
     "files": [
       "connect-data/professionals.json",
       "connect-data/operator-published-emails.json",
@@ -20,7 +20,8 @@
       "connect-data/manual-sourced-contacts-2026-12-05-batch9.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch10.json",
       "connect-data/manual-sourced-contacts-2026-12-05-batch11-petronas.json",
-      "connect-data/manual-sourced-contacts-2026-12-05-batch12-petronas.json"
+      "connect-data/manual-sourced-contacts-2026-12-05-batch12-petronas.json",
+      "connect-data/manual-sourced-contacts-2026-12-07-batch13-petronas.json"
     ],
     "notice": "Total unique nonempty email strings persisted across five GitHub data files. Recovered chat-history entries may require independent validation; storage does not imply deliverability."
   },
@@ -78,10 +79,10 @@
     "notes": "ISA, PTQ and academic published professional contacts; historical and untested."
   },
   "latest_petronas_ic_batch": {
-    "new_unique_emails": 4,
-    "unique_people": 4,
-    "core_ic": 0,
-    "ic_related": 4,
-    "notes": "Self-published refinery technology invitation plus official INSTEP MTCP 2023 open automation programme contacts; these are not confirmed I&C engineer roles."
+    "new_unique_emails": 7,
+    "unique_people": 7,
+    "core_ic": 2,
+    "ic_related": 5,
+    "notes": "PETRONAS technical presentations published in 2022; roles and addresses historical and unverified currently."
   }
 }
