@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-09",
+  "total_people": 7,
+  "previously_needs_role_verification_resolved": 3,
+  "profiles": {
+    "steve.mustard@au2mation.com": {
+      "classification": "Core I&C",
+      "verified_role": "President, au2mation; industrial automation and OT cybersecurity specialist",
+      "verified_discipline": "Industrial automation, control systems and OT cybersecurity",
+      "verified_role_source": "https://otcs.isa.org/program",
+      "verified_role_source_date": "2026-06-18",
+      "role_verification_status": "Dated professional role supported by ISA programme",
+      "checked_at": "2026-12-09"
+    },
+    "iahmadfarith@my.pepperl-fuchs.com": {
+      "classification": "I&C-Related",
+      "verified_role": "Technical-commercial leader, Pepperl+Fuchs Malaysia (exact title unconfirmed)",
+      "verified_discipline": "Instrumentation and automation technical-commercial",
+      "verified_role_source": "https://my.linkedin.com/in/ahmad-farith-ismail-47603a7a",
+      "verified_role_source_date": "2026-12-09",
+      "role_verification_status": "Employer and technical-commercial specialism supported by public LinkedIn profile",
+      "checked_at": "2026-12-09"
+    },
+    "mfoor@isa.org": {
+      "classification": "Other Disciplines",
+      "verified_role": "Director of Events, ISA (historically documented; current role unconfirmed)",
+      "verified_discipline": "Events, sponsorship and conference management",
+      "verified_role_source": "https://www.isa.org/events-and-conferences/event-sponsorship",
+      "verified_role_source_date": "2026",
+      "role_verification_status": "Official ISA event listing documents professional function; not current status",
+      "checked_at": "2026-12-09"
+    },
+    "feizal@petronas.com": {
+      "classification": "Core I&C",
+      "verified_role": "Custodian, Instrumentation & Control, PETRONAS GTS (2023–2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "verified_role_source": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
+      "verified_role_source_date": "2023-06",
+      "role_verification_status": "Historical role corroborated by institutional LinkedIn post",
+      "checked_at": "2026-12-09"
+    },
+    "feizal@petronas.com.my": {
+      "classification": "Core I&C",
+      "verified_role": "Custodian, Instrumentation & Control, PETRONAS GTS (2023–2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "verified_role_source": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
+      "verified_role_source_date": "2023-06",
+      "role_verification_status": "Historical role corroborated by institutional LinkedIn post",
+      "checked_at": "2026-12-09"
+    },
+    "anuar_misa@petronas.com.my": {
+      "classification": "Core I&C",
+      "verified_role": "TP Principal, Telecommunication, PETRONAS (reported Nov 2023)",
+      "verified_discipline": "Telecommunication / industrial digital infrastructure",
+      "verified_role_source": "https://www.linkedin.com/posts/vectorinfotechsdnbhd_vector-infotech-participation-in-the-petronas-activity-7132991087320698881-cVdK",
+      "verified_role_source_date": "2023-11-21",
+      "role_verification_status": "Historical role documented in 2023 event report",
+      "checked_at": "2026-12-09"
+    },
+    "farhan.jafri@petronas.com.my": {
+      "classification": "Core I&C",
+      "verified_role": "Lead MTS, MRCSB (reported June 2023)",
+      "verified_discipline": "Instrumentation (owner-classified); technical support",
+      "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+      "verified_role_source_date": "2023-06-19",
+      "role_verification_status": "Historical role supported; instrument specialty remains user-classified",
+      "checked_at": "2026-12-09"
+    },
+    "khairouladzree@petronas.com.my": {
+      "classification": "Core I&C",
+      "verified_role": "Executive, MRCSB-linked event (reported June 2023)",
+      "verified_discipline": "Instrumentation (owner-classified)",
+      "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+      "verified_role_source_date": "2023-06-19",
+      "role_verification_status": "Historical Executive designation supported; exact technical position unconfirmed",
+      "checked_at": "2026-12-09"
+    }
+  }
+}
