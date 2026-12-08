@@ -150,7 +150,7 @@ def run():
         email=norm(p.get("email"))
         verified_role=bool(verified_profiles.get(email,{}).get("verified_role"))
         needs=norm(p.get("classification"))=="needs role verification"
-        return (priority(p), verified_role, not needs, email)
+        return (prioritize(p), verified_role, not needs, email)
     candidates=sorted((p for p in merged.values() if len(namekey(p.get("name","")).split())>=2),key=rank)
     cursor=int(progress.get("cursor",0))
     searched=0
