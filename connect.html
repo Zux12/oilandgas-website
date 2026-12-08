@@ -35,7 +35,7 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 <section id="introductions" role="tabpanel" class="panel" hidden><div class="intro-wrap"><h2>My introductions</h2><p>Draft an online or face-to-face meeting request for preview. This development version does not send emails, schedule calendars or save requests to a server.</p><div class="demo"><strong>Meeting request demonstration</strong><p>Try the existing meeting workflow with a fictional recipient. Real contact invitations will be enabled only after the subscription and secure delivery workflow are configured.</p><button id="demo-meeting" class="btn accent">Preview meeting request</button></div><div id="meeting-previews" style="margin-top:16px"></div></div></section>
 <section id="admin" role="tabpanel" class="panel" hidden><div class="panel-heading"><div><h2>Admin &amp; discovery monitoring</h2><p>Data provenance, source discovery and contact coverage, without hundreds of source cards.</p></div></div><div class="admin-grid">
 <div class="admin-section"><h3>Directory health</h3><table class="admin-table"><tbody><tr><td>Email source files loaded</td><td id="admin-email-files">—</td></tr><tr><td>Lead source files loaded</td><td id="admin-lead-files">—</td></tr><tr><td>Duplicate email rows removed</td><td id="admin-duplicates">—</td></tr><tr><td>Historical / unverified contact notice</td><td>Active</td></tr><tr><td>Automatic outreach</td><td>Disabled</td></tr></tbody></table><p id="admin-errors" class="small"></p></div>
-<div class="admin-section"><h3>Automatic profile enrichment</h3><p id="admin-enrichment-status">Enrichment run pending…</p><table class="admin-table"><tbody><tr><td>Profiles in enrichment queue</td><td id="enrich-total">—</td></tr><tr><td>Historical organisation + department recovered</td><td id="enrich-internal">—</td></tr><tr><td>Public scholarly profile matches</td><td id="enrich-scholarly">—</td></tr><tr><td>Previously linked LinkedIn profiles</td><td id="enrich-linkedin">—</td></tr><tr><td>Publicly indexed LinkedIn candidates (unverified)</td><td id="enrich-linkedin-candidates">—</td></tr><tr><td>Last-run research attempts</td><td id="enrich-researched">—</td></tr><tr><td>Next batch checkpoint</td><td id="enrich-cursor">—</td></tr></tbody></table><p class="small">Runs daily using existing directory evidence and public OpenAlex research. Known LinkedIn links are displayed where previously sourced; LinkedIn login and automated scraping are not used. Historical departments are not current job titles.</p></div>
+<div class="admin-section"><h3>Automatic profile enrichment</h3><p id="admin-enrichment-status">Enrichment run pending…</p><table class="admin-table"><tbody><tr><td>Profiles in enrichment queue</td><td id="enrich-total">—</td></tr><tr><td>Historical organisation + department recovered</td><td id="enrich-internal">—</td></tr><tr><td>Public scholarly profile matches</td><td id="enrich-scholarly">—</td></tr><tr><td>Moved out of Needs role verification</td><td id="enrich-verified">—</td></tr><tr><td>Previously linked LinkedIn profiles</td><td id="enrich-linkedin">—</td></tr><tr><td>Publicly indexed LinkedIn candidates (unverified)</td><td id="enrich-linkedin-candidates">—</td></tr><tr><td>Last-run research attempts</td><td id="enrich-researched">—</td></tr><tr><td>Next batch checkpoint</td><td id="enrich-cursor">—</td></tr></tbody></table><p class="small">Runs daily using existing directory evidence and public OpenAlex research. Known LinkedIn links are displayed where previously sourced; LinkedIn login and automated scraping are not used. Historical departments are not current job titles.</p></div>
 <div class="admin-section"><h3>Discovery status</h3><p id="admin-discovery">Retrieving existing crawler statistics…</p><p id="admin-candidates">Personnel review queue loading…</p><p class="small">No crawler or workflow configuration has been changed by this redesign.</p></div>
 <div class="admin-section"><h3>Latest sources</h3><div class="table-scroll"><table class="admin-table"><tbody id="source-rows"><tr><td>Loading source results…</td></tr></tbody></table></div></div>
 <div class="admin-section"><h3>Data policies</h3><p>LinkedIn and indexed profile listings are used for research guidance; never infer email addresses from names. Keep historical published emails distinct from contact eligibility. The project owner has authorized publication of the historical professional email directory. Addresses are unverified for present-day deliverability and employment; new authorized batches must be added to the manifest.</p><p><a href="/membership.html" style="text-decoration:underline">Membership information</a></p></div>
@@ -128,7 +128,10 @@ function openPerson(id){
  (p.orcid_url?detailField('ORCID','<a href="'+esc(p.orcid_url)+'" target="_blank" rel="noopener noreferrer">View ORCID</a>',true):'')+
  (p.linkedin_url?detailField('Previously indexed LinkedIn profile','<a href="'+esc(p.linkedin_url)+'" target="_blank" rel="noopener noreferrer">Open professional profile</a>',true):'')+
  (p.linkedin_candidate_url?detailField('Possible LinkedIn profile (unverified)','<a href="'+esc(p.linkedin_candidate_url)+'" target="_blank" rel="noopener noreferrer">View public-index candidate</a>',true):'')+
- (p.last_researched_at?detailField('Last public-source check',p.last_researched_at):'');
+ (p.last_researched_at?detailField('Last public-source check',p.last_researched_at):'')+
+ (p.role_verification_status?detailField('Professional evidence status',p.role_verification_status):'')+
+ (p.verified_role_source_date?detailField('Professional role evidence date',p.verified_role_source_date):'')+
+ (p.verified_role_source?detailField('Role evidence source','<a href="'+esc(p.verified_role_source)+'" target="_blank" rel="noopener noreferrer">Open original source</a>',true):'');
  $('detail-copy').hidden=!p.email;const u=safeURL(p.source_url);$('detail-source').hidden=!u;if(u)$('detail-source').href=u;else $('detail-source').removeAttribute('href');
  $('drawer').hidden=false;$('drawer-back').hidden=false;$('drawer-close').focus();document.body.style.overflow='hidden';
 }
@@ -175,9 +178,10 @@ async function loadDirectory(){
     }
    }
   }
-  const [enrichmentResult,progressResult]=await Promise.allSettled([
+  const [enrichmentResult,progressResult,verifiedResult]=await Promise.allSettled([
     getJSON('connect-data/contact-enrichment.json'),
-    getJSON('connect-data/enrichment-progress.json')
+    getJSON('connect-data/enrichment-progress.json'),
+    getJSON('connect-data/verified-role-evidence-2026-12-09.json')
   ]);
   const supplements=enrichmentResult.status==='fulfilled'?(enrichmentResult.value.profiles||{}):{};
   for(const person of people){
@@ -193,6 +197,20 @@ async function loadDirectory(){
     if((!person.role||/historical source contact/i.test(person.role))&&person.historical_department)
       person.role=person.historical_department;
   }
+  const verifiedProfiles=verifiedResult.status==='fulfilled'?(verifiedResult.value.profiles||{}):{};
+  for(const person of people){
+    const evidence=person.email?verifiedProfiles[norm(person.email)]:null;
+    if(!evidence)continue;
+    person.classification=evidence.classification||person.classification;
+    person.verified_role=evidence.verified_role||'';
+    person.role_verification_status=evidence.role_verification_status||'';
+    person.verified_role_source=safeURL(evidence.verified_role_source||'');
+    person.verified_role_source_date=evidence.verified_role_source_date||'';
+    if(evidence.verified_discipline)person.discipline=evidence.verified_discipline;
+    if(evidence.verified_role)person.role=evidence.verified_role;
+  }
+  const resolved=Object.keys(verifiedProfiles).length;
+  $('enrich-verified').textContent=String(verifiedResult.status==='fulfilled'?(verifiedResult.value.previously_needs_role_verification_resolved||0):0);
   enrichmentProgress=progressResult.status==='fulfilled'?progressResult.value:null;
   if(enrichmentProgress){
     const p=enrichmentProgress, num=v=>Number(v||0).toLocaleString();
