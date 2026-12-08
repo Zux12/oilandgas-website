@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "17 0 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/connect_enrich.py"
+      - ".github/workflows/connect-profile-enrichment.yml"
 permissions:
   contents: write
 concurrency:
