@@ -35,6 +35,7 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 <section id="introductions" role="tabpanel" class="panel" hidden><div class="intro-wrap"><h2>My introductions</h2><p>Draft an online or face-to-face meeting request for preview. This development version does not send emails, schedule calendars or save requests to a server.</p><div class="demo"><strong>Meeting request demonstration</strong><p>Try the existing meeting workflow with a fictional recipient. Real contact invitations will be enabled only after the subscription and secure delivery workflow are configured.</p><button id="demo-meeting" class="btn accent">Preview meeting request</button></div><div id="meeting-previews" style="margin-top:16px"></div></div></section>
 <section id="admin" role="tabpanel" class="panel" hidden><div class="panel-heading"><div><h2>Admin &amp; discovery monitoring</h2><p>Data provenance, source discovery and contact coverage, without hundreds of source cards.</p></div></div><div class="admin-grid">
 <div class="admin-section"><h3>Directory health</h3><table class="admin-table"><tbody><tr><td>Email source files loaded</td><td id="admin-email-files">—</td></tr><tr><td>Lead source files loaded</td><td id="admin-lead-files">—</td></tr><tr><td>Duplicate email rows removed</td><td id="admin-duplicates">—</td></tr><tr><td>Historical / unverified contact notice</td><td>Active</td></tr><tr><td>Automatic outreach</td><td>Disabled</td></tr></tbody></table><p id="admin-errors" class="small"></p></div>
+<div class="admin-section"><h3>Automatic profile enrichment</h3><p id="admin-enrichment-status">Enrichment run pending…</p><table class="admin-table"><tbody><tr><td>Profiles in enrichment queue</td><td id="enrich-total">—</td></tr><tr><td>Historical organisation + department recovered</td><td id="enrich-internal">—</td></tr><tr><td>Public scholarly profile matches</td><td id="enrich-scholarly">—</td></tr><tr><td>Previously linked LinkedIn profiles</td><td id="enrich-linkedin">—</td></tr><tr><td>Last-run research attempts</td><td id="enrich-researched">—</td></tr><tr><td>Next batch checkpoint</td><td id="enrich-cursor">—</td></tr></tbody></table><p class="small">Runs daily using existing directory evidence and public OpenAlex research. Known LinkedIn links are displayed where previously sourced; LinkedIn login and automated scraping are not used. Historical departments are not current job titles.</p></div>
 <div class="admin-section"><h3>Discovery status</h3><p id="admin-discovery">Retrieving existing crawler statistics…</p><p id="admin-candidates">Personnel review queue loading…</p><p class="small">No crawler or workflow configuration has been changed by this redesign.</p></div>
 <div class="admin-section"><h3>Latest sources</h3><div class="table-scroll"><table class="admin-table"><tbody id="source-rows"><tr><td>Loading source results…</td></tr></tbody></table></div></div>
 <div class="admin-section"><h3>Data policies</h3><p>LinkedIn and indexed profile listings are used for research guidance; never infer email addresses from names. Keep historical published emails distinct from contact eligibility. The project owner has authorized publication of the historical professional email directory. Addresses are unverified for present-day deliverability and employment; new authorized batches must be added to the manifest.</p><p><a href="/membership.html" style="text-decoration:underline">Membership information</a></p></div>
@@ -59,6 +60,7 @@ const PAGE_SIZE=30;
 let records=[],companies=[],orgs=[],pPage=0,oPage=0,activeEmail=null;
 let diagnostics={emailFiles:0,leadFiles:0,duplicates:0,failures:[]};
 let drafts=[];
+let enrichmentProgress=null;
 document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>{
  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===btn)));
  document.querySelectorAll('[role=tabpanel]').forEach(el=>el.hidden=(el.id!==btn.dataset.tab));
@@ -120,7 +122,12 @@ function detailField(label,value,allowHTML){return '<div class="detail"><div cla
 function openPerson(id){
  const p=records.find(x=>x.id===id);if(!p)return;
  activeEmail=p.email||null;$('detail-name').textContent=p.name;$('detail-org').textContent=p.company;
- $('detail-fields').innerHTML=detailField('Role',p.role||'Not recorded')+detailField('Technical discipline',p.discipline||'Not recorded')+detailField('I&C classification',p.classification)+detailField('Email availability',p.email||(privateRecord(p)?'Legacy private-only record, not yet linked to a published directory contact':'No verified public email recorded'))+detailField('Source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed');
+ $('detail-fields').innerHTML=detailField('Role',p.role||'Not recorded')+detailField('Technical discipline',p.discipline||'Not recorded')+detailField('I&C classification',p.classification)+detailField('Email availability',p.email||(privateRecord(p)?'Legacy private-only record, not yet linked to a published directory contact':'No verified public email recorded'))+detailField('Source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed')+
+ (p.historical_department?detailField('Historical department (not current position)',p.historical_department):'')+
+ (p.scholarly_profile_url?detailField('Scholarly author evidence','<a href="'+esc(p.scholarly_profile_url)+'" target="_blank" rel="noopener noreferrer">OpenAlex profile</a> · '+esc(p.scholarly_match_basis||'Not current employment verification'),true):'')+
+ (p.orcid_url?detailField('ORCID','<a href="'+esc(p.orcid_url)+'" target="_blank" rel="noopener noreferrer">View ORCID</a>',true):'')+
+ (p.linkedin_url?detailField('Previously indexed LinkedIn profile','<a href="'+esc(p.linkedin_url)+'" target="_blank" rel="noopener noreferrer">Open professional profile</a>',true):'')+
+ (p.last_researched_at?detailField('Last public-source check',p.last_researched_at):'');
  $('detail-copy').hidden=!p.email;const u=safeURL(p.source_url);$('detail-source').hidden=!u;if(u)$('detail-source').href=u;else $('detail-source').removeAttribute('href');
  $('drawer').hidden=false;$('drawer-back').hidden=false;$('drawer-close').focus();document.body.style.overflow='hidden';
 }
@@ -166,6 +173,36 @@ async function loadDirectory(){
      people.push({id:'lead-'+people.length,name:v.name,company:v.company||v.organization,role:v.role||v.reported_specialty||'',discipline:v.discipline||v.reported_specialty||'',email:null,classification:v.classification||(v.role_verification==='user_report_only'?'Needs role verification':describeType(v)),source_url:v.source_url||v.linkedin_url||'',source_year:'',email_status:v.email_status||'No published email; role not independently reconfirmed',search_terms:(v.search_aliases||[]).join(' ')});
     }
    }
+  }
+  const [enrichmentResult,progressResult]=await Promise.allSettled([
+    getJSON('connect-data/contact-enrichment.json'),
+    getJSON('connect-data/enrichment-progress.json')
+  ]);
+  const supplements=enrichmentResult.status==='fulfilled'?(enrichmentResult.value.profiles||{}):{};
+  for(const person of people){
+    const enrichment=person.email?supplements[norm(person.email)]:null;
+    if(!enrichment)continue;
+    person.historical_department=enrichment.historical_department||'';
+    person.orcid_url=safeURL(enrichment.orcid_url||'');
+    person.scholarly_profile_url=safeURL(enrichment.scholarly_profile_url||'');
+    person.linkedin_url=safeURL(enrichment.linkedin_url||'');
+    person.scholarly_match_basis=enrichment.scholarly_match_basis||'';
+    person.last_researched_at=enrichment.last_researched_at||'';
+    if((!person.role||/historical source contact/i.test(person.role))&&person.historical_department)
+      person.role=person.historical_department;
+  }
+  enrichmentProgress=progressResult.status==='fulfilled'?progressResult.value:null;
+  if(enrichmentProgress){
+    const p=enrichmentProgress, num=v=>Number(v||0).toLocaleString();
+    $('admin-enrichment-status').textContent='Last updated: '+(p.updated_at||'Not yet run')+' · Automatic daily batches';
+    $('enrich-total').textContent=num(p.total_records);
+    $('enrich-internal').textContent=num(p.historical_org_and_department);
+    $('enrich-scholarly').textContent=num(p.public_scholarly_matches);
+    $('enrich-linkedin').textContent=num(p.existing_linkedin_links);
+    $('enrich-researched').textContent=num(p.research_attempted_this_run);
+    $('enrich-cursor').textContent=num(p.cursor);
+  }else{
+    $('admin-enrichment-status').textContent='Workflow configured; first published enrichment run pending';
   }
   records=people;rebuildOrgs();renderStats();renderPeople();
  }catch(err){$('directory-status').textContent='Directory unavailable';$('people-body').innerHTML='<tr><td colspan="6" class="empty">Could not load directory data. Please refresh.</td></tr>';$('admin-errors').textContent=String(err.message||err)}
