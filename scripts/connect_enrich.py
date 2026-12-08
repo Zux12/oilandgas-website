@@ -121,6 +121,8 @@ def run():
     # Record-reconciliation is source derived; do not invent actual job titles.
     old=read("connect-data/contact-enrichment.json",{})
     enriched=old.get("profiles",{}) if isinstance(old.get("profiles"),dict) else {}
+    verified=read("connect-data/verified-role-evidence-2026-12-09.json",{})
+    verified_profiles=verified.get("profiles",{}) if isinstance(verified.get("profiles"),dict) else {}
     progress=read("connect-data/enrichment-progress.json",{})
     for email,p in merged.items():
         e=enriched.setdefault(email,{})
@@ -136,9 +138,20 @@ def run():
         if "name" in p and not e.get("name"):e["name"]=p["name"]
         if "company" in p and not e.get("company"):e["company"]=p["company"]
         e.setdefault("verification_status","historical_unverified")
-    # Round-robin checkpoint: prioritize relevant specialists, but always progress.
-    candidates=sorted((p for p in merged.values() if len(namekey(p.get("name","")).split())>=2),
-                      key=lambda p:(prioritize(p),norm(p.get("email"))))
+    # Preserve human-reviewed, externally sourced role evidence across recurring runs.
+    for email,evidence in verified_profiles.items():
+        if email not in enriched:continue
+        e=enriched[email]
+        for key in ["verified_role","verified_discipline","verified_role_source",
+                    "verified_role_source_date","role_verification_status","classification"]:
+            if evidence.get(key):e[key]=evidence[key]
+    # Research unverified roles first within the priority operator/vendor groups.
+    def rank(p):
+        email=norm(p.get("email"))
+        verified_role=bool(verified_profiles.get(email,{}).get("verified_role"))
+        needs=norm(p.get("classification"))=="needs role verification"
+        return (priority(p), verified_role, not needs, email)
+    candidates=sorted((p for p in merged.values() if len(namekey(p.get("name","")).split())>=2),key=rank)
     cursor=int(progress.get("cursor",0))
     searched=0
     accepted=0
@@ -188,13 +201,14 @@ def run():
     enriched={k:v for k,v in enriched.items() if k in merged}
     complete=sum(bool(x.get("historical_department")) and bool(x.get("historical_organisation")) for x in enriched.values())
     scholarly=sum(bool(x.get("scholarly_profile_url")) for x in enriched.values())
+    verified_roles=sum(bool(x.get("verified_role")) for x in enriched.values())
     linkedin=sum(bool(x.get("linkedin_url")) for x in enriched.values())
     linkedin_candidates=sum(bool(x.get("linkedin_candidate_url")) for x in enriched.values())
     write("connect-data/contact-enrichment.json",{"schema_version":1,"updated_at":TODAY,"profiles":enriched})
     write("connect-data/enrichment-progress.json",{
         "schema_version":1,"updated_at":TODAY,"total_records":len(merged),
         "source_rows_read":sources,"historical_org_and_department":complete,
-        "public_scholarly_matches":scholarly,"existing_linkedin_links":linkedin,"indexed_linkedin_candidates":linkedin_candidates,
+        "public_scholarly_matches":scholarly,"externally_sourced_role_records":verified_roles,"previously_needs_role_verification_resolved":verified.get("previously_needs_role_verification_resolved",0),"existing_linkedin_links":linkedin,"indexed_linkedin_candidates":linkedin_candidates,
         "research_attempted_this_run":searched,"new_scholarly_matches_this_run":accepted,
         "cursor":nextcursor,"priority_order":"MRCSB/PPMSB; PETRONAS/GTS; vendors; others",
         "research_source":"OpenAlex; existing supplied public LinkedIn profile URLs",
