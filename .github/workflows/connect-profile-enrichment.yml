@@ -1,0 +1,46 @@
+name: Oil & Gas Connect — daily profile enrichment
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: connect-enrichment
+  cancel-in-progress: false
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enrich directory and research public scholarly profiles
+        env:
+          ENRICH_RESEARCH_BATCH: "35"
+        run: python3 scripts/connect_enrich.py
+      - name: Validate published evidence and progress
+        run: |
+          python3 - <<'PY'
+          import json, pathlib
+          root=pathlib.Path("connect-data")
+          p=json.loads((root/"enrichment-progress.json").read_text())
+          e=json.loads((root/"contact-enrichment.json").read_text())
+          assert p["total_records"] > 0
+          assert len(e["profiles"]) == p["total_records"]
+          assert 0 <= p["cursor"] < p["total_records"]
+          print("Validated",p["total_records"],"email profiles")
+          PY
+      - name: Publish evidence updates to GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add connect-data/contact-enrichment.json connect-data/enrichment-progress.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Oil & Gas Connect profile enrichment data"
+            git push
+          fi
