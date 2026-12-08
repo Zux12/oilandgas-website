@@ -12,6 +12,7 @@ import time
 import unicodedata
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -55,6 +56,31 @@ def fetch_json(url):
     except Exception as e:
         print("Research source unavailable:",str(e)[:160],file=sys.stderr)
         return {}
+
+def find_indexed_linkedin(name, org):
+    """Search only public search-engine listings; never access LinkedIn directly."""
+    if len(namekey(name).split()) < 2:return None
+    # Require both full-name tokens and a matching organisation in public search summary.
+    query='site:linkedin.com/in/ "'+name+'" "'+org+'"'
+    url="https://www.bing.com/search?format=rss&q="+urllib.parse.quote(query)
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":"application/rss+xml"})
+        with urllib.request.urlopen(req,timeout=9) as resp:
+            root=ET.fromstring(resp.read(250000))
+        for item in root.findall(".//item"):
+            title=(item.findtext("title") or "").strip()
+            description=(item.findtext("description") or "").strip()
+            link=(item.findtext("link") or "").strip()
+            host=urllib.parse.urlparse(link).hostname or ""
+            if not (host=="linkedin.com" or host.endswith(".linkedin.com")):continue
+            if not urllib.parse.urlparse(link).path.startswith("/in/"):continue
+            tokens=[x for x in namekey(name).split() if len(x)>2]
+            if len(tokens)<2 or not all(t in namekey(title) for t in tokens):continue
+            if org_family(org) not in norm(title+" "+description):continue
+            return link.split("?")[0]
+    except Exception as e:
+        print("Indexed LinkedIn search unavailable:",str(e)[:100],file=sys.stderr)
+    return None
 
 def organization_name(rec):
     return str(rec.get("company") or rec.get("organization") or "").strip()
@@ -145,6 +171,16 @@ def run():
             if a.get("orcid"):entry["orcid_url"]=a["orcid"]
             entry["scholarly_works_count"]=a.get("works_count",0)
             accepted+=1
+        # A public search result is a *candidate*, not proof of current employment.
+        # LinkedIn's website is not crawled; no password or private data is used.
+        if offset < 8 and not entry.get("linkedin_url") and not entry.get("linkedin_candidate_url"):
+            org=p.get("company") or ""
+            if org and name:
+                candidate=find_indexed_linkedin(name,org)
+                if candidate:
+                    entry["linkedin_candidate_url"]=candidate
+                    entry["linkedin_candidate_status"]="Public search-index candidate; identity and current role unverified"
+                    entry["linkedin_candidate_source"]="Bing RSS public index"
         entry["last_researched_at"]=TODAY
         if offset%8==7:time.sleep(1)
     nextcursor=(cursor+searched)%len(candidates) if candidates else 0
@@ -153,11 +189,12 @@ def run():
     complete=sum(bool(x.get("historical_department")) and bool(x.get("historical_organisation")) for x in enriched.values())
     scholarly=sum(bool(x.get("scholarly_profile_url")) for x in enriched.values())
     linkedin=sum(bool(x.get("linkedin_url")) for x in enriched.values())
+    linkedin_candidates=sum(bool(x.get("linkedin_candidate_url")) for x in enriched.values())
     write("connect-data/contact-enrichment.json",{"schema_version":1,"updated_at":TODAY,"profiles":enriched})
     write("connect-data/enrichment-progress.json",{
         "schema_version":1,"updated_at":TODAY,"total_records":len(merged),
         "source_rows_read":sources,"historical_org_and_department":complete,
-        "public_scholarly_matches":scholarly,"existing_linkedin_links":linkedin,
+        "public_scholarly_matches":scholarly,"existing_linkedin_links":linkedin,"indexed_linkedin_candidates":linkedin_candidates,
         "research_attempted_this_run":searched,"new_scholarly_matches_this_run":accepted,
         "cursor":nextcursor,"priority_order":"MRCSB/PPMSB; PETRONAS/GTS; vendors; others",
         "research_source":"OpenAlex; existing supplied public LinkedIn profile URLs",
