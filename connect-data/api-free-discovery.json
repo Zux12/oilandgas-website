@@ -3,11 +3,11 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-08T15:54:12+00:00",
+  "updated_at": "2026-12-09T01:29:51+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
-  "pages_attempted_this_run": 4,
-  "pages_matched_this_run": 1,
+  "pages_attempted_this_run": 2,
+  "pages_matched_this_run": 0,
   "robots_or_access_disallowed": 0,
   "page_errors": 1,
   "new_links_queued": 0,
@@ -193,18 +193,11 @@
   ],
   "queue": [
     {
-      "url": "https://totalenergies.com/news/calendar",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-08T15:54:12+00:00"
-    },
-    {
       "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/petrole-gaz",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-09T01:29:51+00:00"
     },
     {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
@@ -263,32 +256,11 @@
       "checked_at": null
     },
     {
-      "url": "https://www.conocophillips.com/operations/lower48/hse-policies/",
-      "seed_host": "www.conocophillips.com",
-      "company": "ConocoPhillips",
-      "depth": 2,
-      "checked_at": "2026-12-08T15:54:12+00:00"
-    },
-    {
       "url": "https://www.conocophillips.com/operations/lower48/permian-basin/",
       "seed_host": "www.conocophillips.com",
       "company": "ConocoPhillips",
       "depth": 2,
-      "checked_at": null
-    },
-    {
-      "url": "https://www.miscgroup.com/careers/talent-excellence",
-      "seed_host": "www.miscgroup.com",
-      "company": "MISC",
-      "depth": 2,
-      "checked_at": "2026-12-08T15:54:12+00:00"
-    },
-    {
-      "url": "https://smjenergy.com/smje-group-corporate-social-responsibility-and-team-building/",
-      "seed_host": "smjenergy.com",
-      "company": "SMJ Energy",
-      "depth": 2,
-      "checked_at": "2026-12-08T15:54:12+00:00"
+      "checked_at": "2026-12-09T01:29:51+00:00"
     },
     {
       "url": "https://www.petronas.com/",
@@ -1269,6 +1241,34 @@
       "company": "SMJ Energy",
       "depth": 2,
       "checked_at": "2026-12-08T04:38:41+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/news/calendar",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-08T15:54:12+00:00"
+    },
+    {
+      "url": "https://www.conocophillips.com/operations/lower48/hse-policies/",
+      "seed_host": "www.conocophillips.com",
+      "company": "ConocoPhillips",
+      "depth": 2,
+      "checked_at": "2026-12-08T15:54:12+00:00"
+    },
+    {
+      "url": "https://www.miscgroup.com/careers/talent-excellence",
+      "seed_host": "www.miscgroup.com",
+      "company": "MISC",
+      "depth": 2,
+      "checked_at": "2026-12-08T15:54:12+00:00"
+    },
+    {
+      "url": "https://smjenergy.com/smje-group-corporate-social-responsibility-and-team-building/",
+      "seed_host": "smjenergy.com",
+      "company": "SMJ Energy",
+      "depth": 2,
+      "checked_at": "2026-12-08T15:54:12+00:00"
     }
   ]
 }
