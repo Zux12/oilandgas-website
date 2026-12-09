@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "total_records": 7016,
   "source_rows_read": 7071,
   "historical_org_and_department": 6790,
@@ -11,7 +11,7 @@
   "indexed_linkedin_candidates": 0,
   "research_attempted_this_run": 35,
   "new_scholarly_matches_this_run": 0,
-  "cursor": 70,
+  "cursor": 105,
   "priority_order": "MRCSB/PPMSB; PETRONAS/GTS; vendors; others",
   "research_source": "OpenAlex; existing supplied public LinkedIn profile URLs",
   "linkedin_policy": "No LinkedIn login, automated scraping or inferred current positions",
