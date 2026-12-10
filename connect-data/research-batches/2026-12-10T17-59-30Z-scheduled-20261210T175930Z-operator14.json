@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T175930Z-operator14",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T17:59:30Z",
+  "records": [
+    {
+      "email": "sitinadiah.msapihie@petronas.com.my",
+      "name": "Siti Nadiah Mohd Sapihie",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://irep.iium.edu.my/124608/2/124608_Fast%20and%20accurate%20solar%20power.pdf",
+        "https://www.researchgate.net/publication/380948897_Analysis_of_Model_Predictive_Control-Based_Energy_Management_System_Performance_to_Enhance_Energy_Transmission"
+      ],
+      "notes": "Historical author biography, November 2025; present appointment unconfirmed. PDF text accessible, screenshot unavailable.",
+      "evidence": {
+        "verified_role": "Executive (Renewable Energy), Group Research & Technology Division; Renewable Energy Program researcher",
+        "verified_discipline": "Renewable energy systems and predictive analytics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://irep.iium.edu.my/124608/2/124608_Fast%20and%20accurate%20solar%20power.pdf",
+        "verified_role_source_date": "2025-11-10",
+        "role_verification_status": "Historical author biography, November 2025; present appointment unconfirmed. PDF text accessible, screenshot unavailable.",
+        "evidence_summary": "The IEEE Access author biography describes her renewable energy research and development of predictive tools for industrial assets.",
+        "identity_match_basis": "Full name and PETRONAS Research affiliation agree with the queued MPC paper and author biography."
+      }
+    },
+    {
+      "email": "suriateerosli@petronas.com.my",
+      "name": "Suriatee Saikhol Rosli",
+      "company": "PETRONAS Group Technical Solutions",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
+      ],
+      "notes": "Historical conference biography, November 2023; current appointment unconfirmed.",
+      "evidence": {
+        "verified_role": "Staff Electrical Engineer, Group Technical Solutions",
+        "verified_discipline": "Electrical engineering; electric drive condition assessment",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/93.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical conference biography, November 2023; current appointment unconfirmed.",
+        "evidence_summary": "The author biography on proceedings page 362 describes the staff electrical engineering position and technical support for operating units, including refinery and LNG projects.",
+        "identity_match_basis": "Exact name, corporate affiliation and queued email on the paper; individual biography supplies title."
+      }
+    },
+    {
+      "email": "uthayaraja.mariappan@petronas.com",
+      "name": "Uthayaraja Mariappan",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "notes": "Undated official team listing checked at research time; current appointment not independently confirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated official team listing checked at research time; current appointment not independently confirmed.",
+        "evidence_summary": "The public PETRONAS engineering data management team page lists the individual as an executive supporting projects.",
+        "identity_match_basis": "Exact name and existing corporate email appear next to the title."
+      }
+    },
+    {
+      "email": "haroon.s.kheshgi@exxonmobil.com",
+      "name": "Haroon Kheshgi",
+      "company": "ExxonMobil Research and Engineering",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.nationalacademies.org/projects/DELS-BASC-12-02/event/6807",
+        "https://link.springer.com/article/10.1007/s11027-012-9391-5",
+        "https://www.agci.org/people/0034x000013tCM3AAM/haroon-kheshgi"
+      ],
+      "notes": "Historical National Academies biography in 2013 assessment context; current employment unconfirmed.",
+      "evidence": {
+        "verified_role": "Global Climate Change Science Program Leader, Corporate Strategic Research",
+        "verified_discipline": "Climate science and carbon management research",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.nationalacademies.org/projects/DELS-BASC-12-02/event/6807",
+        "verified_role_source_date": "2013",
+        "role_verification_status": "Historical National Academies biography in 2013 assessment context; current employment unconfirmed.",
+        "evidence_summary": "The institutional biography identifies the research leadership position and describes climate science and emissions mitigation research.",
+        "identity_match_basis": "Name including middle initial, ExxonMobil research organization and carbon capture context match the queued paper."
+      }
+    },
+    {
+      "email": "jeffrey.k.kovacs@exxonmobil.com",
+      "name": "Jeff Kovacs",
+      "company": "ExxonMobil Chemical Company",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf"
+      ],
+      "notes": "Historical third-party plant directory, May 2018; current employment unconfirmed.",
+      "evidence": {
+        "verified_role": "EHS Manager, Baytown Olefins",
+        "verified_discipline": "Environmental, health and safety management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+        "verified_role_source_date": "2018-05",
+        "role_verification_status": "Historical third-party plant directory, May 2018; current employment unconfirmed.",
+        "evidence_summary": "The plant contact table identifies the EHS manager for environmental and safety functions.",
+        "identity_match_basis": "Exact name, employer, plant and queued email are listed together."
+      }
+    },
+    {
+      "email": "justin.rahamut@shell.com",
+      "name": "Justin Rahamut",
+      "company": "Shell Trinidad and Tobago",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://tt.bold.pro/my/60c3-260103155639"
+      ],
+      "notes": "Indexed resume reference reports a Shell Trinidad engineering manager title and matching email, but the opened page no longer exposes the named reference. LinkedIn directory confirms only name and Shell association. Seek independent dated employer or speaker biography."
+    },
+    {
+      "email": "lei.jin@exxonmobil.com",
+      "name": "Lei Jin",
+      "company": "ExxonMobil Technology and Engineering",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://link.springer.com/article/10.1007/s00603-024-04124-w",
+        "https://www.linkedin.com/in/leijin2"
+      ],
+      "notes": "Publisher confirms exact email and employer for 2024 geomechanics research, but does not state a professional appointment. Indexed LinkedIn describes scientific expertise, not an ExxonMobil title; direct page unavailable. Seek dated geomechanics speaker bio."
+    },
+    {
+      "email": "matt.reeves@exxonmobil.com",
+      "name": "Matt Reeves",
+      "company": "ExxonMobil Chemical Company",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://lowcarbon.exxonmobil.com/about-us/leadership-team/matt-reeves",
+        "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf"
+      ],
+      "notes": "Undated official employer leadership biography; prior Baytown role historical.",
+      "evidence": {
+        "verified_role": "Vice President, Technology, Low Carbon Solutions",
+        "verified_discipline": "Low-carbon technology development and engineering management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://lowcarbon.exxonmobil.com/about-us/leadership-team/matt-reeves",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated official employer leadership biography; prior Baytown role historical.",
+        "evidence_summary": "Employer leadership page identifies the technology VP and describes his earlier Baytown Olefins technical management and chemical technology assignments.",
+        "identity_match_basis": "Full name and Baytown chemical company career agree with the 2018 plant directory, which includes the existing email."
+      }
+    },
+    {
+      "email": "passaworns@pttep.com",
+      "name": "Passaworn Silakorn",
+      "company": "PTTEP",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.spe-events.org/workshop/integrated-asset-integrity-management/technical-programme"
+      ],
+      "notes": "Advertised SPE workshop role, April 2026; current appointment unconfirmed.",
+      "evidence": {
+        "verified_role": "Senior Engineer, Inspection",
+        "verified_discipline": "Asset integrity and inspection",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.spe-events.org/workshop/integrated-asset-integrity-management/technical-programme",
+        "verified_role_source_date": "2026-04",
+        "role_verification_status": "Advertised SPE workshop role, April 2026; current appointment unconfirmed.",
+        "evidence_summary": "The workshop technical programme lists the named PTTEP inspection engineer as a speaker in asset integrity.",
+        "identity_match_basis": "Exact full name and PTTEP match the queued corrosion research context."
+      }
+    },
+    {
+      "email": "rapheephanl@pttep.com",
+      "name": "Rapheephan Laochamroonvorapongse",
+      "company": "PTTEP",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/ptt-exploration-and-production-pcl/person/rapheephan-laochamroonvorapongse",
+        "https://link.springer.com/article/10.1007/s13202-024-01917-1"
+      ],
+      "notes": "Undated, explicitly unverified third-party profile; research specialty and employer corroborated, title not independently confirmed.",
+      "evidence": {
+        "verified_role": "Senior Reservoir Engineer (EOR Team)",
+        "verified_discipline": "Reservoir engineering and enhanced oil recovery",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/ptt-exploration-and-production-pcl/person/rapheephan-laochamroonvorapongse",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated, explicitly unverified third-party profile; research specialty and employer corroborated, title not independently confirmed.",
+        "evidence_summary": "The third-party listing reports a senior reservoir role; the publisher's 2025 article corroborates PTTEP affiliation and enhanced oil recovery research, but not the rank.",
+        "identity_match_basis": "Exact distinctive name and PTTEP affiliation; journal correspondence lists the existing email."
+      }
+    },
+    {
+      "email": "sandra.jurkova@exxonmobil.com",
+      "name": "Sandra Jurkova",
+      "company": "ExxonMobil",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cz.linkedin.com/in/sandra-jurkova"
+      ],
+      "notes": "Historical self-reported employment dates in public indexed LinkedIn profile; direct profile and older recruitment notice inaccessible.",
+      "evidence": {
+        "verified_role": "Recruiting Advisor, ExxonMobil (November 2017–December 2021)",
+        "verified_discipline": "Talent acquisition and recruitment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://cz.linkedin.com/in/sandra-jurkova",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical self-reported employment dates in public indexed LinkedIn profile; direct profile and older recruitment notice inaccessible.",
+        "evidence_summary": "Indexed experience entry describes recruitment for Czech, Hungarian and Italian markets, rather than engineering practice.",
+        "identity_match_basis": "Exact name and ExxonMobil recruitment context agree with queued Italian recruitment lead; no current ExxonMobil affiliation asserted."
+      }
+    },
+    {
+      "email": "stephen.varghese@shell.com",
+      "name": "Stephen Varghese",
+      "company": "Shell India Markets Private Limited",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://in.linkedin.com/in/stephen-varghese",
+        "https://conferences.enbis.org/event/32/contributions/618/",
+        "https://www.shell.com/what-we-do/digitalisation/digitalisation-in-action/research-publications.html"
+      ],
+      "notes": "Undated indexed self-description, direct LinkedIn page unavailable; dated Shell research corroborates specialty.",
+      "evidence": {
+        "verified_role": "Data Science Researcher",
+        "verified_discipline": "Industrial data science and process sensor analytics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://in.linkedin.com/in/stephen-varghese",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated indexed self-description, direct LinkedIn page unavailable; dated Shell research corroborates specialty.",
+        "evidence_summary": "Public indexed profile describes data science research at Shell; ENBIS conference records and Shell's research list establish participation in LNG leak detection using sensor data.",
+        "identity_match_basis": "Full name and Shell employer match the 2023 conference author entry for Shell India."
+      }
+    },
+    {
+      "email": "tanethp@pttep.com",
+      "name": "Taneth Puncreobutr",
+      "company": "PTTEP",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.mtec.or.th/msat-9/files/msat-9-abstract-book-add-canclled.pdf"
+      ],
+      "notes": "Conference abstract book inaccessible. Alternative indexed research results identify a co-author on offshore corrosion modelling but do not identify a job title or independently confirm appointment. Seek PTTEP or SPE biography."
+    },
+    {
+      "email": "yunlong.zhang@exxonmobil.com",
+      "name": "Yunlong Zhang",
+      "company": "ExxonMobil Research and Engineering",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://tcsuh.com/post/news_events/jointseminar/797/"
+      ],
+      "notes": "Historical university seminar biography, April 2024; current title unconfirmed.",
+      "evidence": {
+        "verified_role": "Project leader and manager, ExxonMobil Technology and Engineering; previously Staff Scientist",
+        "verified_discipline": "Hydrocarbon science and petroleum chemistry",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://tcsuh.com/post/news_events/jointseminar/797/",
+        "verified_role_source_date": "2024-04-12",
+        "role_verification_status": "Historical university seminar biography, April 2024; current title unconfirmed.",
+        "evidence_summary": "The university seminar biography identifies his Houston project leadership position after a staff scientist role and describes petroleum molecular science expertise.",
+        "identity_match_basis": "Exact name, ExxonMobil research organization and hydrocarbon chemistry subject agree with queued publication context."
+      }
+    }
+  ]
+}
