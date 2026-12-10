@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T09:40:56Z",
+  "updated_at": "2026-12-10T10:00:36Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -433,7 +433,10 @@
       "historical_organisation": "MRCSB",
       "name": "Siti Nur Shahidah Zaman Shah",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "aadrin_azly@petronas.com": {
       "historical_department": "CDO/DIGITAL",
@@ -553,7 +556,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdel Aziz Hussein Izzeldin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "TP Staff Engineer, Instrumentation and Control, PETRONAS (listed for MEICA Expo 2027)",
+      "verified_discipline": "Instrumentation and control engineering",
+      "classification": "Core I&C",
+      "role_verification_status": "Official organiser's prospective speaker listing; appointment and participation not independently confirmed.",
+      "evidence_summary": "The event organiser explicitly attributes the technical staff engineering title and PETRONAS affiliation to this named speaker.",
+      "identity_match_basis": "Exact distinctive full name, company and technical discipline match the queued record.",
+      "verified_role_source": "https://meicaexpo.com/speakers",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "abdel aziz hussein izzeldin|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "abdfahim.fauzi@petronas.com": {
       "historical_department": "Unspecified",
@@ -2373,7 +2394,10 @@
       "name": "Ahmad Helmi Abd Hadi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "ahmadhurairah_jaafar@petronas.com": {
       "historical_department": "TSD/PRPC UF",
@@ -3166,7 +3190,10 @@
       "historical_organisation": "PC INA",
       "name": "Nik Ahmad Aiman B Nik Kamaluddin",
       "company": "PC INA",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T09:58:57Z"
     },
     "aiman.shahrom@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -5002,7 +5029,10 @@
       "name": "Amirrul Afiq Azizan",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "amirsafwan.zawawi@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6849,7 +6879,10 @@
       "name": "Siti Asfarina Nizamuddin",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "ashafiq.hashim@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -9918,7 +9951,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Bakar B Osman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "bakarsi@petronas.com": {
       "historical_department": "GP/PETH",
@@ -11746,7 +11782,10 @@
       "name": "Dhiya Batrisyia Rosmadi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T09:58:57Z"
     },
     "dhoniriki.ano@petronas.com.my": {
       "historical_department": "SKA/Upstream",
@@ -13289,7 +13328,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Fahim Ibrahim Yim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "fahmi.amri@petronas.com": {
       "historical_department": "MTNC/PC DERV",
@@ -14049,7 +14091,10 @@
       "historical_organisation": "MRCSB",
       "name": "Faizul B Suboh",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "faizulaffian.h@petronas.com": {
       "historical_department": "EDX-FSS/DIGITAL",
@@ -15008,7 +15053,10 @@
       "historical_organisation": "MRCSB",
       "name": "Farid Shalaby B Zainal",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "faridulistakwa_mnor@petronas.com": {
       "historical_department": "HSE/PC DERV",
@@ -15796,7 +15844,10 @@
       "historical_organisation": "PRPC",
       "name": "Feisal B A Ghani",
       "company": "PRPC",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "feizal@petronas.com": {
       "historical_organisation": "PPMSB / PETRONAS GTS historical",
@@ -24462,7 +24513,25 @@
       "historical_organisation": "PEPSB",
       "name": "Khalid B Abu Naim",
       "company": "PEPSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Manager, Instrumentation and Control, PETRONAS (reported 2017–2023); later Senior Manager, Technical Excellence & Engineering Strategy (reported)",
+      "verified_discipline": "Instrumentation and control / engineering strategy",
+      "classification": "Core I&C",
+      "role_verification_status": "Third-party career history dated by update date; current appointment not independently verified.",
+      "evidence_summary": "The listing explicitly gives prior I&C engineering and management functions and a later technical excellence appointment.",
+      "identity_match_basis": "Distinctive full name after removing patronymic and PETRONAS group context agree; no claim of a present PEPSB appointment.",
+      "verified_role_source": "https://www.signalhire.com/profiles/khalid-abu-naim%27s-email/202513803",
+      "verified_role_source_date": "2026-10-25",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "khalid abu naim|pepsb",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "khalid_kassim@petronas.com": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -25022,7 +25091,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Lamin B Yusoff",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "lani.pudai@petronas.com": {
       "historical_department": "MLNG/GAS",
@@ -26396,7 +26468,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Aizad Hj Mohamad Amri",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "maizaharazri_masri@petronas.com.my": {
       "historical_department": "P&F/PLC",
@@ -27692,7 +27767,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Maulana B Razali",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "maungmyothant@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -28436,7 +28514,25 @@
       "historical_organisation": "MRCSB",
       "name": "M Faez Zulkepli",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Instrument (Measurement) Engineer, MRCSB (reported)",
+      "verified_discipline": "Measurement and instrumentation",
+      "classification": "Core I&C",
+      "role_verification_status": "Third-party listing dated by its update date; current employment not independently reconfirmed.",
+      "evidence_summary": "Listing attributes the measurement engineering role to this professional at Malaysian Refining Company; indexed professional profile also describes instrumentation engineering.",
+      "identity_match_basis": "Expanded Mohd Faez Zulkepli and exact refinery employer match the existing record.",
+      "verified_role_source": "https://www.signalhire.com/profiles/mohd-faez-zulkepli%27s-email/181666753",
+      "verified_role_source_date": "2026-09-22",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "m faez zulkepli|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "mfahmi.ahamid@petronas.com.my": {
       "historical_organisation": "PETRONAS historical domain",
@@ -30636,7 +30732,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Najmi Abd Halim",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "mnajmuddin.amirnazri@petronas.com": {
       "historical_department": "Unspecified",
@@ -30844,7 +30943,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Nizaam B Ismail",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "mnizam.ahma@petronas.com": {
       "historical_department": "Unspecified",
@@ -30972,7 +31074,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Nurulhuda B M Saleh",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "moerwadi.ajinoegroh@petronas.com": {
       "historical_department": "Unspecified",
@@ -32824,7 +32929,25 @@
       "historical_organisation": "MRCSB",
       "name": "M Syahidan Shaari",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Instrument Specialist, PETRONAS (reported)",
+      "verified_discipline": "Instrumentation and industrial control systems",
+      "classification": "Core I&C",
+      "role_verification_status": "Reported role in dated third-party profile, corroborated by indexed self-description; current employment not independently reconfirmed.",
+      "evidence_summary": "The listing describes an Instrument Specialist and prior instrumentation engineering work; the indexed professional profile describes DCS and PLC project experience.",
+      "identity_match_basis": "Full name matches after expanding M; PETRONAS group and instrumentation context match the existing record.",
+      "verified_role_source": "https://www.signalhire.com/profiles/mohd-syahidan-shaari%27s-email/174604392",
+      "verified_role_source_date": "2026-11-02",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "m syahidan shaari|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "msyahir.abdolsalam@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -35834,7 +35957,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nge Kiat Soon",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "ngu.chingsiong@petronas.com.my": {
       "historical_department": "MLNG/GAS",
@@ -43116,7 +43242,10 @@
       "historical_organisation": "MRCSB",
       "name": "Rizqin Naim Rizal",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T09:58:57Z"
     },
     "rizuanatan@petronas.com": {
       "historical_department": "DE-ERP/DIGITAL",
@@ -45036,7 +45165,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Sani B Ahmad",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "sanisahsoed@petronas.com": {
       "historical_department": "MPM/Upstream",
@@ -45452,7 +45584,10 @@
       "historical_organisation": "MRCSB",
       "name": "Sazli B Salam",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "schazeril_shamsuddin@petronas.com": {
       "historical_department": "Transformation/PCGB",
@@ -46076,7 +46211,10 @@
       "historical_organisation": "PPMSB",
       "name": "Shahrizal B Saad",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "shahrizan.sahri@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -46668,7 +46806,10 @@
       "historical_organisation": "MRCSB",
       "name": "Khairul Shariman B Kalid",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "shariman_daud@petronas.com.my": {
       "historical_department": "AUS/GAS",
@@ -46780,7 +46921,25 @@
       "historical_organisation": "MRCSB",
       "name": "Ahmad Sharman B Sharif",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Instrument & Control, MRCSB (reported 2018–2023); later Head Instrument, PRefChem (reported)",
+      "verified_discipline": "Instrumentation and control / measurement",
+      "classification": "Core I&C",
+      "role_verification_status": "Third-party career history, independently unconfirmed; role periods reported by the listing, not source publication dates.",
+      "evidence_summary": "The public listing gives a historical MRCSB I&C leadership appointment and later PRefChem instrumentation leadership; the unverified organisation listing corroborates the latter title.",
+      "identity_match_basis": "Full name in listing context and separate PRefChem roster; MRCSB role aligns with original employer.",
+      "verified_role_source": "https://contactout.com/ahmad-sharman-sharif-93928",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "ahmad sharman sharif|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "sharmeeze.basar@petronas.com.my": {
       "historical_department": "DE-PS/DIGITAL",
@@ -46888,7 +47047,10 @@
       "historical_organisation": "PRPC",
       "name": "M Sharuddin B M Nasir",
       "company": "PRPC",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "sharveen.maharaj@engenoil.com": {
       "historical_department": "Unspecified",
@@ -47800,7 +47962,10 @@
       "historical_organisation": "MRCSB",
       "name": "Siti Nor Ain Sulaiman",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T09:58:57Z"
     },
     "sitinorlian.mshkery@petronas.com.my": {
       "historical_department": "FOSP/PETCO",
@@ -48680,7 +48845,10 @@
       "historical_organisation": "PC INA",
       "name": "Suhaimi B Jumri",
       "company": "PC INA",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "suhana.samsudin@petronas.com": {
       "historical_department": "DE-ERP/DIGITAL",
@@ -50296,7 +50464,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Syukur B A Rahman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "t.mikalsen@shell.com": {
       "historical_organisation": "Shell",
@@ -51496,7 +51667,10 @@
       "historical_organisation": "MRCSB",
       "name": "Vijayan AL Muthusamy",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "vikrambhai.sorathia@petronas.com": {
       "historical_department": "DS/DIGITAL",
@@ -51624,7 +51798,10 @@
       "historical_organisation": "PRefChem",
       "name": "VR Harindran",
       "company": "PRefChem",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "vrajaraj.ramakrishna@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -51728,7 +51905,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Wahid B M Halim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T09:58:57Z"
     },
     "wahida_adzman@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -51992,7 +52172,25 @@
       "historical_organisation": "PC INA",
       "name": "W M Termizi B Sulaiman",
       "company": "PC INA",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, HSE Division, PETRONAS Chemicals Fertiliser Kedah (2019)",
+      "verified_discipline": "Health, safety and environment leadership",
+      "classification": "I&C-Related",
+      "role_verification_status": "Historical role documented by university centre event report; current employment and instrumentation specialty not reconfirmed.",
+      "evidence_summary": "The university centre's account explicitly identifies the PCFK HSE division head at its energy awareness event.",
+      "identity_match_basis": "Distinctive abbreviated full name matches the queued record and PETRONAS Chemicals group context; different historical site clearly labelled.",
+      "verified_role_source": "https://cetree.usm.my/index.php/media-2/berita/program-kesedaran-energy-efficiency-bersempena-hse-energy-day-petronas-chemicals-fertiliser-kedah-sdn-bhd-pcfk",
+      "verified_role_source_date": "2019",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "w m termizi sulaiman|pc ina",
+      "prior_classification": "Core I&C",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "wanmurzafar@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -55452,7 +55650,25 @@
       "historical_organisation": "PRPC",
       "name": "Zuraimi B M Idris",
       "company": "PRPC",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Business Sponsor, Engineering and Asset Integrity programme, PIC (2019)",
+      "verified_discipline": "Engineering and asset integrity programme leadership",
+      "classification": "I&C-Related",
+      "role_verification_status": "Dated official historical functional responsibility; permanent appointment and current employment not established.",
+      "evidence_summary": "PETRONAS names him as business sponsor for the engineering and asset integrity programme at the February 2019 Pengerang event.",
+      "identity_match_basis": "Exact abbreviated name in employer announcement and Pengerang engineering context match the PRPC directory record.",
+      "verified_role_source": "https://www.petronas.com/pic/news-resources/event/official-launch-picoat-self-regulation-system-psrs",
+      "verified_role_source_date": "2019-03-13",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "zuraimi m idris|prpc",
+      "prior_classification": "Core I&C",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "zurianazaini@petronas.com.my": {
       "historical_department": "HRM/PPTSB",
@@ -56612,7 +56828,25 @@
       "historical_organisation": "PRefChem",
       "name": "Nurhidayah Kamarudin",
       "company": "PRefChem",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Engineer (APC, PIMS & OTS), PRefChem (2023)",
+      "verified_discipline": "Advanced process control / process information and operator training systems",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role documented in original conference presentation; current employment not reconfirmed.",
+      "evidence_summary": "The 2023 presentation's speaker slide explicitly identifies her technical engineering appointment at PRefChem.",
+      "identity_match_basis": "Exact name, employer and existing corporate address appear together on the original slide; no email added.",
+      "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf#page=20",
+      "verified_role_source_date": "2023-10-25",
+      "checked_at": "2026-12-10T09:58:57Z",
+      "person_key": "nurhidayah kamarudin|prefchem",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T095857Z",
+      "first_supported_at": "2026-12-10T09:58:57Z",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T09:58:57Z"
     },
     "magus.magga@prefchem.com.my": {
       "historical_department": "Manager (Energy & Utilities)",
@@ -57056,7 +57290,10 @@
       "historical_organisation": "Malaysia LNG / PETRONAS",
       "name": "Vikneswaran Analagan",
       "company": "Malaysia LNG / PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "farhana.akaher@petronas.com": {
       "historical_department": "Technical Services — Advanced Process Control (publication affiliation)",
@@ -57064,7 +57301,10 @@
       "historical_organisation": "Malaysia LNG / PETRONAS",
       "name": "Izyan Farhana A Kaher",
       "company": "Malaysia LNG / PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T09:58:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T09:58:57Z"
     },
     "benjaminkueh.wei@petronas.com": {
       "historical_department": "Loss Prevention Asia research author",
