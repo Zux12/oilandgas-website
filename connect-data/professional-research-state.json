@@ -1239,6 +1239,222 @@
       ],
       "notes": "Searches using short and extended names and conference context found plausible MRCSB static-equipment professional; no direct source linking the full queued name to exact role. Conference report unavailable. No alias merger.",
       "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "fadzlde@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T06:58:53Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/cidb-malaysia_cidbmalaysia-petronas-malaysiamadani-activity-7302580345105747968-d-G2"
+      ],
+      "notes": "The dated role is at PP(T)SB, not the historical MRCSB company field; retain the existing company field and explicitly distinguish the historical appointment.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fahmi.misa@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://careercentre.umpsa.edu.my/index.php/li/documents/pdf/confirmation-of-placement-2022/97-confirmation-or-placement-july-august-oktober-01072022-08072022/file#page=166"
+      ],
+      "notes": "A 2022 university placement letter identifies a matching MRCSB addressee, but does not establish job title or specialty.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fahmi_narsri@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery variants yielded no reliable professional role source.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fairus.sabian@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable role found using name and PETRONAS/refinery variants.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faiz.hishamuddin@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable matching professional role in refinery or engineering results.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faiz.jaafarzahri@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No matching public professional role from full-name and engineering searches.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faiz_yusof@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Broad and employer-specific searches did not establish a matching professional role.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faizfarhan.fuard@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/faizfarhanfuard_had-the-chance-to-join-sdds-ofwp-network-activity-7074344485354172416-F7ka"
+      ],
+      "notes": "A public post by the matching full name describes participation in a PETRONAS network meeting and indexed LinkedIn results show affiliation, but no specific title is established.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faizuddin_zaki@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants did not establish the matching refinery professional; unrelated academic result excluded.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fakhrurrazi@petronas.com": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/"
+      ],
+      "notes": "Public professional profile is self-reported and undated; the listed start date is not the publication date. No current employment assertion.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "farahan_jabarullah@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ir.uitm.edu.my/id/eprint/80927/1/80927.pdf#page=19"
+      ],
+      "notes": "The 2022 UiTM industrial training report identifies a technical professional in the fractionation/distillation team; the report is not a current employer directory.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "farahdila_laziz@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Historical student membership result does not establish a refinery role.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "farhan_ismail@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammadfarhanismail"
+      ],
+      "notes": "A similar-name public engineering profile did not establish employment at PPMSB; no identity merge.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "farhani.zulhairi@petronas.com": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Matching university project confirms a name but not a professional refinery role.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "faridyh@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.sciopen.com/article/10.32604/sv.2023.045029?issn=1541-0161",
+        "https://my.linkedin.com/in/farid-yahya-bb866b210"
+      ],
+      "notes": "A journal article identifies M. Farid Yahya in MRCSB engineering and a profile lists PETRONAS; the sources do not explicitly state a professional job title. A similarly named Qatar professional is not assumed to be the same person.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "farouekfahlavi.kadir@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "No matching professional role located; unrelated similarly named results excluded.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fatini_shalahudin@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Professional society membership alone does not establish an employer or job title.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "fauziho@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable role established from name and MRCSB employer context.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "firdaus.ramli@petronas.com": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and MRCSB searches did not establish a reliable matching role.",
+      "research_run_id": "scheduled-20261210T065853Z"
+    },
+    "firdaus.ramli@petronas.com.my": {
+      "attempted_at": "2026-12-10T06:58:53Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T06:58:53Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Same full directory name and MRCSB affiliation; shared search outcome, no additional search counted.",
+      "research_run_id": "scheduled-20261210T065853Z",
+      "shared_research_with": "firdaus.ramli@petronas.com"
     }
   },
   "processed_batches": {
@@ -1246,7 +1462,8 @@
     "scheduled-20261210T020508Z": "fa565075da583f5ff5263cecf33707703537d9594b297f0f38b39fc895faf9c0",
     "scheduled-20261210T025929Z": "e1c8145ef2ff5d1e9a7728d61eae3489d3d201c822873ed501b99f58cf8ff8b7",
     "scheduled-20261210T035817Z": "7fe45adc83b6f4aeee59b9a3e896e7c6181925b49c511c15a2cb19294650ed63",
-    "scheduled-20261210T055856Z": "ba8991f6d3ce86cf93a0954e49e5c5cb810f142dd460b4d7b1e332fea1e55252"
+    "scheduled-20261210T055856Z": "ba8991f6d3ce86cf93a0954e49e5c5cb810f142dd460b4d7b1e332fea1e55252",
+    "scheduled-20261210T065853Z": "4540ded70edd91a3ea38803475e0ecf51d411be7a6a71c325d68adff5c4f4f96"
   },
   "runs": [
     {
@@ -1313,20 +1530,33 @@
       "ambiguous": 6,
       "supported": 2,
       "source_unavailable": 4
+    },
+    {
+      "run_id": "scheduled-20261210T065853Z",
+      "researched_at": "2026-12-10T06:58:53Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 20,
+      "applied": 20,
+      "queries_checked": 44,
+      "unique_source_urls_checked": 8,
+      "supported": 3,
+      "ambiguous": 4,
+      "source_unavailable": 0,
+      "no_match": 13
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T055856Z",
-    "researched_at": "2026-12-10T05:58:56Z",
+    "run_id": "scheduled-20261210T065853Z",
+    "researched_at": "2026-12-10T06:58:53Z",
     "researcher": "scheduled_web_research",
     "attempted": 20,
     "applied": 20,
-    "queries_checked": 57,
-    "unique_source_urls_checked": 15,
-    "no_match": 8,
-    "ambiguous": 6,
-    "supported": 2,
-    "source_unavailable": 4
+    "queries_checked": 44,
+    "unique_source_urls_checked": 8,
+    "supported": 3,
+    "ambiguous": 4,
+    "source_unavailable": 0,
+    "no_match": 13
   },
-  "updated_at": "2026-12-10T05:58:56Z"
+  "updated_at": "2026-12-10T06:58:53Z"
 }

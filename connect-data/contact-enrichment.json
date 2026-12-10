@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T06:00:01Z",
+  "updated_at": "2026-12-10T06:59:03Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -13149,7 +13149,25 @@
       "historical_organisation": "MRCSB",
       "name": "M Fazli B Deraman",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Managing Director / CEO, PETRONAS Penapisan (Terengganu) Sdn Bhd (March 2025)",
+      "verified_discipline": "Refinery executive management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "CIDB's official account identifies the MD/CEO leading a refinery delegation on 3 March 2025.",
+      "identity_match_basis": "The full name Mohd Fazli Bin Deraman matches the abbreviated directory name; the source identifies a PETRONAS refinery appointment, consistent with the directory's refining context. It does not establish the date of transfer from MRCSB.",
+      "verified_role_source": "https://www.linkedin.com/posts/cidb-malaysia_cidbmalaysia-petronas-malaysiamadani-activity-7302580345105747968-d-G2",
+      "verified_role_source_date": "2025-03-03",
+      "checked_at": "2026-12-10T06:58:53Z",
+      "person_key": "m fazli deraman|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T065853Z",
+      "first_supported_at": "2026-12-10T06:58:53Z",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T06:58:53Z"
     },
     "fadzli.sab@petronas.com.my": {
       "historical_department": "EVP_DOWNSTREAM/PETH",
@@ -13269,7 +13287,10 @@
       "historical_organisation": "MRCSB",
       "name": "Fahmi M Isa",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fahmi.radzuan@petronas.com.my": {
       "historical_department": "LEO/PLC",
@@ -13293,7 +13314,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Fahmi B Narsri",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fahmie.mnor@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -13453,7 +13477,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Fairus B Sabian",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fairuze_yahaya@petronas.com": {
       "historical_department": "SSO/Upstream",
@@ -13533,7 +13560,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Faiz Hishamuddin",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "faiz.jaafarzahri@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -13541,7 +13571,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Faiz B Jaafar Zahri",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "faiz.rustam@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -13597,7 +13630,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Faiz B M Yusof",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "faiz_zainal@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -13909,7 +13945,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Faiz Farhan M Fuard",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "faizuddin_zaki@petronas.com.my": {
       "historical_department": "PROD/PPMSB",
@@ -13917,7 +13956,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Faizuddin B A Zaki",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "faizul.dzubir@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -14149,7 +14191,25 @@
       "historical_organisation": "MRCSB",
       "name": "M Fakhrurrazi B M Salleh",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Staff Engineer, PETRONAS (self-reported profile)",
+      "verified_discipline": "Turbomachinery control and instrumentation maintenance",
+      "classification": "Core I&C",
+      "role_verification_status": "Undated self-reported professional profile; current employment not independently confirmed",
+      "evidence_summary": "The profile explicitly describes responsibility for refinery turbomachinery controls and instrumentation maintenance in Sungai Udang.",
+      "identity_match_basis": "The full name Mohd Fakhrurrazi Mohd Salleh matches the abbreviated record and the PETRONAS refinery location agrees with MRCSB context.",
+      "verified_role_source": "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T06:58:53Z",
+      "person_key": "m fakhrurrazi m salleh|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T065853Z",
+      "first_supported_at": "2026-12-10T06:58:53Z",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T06:58:53Z"
     },
     "fakhrurrazi@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -14389,7 +14449,25 @@
       "historical_organisation": "MRCSB",
       "name": "M Farahan B Mohammed Jabarullah - Ir. Ts.",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Technical Professional, Fractionation / Distillation Technical Support, MRCSB (April 2022)",
+      "verified_discipline": "Refinery process technology and technical support",
+      "classification": "I&C-Related",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "The report's week-nine entry explicitly states the supervisor's technical professional role and fractionation responsibilities within Technical Services Division.",
+      "identity_match_basis": "Full name and MRCSB employer appear in the report's cover and dated activity entry, matching the directory record.",
+      "verified_role_source": "https://ir.uitm.edu.my/id/eprint/80927/1/80927.pdf#page=19",
+      "verified_role_source_date": "2022-04",
+      "checked_at": "2026-12-10T06:58:53Z",
+      "person_key": "m farahan mohammed jabarullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T065853Z",
+      "first_supported_at": "2026-12-10T06:58:53Z",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T06:58:53Z"
     },
     "farahannida.a@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -14429,7 +14507,10 @@
       "historical_organisation": "MRCSB",
       "name": "Farah Dila Bt M Laziz",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "farahedura.abdkarim@petronas.com.my": {
       "historical_department": "ED/DIGITAL",
@@ -14692,7 +14773,10 @@
       "historical_organisation": "PPMSB",
       "name": "M Farhan B Ismail",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "farhana.mustafa@utp.edu.my": {
       "historical_department": "UTP",
@@ -14756,7 +14840,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nur Farhani Bt M Zulhairi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "farhannajmi.binabdulrahim@honeywell.com": {
       "historical_department": "Honeywell",
@@ -14876,7 +14963,10 @@
       "historical_organisation": "Malaysian Refining Company Sdn Bhd (MRCSB)",
       "name": "M Farid B Yahya",
       "company": "Malaysian Refining Company Sdn Bhd (MRCSB)",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fariha_yusoff@petronas.com.my": {
       "historical_department": "HRM/PETH",
@@ -15124,7 +15214,10 @@
       "historical_organisation": "MRCSB",
       "name": "Farouek Fahlavi B A Kadir",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "farouk.saad@petronas.com": {
       "historical_department": "GPU/PGB",
@@ -15324,7 +15417,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nurul Fatini Bt Shalahudin",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fatinnadiah.abdhami@petronas.com.my": {
       "historical_department": "DE-PS/DIGITAL",
@@ -15468,7 +15564,10 @@
       "historical_organisation": "MRCSB",
       "name": "Fauziah Bt Mohamad",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "fauzisd@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -15834,7 +15933,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Firdaus M Ramli",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "firdaus.ramli@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -15842,7 +15944,10 @@
       "historical_organisation": "MRCSB",
       "name": "M Firdaus M Ramli",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T06:58:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T06:58:53Z"
     },
     "firdaus_fadzil@petronas.com": {
       "historical_department": "GTS/PD&T",
