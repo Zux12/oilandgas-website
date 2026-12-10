@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T055856Z",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T05:58:56Z",
+  "records": [
+    {
+      "email": "azrifikri.mohamad@petronas.com.my",
+      "name": "Azri Fikri B Mohamad",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact name and employer plus PPMSB variant did not yield a relevant professional role."
+    },
+    {
+      "email": "azrin_mohamatdin@petronas.com.my",
+      "name": "A Azrin B Mohamat Din",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Mohamat and Mohamad Din spellings with PETRONAS/refinery; no corroborated role."
+    },
+    {
+      "email": "azrul_zahari@petronas.com",
+      "name": "Azrul B Zahari",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same-name results had unrelated employers; no reliable MRCSB role."
+    },
+    {
+      "email": "azrulnizam.ghafar@petronas.com.my",
+      "name": "Azrul Nizam Ghafar",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery searches did not reveal professional employer-role evidence."
+    },
+    {
+      "email": "bakeriwahab@petronas.com",
+      "name": "M Bakeri B Wahab",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Wahab/Wahab/my-0-Malaysia"
+      ],
+      "notes": "Indexed name entry did not establish employer or title."
+    },
+    {
+      "email": "balamurugan.krishna@petronas.com.my",
+      "name": "Balamurugan Krishnasamy",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same-name professional profiles had unrelated employers; no PPMSB role corroboration."
+    },
+    {
+      "email": "balasubramaniam.msu@petronas.com.my",
+      "name": "Bala Subramaniam M Suppiah",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/bala-subramaniam-m-suppiah-20856341"
+      ],
+      "notes": "Indexed profile matches employer and name, but exact employer-linked title not exposed and direct retrieval unavailable. Certification alone does not establish role."
+    },
+    {
+      "email": "bobina.bakli@petronas.com.my",
+      "name": "Bobina Bt Bakli",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Bakli"
+      ],
+      "notes": "Indexed directory matches MRCSB affiliation, not title; direct retrieval unavailable."
+    },
+    {
+      "email": "dannel.buyong@petronas.com.my",
+      "name": "Dannel Buyong",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dannel-buyong-895868201"
+      ],
+      "notes": "Indexed profile matches name and PETRONAS, but no position displayed and direct retrieval unavailable."
+    },
+    {
+      "email": "deeliban.jaiyarama@petronas.com.my",
+      "name": "Deeliban Jaiyaraman",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name plus PETRONAS and refinery searches found no usable professional role evidence."
+    },
+    {
+      "email": "eainanahris.matezam@petronas.com.my",
+      "name": "Eaina Nahrisha Mat Ezam",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/eaina-nahrisha-mat-ezam%27s-email/181810807"
+      ],
+      "notes": "Secondary directory reports a role but the individual source could not be directly retrieved; no independently corroborated title accepted."
+    },
+    {
+      "email": "eddya@petronas.com.my",
+      "name": "Eddy Azrai B Ariffin",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://www.akademiabaru.com/doc/ARFMTSV56_N1_P78_87.pdf",
+        "https://mediacomz.com/2026/11/20/7th-tank-terminal-asia-2026-conference-report/"
+      ],
+      "notes": "Technical publication search establishes MRCSB author affiliation, not job title. Conference report retrieval unavailable; no role inferred from paper topic."
+    },
+    {
+      "email": "edzadzul.mnoor@petronas.com.my",
+      "name": "M Edzadzul M Noor",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022",
+        "https://my.linkedin.com/in/mohd-edzadzul-mohd-noor-16421195"
+      ],
+      "notes": "Certification list gives a longer similar name and MRCSB affiliation; another name match has another employer. Certification is not a job title and identity is not resolved."
+    },
+    {
+      "email": "ehsannawan_hashim@petronas.com.my",
+      "name": "Ehsannawan B Hashim",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://pdfcoffee.com/syah-hafiz-sit-report-ppm-pdf-free.html",
+        "https://www.signalhire.com/profiles/ehsannawan-hashim/210165419"
+      ],
+      "notes": "Dated 2014 training report explicitly identifies the mechanical project engineer and refinery department; later secondary profile corroborates the mechanical/project background. No current role claimed.",
+      "evidence": {
+        "verified_role": "Project Engineer (Mechanical), Project Engineering & Services Department, PP(M)SB (2014)",
+        "verified_discipline": "Mechanical project engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://pdfcoffee.com/syah-hafiz-sit-report-ppm-pdf-free.html",
+        "verified_role_source_date": "2014-04-04",
+        "role_verification_status": "Historical role documented in a dated training report reproduced on a third-party site; current employment unconfirmed",
+        "evidence_summary": "The supervisor designation in the dated training report identifies the mechanical project engineering function.",
+        "identity_match_basis": "Exact distinctive full name and refinery employer group match the MRCSB record; department is consistent with existing PESD/MRCSB entry.",
+        "secondary_sources": [
+          {
+            "url": "https://www.signalhire.com/profiles/ehsannawan-hashim/210165419",
+            "source_date": "2023-07-26",
+            "summary": "Secondary professional directory independently lists project engineering and mechanical static work; current title not independently verified."
+          }
+        ]
+      }
+    },
+    {
+      "email": "elliza_haris@petronas.com.my",
+      "name": "Elliza Bt Haris Fadzillah",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full-name and refinery variants did not yield reliable professional role evidence."
+    },
+    {
+      "email": "elyana_rashid@petronas.com.my",
+      "name": "Elyana Bt A Rashid",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/elyana-hse-ppmsb-3954a351"
+      ],
+      "notes": "Short-name HSE profile has refinery context but insufficient full-name and exact role corroboration."
+    },
+    {
+      "email": "erni_myusop@petronas.com.my",
+      "name": "Erni Yusliana Bt Md Yusop",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants and refinery planning searches returned no corroborated role."
+    },
+    {
+      "email": "evon_tan@petronas.com.my",
+      "name": "Evon Tan Fang Lin",
+      "company": "PPMSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pulse/visit-petronas-tharshinye-soomaran-she-her-"
+      ],
+      "notes": "IChemE country manager's dated visit report explicitly identifies this person as Technical Professional Staff. Specific technical discipline not stated.",
+      "evidence": {
+        "verified_role": "Technical Professional Staff, PETRONAS Group Technical Solutions (September 2022)",
+        "verified_discipline": "Technical professional; specific discipline not stated",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.linkedin.com/pulse/visit-petronas-tharshinye-soomaran-she-her-",
+        "verified_role_source_date": "2022-10-18",
+        "role_verification_status": "Dated historical role reported by a participant in the IChemE visit; specialty and current employment unconfirmed",
+        "evidence_summary": "The report on the 20 September 2022 visit names the professional as a member of the GTS team and states the staff-level technical designation.",
+        "identity_match_basis": "Exact full name Evon Tan Fang Lin and PETRONAS group context match the existing PPMSB entry; historical business unit is not presumed current."
+      }
+    },
+    {
+      "email": "fadzilharman@petronas.com",
+      "name": "Fadzil Harman Shah B M Johar - Ts.",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-fadzil-johar-63946524"
+      ],
+      "notes": "Shortened-name MRCSB profile and third-party role listings are plausible, but full-name identity and exact title not independently established. Direct profile unavailable."
+    },
+    {
+      "email": "fadzilharman@petronas.com.my",
+      "name": "Fadzil Harman Shah",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-fadzil-johar-63946524",
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://mediacomz.com/2026/11/20/7th-tank-terminal-asia-2026-conference-report/"
+      ],
+      "notes": "Searches using short and extended names and conference context found plausible MRCSB static-equipment professional; no direct source linking the full queued name to exact role. Conference report unavailable. No alias merger."
+    }
+  ]
+}
