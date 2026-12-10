@@ -1,0 +1,833 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T165716Z-operator-role40",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T16:57:16Z",
+  "records": [
+    {
+      "email": "ghulam.farooq@aramco.com",
+      "name": "Ghulam Farooq",
+      "company": "Saudi Aramco",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.controlglobal.com/measure/pressure/article/11294762/how-to-size-and-select-your-next-pressure-relief-valve",
+        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Instrument Engineer, Process and Control Systems Department",
+        "verified_discipline": "Instrumentation, relief and control valves, gas detection",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.controlglobal.com/measure/pressure/article/11294762/how-to-size-and-select-your-next-pressure-relief-valve",
+        "verified_role_source_date": "2020-11-04",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "The trade journal's author biography identifies an Aramco instrument engineer specialising in valve and detector applications.",
+        "identity_match_basis": "Byline and employer match; ISA author biography independently matches the queued identity and mailbox."
+      }
+    },
+    {
+      "email": "j.yu@shell.com",
+      "name": "Jie Yu",
+      "company": "Shell Global Solutions (US)",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/aic.11515"
+      ],
+      "outcome": "no_match",
+      "notes": "Wiley article confirms 2008 corresponding authorship and Shell affiliation. Full-name and process engineering search variants did not establish an employment title; authorship is not treated as a job."
+    },
+    {
+      "email": "jason.lookyee@shell.com",
+      "name": "Jason Look Yee",
+      "company": "Shell Trinidad and Tobago",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://tt.linkedin.com/in/jason-look-yee-8a938b11",
+        "https://tt.bold.pro/my/60c3-260103155639"
+      ],
+      "outcome": "supported",
+      "notes": "Self-reported indexed profile; undated and current formal appointment unconfirmed.",
+      "evidence": {
+        "verified_role": "Electrical, Instrument and Controls Systems Engineer (self-described)",
+        "verified_discipline": "Electrical, instrumentation and control systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://tt.linkedin.com/in/jason-look-yee-8a938b11",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported indexed profile; undated and current formal appointment unconfirmed.",
+        "evidence_summary": "Indexed public profile describes an EIC systems engineer with Shell experience in Trinidad. An indexed professional reference lists a controls and instrument specialist title, but that title was not visible on the directly opened reference page.",
+        "identity_match_basis": "Exact full name and Shell Trinidad context; reference index also matches the existing mailbox."
+      }
+    },
+    {
+      "email": "mark.j.brower@exxonmobil.com",
+      "name": "Mark Brower",
+      "company": "ExxonMobil Chemical Company",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Instrumentation Planner, Baytown Olefins",
+        "verified_discipline": "Instrumentation maintenance planning",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf",
+        "verified_role_source_date": "2018",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "Industrial Info's 2018 Baytown unit profile lists the individual as its instrumentation planner.",
+        "identity_match_basis": "Name, employer, plant and existing corporate mailbox match directly."
+      }
+    },
+    {
+      "email": "saleh.ghamdi.28@aramco.com",
+      "name": "Saleh M. AlGhamdi",
+      "company": "Saudi Aramco",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
+      ],
+      "outcome": "supported",
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Instrument Engineer",
+        "verified_discipline": "Gas detection, vibration monitoring, wireless instrumentation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection",
+        "verified_role_source_date": "2021-04",
+        "role_verification_status": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+        "evidence_summary": "ISA's indexed author biography expressly identifies an instrument engineer with these specialties.",
+        "identity_match_basis": "Full name and existing Aramco mailbox in the author biography; similar-name LinkedIn result not merged."
+      }
+    },
+    {
+      "email": "ashutosh.tewari@exxonmobil.com",
+      "name": "Ashutosh Tewari",
+      "company": "ExxonMobil Research and Engineering",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646",
+        "https://gmd.copernicus.org/articles/18/9279/2025/gmd-18-9279-2025-relations.html",
+        "https://www.linkedin.com/in/ashutosh-tewari-74850b15"
+      ],
+      "outcome": "supported",
+      "notes": "Historical ExxonMobil role; 2025 source reports subsequent Amazon affiliation.",
+      "evidence": {
+        "verified_role": "Senior Researcher, Corporate Strategic Research (historical ExxonMobil role)",
+        "verified_discipline": "Machine learning, production surveillance and flow estimation",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646",
+        "verified_role_source_date": "2018",
+        "role_verification_status": "Historical ExxonMobil role; 2025 source reports subsequent Amazon affiliation.",
+        "evidence_summary": "The 2018 paper's biography states he joined ExxonMobil in 2015 as a senior researcher in hydrocarbon exploration and production technologies. A 2025 publication lists a subsequent Amazon affiliation.",
+        "identity_match_basis": "Exact name and ExxonMobil mailbox in paper; later publisher author affiliation confirms identity."
+      }
+    },
+    {
+      "email": "hsu.chiang@exxonmobil.com",
+      "name": "Hsu Chiang",
+      "company": "ExxonMobil Technology and Engineering",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cheme-show.com/agenda/",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/mren.202200029",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/mren.202200067"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Polymer Process Development and Scale-up Team Lead",
+        "verified_discipline": "Polymer process engineering and scale-up",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://cheme-show.com/agenda/",
+        "verified_role_source_date": "2023-11-29",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "The 2023 conference agenda identifies the ExxonMobil speaker and his process development leadership title.",
+        "identity_match_basis": "Exact name and ExxonMobil technical context; separate Wiley result identifies the same name at the technology division."
+      }
+    },
+    {
+      "email": "khalid.usail@aramco.com",
+      "name": "Khalid Y. Alusail",
+      "company": "Saudi Aramco",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://www.automation.com/article/secure-industrial-automation-and-control-systems"
+      ],
+      "outcome": "source_unavailable",
+      "notes": "ISA and its mirrored article could not be opened directly; indexed biographies identify the plants network department but no exact job title. Alternative name/department query did not establish a title."
+    },
+    {
+      "email": "mohammed.saeed.4@aramco.com",
+      "name": "Mohammed A. Al-Saeed",
+      "company": "Saudi Aramco",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://www.automation.com/article/secure-industrial-automation-and-control-systems"
+      ],
+      "outcome": "supported",
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Network and Systems Specialist, Process and Control Systems Department",
+        "verified_discipline": "Industrial plant networks and IT/OT",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "verified_role_source_date": "2016",
+        "role_verification_status": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+        "evidence_summary": "ISA's indexed author biography describes a specialist in the plants network unit with IT/OT experience.",
+        "identity_match_basis": "Exact full name, employer and queued mailbox in indexed author entry; similarly named mechanical inspection engineer excluded."
+      }
+    },
+    {
+      "email": "mohan.kalyanaraman@exxonmobil.com",
+      "name": "Mohan Kalyanaraman",
+      "company": "ExxonMobil Research and Engineering",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "https://stage.arcweb.com/events/arc-industry-forum-asia-2022",
+        "https://www.arcweb.com/events/arc-industry-forum-asia-2023-india-event-presentations"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Technology Acquisition Advisor, Strategic Planning",
+        "verified_discipline": "Open process automation technology acquisition",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "verified_role_source_date": "2020",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "The special report's author biography states the ExxonMobil advisory title; the ARC conference biography also describes outreach leadership in the Open Process Automation Forum.",
+        "identity_match_basis": "Exact name, employer and corporate mailbox in the report."
+      }
+    },
+    {
+      "email": "onno.denoord@shell.com",
+      "name": "Onno E. de Noord",
+      "company": "Shell Global Solutions International",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://dutchchemometricssociety.nl/news?start=11",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/cem.933",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/cem.2453"
+      ],
+      "outcome": "supported",
+      "notes": "Historical Shell role; the 2017 biography explicitly reports retirement.",
+      "evidence": {
+        "verified_role": "Principal Research Scientist, Shell Global Solutions (retired by 2017)",
+        "verified_discipline": "Process analytical chemistry and chemometrics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://dutchchemometricssociety.nl/news?start=11",
+        "verified_role_source_date": "2017-05-12",
+        "role_verification_status": "Historical Shell role; the 2017 biography explicitly reports retirement.",
+        "evidence_summary": "The professional society's 2017 biography reports retirement from the Shell principal research scientist role and subsequent data analysis consultancy.",
+        "identity_match_basis": "Name and Shell Amsterdam research context match the 2005 journal article and 2012 publication."
+      }
+    },
+    {
+      "email": "soliman.walaie@aramco.com",
+      "name": "Soliman Al-Walaie",
+      "company": "Saudi Aramco",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://events.vtools.ieee.org/m/228981",
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://onegiantleap.com/2026-speakers/soliman-al-walaie"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Senior Engineering Consultant, Inspection Department",
+        "verified_discipline": "Industrial networks, SCADA, UAV and robotics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://events.vtools.ieee.org/m/228981",
+        "verified_role_source_date": "2020-04",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEEE's event biography describes the engineering consultant's industrial network and robotics technical remit. Earlier ISA biography documents a communications engineering role; a 2026 advertised speaker listing uses broader titles.",
+        "identity_match_basis": "Exact name and Aramco industrial network specialty corroborate the 2016 ISA author biography and existing mailbox."
+      }
+    },
+    {
+      "email": "steve.bitar@exxonmobil.com",
+      "name": "Steve Bitar",
+      "company": "ExxonMobil Research and Engineering",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "https://www.aiche.org/community/bio/steve-bitar"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "R&D Program Manager",
+        "verified_discipline": "Open process automation and control systems R&D",
+        "classification": "Core I&C",
+        "verified_role_source": "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "verified_role_source_date": "2020",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "The special report identifies the R&D program manager; indexed AIChE biography explicitly describes automation advisory and distributed control system replacement work.",
+        "identity_match_basis": "Full name, ExxonMobil research organisation and queued mailbox in the report."
+      }
+    },
+    {
+      "email": "stijn.dewaele@exxonmobil.com",
+      "name": "Stijn de Waele",
+      "company": "ExxonMobil Research and Engineering",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Research Associate, Corporate Strategic Research",
+        "verified_discipline": "Signal processing, probabilistic estimation and production surveillance",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646",
+        "verified_role_source_date": "2018",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "The article biography describes research associate work in industrial signal and time-series analysis, including hydrocarbon surveillance.",
+        "identity_match_basis": "Exact name, ExxonMobil affiliation and existing mailbox on the paper."
+      }
+    },
+    {
+      "email": "mhaziq.hashim@petronas.com",
+      "name": "M Haziq Hashim",
+      "company": "Malaysian Refining Company / PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "https://www.linkedin.com/posts/haziqhashim_technology-petronas-oilandgas-activity-6987975794878763008-S1yU"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Senior Instrument and Control Engineer",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "Public CV lists a PETRONAS Melaka senior I&C position starting January 2019; his own MRCSB technology invitation independently corroborates employer context.",
+        "identity_match_basis": "Name and Melaka employment context match; LinkedIn post gives exact queued corporate mailbox."
+      }
+    },
+    {
+      "email": "rafiq.ramlee@petronas.com.my",
+      "name": "Mohd Rafiq Bin Ramlee",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://science.utm.my/undergraduate/list-of-employers/"
+      ],
+      "outcome": "no_match",
+      "notes": "UTM employer list confirms name, mailbox and PPMSB Analytical Technology Services department, but no individual job title. Full and shortened name searches returned no reliable professional title."
+    },
+    {
+      "email": "mutalib_ismail@petronas.com.my",
+      "name": "A Mutalib B Ismail",
+      "company": "PETRONAS",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://uevent.utp.edu.my/process-safety-implementation/",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Principal Process Safety Engineer; Head of GTS Process Safety section for Gas Assets",
+        "verified_discipline": "Process safety management and risk engineering",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://uevent.utp.edu.my/process-safety-implementation/",
+        "verified_role_source_date": "2024-05-13",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "UTP course biography explicitly documents principal engineer and gas assets section head responsibilities.",
+        "identity_match_basis": "Exact name and employer in course biography; 2022 symposium proceedings match corporate mailbox."
+      }
+    },
+    {
+      "email": "shukor_mahat@petronas.com.my",
+      "name": "A Shukor Bin Mahat",
+      "company": "PETRONAS",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Principal, Process Safety",
+        "verified_discipline": "Process safety and hazardous area classification",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability",
+        "verified_role_source_date": "2023-03-30",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "ARC webinar identifies him as PETRONAS process safety principal; symposium paper corroborates hazardous area work.",
+        "identity_match_basis": "Shortened name and employer match full name and mailbox in 2022 symposium proceedings."
+      }
+    },
+    {
+      "email": "rahim.norman@petronas.com",
+      "name": "Abdul Rahim Norman",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf#page=10",
+        "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Staff Engineer, Process Simulation & Optimisation",
+        "verified_discipline": "Process simulation, optimisation and digital plant analytics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf#page=10",
+        "verified_role_source_date": "2023-10-25",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "PETRONAS presentation speaker/contact slide explicitly identifies the staff engineer title.",
+        "identity_match_basis": "Full name and mailbox on slide; 2021 paper independently matches GTS process department."
+      }
+    },
+    {
+      "email": "ridhwan_hassan@petronas.com.my",
+      "name": "Ts. Ahmad Ridhwan Hassan",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Head of Process & Operations Data, PETRONAS Gas Business",
+        "verified_discipline": "Operations data management and plant digitalisation",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "verified_role_source_date": "2022-05-18",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "AVEVA event biography identifies the head of process and operations data; the presentation describes the gas business data journey.",
+        "identity_match_basis": "Exact name and employer in event biography and matching mailbox in indexed slide."
+      }
+    },
+    {
+      "email": "ainiafifi@petronas.com.my",
+      "name": "Aini Fadhilah",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "Official PETRONAS P-EDMS team page identifies the executive title and project remit.",
+        "identity_match_basis": "Exact listed name and queued corporate mailbox."
+      }
+    },
+    {
+      "email": "azmi_mdlasin@petronas.com.my",
+      "name": "Azmi Md Lasin",
+      "company": "PETRONAS",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf#page=46",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf",
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/"
+      ],
+      "outcome": "supported",
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Rotating",
+        "verified_discipline": "Rotating machinery condition monitoring and predictive analytics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf#page=46",
+        "verified_role_source_date": "2022-05-18",
+        "role_verification_status": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+        "evidence_summary": "Indexed presentation slide identifies principal rotating engineer; event biography corroborates condition monitoring and O&M support experience.",
+        "identity_match_basis": "Exact name, employer and queued corporate mailbox on indexed slide."
+      }
+    },
+    {
+      "email": "benjaminkueh.wei@petronas.com",
+      "name": "Benjamin Kueh Wei Bin",
+      "company": "PETRONAS LNG Complex",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/benjamin-kueh-41a554119",
+        "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf",
+        "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf#page=36"
+      ],
+      "outcome": "supported",
+      "notes": "Undated indexed self-description; formal current appointment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Process Safety Engineer (self-described)",
+        "verified_discipline": "Process safety; instrumented protection and alarm performance analytics research",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://my.linkedin.com/in/benjamin-kueh-41a554119",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated indexed self-description; formal current appointment not reconfirmed.",
+        "evidence_summary": "Indexed profile expressly describes process safety engineering at PETRONAS LNG Complex and references the same loss prevention paper; proceedings corroborate the publication and identity.",
+        "identity_match_basis": "Profile name, LNG complex and paper title match proceedings' full name and corporate mailbox."
+      }
+    },
+    {
+      "email": "farah_syamim@petronas.com",
+      "name": "Farah Syamim Anwar",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/59/45/111",
+        "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant",
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/view/59"
+      ],
+      "outcome": "no_match",
+      "notes": "UTP 2021 article and coauthored steam simulation publication establish GTS Process Department affiliation and research work, not an individual employment title. Two name/role searches did not establish one."
+    },
+    {
+      "email": "husny.harun@petronas.com.my",
+      "name": "Husny Harun",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "PETRONAS P-EDMS official team page explicitly identifies the executive title.",
+        "identity_match_basis": "Exact name and queued corporate mailbox."
+      }
+    },
+    {
+      "email": "khairilazhar.hairan@petronas.com",
+      "name": "Khairil Azhar Khairani",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM",
+        "https://pedms.petronas.com/contact",
+        "https://my.linkedin.com/in/khairil-azhar-hairani-aa468a39"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management and design documentation",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "Official P-EDMS page lists Khairil Azhar Hairani, while indexed official contact page spells the surname Khairani; both give identical existing mailbox and title. Indexed LinkedIn also uses Hairani.",
+        "identity_match_basis": "Two employer pages independently use the same exact mailbox and title, resolving the spelling variation without altering directory name."
+      }
+    },
+    {
+      "email": "khairaw@petronas.com",
+      "name": "Khairul Anwar Mohd Nor",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Lead Engineer, Rotating Equipment",
+        "verified_discipline": "Rotating equipment condition monitoring and analytics",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf",
+        "verified_role_source_date": "2019",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "PI World Gothenburg speaker slide explicitly identifies the lead engineer for rotating equipment.",
+        "identity_match_basis": "Full name, employer and corporate mailbox directly on speaker slide."
+      }
+    },
+    {
+      "email": "kumuhamadashman.kua@petronas.com.my",
+      "name": "Ku Muhamad Ashman Ku Aziz",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf#page=53",
+        "https://my.linkedin.com/in/kumuhamadashman"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "System Engineer, Plant Management Services, PETRONAS Digital",
+        "verified_discipline": "Plant analytics and engineering data integration",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "verified_role_source_date": "2022-05-18",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "AVEVA speaker biography describes the system engineer's cross-discipline plant analytics implementation. Indexed LinkedIn profile lists a different employer heading, so the PETRONAS role is historical.",
+        "identity_match_basis": "Full name in indexed conference slide and corporate mailbox; shortened speaker biography and full-name profile match."
+      }
+    },
+    {
+      "email": "fikri.basri@petronas.com",
+      "name": "M Amir Fikri Bin Basri",
+      "company": "PETRONAS Project Delivery & Technology",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.mbot.org.my/MBOT/files/85/85c098b1-f06d-42b5-9567-4fd34402f40a.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Engineer, Commissioning",
+        "verified_discipline": "Hook-up and commissioning; specific technical discipline not established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.mbot.org.my/MBOT/files/85/85c098b1-f06d-42b5-9567-4fd34402f40a.pdf",
+        "verified_role_source_date": "2022-11-28",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "MBOT approved CPD list identifies him as commissioning engineer for a platform heavy-lifting talk, and another entry identifies him as commissioning community contact.",
+        "identity_match_basis": "Full name variant, PETRONAS PD&T department and matching mailbox in same document."
+      }
+    },
+    {
+      "email": "faiz.hamid@petronas.com.my",
+      "name": "Mohd Faiz Abdul Hamid",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Senior Electrical Engineer, GTS",
+        "verified_discipline": "Electrical engineering and technical standards",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/93.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEOM paper biography expressly identifies the senior electrical engineer and consultancy responsibilities.",
+        "identity_match_basis": "Exact name, employer and existing corporate mailbox in author list."
+      }
+    },
+    {
+      "email": "farhan.mohd@petronas.com.my",
+      "name": "M Fakhrul Farhan B Mohd",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-fakhrul-farhan-mohd-428910106",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "outcome": "supported",
+      "notes": "Undated indexed self-description; current formal appointment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Process Safety Engineer (self-described)",
+        "verified_discipline": "Process safety engineering and hazardous area classification",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://my.linkedin.com/in/mohd-fakhrul-farhan-mohd-428910106",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated indexed self-description; current formal appointment not reconfirmed.",
+        "evidence_summary": "Indexed self-description identifies process safety experience at PETRONAS. The 2022 symposium author list corroborates name and company context.",
+        "identity_match_basis": "Shortened and expanded name match symposium full name and corporate mailbox; no unconfirmed seniority accepted."
+      }
+    },
+    {
+      "email": "fiqri_rahman@petronas.com.my",
+      "name": "Muhammad Fiqri Abdul Rahman",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Staff Electrical Engineer, GTS",
+        "verified_discipline": "Electrical engineering and utility systems",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/93.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEOM author biography explicitly identifies staff electrical engineering and utilities commissioning responsibilities.",
+        "identity_match_basis": "Full name, employer and existing corporate mailbox directly matched."
+      }
+    },
+    {
+      "email": "mfirdaus.habarudin@petronas.com",
+      "name": "Mohd Firdaus Habarudin",
+      "company": "PETRONAS Research",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.tandfonline.com/doi/full/10.1080/23311916.2024.2380021",
+        "https://www.mdpi.com/2076-3417/12/4/1897"
+      ],
+      "outcome": "supported",
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Senior Technician, PETRONAS Research",
+        "verified_discipline": "Research technician; green technology and petroleum materials",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.tandfonline.com/doi/full/10.1080/23311916.2024.2380021",
+        "verified_role_source_date": "2024",
+        "role_verification_status": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+        "evidence_summary": "Indexed publisher contributor biography identifies a senior technician in PETRONAS Research, with interests in green technology and petroleum products.",
+        "identity_match_basis": "Exact full name and research employer match the queued MDPI publication; publisher lists matching corporate context but a different domain variant, not imported."
+      }
+    },
+    {
+      "email": "nazimhamid@petronas.com.my",
+      "name": "M Nazim B Hamid",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Staff Electrical Engineer (Generation), GTS",
+        "verified_discipline": "Electrical generation, alternator condition analytics",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/126.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEOM biography and author heading identify staff electrical engineering and generation responsibilities.",
+        "identity_match_basis": "Exact name, GTS and queued corporate mailbox in author list."
+      }
+    },
+    {
+      "email": "myusaimir.yusof@petronas.com.my",
+      "name": "M Yusaimir Yusof",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "Official P-EDMS team page lists executive title.",
+        "identity_match_basis": "Exact name and corporate mailbox on official page."
+      }
+    },
+    {
+      "email": "zulfadli_othman@petronas.com",
+      "name": "M Zulfadli Othman",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM",
+        "https://pedms.petronas.com/contact"
+      ],
+      "outcome": "supported",
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/PEDM",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public profile or listing; current appointment not independently reconfirmed.",
+        "evidence_summary": "Official P-EDMS page identifies the executive title and operating unit remit.",
+        "identity_match_basis": "Exact name and queued corporate mailbox; indexed official contact page corroborates."
+      }
+    },
+    {
+      "email": "m_mansour@petronas.com",
+      "name": "Mansour Elharith",
+      "company": "PETRONAS",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://link.springer.com/article/10.1007/s13202-019-0639-4"
+      ],
+      "outcome": "no_match",
+      "notes": "Springer article establishes technical authorship and PETRONAS affiliation in reservoir development modelling. Full name and reservoir engineering searches did not establish an individual job title."
+    },
+    {
+      "email": "mohamadqayyum.mohama@petronas.com.my",
+      "name": "Mohamad Qayyum Mohamad Satar",
+      "company": "PETRONAS",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/",
+        "https://my.linkedin.com/in/mohamad-qayyum-mohamad-satar-aa798a44"
+      ],
+      "outcome": "supported",
+      "notes": "Undated indexed employer listing; direct page unavailable, current appointment not independently reconfirmed.",
+      "evidence": {
+        "verified_role": "Executive (Engineering Data Management)",
+        "verified_discipline": "Engineering data management",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://pedms.petronas.com/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated indexed employer listing; direct page unavailable, current appointment not independently reconfirmed.",
+        "evidence_summary": "Indexed employer team page identifies executive title; current direct access to the root page was unavailable, and LinkedIn index corroborates the PETRONAS Digital affiliation.",
+        "identity_match_basis": "Exact full name and corporate mailbox in indexed employer page."
+      }
+    },
+    {
+      "email": "ekhsan@petronas.com.my",
+      "name": "Noor Ekhsan B M Isnain",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Principal Electrical Engineer (Distribution), GTS",
+        "verified_discipline": "Electrical distribution and switchgear",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/126.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEOM author biography states principal distribution role and electrical technical consultancy.",
+        "identity_match_basis": "Exact full name, company and corporate mailbox in paper."
+      }
+    },
+    {
+      "email": "fadzliothman@petronas.com.my",
+      "name": "Noor Mohd Fadzli Bin Othman",
+      "company": "PETRONAS Group Technical Solutions",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "outcome": "supported",
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "evidence": {
+        "verified_role": "Principal Electrical Engineer (Distribution), GTS",
+        "verified_discipline": "Electrical distribution, remote operations and electrical digital systems",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ieomsociety.org/proceedings/2023australia/126.pdf",
+        "verified_role_source_date": "2023-11",
+        "role_verification_status": "Historical evidence; current employment not reconfirmed.",
+        "evidence_summary": "IEOM paper biography explicitly identifies principal electrical engineer and electrical digital focal responsibilities.",
+        "identity_match_basis": "Full name, GTS and existing corporate mailbox directly matched."
+      }
+    }
+  ]
+}
