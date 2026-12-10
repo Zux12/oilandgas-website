@@ -2462,6 +2462,471 @@
       "sources_checked": [],
       "notes": "Searches with PETRONAS, measurement and instrumentation GTS returned no reliable identity-linked role; no title inferred.",
       "research_run_id": "scheduled-20261210T095857Z"
+    },
+    "adibah.s@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adibahsalleh"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "aizat.azrai@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and abbreviated name searches did not establish an employer-linked role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ghazam@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Ahmad%2BGhazali/%2B"
+      ],
+      "notes": "Indexed directory lists a matching name and employer, but no job title was visible.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "muizuddin.talib@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ptnevents.com/blog/transforming-construction-planning-with-xr-for-awp-sequences"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ahmadnd@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://ghazaaz.blogspot.com/2006/07/wajah-wajah-cpf.html"
+      ],
+      "notes": "A historical personal blog mentions an instrument engineer with the same shortened name, but employer and identity are insufficiently established; no accepted role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "aidi_wanzakaria@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda",
+        "https://my.linkedin.com/in/ir-aidi-wan-zakaria-9107102b"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "aizulhaimi_arahim@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name variants did not establish a role in a suitable public professional source. Excluded an uploaded operational study of uncertain publication provenance.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "amirulhakim.mohamadn@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/amirul-hakim-mohamad-noor%27s-email/181797122"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "kenli_ang@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Academic project establishes education only; no PETRONAS employment title established.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "arman.saroji@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No relevant employer-linked professional role found using full and shortened name.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ashrafazri.aziz@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ashraf-azri-aziz%27s-email/181741701",
+        "https://my.linkedin.com/in/ir-ts-ashraf-azri-aziz-ceng-miet-655b28b4"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "azlan_ariffina@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azlan-ariffin-ceng-9915b8351",
+        "https://my.linkedin.com/in/nor-azlan-ariffin-ceng-miet-pmi-81ba3360"
+      ],
+      "notes": "Azlan Ariffin has a public senior I&C profile, but the directory contains an additional trailing initial; another similarly named PETRONAS professional exists. Identity not accepted.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "azmil_zainal@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/azmil-zainal-abidin-6928381"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "balaji_r@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Balaji/Raghunathan"
+      ],
+      "notes": "Public professional directory lists the matching employer but no role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "brian.kee@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/briankee84"
+      ],
+      "notes": "Public profile shows Shell and a PCFSSB location, without a stated PETRONAS job title; identity and appointment not adequately confirmed.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "hamizi.wahab@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Initials and expanded Che Wan name searched; no reliable employer-linked title.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ching.shihgin@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact name and technical context searches did not establish a public professional role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "chongjinfoong@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-chong-jin-foong-ceng-miet-167a96aa"
+      ],
+      "notes": "Public professional profile confirms employer but hides job title; excluded an uploaded technical standard of uncertain publication provenance.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "dalila.mohamadidris@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Similar academic name found, but no matching employer/title established.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "effendh@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda",
+        "https://my.linkedin.com/in/muhammad-farhan-azwar-784012383"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "eugene_lee@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/eugene-lee-kok-chai%27s-email/203039867"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "farahhannan@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Farah/Azizan/my-0-Malaysia"
+      ],
+      "notes": "Public directory confirms a matching PETRONAS Carigali affiliation, but no job title was accessible; degree work is not employment evidence.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "fatinawina@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://patents.google.com/patent/US20230232187A1/en"
+      ],
+      "notes": "Public patent identifies the person as a co-inventor for a PETRONAS-assigned invention but does not establish a staff appointment. Excluded a copied contact list of uncertain provenance.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "hakimi_abubakar@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Both concatenated and separated surname variants searched; no sufficiently reliable employer-linked title.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "harun.arashid@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://cdnc.heyzine.com/flip-book/pdf/d0381beeefff380ae190153ccc4401ada2a122e4-11.pdf#page=4"
+      ],
+      "notes": "A conference programme identifies Harun A Raschid as staff I&C engineer. Spelling differs from directory Rashid and no independent corroboration was located. PDF text was retrieved, but image rendering was unavailable.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "haryattie_azizi@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/8594/1/2011%20-%20Stiction%20analysis%20of%20emergency%20shutdown%20valve%20based%20on%20Partial%20stroke.pdf#page=5"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "hawa.asmizan@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and technical specialty queries did not establish a reliable employer-linked role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "hazerina_jaffar@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/hazerina-jaffar-63a62911b"
+      ],
+      "notes": "Public profile identifies PETRONAS only; the academic project does not establish a job title.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ibrahim_ahmad@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "ibrahim.elshamarka@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://au.linkedin.com/in/ibrahim-elshamarka"
+      ],
+      "notes": "Public profile shows substantial PETRONAS project instrumentation experience and an APA Group affiliation, but does not establish the exact past PETRONAS employer title or full-name equivalence.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "mastura.abdmulok@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/intan-mastura-abd-mulok%27s-email/181404084",
+        "https://my.linkedin.com/in/intan-mastura-abd-mulok-b55ab510"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "iszuzuldin.amirull@petronas.com": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/norhasif_internship-trainee-instrument-activity-7413077719401435136-UDdE"
+      ],
+      "notes": "Public intern account identifies Iszuzuldin Amirull as an MRCSB instrumentation trainee supervisor, but exact full-name identity and formal job title are not established.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "iszuzuldin.amirull@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/norhasif_internship-trainee-instrument-activity-7413077719401435136-UDdE"
+      ],
+      "notes": "Shared name/context search remains unresolved; no title or alias identity inferred.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles",
+      "shared_research_with": "iszuzuldin.amirull@petronas.com"
+    },
+    "izyan_musfirah@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/izyan-musfirah-juahir-8b9b4b170"
+      ],
+      "notes": "Public profile shows PTSSB affiliation but no title. Academic paper does not establish an employment role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "jerryj.wen@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches did not establish a reliable role.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "jordan.rapain@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/view/year/2019.html"
+      ],
+      "notes": "University project matches name but not a professional appointment.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "julia.zaini@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants and employer searches yielded no reliable job title.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "akmaro@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ftkpm.umpsa.edu.my/index.php/news-home/student-engagement-and-milestones"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "anwar_idris@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T10:57:19Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Media/Press-Release/2008/GTS---UTP-Technology-Collaboration-Initiatives-%2811-Nov-2008%29.aspx"
+      ],
+      "notes": "UTP announcement names a member of SKG14 working group demonstrating a fieldbus facility but not a formal job title. Other similar professional names were found.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
+    },
+    "nadiah_yusof@petronas.com.my": {
+      "attempted_at": "2026-12-10T10:57:19Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T10:57:19Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/khairun-nadiah-mohd-yusof%27s-email/181403739",
+        "https://my.linkedin.com/in/ir-khairun-nadiah-mohd-yusof-ceng-miet-25314459"
+      ],
+      "notes": "Role retained with the source-specific qualification; no email or current employment verification.",
+      "research_run_id": "scheduled-20261210T105719Z-gts-roles"
     }
   },
   "processed_batches": {
@@ -2474,7 +2939,8 @@
     "scheduled-20261210T075911Z": "18abd83c8bdc2e32db9cebd5a978fcce7c673107f884587882bf23cc5a6064c2",
     "scheduled-20261210T085718Z": "1033a09f531f3bfcf22447484e1f71de09f8c06b2b66215cbfc114166304d63f",
     "ic-pilot-20261210T093837Z": "f9f704263fd0500367c8270e31f0f3e6cd0042cf62b1da5c0d34d1b08e6ec550",
-    "scheduled-20261210T095857Z": "ea33e614d1feaf7082f4fc43c3ec291497c7b8985c6946c542284e06551f5690"
+    "scheduled-20261210T095857Z": "ea33e614d1feaf7082f4fc43c3ec291497c7b8985c6946c542284e06551f5690",
+    "scheduled-20261210T105719Z-gts-roles": "328ce82e485353ad8cb5619493bfc1c27c7702cd74244bc69d38a0262cde9c73"
   },
   "runs": [
     {
@@ -2606,20 +3072,33 @@
       "no_match": 12,
       "source_unavailable": 5,
       "supported": 8
+    },
+    {
+      "run_id": "scheduled-20261210T105719Z-gts-roles",
+      "researched_at": "2026-12-10T10:57:19Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 77,
+      "unique_source_urls_checked": 33,
+      "source_unavailable": 0,
+      "ambiguous": 8,
+      "no_match": 19,
+      "supported": 13
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T095857Z",
-    "researched_at": "2026-12-10T09:58:57Z",
+    "run_id": "scheduled-20261210T105719Z-gts-roles",
+    "researched_at": "2026-12-10T10:57:19Z",
     "researcher": "scheduled_web_research",
     "attempted": 40,
     "applied": 40,
-    "queries_checked": 86,
-    "unique_source_urls_checked": 37,
-    "ambiguous": 15,
-    "no_match": 12,
-    "source_unavailable": 5,
-    "supported": 8
+    "queries_checked": 77,
+    "unique_source_urls_checked": 33,
+    "source_unavailable": 0,
+    "ambiguous": 8,
+    "no_match": 19,
+    "supported": 13
   },
-  "updated_at": "2026-12-10T09:58:57Z"
+  "updated_at": "2026-12-10T10:57:19Z"
 }
