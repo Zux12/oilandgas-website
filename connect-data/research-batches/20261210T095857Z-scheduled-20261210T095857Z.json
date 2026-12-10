@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T095857Z",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T09:58:57Z",
+  "records": [
+    {
+      "name": "Ahmad Helmi Abd Hadi",
+      "email": "ahmadhelmi.abdhadi@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and expanded Abdul Hadi searched with PETRONAS instrumentation and refining; no usable new role evidence. Prior alias search was ambiguous."
+    },
+    {
+      "name": "Ahmad Sharman B Sharif",
+      "email": "sharmas@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://contactout.com/ahmad-sharman-sharif-93928",
+        "https://theorg.com/org/prefchem/offices/hq"
+      ],
+      "notes": "Reported historical MRCSB and later PRefChem roles; dates are third-party career history, not current employment verification.",
+      "evidence": {
+        "verified_role": "Head, Instrument & Control, MRCSB (reported 2018–2023); later Head Instrument, PRefChem (reported)",
+        "verified_discipline": "Instrumentation and control / measurement",
+        "classification": "Core I&C",
+        "verified_role_source": "https://contactout.com/ahmad-sharman-sharif-93928",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party career history, independently unconfirmed; role periods reported by the listing, not source publication dates.",
+        "evidence_summary": "The public listing gives a historical MRCSB I&C leadership appointment and later PRefChem instrumentation leadership; the unverified organisation listing corroborates the latter title.",
+        "identity_match_basis": "Full name in listing context and separate PRefChem roster; MRCSB role aligns with original employer."
+      }
+    },
+    {
+      "name": "Amirrul Afiq Azizan",
+      "email": "amirrulafiq.azizan@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.researchgate.net/institution/Universiti-Teknologi-Petronas/members/60"
+      ],
+      "notes": "Name matches UTP academic records, but electrical engineering education is not a refinery appointment."
+    },
+    {
+      "name": "Dhiya Batrisyia Rosmadi",
+      "email": "dhiyabatrisyia.rosma@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dhiyabatrisyia5076"
+      ],
+      "notes": "Indexed profile identifies electrical engineering experience and PETRONAS, but employer-linked appointment is hidden and direct profile retrieval failed."
+    },
+    {
+      "name": "Faizul B Suboh",
+      "email": "faizul_suboh@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with PETRONAS and refinery context yielded no reliable role."
+    },
+    {
+      "name": "Farid Shalaby B Zainal",
+      "email": "faridshalaby@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/farid-shalaby-zainal-41b53ba5"
+      ],
+      "notes": "Public indexed profile matches name and PETRONAS, but does not state a role."
+    },
+    {
+      "name": "Khairul Shariman B Kalid",
+      "email": "shariman.kalid@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/745/",
+        "https://www.linkedin.com/posts/saiful-mokri-ceng-miet-87b07282_proud-to-conclude-the-petronas-malaysia-petroleum-activity-7464948124822806529-1B_Y"
+      ],
+      "notes": "UTP repository confirms the full name; a professional-network comment does not establish an employer-linked title."
+    },
+    {
+      "name": "M Aizad Hj Mohamad Amri",
+      "email": "maizad.mohamadamri@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizad-amri-3189798b"
+      ],
+      "notes": "Shorter-name profile lists ExxonMobil and prior refinery project work, but the full queued name and MRCSB employment are not established."
+    },
+    {
+      "name": "M Faez Zulkepli",
+      "email": "mfaez.zulkepli@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohd-faez-zulkepli%27s-email/181666753",
+        "https://my.linkedin.com/in/mfaezzulkepli"
+      ],
+      "notes": "Third-party title directly inspected; indexed self-reported instrumentation background supports specialty, not independent employer confirmation.",
+      "evidence": {
+        "verified_role": "Instrument (Measurement) Engineer, MRCSB (reported)",
+        "verified_discipline": "Measurement and instrumentation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/mohd-faez-zulkepli%27s-email/181666753",
+        "verified_role_source_date": "2026-09-22",
+        "role_verification_status": "Third-party listing dated by its update date; current employment not independently reconfirmed.",
+        "evidence_summary": "Listing attributes the measurement engineering role to this professional at Malaysian Refining Company; indexed professional profile also describes instrumentation engineering.",
+        "identity_match_basis": "Expanded Mohd Faez Zulkepli and exact refinery employer match the existing record."
+      }
+    },
+    {
+      "name": "M Lamin B Yusoff",
+      "email": "laminyusof@petronas.com.my",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-lamin-yusoff-288673179"
+      ],
+      "notes": "A matching-name profile lists a different employer, with no PPMSB role corroboration."
+    },
+    {
+      "name": "M Maulana B Razali",
+      "email": "maulana_razali@petronas.com.my",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery/engineering variants yielded no reliable matching role."
+    },
+    {
+      "name": "M Najmi Abd Halim",
+      "email": "mnajmi.abdhalim@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-najmi-abdul-halim-a9377228a"
+      ],
+      "notes": "Same-name professional profile lists a different employer; no MRCSB role confirmed."
+    },
+    {
+      "name": "M Nizaam B Ismail",
+      "email": "mnizaam.ismail@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name spelling and refinery variants returned unrelated profiles; no supported role."
+    },
+    {
+      "name": "M Nurulhuda B M Saleh",
+      "email": "mnurulhuda@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Md%2BSaleh/my-0-Malaysia"
+      ],
+      "notes": "Indexed directory gives Md Nurulhuda Md Saleh and PETRONAS in Melaka but omits the title."
+    },
+    {
+      "name": "M Sani B Ahmad",
+      "email": "saniahmad@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants with PETRONAS instrumentation and refinery returned no reliable role."
+    },
+    {
+      "name": "M Syahidan Shaari",
+      "email": "msyahidan.shaari@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohd-syahidan-shaari%27s-email/174604392",
+        "https://my.linkedin.com/in/mohd-syahidan-shaari-77a00297"
+      ],
+      "notes": "Third-party role listing directly inspected; public indexed self-description corroborates title and control-system work. No specific current refinery appointment claimed.",
+      "evidence": {
+        "verified_role": "Instrument Specialist, PETRONAS (reported)",
+        "verified_discipline": "Instrumentation and industrial control systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/mohd-syahidan-shaari%27s-email/174604392",
+        "verified_role_source_date": "2026-11-02",
+        "role_verification_status": "Reported role in dated third-party profile, corroborated by indexed self-description; current employment not independently reconfirmed.",
+        "evidence_summary": "The listing describes an Instrument Specialist and prior instrumentation engineering work; the indexed professional profile describes DCS and PLC project experience.",
+        "identity_match_basis": "Full name matches after expanding M; PETRONAS group and instrumentation context match the existing record."
+      }
+    },
+    {
+      "name": "Nge Kiat Soon",
+      "email": "nge.kiat@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name searched with PETRONAS and refinery; no reliable professional role."
+    },
+    {
+      "name": "Rizqin Naim Rizal",
+      "email": "rizqinnaim.rizal@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
+        "https://www.linkedin.com/posts/zainuddin-manan-bb83879b_petronas-utm-partnership-for-the-net-zero-activity-7302569260931784707-yhQs"
+      ],
+      "notes": "Indexed self-description indicates energy transition solutions and a PETRONAS workshop lists the full name, but the role-bearing profile could not be opened. Exact appointment remains unresolved."
+    },
+    {
+      "name": "Sazli B Salam",
+      "email": "sazlis@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and bin spelling searched with PETRONAS/refinery; no reliable role."
+    },
+    {
+      "name": "Shahrizal B Saad",
+      "email": "shahrizalsaad@petronas.com.my",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same-name results in unrelated organisations; no corroborated PPMSB identity or title."
+    },
+    {
+      "name": "Siti Asfarina Nizamuddin",
+      "email": "asfarina.nizamudin@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/14198/"
+      ],
+      "notes": "UTP research project establishes the name and historical metering research topic, not the MRCSB professional appointment."
+    },
+    {
+      "name": "Siti Nor Ain Sulaiman",
+      "email": "sitinorain.sulaiman@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/siti-nor-ain-sulaiman-b4868919a"
+      ],
+      "notes": "Indexed post mentions an administrative role at the refinery but direct profile retrieval failed. Exact employment history cannot be checked."
+    },
+    {
+      "name": "Siti Nur Shahidah Zaman Shah",
+      "email": "sitinurshahidah.zama@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.ppj.gov.my/en/staff?id=sn.shahidah"
+      ],
+      "notes": "A matching full-name directory lists another employer; no link to historical MRCSB record established."
+    },
+    {
+      "name": "Vijayan AL Muthusamy",
+      "email": "vijayan_muthusamy@petronas.com.my",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searched with refinery context; no reliable matching professional role."
+    },
+    {
+      "name": "Nurhidayah Kamarudin",
+      "email": "nurhidayah.kamarudi@prefchem.com.my",
+      "company": "PRefChem",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf#page=20",
+        "https://www.aveva.com/en/perspectives/presentations/2023/pengerang-refining--leveraging-aveva--pi-system--towards-minimizing-flaring/"
+      ],
+      "notes": "Inspected the original AVEVA conference slides including speaker slide 20; official conference page corroborates speaker and employer.",
+      "evidence": {
+        "verified_role": "Engineer (APC, PIMS & OTS), PRefChem (2023)",
+        "verified_discipline": "Advanced process control / process information and operator training systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf#page=20",
+        "verified_role_source_date": "2023-10-25",
+        "role_verification_status": "Historical role documented in original conference presentation; current employment not reconfirmed.",
+        "evidence_summary": "The 2023 presentation's speaker slide explicitly identifies her technical engineering appointment at PRefChem.",
+        "identity_match_basis": "Exact name, employer and existing corporate address appear together on the original slide; no email added."
+      }
+    },
+    {
+      "name": "Izyan Farhana A Kaher",
+      "email": "farhana.akaher@petronas.com",
+      "company": "Malaysia LNG / PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/51/37/95",
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/view/51"
+      ],
+      "notes": "Inspected original paper first page: it confirms the existing MLNG Advanced Process Control department affiliation in the 2021 issue but no specific job title. Retain existing classification and affiliation."
+    },
+    {
+      "name": "Vikneswaran Analagan",
+      "email": "vikneswaran.analagan@petronas.com",
+      "company": "Malaysia LNG / PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/52/38/97",
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/view/52"
+      ],
+      "notes": "Inspected original paper first page: existing MLNG Advanced Process Control department affiliation is confirmed in 2021; the paper does not state a job title. No new role assigned."
+    },
+    {
+      "name": "Nik Ahmad Aiman B Nik Kamaluddin",
+      "email": "aiman.kamaluddin@petronas.com.my",
+      "company": "PC INA",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nikahmadaimankamaluddin"
+      ],
+      "notes": "Indexed professional profile reports Maintenance Technical Support Manager and a colleague describes earlier instrument work, but direct profile access failed. Preserve existing classification."
+    },
+    {
+      "name": "Feisal B A Ghani",
+      "email": "feisala@petronas.com.my",
+      "company": "PRPC",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Feisal/%2B/my-0-Malaysia",
+        "https://deepenrich.com/profile/0574/feisal-ghani-00113pot9"
+      ],
+      "notes": "Indexed directory lists expanded name and PETRONAS; a short-name third-party page does not establish an independently corroborated PRPC title."
+    },
+    {
+      "name": "Khalid B Abu Naim",
+      "email": "khalid_abunaim@petronas.com.my",
+      "company": "PEPSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/khalid-abu-naim%27s-email/202513803",
+        "https://www.linkedin.com/posts/khalid-abu-naim-882917143_petronasleadershipcentre-highimpactleadership-activity-7251911428985532416-eFaj"
+      ],
+      "notes": "Directly inspected third-party profile. Reports earlier I&C management and engineering roles; later technical excellence role is reported, not employer-confirmed.",
+      "evidence": {
+        "verified_role": "Manager, Instrumentation and Control, PETRONAS (reported 2017–2023); later Senior Manager, Technical Excellence & Engineering Strategy (reported)",
+        "verified_discipline": "Instrumentation and control / engineering strategy",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/khalid-abu-naim%27s-email/202513803",
+        "verified_role_source_date": "2026-10-25",
+        "role_verification_status": "Third-party career history dated by update date; current appointment not independently verified.",
+        "evidence_summary": "The listing explicitly gives prior I&C engineering and management functions and a later technical excellence appointment.",
+        "identity_match_basis": "Distinctive full name after removing patronymic and PETRONAS group context agree; no claim of a present PEPSB appointment."
+      }
+    },
+    {
+      "name": "M Sharuddin B M Nasir",
+      "email": "sharuna@petronas.com.my",
+      "company": "PRPC",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "A third-party reproduction lists a matching engineering and maintenance head, but reliable original public appointment evidence was not established. No change accepted."
+    },
+    {
+      "name": "Suhaimi B Jumri",
+      "email": "suhajum@petronas.com.my",
+      "company": "PC INA",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name and PETRONAS Chemicals/instrumentation variants did not produce reliable role evidence."
+    },
+    {
+      "name": "VR Harindran",
+      "email": "vr.harindran@prefchem.com",
+      "company": "PRefChem",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/vr-harindran-787470b2",
+        "https://theorg.com/org/prefchem/offices/hq",
+        "https://aeroleads.com/c/prefchem"
+      ],
+      "notes": "Indexed professional profile names PRefChem, and unverified third-party listings report Chief Specialist I&C; independent authoritative role confirmation was not established."
+    },
+    {
+      "name": "W M Termizi B Sulaiman",
+      "email": "wanmtermizi@petronas.com.my",
+      "company": "PC INA",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cetree.usm.my/index.php/media-2/berita/program-kesedaran-energy-efficiency-bersempena-hse-energy-day-petronas-chemicals-fertiliser-kedah-sdn-bhd-pcfk"
+      ],
+      "notes": "University centre event report names historical HSE division head at PCFK, not the directory's PC INA site. Distinguish earlier role from current status.",
+      "evidence": {
+        "verified_role": "Head, HSE Division, PETRONAS Chemicals Fertiliser Kedah (2019)",
+        "verified_discipline": "Health, safety and environment leadership",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cetree.usm.my/index.php/media-2/berita/program-kesedaran-energy-efficiency-bersempena-hse-energy-day-petronas-chemicals-fertiliser-kedah-sdn-bhd-pcfk",
+        "verified_role_source_date": "2019",
+        "role_verification_status": "Historical role documented by university centre event report; current employment and instrumentation specialty not reconfirmed.",
+        "evidence_summary": "The university centre's account explicitly identifies the PCFK HSE division head at its energy awareness event.",
+        "identity_match_basis": "Distinctive abbreviated full name matches the queued record and PETRONAS Chemicals group context; different historical site clearly labelled."
+      }
+    },
+    {
+      "name": "Zuraimi B M Idris",
+      "email": "zuraimi@petronas.com.my",
+      "company": "PRPC",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.petronas.com/pic/news-resources/event/official-launch-picoat-self-regulation-system-psrs"
+      ],
+      "notes": "Official PETRONAS event identifies project sponsorship, not a permanent job grade or current role.",
+      "evidence": {
+        "verified_role": "Business Sponsor, Engineering and Asset Integrity programme, PIC (2019)",
+        "verified_discipline": "Engineering and asset integrity programme leadership",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.petronas.com/pic/news-resources/event/official-launch-picoat-self-regulation-system-psrs",
+        "verified_role_source_date": "2019-03-13",
+        "role_verification_status": "Dated official historical functional responsibility; permanent appointment and current employment not established.",
+        "evidence_summary": "PETRONAS names him as business sponsor for the engineering and asset integrity programme at the February 2019 Pengerang event.",
+        "identity_match_basis": "Exact abbreviated name in employer announcement and Pengerang engineering context match the PRPC directory record."
+      }
+    },
+    {
+      "name": "A Fahim Ibrahim Yim",
+      "email": "fahim.ibrahimyim@petronas.com.my",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full distinctive name and PETRONAS GTS/instrumentation searches yielded no reliable role."
+    },
+    {
+      "name": "A Syukur B A Rahman",
+      "email": "syukur_rahman@petronas.com.my",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Initial and expanded name variants with GTS and instrumentation yielded no reliable identity-linked title."
+    },
+    {
+      "name": "A Wahid B M Halim",
+      "email": "wahid.halim@petronas.com",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abd-wahid-mohd-halim-809a1249"
+      ],
+      "notes": "Indexed professional profile states Senior Instrument & Control Engineer at PETRONAS Carigali Iraq, but direct profile access failed. Retain existing evidence status."
+    },
+    {
+      "name": "Abdel Aziz Hussein Izzeldin",
+      "email": "abdelaziz_izzeldin@petronas.com.my",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://meicaexpo.com/speakers"
+      ],
+      "notes": "Official organiser speaker page checked. The 2027 event is prospective; listing exists now but publication date is unknown and actual attendance or future employment is not asserted.",
+      "evidence": {
+        "verified_role": "TP Staff Engineer, Instrumentation and Control, PETRONAS (listed for MEICA Expo 2027)",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://meicaexpo.com/speakers",
+        "verified_role_source_date": "",
+        "role_verification_status": "Official organiser's prospective speaker listing; appointment and participation not independently confirmed.",
+        "evidence_summary": "The event organiser explicitly attributes the technical staff engineering title and PETRONAS affiliation to this named speaker.",
+        "identity_match_basis": "Exact distinctive full name, company and technical discipline match the queued record."
+      }
+    },
+    {
+      "name": "Abu Bakar B Osman",
+      "email": "bakaro@petronas.com.my",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searches with PETRONAS, measurement and instrumentation GTS returned no reliable identity-linked role; no title inferred."
+    }
+  ]
+}
