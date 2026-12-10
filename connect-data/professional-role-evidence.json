@@ -3235,9 +3235,106 @@
         }
       ],
       "first_supported_at": "2026-12-10T18:58:49Z"
+    },
+    "khairulanas.abdrahma@petronas.com.my": {
+      "verified_role": "Mechanical Engineer (self-described)",
+      "verified_discipline": "Mechanical engineering / maintenance",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated self-described professional specialty; exact current appointment not confirmed",
+      "evidence_summary": "Public profile identifies its owner as a mechanical engineer with maintenance experience and lists Malaysian Refining Company in Sungai Udang.",
+      "identity_match_basis": "Distinctive Khairul Anas Abd Rahman portion of queued name plus exact MRCSB employer and Melaka site; additional name variant Sabri not shown.",
+      "name": "Khairul Anas Abd Rahman @ Sabri",
+      "company": "MRCSB",
+      "verified_role_source": "https://my.linkedin.com/in/khairul-anas-abd-rahman",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T19:59:10Z",
+      "person_key": "khairul anas abd rahman sabri|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T195910Z-refinery24",
+      "first_supported_at": "2026-12-10T19:59:10Z"
+    },
+    "khairulzahirin.ismai@petronas.com.my": {
+      "verified_role": "Mechanical Rotating Engineer",
+      "verified_discipline": "Mechanical rotating equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated self-reported role corroborated by third-party listing; current employment not independently confirmed",
+      "evidence_summary": "Profile explicitly describes mechanical rotating engineering at MRCSB. A third-party listing reports the role from July 2023.",
+      "identity_match_basis": "Exact full name, exact refinery employer, matching mechanical engineering background.",
+      "name": "Khairul Zahirin Ismail",
+      "company": "MRCSB",
+      "verified_role_source": "https://my.linkedin.com/in/khairul-zahirin",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T19:59:10Z",
+      "person_key": "khairul zahirin ismail|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T195910Z-refinery24",
+      "secondary_sources": [
+        {
+          "url": "https://www.signalhire.com/profiles/khairul-zahirin-ismail%27s-email/174526810",
+          "source_date": "2026-11-02",
+          "summary": "Listing updated on this date reports the same refinery role and compatible education history."
+        }
+      ],
+      "first_supported_at": "2026-12-10T19:59:10Z"
+    },
+    "khairulanwar.zainud@petronas.com.my": {
+      "verified_role": "Process Technician",
+      "verified_discipline": "Refinery process operations",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party reported title; current employment not independently confirmed",
+      "evidence_summary": "Listing reports process technician at MRCSB from March 2018. Public profile matches employer and petroleum production training.",
+      "identity_match_basis": "Exact distinctive full name, MRCSB employer and matching INSTEP training.",
+      "name": "Khairulanwar Zainudin",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/khairulanwar-zainudin%27s-email/181674897",
+      "verified_role_source_date": "2026-06-03",
+      "checked_at": "2026-12-10T19:59:10Z",
+      "person_key": "khairulanwar zainudin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T195910Z-refinery24",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/khairulanwar-zainudin-7081b314b",
+          "source_date": "",
+          "summary": "Public profile corroborates name, refinery and production training; job title is not visible."
+        }
+      ],
+      "first_supported_at": "2026-12-10T19:59:10Z"
+    },
+    "madzril_arazak@petronas.com.my": {
+      "verified_role": "Instrument Engineer, PETRONAS Penapisan (Melaka) Sdn Bhd (2007–2017)",
+      "verified_discipline": "Instrumentation engineering",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role reported by third party; current appointment not independently confirmed",
+      "evidence_summary": "Public career listing reports a PPMSB instrument engineering appointment from November 2007 to January 2017 and subsequent instrumentation and measurement work. The historical refinery title is retained because later listed dates overlap.",
+      "identity_match_basis": "Mohd Adzril Abdul Razak expands the abbreviated queued name, matches PPMSB and has a compatible 2007 UTP electrical engineering project record.",
+      "name": "M Adzril B A Razak",
+      "company": "PPMSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/mohd-adzril-abdul-razak%27s-email/181561529",
+      "verified_role_source_date": "2026-11-03",
+      "checked_at": "2026-12-10T19:59:10Z",
+      "person_key": "m adzril a razak|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T195910Z-refinery24",
+      "secondary_sources": [
+        {
+          "url": "https://utpedia.utp.edu.my/view/divisions/ee/2007.type.html",
+          "source_date": "2007",
+          "summary": "Institutional index records Mohd Adzril Abdul Razak as author of a heat-exchanger temperature-control final-year project; academic context only."
+        }
+      ],
+      "first_supported_at": "2026-12-10T19:59:10Z"
     }
   },
-  "updated_at": "2026-12-10T18:58:49Z",
-  "total_people": 150,
-  "total_records": 160
+  "updated_at": "2026-12-10T19:59:10Z",
+  "total_people": 154,
+  "total_records": 164
 }
