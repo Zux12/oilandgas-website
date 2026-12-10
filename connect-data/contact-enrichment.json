@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T02:03:12Z",
+  "updated_at": "2026-12-10T02:06:27Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -843,7 +843,10 @@
       "name": "Abdullah B Su",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "abdullahayman@petronas.com.my": {
       "historical_department": "VIBE2/PDB",
@@ -932,7 +935,10 @@
       "name": "A Wahid B A Majid",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "abghani.ismail@petronas.com.my": {
       "historical_department": "UNKNOWN",
@@ -1037,7 +1043,10 @@
       "name": "Abu Soffian B Ahmadi",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "abusufian_yusoff@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -1092,7 +1101,10 @@
       "name": "M Adami B Muda",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "adamkarim@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -1221,7 +1233,10 @@
       "name": "Adida Hanim Bt A Hamid",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "adif@petronas.com.my": {
       "historical_department": "EVP_Upstream/PETH",
@@ -1494,7 +1509,10 @@
       "name": "M Nur Adzam Azizan",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "aekkorn.wa@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -1567,7 +1585,37 @@
       "name": "Afeeq Fadhlan B A Rahman",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Managing Director, AFAR Productions Enterprise (2026 conference listing); former Mechanical Engineer, MRCSB (2022–2024, reported)",
+      "verified_discipline": "Mechanical engineering / business management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Conference organizer supports later role; historical MRCSB role reported by third-party profile; current employment not independently reconfirmed",
+      "evidence_summary": "The 2026 M&E conference organizer lists this person as managing director of AFAR Productions and technical director of MyBrickster. The public career profile reports an earlier MRCSB mechanical engineering role.",
+      "identity_match_basis": "Distinctive full name, explicit MRCSB career history and public comment on a refinery visit agree with the queued name and organization.",
+      "verified_role_source": "https://www.comfori.com/confer.php?con_id=61",
+      "verified_role_source_date": "2026",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "afeeq fadhlan a rahman|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.signalhire.com/profiles/afeeq-fadhlan-ab-rahman%27s-email/151997248",
+          "source_date": "2026-11-20",
+          "summary": "Public career history reports mechanical engineering at MRCSB during 2022–2024."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/julia-athirah-abdullah-08768219a_had-the-opportunity-to-visit-the-second-largest-activity-6902862582613463040-RPH2",
+          "source_date": "",
+          "summary": "Public professional comment corroborates familiarity with the MRCSB site."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:05:08Z"
     },
     "afendy_ali@petronas.com": {
       "historical_department": "F&R/GAS",
@@ -1624,7 +1672,10 @@
       "name": "Afidiahaisyah Salleh",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:05:08Z"
     },
     "afiedatul.ishak@petronas.com.my": {
       "historical_department": "MANUFACTURING/PCGB",
@@ -1745,7 +1796,10 @@
       "name": "Afiq Hidayat Mad Nor",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "afiqnoor.tuah@petronas.com.my": {
       "historical_department": "PFLNG/GAS",
@@ -1915,7 +1969,32 @@
       "name": "Ahmad Farid B Yaacob",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Chief Executive Officer, MRCSB (documented February 2025)",
+      "verified_discipline": "Executive management / refinery leadership",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated institutional evidence; current employment not reconfirmed",
+      "evidence_summary": "JCCP identifies the MRCSB CEO at the 28 February 2025 refinery-waste project debriefing; Yayasan PETRONAS also names him as CEO in February 2024.",
+      "identity_match_basis": "Full name Ahmad Farid B Yaacob and exact MRCSB employer match the queued record and its historical management department.",
+      "verified_role_source": "https://www.jccp.or.jp/en/technical/activity-report/t-09/",
+      "verified_role_source_date": "2025-03-31",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "ahmad farid yaacob|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.yayasanpetronas.com.my/2024/02/09/yayasan-petronas-sebarkan-keceriaan-sempena-tahun-baru-cina/",
+          "source_date": "2024-02-09",
+          "summary": "PETRONAS foundation release names the MRCSB chief executive."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:05:08Z"
     },
     "ahmad_fuad@petronas.com": {
       "historical_department": "SBA/Upstream",
@@ -1940,7 +2019,10 @@
       "name": "Ahmad B Jamhari",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmad_khairi@petronas.com.my": {
       "historical_department": "HSSE/MRCSB",
@@ -1949,7 +2031,32 @@
       "name": "Ahmad Khairi B Abdullah",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Industrial Hygienist, PETRONAS (undated professional research profile)",
+      "verified_discipline": "Industrial hygiene / occupational health and safety",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated professional profile supports role and discipline; current employment not reconfirmed",
+      "evidence_summary": "ResearchGate identifies the person as an industrial hygienist in PETRONAS HSE. Indexed LinkedIn biography corroborates industrial HSE expertise.",
+      "identity_match_basis": "Full name apart from patronymic particle, PETRONAS affiliation, Melaka context and the historical HSSE department are consistent.",
+      "verified_role_source": "https://www.researchgate.net/profile/Ahmad-Khairi-Abdullah",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "ahmad khairi abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ahmad-khairi-abdullah",
+          "source_date": "",
+          "summary": "Public search-index biography describes industrial HSE experience; direct page retrieval unavailable."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:05:08Z"
     },
     "ahmad_razali@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -2014,7 +2121,10 @@
       "name": "Ahmad Aqil Izuddin",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadariffin_baharin@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -2119,7 +2229,10 @@
       "name": "Ahmad Fairuz B Anuar",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadfaisal@petronas.com": {
       "historical_department": "Exp/Upstream",
@@ -2248,7 +2361,10 @@
       "name": "Ahmad Helmi Abd Hadi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadhelmi.abdhadi@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -2515,7 +2631,10 @@
       "name": "Ahmad Rashimi B A Hamid",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadrasydan@petronas.com": {
       "historical_department": "HSSE/MRCSB",
@@ -2524,7 +2643,10 @@
       "name": "Ahmad Rasydan B Ramli",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadrasyidi@petronas.com": {
       "historical_department": "CS_TACS/PCGB",
@@ -2541,7 +2663,10 @@
       "name": "Ahmad Razin Mohamed@Razlan",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadridhuan@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -2558,7 +2683,10 @@
       "name": "Ahmad Ridhzwan M Razali",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadrithaudeen.abdr@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -2719,7 +2847,10 @@
       "name": "Ahmad Syahiran Jalil",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:05:08Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:05:08Z"
     },
     "ahmadumair.zubir@petronas.com": {
       "historical_department": "GTS/PD&T",

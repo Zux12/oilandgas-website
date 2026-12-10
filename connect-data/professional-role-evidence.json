@@ -304,9 +304,92 @@
       "researcher": "interactive_web_research",
       "research_run_id": "initial-20261210",
       "first_supported_at": "2026-12-10T02:00:27Z"
+    },
+    "afeeq_fadhlan@petronas.com.my": {
+      "verified_role": "Managing Director, AFAR Productions Enterprise (2026 conference listing); former Mechanical Engineer, MRCSB (2022–2024, reported)",
+      "verified_discipline": "Mechanical engineering / business management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Conference organizer supports later role; historical MRCSB role reported by third-party profile; current employment not independently reconfirmed",
+      "evidence_summary": "The 2026 M&E conference organizer lists this person as managing director of AFAR Productions and technical director of MyBrickster. The public career profile reports an earlier MRCSB mechanical engineering role.",
+      "identity_match_basis": "Distinctive full name, explicit MRCSB career history and public comment on a refinery visit agree with the queued name and organization.",
+      "name": "Afeeq Fadhlan B A Rahman",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.comfori.com/confer.php?con_id=61",
+      "verified_role_source_date": "2026",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "afeeq fadhlan a rahman|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.signalhire.com/profiles/afeeq-fadhlan-ab-rahman%27s-email/151997248",
+          "source_date": "2026-11-20",
+          "summary": "Public career history reports mechanical engineering at MRCSB during 2022–2024."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/julia-athirah-abdullah-08768219a_had-the-opportunity-to-visit-the-second-largest-activity-6902862582613463040-RPH2",
+          "source_date": "",
+          "summary": "Public professional comment corroborates familiarity with the MRCSB site."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z"
+    },
+    "ahmad_farid@petronas.com.my": {
+      "verified_role": "Chief Executive Officer, MRCSB (documented February 2025)",
+      "verified_discipline": "Executive management / refinery leadership",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated institutional evidence; current employment not reconfirmed",
+      "evidence_summary": "JCCP identifies the MRCSB CEO at the 28 February 2025 refinery-waste project debriefing; Yayasan PETRONAS also names him as CEO in February 2024.",
+      "identity_match_basis": "Full name Ahmad Farid B Yaacob and exact MRCSB employer match the queued record and its historical management department.",
+      "name": "Ahmad Farid B Yaacob",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.jccp.or.jp/en/technical/activity-report/t-09/",
+      "verified_role_source_date": "2025-03-31",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "ahmad farid yaacob|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.yayasanpetronas.com.my/2024/02/09/yayasan-petronas-sebarkan-keceriaan-sempena-tahun-baru-cina/",
+          "source_date": "2024-02-09",
+          "summary": "PETRONAS foundation release names the MRCSB chief executive."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z"
+    },
+    "ahmad_khairi@petronas.com.my": {
+      "verified_role": "Industrial Hygienist, PETRONAS (undated professional research profile)",
+      "verified_discipline": "Industrial hygiene / occupational health and safety",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated professional profile supports role and discipline; current employment not reconfirmed",
+      "evidence_summary": "ResearchGate identifies the person as an industrial hygienist in PETRONAS HSE. Indexed LinkedIn biography corroborates industrial HSE expertise.",
+      "identity_match_basis": "Full name apart from patronymic particle, PETRONAS affiliation, Melaka context and the historical HSSE department are consistent.",
+      "name": "Ahmad Khairi B Abdullah",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.researchgate.net/profile/Ahmad-Khairi-Abdullah",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T02:05:08Z",
+      "person_key": "ahmad khairi abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T020508Z",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ahmad-khairi-abdullah",
+          "source_date": "",
+          "summary": "Public search-index biography describes industrial HSE experience; direct page retrieval unavailable."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:05:08Z"
     }
   },
-  "updated_at": "2026-12-10T02:00:27Z",
-  "total_people": 9,
-  "total_records": 16
+  "updated_at": "2026-12-10T02:05:08Z",
+  "total_people": 12,
+  "total_records": 19
 }
