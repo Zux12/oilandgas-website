@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T025929Z",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T02:59:29Z",
+  "records": [
+    {
+      "email": "ahnuarbahari@petronas.com.my",
+      "name": "Ahnuar Bahari B Abdullah",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name variants with PETRONAS, refining and HR returned no reliable matching professional title."
+    },
+    {
+      "email": "aimik@petronas.com.my",
+      "name": "Aimi Yusri B A Kudus",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 11,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azim218x",
+        "https://hds.hebis.de/fuas/EBSCO/Search?lookfor=Saad%2C+Ahmad&type=author"
+      ],
+      "notes": "A public search excerpt mentions a technical professional at MRCSB, but direct access to the underlying post was unavailable. A matching author listing does not establish an employer job title or specialty. Retain the existing classification."
+    },
+    {
+      "email": "ain_sapian@petronas.com",
+      "name": "Qurratu 'Ain Bt M Sapian",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched name variants with PETRONAS and refinery context. No professional appointment was established; academic references do not establish a refinery role."
+    },
+    {
+      "email": "ainiatiqamoktar.abdu@petronas.com.my",
+      "name": "Aini Atiqa Moktar Abdullah",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aini-atiqa-moktar-abdullah-144b311a6"
+      ],
+      "notes": "Indexed profile matches the full name and refinery affiliation but does not state a role in the accessible excerpt; direct source unavailable."
+    },
+    {
+      "email": "aizad_abdullah@petronas.com.my",
+      "name": "Aizad B Abdullah",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Aizad/Abdullah"
+      ],
+      "notes": "Indexed directory distinguishes a PETRONAS-affiliated same-name candidate from other profiles. No role shown and direct access unavailable."
+    },
+    {
+      "email": "aizatrasli@petronas.com",
+      "name": "M Aizat B Rasli",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+        "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/"
+      ],
+      "notes": "The 2025 conference biography and dated technical publication support a PETRONAS Group Technical Solutions role, not current employment.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+        "verified_discipline": "Mechanical static equipment and storage tank integrity",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+        "verified_role_source_date": "2025-10-08",
+        "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+        "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+        "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+        "secondary_sources": [
+          {
+            "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+            "source_date": "2025-02-26",
+            "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+          }
+        ]
+      }
+    },
+    {
+      "email": "aizatrasli@petronas.com.my",
+      "name": "M Aizat B Rasli",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+        "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/"
+      ],
+      "notes": "Second existing record with the same name and MRCSB affiliation; same documented historical role, no extra searches counted. Email deliverability unverified.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+        "verified_discipline": "Mechanical static equipment and storage tank integrity",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+        "verified_role_source_date": "2025-10-08",
+        "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+        "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+        "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+        "secondary_sources": [
+          {
+            "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+            "source_date": "2025-02-26",
+            "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+          }
+        ]
+      },
+      "shared_research_with": "aizatrasli@petronas.com"
+    },
+    {
+      "email": "ajwad.zaidan@petronas.com.my",
+      "name": "Ajwad B Zaidan",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name variants with PETRONAS, refinery and engineering context produced no reliable professional role evidence."
+    },
+    {
+      "email": "akram.azmi@petronas.com.my",
+      "name": "M Akram Safiq M Noor Azmi",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/akram-safiq"
+      ],
+      "notes": "An indexed shorter-name PETRONAS profile describes operations and process engineering experience. Direct profile access failed; no exact appointment is accepted on the excerpt alone."
+    },
+    {
+      "email": "alifadli.suhaimi@petronas.com.my",
+      "name": "Ahmad Alif 'Adli M Suhaimi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants returned academic material rather than a matching refinery employment role."
+    },
+    {
+      "email": "alrafaie.sahak@petronas.com.my",
+      "name": "Alrafaie Sahak",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searches with PETRONAS, refining and engineering context did not establish a matching professional title."
+    },
+    {
+      "email": "amiraiman.azizzabidi@petronas.com.my",
+      "name": "Amir Aiman Aziz Zabidi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name variants with refinery context did not yield reliable employer-role evidence."
+    },
+    {
+      "email": "amirrulafiq.azizan@petronas.com",
+      "name": "Amirrul Afiq Azizan",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searches returned academic context but no matching refinery appointment; no job title inferred from education."
+    },
+    {
+      "email": "amizi_zain@petronas.com.my",
+      "name": "Amizi Zain B Mustapa",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants and employer context did not return a relevant professional role source. Unrelated personal results were excluded."
+    },
+    {
+      "email": "ammar_zin@petronas.com.my",
+      "name": "M Ammar B M Zin",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name variants with PETRONAS, PPMSB and engineering context did not establish a reliable role."
+    },
+    {
+      "email": "amyraizzati.zainol@petronas.com.my",
+      "name": "Amyra Izzati Zainol",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery searches returned academic or name-only listings, not a verified employer appointment."
+    },
+    {
+      "email": "anita.leongsujuan@petronas.com.my",
+      "name": "Anita Leong Su Juan",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 7,
+      "sources_checked": [],
+      "notes": "Only a short-name secondary listing suggested a process role. No original professional source corroborating the full name and refinery role was established. Unrelated personal and aggregator details excluded."
+    },
+    {
+      "email": "anuar.talib@petronas.com",
+      "name": "Khairul Anuar A Talib",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-hisham-ibrahim-4b171834"
+      ],
+      "notes": "An indexed professional activity excerpt mentions refinery laboratory work but does not establish an exact role or specialty for the queued contact."
+    },
+    {
+      "email": "aqilah.alzakri@petronas.com.my",
+      "name": "Aqilah Alzakri",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aqilah-alzakri"
+      ],
+      "notes": "The indexed profile matches the name and refinery employer but does not expose an exact role. Direct access failed; no specialty inferred from qualifications or publications."
+    },
+    {
+      "email": "arahim_saeman@petronas.com.my",
+      "name": "A Rahim B Saeman",
+      "company": "PPMSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Saeman"
+      ],
+      "notes": "An indexed directory suggests a refinery association under a shorter name but gives no title. Direct access failed; identity and role not sufficiently established."
+    }
+  ]
+}
