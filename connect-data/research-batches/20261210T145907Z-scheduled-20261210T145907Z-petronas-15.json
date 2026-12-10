@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T145907Z-petronas-15",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T14:59:07Z",
+  "records": [
+    {
+      "email": "wahida_adzman@petronas.com.my",
+      "name": "Nurul Wahida Bt Nor Adzman",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/wahida-adzman-303a34329"
+      ],
+      "notes": "Short-name profile lists PETRONAS Technical Services but role hidden and direct access failed; no title accepted."
+    },
+    {
+      "email": "nurulaini.jamaludin@petronas.com.my",
+      "name": "nurulaini jamaludin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name with PETRONAS, engineer and controls variants yielded no reliable matching professional role."
+    },
+    {
+      "email": "nurulhuda_nawam@petronas.com.my",
+      "name": "Nurulhuda Nawam",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://mtsfb.org.my/wp-content/uploads/2024/08/MTSFB2306R0_Communications-Infrastructure-Asset-Management.pdf#page=74"
+      ],
+      "notes": "Indexed standards contributor list matches name and employer but gives no occupational title; telecommunications title not established."
+    },
+    {
+      "email": "pavanjeet.sidhu@petronas.com",
+      "name": "Pavanjeet Sidhu",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/pavanjeetsingh"
+      ],
+      "notes": "Public indexed profile announces a Shell assurance role and UTP background, but PETRONAS employment and identity link to the queued surname were not sufficiently corroborated; direct profile unavailable."
+    },
+    {
+      "email": "rabibah_samawe@petronas.com.my",
+      "name": "Rabibah Bt Ahmad Samawe",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-farhan-azwar-784012383",
+        "https://my.linkedin.com/in/ir-rabibah-ahmad-samawe-ceng-miet-00678753"
+      ],
+      "notes": "Indexed public internship account explicitly names the role; matching professional profile corroborates employer. Direct access to the internship account was unavailable.",
+      "evidence": {
+        "verified_role": "Staff (Instrumentation and Control), Kasawari CPP Instrumentation Team, PETRONAS",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.linkedin.com/in/muhammad-farhan-azwar-784012383",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party professional account; current employment not reconfirmed; indexed content",
+        "evidence_summary": "A former intern describes the named staff engineer as part of the Kasawari CPP instrumentation team within PETRONAS EAS E&I.",
+        "identity_match_basis": "Full name without honorific and patronymic marker matches; separate public profile lists PETRONAS.",
+        "secondary_sources": [
+          {
+            "url": "https://my.linkedin.com/in/ir-rabibah-ahmad-samawe-ceng-miet-00678753",
+            "source_date": "",
+            "summary": "Matching full name and PETRONAS affiliation."
+          }
+        ]
+      }
+    },
+    {
+      "email": "radifakhri.razali@petronas.com.my",
+      "name": "Radi Fakhri Razali",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://new.abb.com/docs/librariesprovider72/default-document-library/1st-isa-malaysia-agenda.pdf?sfvrsn=b8ecd13_2#page=1",
+        "https://www.linkedin.com/posts/ts-azyyati-johari-92ab0a89_it-was-an-honor-to-have-you-ts-radi-fakhri-activity-7072199748262268928-5XqZ"
+      ],
+      "notes": "Indexed ISA agenda suggests a matching role but PDF direct access failed; public career event post corroborates employer but not title. Excluded nonpublic-looking material."
+    },
+    {
+      "email": "rahaizad_jabar@petronas.com.my",
+      "name": "rahaizad jabar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name, employer and engineer variants produced no reliable title-bearing match."
+    },
+    {
+      "email": "rahimi_zaman@petronas.com.my",
+      "name": "Rahimi Zaman B Jusoh",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 6,
+      "sources_checked": [
+        "https://pubmed.ncbi.nlm.nih.gov/40702037/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287291/"
+      ],
+      "notes": "Indexed research paper corroborates extended name and measurement work; full text blocked by challenge. No sufficiently reliable publicly accessible occupational title; excluded uncertain programme provenance."
+    },
+    {
+      "email": "raissuddin_bakar@petronas.com.my",
+      "name": "Raissuddin B Abu Bakar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Shortened and full name with PETRONAS and instrumentation variants yielded no reliable title."
+    },
+    {
+      "email": "rasidi_mohamed@petronas.com.my",
+      "name": "Rasidi B Mohamed",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "Institutional lab team page explicitly identifies the role.",
+      "evidence": {
+        "verified_role": "Custodian (Instrumentation & Control); Project Technical Expert, PETRONAS-UTP 5G Innovation Lab",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated institutional team listing; current employment not independently reconfirmed",
+        "evidence_summary": "UTP's PER5ONA technical committee identifies Rasidi as the instrumentation and control custodian and project technical expert.",
+        "identity_match_basis": "Exact name including abbreviated patronymic and matching PETRONAS joint lab context."
+      }
+    },
+    {
+      "email": "rohaini.reubencariag@petronas.com.my",
+      "name": "Rohaini Reuben Cariaga Osman",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/rohainireuben"
+      ],
+      "notes": "Shortened name and PETRONAS affiliation visible in indexed profile; job title hidden and direct access failed."
+    },
+    {
+      "email": "ronniebugi@petronas.com.my",
+      "name": "Ronnie Franklyne Bugi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and instrumentation produced no reliable occupational title."
+    },
+    {
+      "email": "rozazilainidawati@petronas.com.my",
+      "name": "Rozazilainidawati Bt Ahmad",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-rozazilainidawati-binti-ahmad-5981a1396"
+      ],
+      "notes": "Matching name and employer visible in index; no title and direct profile inaccessible."
+    },
+    {
+      "email": "saifulimran.berahim@petronas.com.my",
+      "name": "Saiful Imran Berahim",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/saiful-imran-berahim-39871681"
+      ],
+      "notes": "Matching public profile lists PETRONAS and broad industry experience but no title; direct profile inaccessible."
+    },
+    {
+      "email": "shahrizal.iskandarr@petronas.com.my",
+      "name": "Shahrizal Iskandar Ridhuan",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://people.bayt.com/shahrizal-iskandar-ridhuan-39009700/",
+        "https://iq.linkedin.com/in/shahrizaliskandar"
+      ],
+      "notes": "Historical contractor-side I&C role established; indexed matching profile lists PETRONAS Carigali Iraq, but current PETRONAS title is not confirmed.",
+      "evidence": {
+        "verified_role": "Senior Instrument & Control Engineer, CTCI Corporation (historical self-reported role)",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://people.bayt.com/shahrizal-iskandar-ridhuan-39009700/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported employment history; PETRONAS appointment title and current employment not reconfirmed",
+        "evidence_summary": "The profile describes instrument design engineering at CTCI from May 2016 including PETRONAS refinery and gas projects.",
+        "identity_match_basis": "Exact full name and matching Universiti Malaysia Pahang education dates across Bayt and indexed LinkedIn profile; latter names PETRONAS Carigali Iraq Holding.",
+        "secondary_sources": [
+          {
+            "url": "https://iq.linkedin.com/in/shahrizaliskandar",
+            "source_date": "",
+            "summary": "Indexed profile matches full name, university and graduation year and identifies PETRONAS Carigali Iraq Holding; direct access unavailable."
+          }
+        ]
+      }
+    }
+  ]
+}
