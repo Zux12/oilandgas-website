@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "run_id": "initial-20261210",
+  "researcher": "interactive_web_research",
+  "researched_at": "2026-12-10T02:00:27Z",
+  "records": [
+    {
+      "email": "zulkarnain_mokhtar@petronas.com",
+      "name": "Zulkarnain B Mokhtar - Ts.",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Five requests include three search-provider probes; these are research attempts, not five independent confirmations. Email ownership and deliverability were not tested.",
+      "evidence": {
+        "verified_role": "Staff Engineer (Measurement), MRCSB (2024)",
+        "verified_discipline": "Measurement / instrumentation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: measurement engineer.",
+        "identity_match_basis": "Matching Zulkarnain B Mokhtar name, professional honorific and MRCSB employer in existing record and organiser biography."
+      }
+    },
+    {
+      "email": "zulkarnain_mokhtar@petronas.com.my",
+      "name": "Ts. Zulkarnain B. Mokhtar",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Five requests include three search-provider probes; these are research attempts, not five independent confirmations. Email ownership and deliverability were not tested. Existing email variant; shared searches are counted only on zulkarnain_mokhtar@petronas.com.",
+      "evidence": {
+        "verified_role": "Staff Engineer (Measurement), MRCSB (2024)",
+        "verified_discipline": "Measurement / instrumentation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: measurement engineer.",
+        "identity_match_basis": "Matching Zulkarnain B Mokhtar name, professional honorific and MRCSB employer in existing record and organiser biography."
+      }
+    },
+    {
+      "email": "azmihh@petronas.com",
+      "name": "Azmi B Hashim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Existing PETRONAS company field is retained; the historical biography names MRCSB. Email ownership and deliverability were not tested.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Instrumentation & Control, MRCSB (2024)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: senior instrumentation engineer.",
+        "identity_match_basis": "Azmi Hashim matches Azmi B Hashim after removing the patronymic abbreviation; PETRONAS group affiliation and instrumentation context corroborate the match."
+      }
+    },
+    {
+      "email": "azmihh@petronas.com.my",
+      "name": "Azmi B Hashim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Existing PETRONAS company field is retained; the historical biography names MRCSB. Email ownership and deliverability were not tested. Existing email variant; shared searches are counted only on azmihh@petronas.com.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Instrumentation & Control, MRCSB (2024)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: senior instrumentation engineer.",
+        "identity_match_basis": "Azmi Hashim matches Azmi B Hashim after removing the patronymic abbreviation; PETRONAS group affiliation and instrumentation context corroborate the match."
+      }
+    },
+    {
+      "email": "sharul@petronas.com",
+      "name": "Sharul B A Rashid",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference speaker source, without a separate person-name query. The page has Sharul/Shahrul spelling variants; the speaker entry provides this historical role.",
+      "evidence": {
+        "verified_role": "Head, Technical Excellence; Custodian, Instrumentation and Control, PETRONAS (2024)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: technical excellence leader.",
+        "identity_match_basis": "Sharul A Rashid matches Sharul B A Rashid after removing the patronymic abbreviation; both records identify PETRONAS GTS."
+      }
+    },
+    {
+      "email": "sharul@petronas.com.my",
+      "name": "Sharul B A Rashid",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference speaker source, without a separate person-name query. The page has Sharul/Shahrul spelling variants; the speaker entry provides this historical role. Existing email variant; shared searches are counted only on sharul@petronas.com.",
+      "evidence": {
+        "verified_role": "Head, Technical Excellence; Custodian, Instrumentation and Control, PETRONAS (2024)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: technical excellence leader.",
+        "identity_match_basis": "Sharul A Rashid matches Sharul B A Rashid after removing the patronymic abbreviation; both records identify PETRONAS GTS."
+      }
+    },
+    {
+      "email": "alzakri@petronas.com",
+      "name": "Alzakri B Ekhwan - Ir",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference keynote source, without a separate person-name query. The role is dated to the 2024 event.",
+      "evidence": {
+        "verified_role": "Group Technical Authority and Custodian, Static Unfired, PETRONAS (2024)",
+        "verified_discipline": "Static equipment / mechanical engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Keynote: static equipment authority.",
+        "identity_match_basis": "Alzakri Bin Ekhwan matches Alzakri B Ekhwan; Ir honorific and PETRONAS employer agree."
+      }
+    },
+    {
+      "email": "alzakri@petronas.com.my",
+      "name": "Alzakri B Ekhwan - Ir",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference keynote source, without a separate person-name query. The role is dated to the 2024 event. Existing email variant; shared searches are counted only on alzakri@petronas.com.",
+      "evidence": {
+        "verified_role": "Group Technical Authority and Custodian, Static Unfired, PETRONAS (2024)",
+        "verified_discipline": "Static equipment / mechanical engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Keynote: static equipment authority.",
+        "identity_match_basis": "Alzakri Bin Ekhwan matches Alzakri B Ekhwan; Ir honorific and PETRONAS employer agree."
+      }
+    },
+    {
+      "email": "najah_jamal@petronas.com.my",
+      "name": "Najah Bt M Jamal",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference source, without a separate person-name query. The source confirms a principal engineer appointment but gives no engineering specialty; classification remains Needs role verification.",
+      "evidence": {
+        "verified_role": "Principal Engineer, MRCSB (2024)",
+        "verified_discipline": "Engineering (specialty unspecified)",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Speaker: senior engineering appointment.",
+        "identity_match_basis": "Najah Mohd Jamal is consistent with Najah Bt M Jamal and the same MRCSB employer; abbreviated patronymic is normalized."
+      }
+    },
+    {
+      "email": "divakar@petronas.com",
+      "name": "Divakaran Shanmugam",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/"
+      ],
+      "notes": "Primary company report published 15 November 2022; the photo caption identifies the person and historical professional role. Current employment and email deliverability remain untested.",
+      "evidence": {
+        "verified_role": "Principal, Instrument/Control, MRCSB (2022)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/",
+        "verified_role_source_date": "2022-11-15",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Attendee caption identifies an instrumentation/control principal.",
+        "identity_match_basis": "Exact full name Divakaran Shanmugam and Malaysian Refining Company employer match the existing MRCSB records."
+      }
+    },
+    {
+      "email": "divakar@petronas.com.my",
+      "name": "Divakaran Shanmugam",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/"
+      ],
+      "notes": "Primary company report published 15 November 2022; the photo caption identifies the person and historical professional role. Current employment and email deliverability remain untested. Existing email variant; shared searches are counted only on divakar@petronas.com.",
+      "evidence": {
+        "verified_role": "Principal, Instrument/Control, MRCSB (2022)",
+        "verified_discipline": "Instrumentation and Control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/",
+        "verified_role_source_date": "2022-11-15",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Attendee caption identifies an instrumentation/control principal.",
+        "identity_match_basis": "Exact full name Divakaran Shanmugam and Malaysian Refining Company employer match the existing MRCSB records."
+      }
+    },
+    {
+      "email": "mohdariff.ariffin@petronas.com.my",
+      "name": "M Ariff Ariffin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.tmone.com.my/event/energising-innovation-in-oil-gas/"
+      ],
+      "notes": "Role is dated to TM One event on 19 November 2024. ICT commercialisation supports the existing broad digital/ICT-related classification scope, not a core instrumentation specialty.",
+      "evidence": {
+        "verified_role": "Head, ICT Commercialization, PETRONAS (2024)",
+        "verified_discipline": "ICT commercialisation / digital technology",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.tmone.com.my/event/energising-innovation-in-oil-gas/",
+        "verified_role_source_date": "2024-11-19",
+        "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+        "evidence_summary": "Official agenda records PETRONAS ICT commercial leadership.",
+        "identity_match_basis": "Mohd Ariff Ariffin matches M Ariff Ariffin and the existing mohdariff.ariffin email local part; PETRONAS employer and digital department agree."
+      }
+    },
+    {
+      "email": "aminuddin_noh@petronas.com",
+      "name": "Aminuddin B Noh",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 8,
+      "sources_checked": [],
+      "notes": "Searched Aminudin/Aminuddin Noh with PETRONAS, MRCSB, Malaysian Refining, instrumentation and engineer variants. No reliable public professional source established a matching role. Preserve existing classifications; a completed search is not role verification."
+    },
+    {
+      "email": "aminuddin_noh@petronas.com.my",
+      "name": "Aminuddin B Noh",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Searched Aminudin/Aminuddin Noh with PETRONAS, MRCSB, Malaysian Refining, instrumentation and engineer variants. No reliable public professional source established a matching role. Preserve existing classifications; a completed search is not role verification. Existing email variant; shared searches are counted only on aminuddin_noh@petronas.com.",
+      "shared_research_with": "aminuddin_noh@petronas.com"
+    },
+    {
+      "email": "aizatfarhan.rohizat@petronas.com",
+      "name": "Aizat Farhan Rohizat",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizat-farhan-07"
+      ],
+      "notes": "A shorter-name engineering profile lacks both the Rohizat surname and the required PETRONAS/MRCSB employer match. It was rejected as identity evidence. No supported role update; preserve existing data."
+    },
+    {
+      "email": "aizatfarhan.rohizat@petronas.com.my",
+      "name": "Aizat Farhan Rohizat",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizat-farhan-07"
+      ],
+      "notes": "A shorter-name engineering profile lacks both the Rohizat surname and the required PETRONAS/MRCSB employer match. It was rejected as identity evidence. No supported role update; preserve existing data. Existing email variant; shared searches are counted only on aizatfarhan.rohizat@petronas.com.",
+      "shared_research_with": "aizatfarhan.rohizat@petronas.com"
+    },
+    {
+      "email": "raenyrazlee@petronas.com.my",
+      "name": "Raeny Razlee B Zohary",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://my.linkedin.com/in/raenyrazlee",
+        "https://www.researchgate.net/institution/PETRONAS/members/10",
+        "https://www.scribd.com/document/39454244/RoTech2008-Brochure"
+      ],
+      "notes": "Name and PETRONAS affiliation are supported by public professional profile results, but an exact dated job title was not reliably available. An old third-party-hosted event brochure was insufficient for a role change. Preserve existing classification; do not infer a job specialty from education or interests."
+    },
+    {
+      "email": "raenyrazlee@petronas.com",
+      "name": "Raeny Razlee B Zohary - Ts.",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/raenyrazlee",
+        "https://www.researchgate.net/institution/PETRONAS/members/10",
+        "https://www.scribd.com/document/39454244/RoTech2008-Brochure"
+      ],
+      "notes": "Name and PETRONAS affiliation are supported by public professional profile results, but an exact dated job title was not reliably available. An old third-party-hosted event brochure was insufficient for a role change. Preserve existing classification; do not infer a job specialty from education or interests. Existing email variant; shared searches are counted only on raenyrazlee@petronas.com.my.",
+      "shared_research_with": "raenyrazlee@petronas.com.my"
+    },
+    {
+      "email": "mtermidzi.mahmo@petronas.com.my",
+      "name": "M Termidzi Mahmod",
+      "company": "PETRONAS Group Digital",
+      "outcome": "ambiguous",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/termidzimahmod"
+      ],
+      "notes": "Public professional result associates Termidzi Mahmod with PETRONAS Digital and data analytics/engineering, but an exact dated role could not be established; direct page retrieval was unavailable. Preserve the existing historical digital classification."
+    },
+    {
+      "email": "sudesh.padmanathan@petronas.com.my",
+      "name": "Sudesh Padmanathan",
+      "company": "PETRONAS Group Digital",
+      "outcome": "ambiguous",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/sudesh-padmanathan-pmp-pmi-acp-smc-itil-v4-cspo-51710327"
+      ],
+      "notes": "Same-name public IT professional profile found, but the displayed employer did not corroborate the existing PETRONAS Group Digital record. No role evidence accepted; existing classification retained."
+    },
+    {
+      "email": "cheemeng.loo@petronas.com.my",
+      "name": "Loo Chee Meng",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "No reliable matching PETRONAS professional role source found. Same-name results outside the relevant employer context were not treated as matches. Existing classification retained."
+    },
+    {
+      "email": "cheemeng.loo@petronas.com",
+      "name": "Loo Chee Meng",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "No reliable matching PETRONAS professional role source found. Same-name results outside the relevant employer context were not treated as matches. Existing classification retained. Existing email variant; shared searches are counted only on cheemeng.loo@petronas.com.my.",
+      "shared_research_with": "cheemeng.loo@petronas.com.my"
+    },
+    {
+      "email": "amiraminuddin.azland@petronas.com.my",
+      "name": "Amir Aminuddin Azland Azaluddin",
+      "company": "PETRONAS Group Digital",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nor-afni-raziah-alias-595047b5",
+        "https://my.linkedin.com/in/muhammad-nizam-jaapar-26292124a"
+      ],
+      "notes": "Search results in other professionals public LinkedIn activity feeds contained a historical PETRONAS Digital joining announcement attributed to a shorter version of this name. An original profile and exact source date were not established. No role change; existing classification retained. A similarly spelled azlan email was not assumed to be an alias."
+    },
+    {
+      "email": "nooraznita.rashid@petronas.com.my",
+      "name": "Nooraznita A Rashid",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "No reliable public source establishing a professional role was found for the searched name and PETRONAS employer. Existing classification retained."
+    },
+    {
+      "email": "nooraznita.rashid@petronas.com",
+      "name": "Nooraznita A Rashid",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "No reliable public source establishing a professional role was found for the searched name and PETRONAS employer. Existing classification retained. Existing email variant; shared searches are counted only on nooraznita.rashid@petronas.com.my.",
+      "shared_research_with": "nooraznita.rashid@petronas.com.my"
+    },
+    {
+      "email": "mohdzurix@petronas.com",
+      "name": "M Zurix B Mohamed - Ir Dr",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "evidence": {
+        "verified_role": "Custodian Engineer (Instrumentation & Control)",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Speaker: instrumentation custodian.",
+        "identity_match_basis": "The speaker name matches M Zurix B Mohamed after removing titles and the patronymic particle. MRCSB is consistent with the existing PETRONAS record; no current employment claim is made."
+      }
+    },
+    {
+      "email": "mohdzurix@petronas.com.my",
+      "name": "M Zurix B Mohamed - Ir Dr",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "evidence": {
+        "verified_role": "Custodian Engineer (Instrumentation & Control)",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Speaker: instrumentation custodian.",
+        "identity_match_basis": "The speaker name matches M Zurix B Mohamed after removing titles and the patronymic particle. MRCSB is consistent with the existing PETRONAS record; no current employment claim is made."
+      }
+    },
+    {
+      "email": "norhisyam@petronas.com",
+      "name": "M Norhisyam B Awang",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "evidence": {
+        "verified_role": "TP Principal (Static Unfired)",
+        "verified_discipline": "Static unfired equipment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Speaker: static equipment principal.",
+        "identity_match_basis": "The source matches M Norhisyam B Awang and PETRONAS. The Awang name component distinguishes this contact from the separate Norhisyam Mat records; no identity is inferred from an email pattern."
+      }
+    },
+    {
+      "email": "norhisyam@petronas.com.my",
+      "name": "M Norhisyam B Awang",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "evidence": {
+        "verified_role": "TP Principal (Static Unfired)",
+        "verified_discipline": "Static unfired equipment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Speaker: static equipment principal.",
+        "identity_match_basis": "The source matches M Norhisyam B Awang and PETRONAS. The Awang name component distinguishes this contact from the separate Norhisyam Mat records; no identity is inferred from an email pattern."
+      }
+    }
+  ]
+}

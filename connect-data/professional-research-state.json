@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "contacts": {
+    "zulkarnain_mokhtar@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Five requests include three search-provider probes; these are research attempts, not five independent confirmations. Email ownership and deliverability were not tested.",
+      "research_run_id": "initial-20261210"
+    },
+    "zulkarnain_mokhtar@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Five requests include three search-provider probes; these are research attempts, not five independent confirmations. Email ownership and deliverability were not tested. Existing email variant; shared searches are counted only on zulkarnain_mokhtar@petronas.com.",
+      "research_run_id": "initial-20261210"
+    },
+    "azmihh@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Existing PETRONAS company field is retained; the historical biography names MRCSB. Email ownership and deliverability were not tested.",
+      "research_run_id": "initial-20261210"
+    },
+    "azmihh@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Role documented for the 1 October 2024 conference. Existing PETRONAS company field is retained; the historical biography names MRCSB. Email ownership and deliverability were not tested. Existing email variant; shared searches are counted only on azmihh@petronas.com.",
+      "research_run_id": "initial-20261210"
+    },
+    "sharul@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference speaker source, without a separate person-name query. The page has Sharul/Shahrul spelling variants; the speaker entry provides this historical role.",
+      "research_run_id": "initial-20261210"
+    },
+    "sharul@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference speaker source, without a separate person-name query. The page has Sharul/Shahrul spelling variants; the speaker entry provides this historical role. Existing email variant; shared searches are counted only on sharul@petronas.com.",
+      "research_run_id": "initial-20261210"
+    },
+    "alzakri@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference keynote source, without a separate person-name query. The role is dated to the 2024 event.",
+      "research_run_id": "initial-20261210"
+    },
+    "alzakri@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference keynote source, without a separate person-name query. The role is dated to the 2024 event. Existing email variant; shared searches are counted only on alzakri@petronas.com.",
+      "research_run_id": "initial-20261210"
+    },
+    "najah_jamal@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Discovered while inspecting the conference source, without a separate person-name query. The source confirms a principal engineer appointment but gives no engineering specialty; classification remains Needs role verification.",
+      "research_run_id": "initial-20261210"
+    },
+    "divakar@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/"
+      ],
+      "notes": "Primary company report published 15 November 2022; the photo caption identifies the person and historical professional role. Current employment and email deliverability remain untested.",
+      "research_run_id": "initial-20261210"
+    },
+    "divakar@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/"
+      ],
+      "notes": "Primary company report published 15 November 2022; the photo caption identifies the person and historical professional role. Current employment and email deliverability remain untested. Existing email variant; shared searches are counted only on divakar@petronas.com.",
+      "research_run_id": "initial-20261210"
+    },
+    "mohdariff.ariffin@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.tmone.com.my/event/energising-innovation-in-oil-gas/"
+      ],
+      "notes": "Role is dated to TM One event on 19 November 2024. ICT commercialisation supports the existing broad digital/ICT-related classification scope, not a core instrumentation specialty.",
+      "research_run_id": "initial-20261210"
+    },
+    "aminuddin_noh@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 8,
+      "sources_checked": [],
+      "notes": "Searched Aminudin/Aminuddin Noh with PETRONAS, MRCSB, Malaysian Refining, instrumentation and engineer variants. No reliable public professional source established a matching role. Preserve existing classifications; a completed search is not role verification.",
+      "research_run_id": "initial-20261210"
+    },
+    "aminuddin_noh@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Searched Aminudin/Aminuddin Noh with PETRONAS, MRCSB, Malaysian Refining, instrumentation and engineer variants. No reliable public professional source established a matching role. Preserve existing classifications; a completed search is not role verification. Existing email variant; shared searches are counted only on aminuddin_noh@petronas.com.",
+      "research_run_id": "initial-20261210",
+      "shared_research_with": "aminuddin_noh@petronas.com"
+    },
+    "aizatfarhan.rohizat@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizat-farhan-07"
+      ],
+      "notes": "A shorter-name engineering profile lacks both the Rohizat surname and the required PETRONAS/MRCSB employer match. It was rejected as identity evidence. No supported role update; preserve existing data.",
+      "research_run_id": "initial-20261210"
+    },
+    "aizatfarhan.rohizat@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizat-farhan-07"
+      ],
+      "notes": "A shorter-name engineering profile lacks both the Rohizat surname and the required PETRONAS/MRCSB employer match. It was rejected as identity evidence. No supported role update; preserve existing data. Existing email variant; shared searches are counted only on aizatfarhan.rohizat@petronas.com.",
+      "research_run_id": "initial-20261210",
+      "shared_research_with": "aizatfarhan.rohizat@petronas.com"
+    },
+    "raenyrazlee@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://my.linkedin.com/in/raenyrazlee",
+        "https://www.researchgate.net/institution/PETRONAS/members/10",
+        "https://www.scribd.com/document/39454244/RoTech2008-Brochure"
+      ],
+      "notes": "Name and PETRONAS affiliation are supported by public professional profile results, but an exact dated job title was not reliably available. An old third-party-hosted event brochure was insufficient for a role change. Preserve existing classification; do not infer a job specialty from education or interests.",
+      "research_run_id": "initial-20261210"
+    },
+    "raenyrazlee@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/raenyrazlee",
+        "https://www.researchgate.net/institution/PETRONAS/members/10",
+        "https://www.scribd.com/document/39454244/RoTech2008-Brochure"
+      ],
+      "notes": "Name and PETRONAS affiliation are supported by public professional profile results, but an exact dated job title was not reliably available. An old third-party-hosted event brochure was insufficient for a role change. Preserve existing classification; do not infer a job specialty from education or interests. Existing email variant; shared searches are counted only on raenyrazlee@petronas.com.my.",
+      "research_run_id": "initial-20261210",
+      "shared_research_with": "raenyrazlee@petronas.com.my"
+    },
+    "mtermidzi.mahmo@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/termidzimahmod"
+      ],
+      "notes": "Public professional result associates Termidzi Mahmod with PETRONAS Digital and data analytics/engineering, but an exact dated role could not be established; direct page retrieval was unavailable. Preserve the existing historical digital classification.",
+      "research_run_id": "initial-20261210"
+    },
+    "sudesh.padmanathan@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/sudesh-padmanathan-pmp-pmi-acp-smc-itil-v4-cspo-51710327"
+      ],
+      "notes": "Same-name public IT professional profile found, but the displayed employer did not corroborate the existing PETRONAS Group Digital record. No role evidence accepted; existing classification retained.",
+      "research_run_id": "initial-20261210"
+    },
+    "cheemeng.loo@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "No reliable matching PETRONAS professional role source found. Same-name results outside the relevant employer context were not treated as matches. Existing classification retained.",
+      "research_run_id": "initial-20261210"
+    },
+    "cheemeng.loo@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "No reliable matching PETRONAS professional role source found. Same-name results outside the relevant employer context were not treated as matches. Existing classification retained. Existing email variant; shared searches are counted only on cheemeng.loo@petronas.com.my.",
+      "research_run_id": "initial-20261210",
+      "shared_research_with": "cheemeng.loo@petronas.com.my"
+    },
+    "amiraminuddin.azland@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nor-afni-raziah-alias-595047b5",
+        "https://my.linkedin.com/in/muhammad-nizam-jaapar-26292124a"
+      ],
+      "notes": "Search results in other professionals public LinkedIn activity feeds contained a historical PETRONAS Digital joining announcement attributed to a shorter version of this name. An original profile and exact source date were not established. No role change; existing classification retained. A similarly spelled azlan email was not assumed to be an alias.",
+      "research_run_id": "initial-20261210"
+    },
+    "nooraznita.rashid@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "No reliable public source establishing a professional role was found for the searched name and PETRONAS employer. Existing classification retained.",
+      "research_run_id": "initial-20261210"
+    },
+    "nooraznita.rashid@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "No reliable public source establishing a professional role was found for the searched name and PETRONAS employer. Existing classification retained. Existing email variant; shared searches are counted only on nooraznita.rashid@petronas.com.my.",
+      "research_run_id": "initial-20261210",
+      "shared_research_with": "nooraznita.rashid@petronas.com.my"
+    },
+    "mohdzurix@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "research_run_id": "initial-20261210"
+    },
+    "mohdzurix@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "research_run_id": "initial-20261210"
+    },
+    "norhisyam@petronas.com": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "research_run_id": "initial-20261210"
+    },
+    "norhisyam@petronas.com.my": {
+      "attempted_at": "2026-12-10T02:00:27Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T02:00:27Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/"
+      ],
+      "notes": "Source-driven discovery on the already inspected event speaker page. No additional search request counted. Dated role evidence only.",
+      "research_run_id": "initial-20261210"
+    }
+  },
+  "processed_batches": {
+    "initial-20261210": "9cdb6f346f322edcb608b9bc0c6b1b4682555d449a5e33039627a42a37c3afb0"
+  },
+  "runs": [
+    {
+      "run_id": "initial-20261210",
+      "researched_at": "2026-12-10T02:00:27Z",
+      "researcher": "interactive_web_research",
+      "attempted": 29,
+      "applied": 29,
+      "queries_checked": 40,
+      "unique_source_urls_checked": 11,
+      "source_unavailable": 0,
+      "ambiguous": 7,
+      "no_match": 6,
+      "supported": 16
+    }
+  ],
+  "last_run": {
+    "run_id": "initial-20261210",
+    "researched_at": "2026-12-10T02:00:27Z",
+    "researcher": "interactive_web_research",
+    "attempted": 29,
+    "applied": 29,
+    "queries_checked": 40,
+    "unique_source_urls_checked": 11,
+    "source_unavailable": 0,
+    "ambiguous": 7,
+    "no_match": 6,
+    "supported": 16
+  },
+  "updated_at": "2026-12-10T02:00:27Z"
+}

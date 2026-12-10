@@ -1,0 +1,77 @@
+# Oil & Gas Connect professional research
+
+## Purpose and ownership
+
+The project owner has authorized continuing research of the contacts already in the published Connect directory and automatic publication of supported professional role findings. The research task uses connected web search and GitHub tools. GitHub Actions validates the findings and rebuilds the files read by `connect.html`. The research task and the publication workflow have separate responsibilities.
+
+The task researches up to 20 existing email records per run. It prioritizes MRCSB, PPMSB and the wider PETRONAS group, then other operators and vendors. Do not add an email address by guessing a company's naming convention, import additional mailbox records, or contact anyone. This task does not change the MongoDB integration, subscriptions, invitations or other site sections.
+
+## One research run
+
+1. Read this guide and the current `connect-data/professional-research-queue.json` from `Zux12/oilandgas-website`, branch `main`, through the GitHub connector. Read `connect-data/professional-research-state.json` when needed to exclude a record already handled by a more recent batch. Select up to 20 due queue entries. If the queue is empty, inspect its eligibility information and the last workflow status; do not invent contacts to fill the batch.
+2. Search public professional sources for each selected person. Start with indexed LinkedIn profiles and posts, then official employer pages, event organizer agendas, speaker biographies, technical presentations and publications. Use sensible name variants such as removing honorifics or `bin`, but treat these as search aids, not identity proof. Search another available engine when the first has incomplete coverage.
+3. Establish both the person's identity and the employer context. Inspect the source that states the role, keeping the role tied to the correct person. A list of attendees, a company's generic services, a paper's topic or a photo of a group is insufficient evidence of an individual's technical job title. Do not borrow another person's title from the same page. Prefer primary sources. Do not bypass login walls or access restrictions.
+4. Record the exact supported professional role and a concise original summary of the evidence. Distinguish the source's date from the date checked. Leave the source date empty if it is genuinely unknown. Historical roles stay historical; an undated profile does not establish current employment. Only assign `Core I&C` when the evidence explicitly supports instrumentation, controls, measurement, metering or a comparably direct specialty. Use `I&C-Related` for an established related function and `Other Disciplines` for a supported different specialty. A broad title with insufficient specialty information may retain `Needs role verification` even when the title itself is supported.
+5. Assign an honest outcome to every record actually researched: `supported`, `no_match`, `ambiguous` or `source_unavailable`. Do not report a blocked source as a completed verification. Keep existing accepted evidence when a later search finds nothing. Reuse a source for multiple existing records only when each identity match is established independently; do not guess that similarly named people or email aliases are the same person.
+6. Submit one immutable batch JSON at `connect-data/research-batches/<UTC-timestamp>-<unique-run-id>.json` through the connected GitHub create-file action. Use a fresh run ID and filename. Do not rewrite existing batches or generated files directly. A connector commit to `main` triggers validation and publication. If a matching run ID already exists with identical content, treat it as already submitted; do not create duplicate attempts.
+7. Check the triggered `connect-profile-enrichment.yml` run and the generated progress file. Confirm the batch ID appears in `professional-research-state.json` and that supported roles appear in `professional-role-evidence.json`. Verify a representative new role on the live directory when practical. If the workflow fails, inspect the failure and report the exact blocker; do not claim publication from the report commit alone.
+
+Keep routine results in the webpage's Admin progress section. Notify the owner only if a persistent access or publication problem needs their action. Never send outreach, verification emails, invitations or calendar events.
+
+## Batch format
+
+The validator is `scripts/connect_professional_research.py`. Its `validate_report` function is authoritative for the format. A batch has:
+
+```json
+{
+  "schema_version": 1,
+  "run_id": "unique-run-id",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T03:00:00Z",
+  "records": [
+    {
+      "email": "copy an existing queued email exactly",
+      "name": "copy the queued name",
+      "company": "copy the queued company",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": ["https://source.example/actual-page"],
+      "notes": "Brief explanation of the result.",
+      "evidence": {
+        "verified_role": "Title explicitly supported by the source",
+        "verified_discipline": "Supported specialty or an explicit unspecified note",
+        "classification": "Core I&C",
+        "verified_role_source": "https://source.example/actual-page",
+        "verified_role_source_date": "2024-10-01",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Short original account of what the source establishes.",
+        "identity_match_basis": "Specific matching name, employer and any corroborating context."
+      }
+    }
+  ]
+}
+```
+
+The example URLs and email placeholders above are illustrative and must never be submitted. `queries_checked` is an actual search count. `sources_checked` may be empty for a search yielding no usable page. Omit `evidence` for unsuccessful outcomes. Optional `secondary_sources` within evidence contains objects with `url`, `source_date` and `summary`. Never replace the actual source date with the date checked.
+
+A source-driven discovery may have `queries_checked: 0` when its accepted supporting URL appears in `sources_checked`. Do not count the same search again merely because a person has a second email record. For an unresolved alias with no additional queries, provide `shared_research_with` containing the primary email from the same batch. The primary must match the same person, have positive searches or accepted source-driven evidence, and have the same outcome; aliases cannot introduce extra unchecked sources or chains of shared references. Run totals count actual searches and distinct checked source URLs separately.
+
+## Queue and retries
+
+The queue uses per-record attempt dates, not a position in a re-sorted list. Contacts with no professional research attempt receive first-pass priority. Unresolved or ambiguous records become eligible again after seven days; unavailable sources after one day; supported roles after 90 days. Records without enough identifying name information are counted separately. Previously stored academic searches and historical department recovery do not count as professional role verification.
+
+The publication utility preserves the original reviewed evidence, merges accepted new evidence by an existing published email, and rejects batches with unknown contacts, mismatched identities, unsafe source URLs, invalid dates or incomplete evidence. A repeated batch is idempotent. Reports are imported in timestamp order and later no-match outcomes cannot erase an accepted role.
+
+## Publication and visible status
+
+The workflow runs on batch submissions and reconciles hourly. It writes:
+
+- `professional-role-evidence.json`: accepted source-supported role information.
+- `professional-research-state.json`: per-record outcomes, retry dates and processed batch IDs.
+- `professional-research-queue.json`: the next records eligible for research.
+- `contact-enrichment.json`: compatibility overlay, retaining historical and scholarly information separately.
+- `enrichment-progress.json`: counts of real professional attempts, accepted roles and unresolved outcomes.
+
+`connect.html` applies the new evidence to the existing directory and refreshes every five minutes while visible. It reads the two changing evidence/progress files from the public repository, with the published website copy as fallback. This allows data updates to appear even when a GitHub Pages rebuild is delayed. Source dates, summaries and identity-match notes are visible in each supported profile. Counters for actual loaded profiles are calculated from those profiles, not from a hardcoded batch total.
+
+Useful local commands are `python scripts/connect_professional_research.py queue --limit 20`, `import --input <report.json>`, `rebuild`, and `validate`. The compatibility command `python scripts/connect_enrich.py` rebuilds the publication; the scheduled research task performs the web searches.

@@ -1,50 +1,78 @@
-name: Oil & Gas Connect — daily profile enrichment
+name: Oil & Gas Connect — publish professional research
 on:
   schedule:
-    - cron: "17 0 * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
   push:
     paths:
       - "scripts/connect_enrich.py"
+      - "scripts/connect_professional_research.py"
+      - "tests/test_connect_professional_research.py"
+      - "connect-data/research-batches/*.json"
+      - "connect-data/professional-role-evidence.json"
+      - "connect-data/contact-directory-manifest.json"
       - ".github/workflows/connect-profile-enrichment.yml"
 permissions:
   contents: write
+  pages: write
 concurrency:
   group: connect-enrichment
   cancel-in-progress: false
 jobs:
-  enrich:
+  publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Enrich directory and research public scholarly profiles
+      - name: Validate research acceptance and queue behaviour
+        run: python3 -m unittest discover -s tests -p test_connect_professional_research.py
+      - name: Import evidence and publish the next research queue
         env:
-          ENRICH_RESEARCH_BATCH: "35"
-        run: python3 scripts/connect_enrich.py
-      - name: Validate published evidence and progress
-        run: |
-          python3 - <<'PY'
-          import json, pathlib
-          root=pathlib.Path("connect-data")
-          p=json.loads((root/"enrichment-progress.json").read_text())
-          e=json.loads((root/"contact-enrichment.json").read_text())
-          assert p["total_records"] > 0
-          assert len(e["profiles"]) == p["total_records"]
-          assert 0 <= p["cursor"] < p["total_records"]
-          print("Validated",p["total_records"],"email profiles")
-          PY
-      - name: Publish evidence updates to GitHub Pages
+          CONNECT_BRANCH: main
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add connect-data/contact-enrichment.json connect-data/enrichment-progress.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Update Oil & Gas Connect profile enrichment data"
-            git push
-          fi
+          for attempt in 1 2 3; do
+            # This checkout is disposable. Regenerate from the current remote
+            # so another crawler's commit cannot be lost or overwritten.
+            git fetch origin "$CONNECT_BRANCH"
+            git reset --hard "origin/$CONNECT_BRANCH"
+            python3 scripts/connect_enrich.py
+            python3 scripts/connect_professional_research.py validate
+            git add connect-data/professional-role-evidence.json connect-data/professional-research-state.json connect-data/professional-research-queue.json connect-data/contact-enrichment.json connect-data/enrichment-progress.json
+            if git diff --cached --quiet; then
+              exit 0
+            fi
+            git commit -m "Publish validated Connect professional research"
+            if git push origin "HEAD:$CONNECT_BRANCH"; then
+              exit 0
+            fi
+          done
+          echo "::error::Could not publish after three concurrent-update retries."
+          exit 1
+      - name: Request a GitHub Pages rebuild
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, urllib.error, urllib.request
+          url = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY'] + '/pages/builds'
+          request = urllib.request.Request(url, data=b'{}', headers={
+              'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+              'Accept': 'application/vnd.github+json',
+              'X-GitHub-Api-Version': '2022-11-28',
+              'Content-Type': 'application/json',
+          })
+          try:
+              with urllib.request.urlopen(request, timeout=20) as response:
+                  print('Pages rebuild requested; HTTP', response.status)
+          except (urllib.error.URLError, OSError) as error:
+              print('::warning::Pages rebuild request was unavailable (' + str(getattr(error, 'code', 'network error')) + '). The webpage also reads the published canonical data directly.')
+          PY
