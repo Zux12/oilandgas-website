@@ -5399,6 +5399,478 @@
       ],
       "notes": "Historical refinery instrument role supported by third-party work history; academic record provides compatible name and graduation-era technical background. Outside-batch alias not updated.",
       "research_run_id": "scheduled-20261210T195910Z-refinery24"
+    },
+    "mafizakwan.mkhaidzi@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhammad-afi-zakwan-mohd-khaidzir%27s-email/152016615",
+        "https://www.linkedin.com/pub/dir/%2B/Khaidzir"
+      ],
+      "notes": "The listing records a product scheduling appointment from July 2025, following operation engineering work at the same refinery.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mafiq.raza@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:01:03Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/afiq-razali-8a8995ab/ms"
+      ],
+      "notes": "Public profile matches name and refinery but the experience title is not exposed. Posts on learning and change management do not establish a formal title. Other similarly named people are not accepted.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "maimanirfan.omarbakr@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohdaimanirfan",
+        "https://utpedia.utp.edu.my/view/subjects/TP.html"
+      ],
+      "notes": "The profile explicitly describes an executive process engineer working in distillation and lists PETRONAS in Melaka.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "maiman.mnorhilmi@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/siti-nura_chemicalengineering-oilandgas-utp-activity-7492778354379673601-TLkH"
+      ],
+      "notes": "Exact name identified as an MRCSB industrial training co-supervisor in August 2026. That duty does not establish the person's job title.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "maizad.mohamadamri@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizad-amri-3189798b",
+        "https://www.signalhire.com/profiles/aizad-amri%27s-email/157341088"
+      ],
+      "notes": "The short-name Aizad Amri is listed at ExxonMobil and previously PETRONAS, but no full-name or MRCSB evidence establishes the match to this contact. The earlier alias remains context only.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "maizat.kattni@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "maliffhariz.mzakaria@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aliff/Zakaria/my-0-Malaysia"
+      ],
+      "notes": "A shortened Aliff Hariz Zakaria appears with PETRONAS Carigali; no evidence ties the Bhuiyan name or MRCSB appointment to that profile.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mamirul.rosl@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-amirul-rosli-b96769344"
+      ],
+      "notes": "The public profile identifies the person as a field operator with oil and gas experience and lists PETRONAS in Melaka.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mamsyaralffian.kamal@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "marief_mddan@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:01:03Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Mohd/Mad/my-0-Malaysia",
+        "https://www.linkedin.com/posts/m-rizal-abd-rahman-b3581065_refining-business-has-been-perceived-as-sun-set-activity-7225702077161725954-866j"
+      ],
+      "notes": "PETRONAS affiliation is visible in a directory and a colleague credits the person with leading a refining discussion session. A formal employment title is not available.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mashraf.msidik@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://merits.mmc.gov.my/viewDoctor/39917/search"
+      ],
+      "notes": "The Malaysian Medical Council records the practitioner at the Melaka refinery occupational health centre in 2026.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mazmi_awang@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mazwan.mnizam@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhammad-azwan-bin-mohd-nizam/216005374",
+        "https://www.linkedin.com/pub/dir/Azwan/Nizam"
+      ],
+      "notes": "The listing describes prior electrical engineering planning at PETRONAS and an earlier electrical engineering internship at PPMSB.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mdinies_fazir@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfadzil.ishtiaq@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfadzlee@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://www.techscience.com/sv/v57n1/54905/html",
+        "https://eprints.utem.edu.my/id/eprint/27214/",
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A"
+      ],
+      "notes": "The listing identifies a staff engineer; a 2023 paper confirms the engineering department affiliation and a vibration study, not a formal specialty title.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfadzlee@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://www.techscience.com/sv/v57n1/54905/html",
+        "https://eprints.utem.edu.my/id/eprint/27214/",
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A"
+      ],
+      "notes": "Same distinctive name and MRCSB employer as the primary record, independently corroborated by the paper and directory. Reuses the same inspected evidence; no extra searches.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfaiz.amalek@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/executive-support",
+        "https://my.linkedin.com/in/faizmalek",
+        "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022"
+      ],
+      "notes": "The organisation directory lists this executive assistant role. The public profile documents prior refinery service and maintenance experience, not a technical specialty for this role.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfaizalmdin@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfauzi.amat@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfirdaus.moktar@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-firdaus-moktar-63b264170"
+      ],
+      "notes": "A profile with a matching name lists Tenaga Nasional but supplies no MRCSB or PETRONAS history; identity not established.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mfuad.arifin@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhafizul.arifin@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mohd_hamdan@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.kopetro.com.my/mesyuarat-agung-kawasan-melaka-negeri-sembilan/",
+        "https://www.cicm.org.my/membership/cicm-directory/131-malaysian-refining-company-sdn-bhd"
+      ],
+      "notes": "KOPETRO's event report names this person as MRCSB Head of HSE at the 14 January meeting. CICM separately identifies Head of HSSE.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhamidi_zakariah@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhanafiah.teh@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhanif.abdhadi@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhanif.hamzah@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Hanif/Hamzah/my-0-Malaysia",
+        "https://www.signalhire.com/profiles/hanif-hamzah%27s-email/199648103"
+      ],
+      "notes": "Public directory contains more than one Hanif Hamzah associated with PETRONAS. Third-party executive listing lacks a full name or specific MRCSB affiliation.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhariz.abdhalid@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/najwa-qistina",
+        "https://my.linkedin.com/pub/dir/%2B/Halid/my-0-Malaysia",
+        "https://my.linkedin.com/in/siti-noor-ain-haron-70244338"
+      ],
+      "notes": "The person's post on TA2026 explicitly contrasts earlier operation engineering with process technologist duties. A separate post discusses MRCSB sustainability work.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhaziq.hashim@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "https://my.linkedin.com/in/khairul-amirin-976b15271",
+        "https://people.bayt.com/haziq-hashim-23041237/",
+        "https://my.linkedin.com/posts/muhammadsofwanzulkepli_project-petronas-mrcsb-activity-6976198247555997696-RqSQ",
+        "https://sa.linkedin.com/in/haziqhashim"
+      ],
+      "notes": "Career profile states senior I&C engineer in Melaka from 2019. A self-authored dated greeting identifies engineering manager at MRCSB in April 2024; project post documents instrumentation/control scope. Later profile lists Sadara, so older appointments remain historical.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhaziq.razali@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhelmi_abu@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-helmi-abu-10a876134"
+      ],
+      "notes": "Profile matches full name and MRCSB and describes refinery experience, but individual role titles are not exposed.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mhisamuddinkeliwon@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mibrahim.arahim@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-ibrahim-miar-abdul-rahim-59a61141",
+        "https://my.linkedin.com/in/rahim-ibrahim-9133a2383"
+      ],
+      "notes": "A similar name with an additional name element appears at PETRONAS Gas Berhad with instrumentation experience; no reliable MRCSB match or formal title.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mibrahim.arahim@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-ibrahim-miar-abdul-rahim-59a61141",
+        "https://my.linkedin.com/in/rahim-ibrahim-9133a2383"
+      ],
+      "notes": "Same queued name and employer; reuses unresolved primary research. No additional search or independent role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40",
+      "shared_research_with": "mibrahim.arahim@petronas.com"
+    },
+    "mikmal.mahat@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mirwan.msait@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mohamadizwan.ali@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=3&certnumber=&country=MY&lastname=&tech=%2A"
+      ],
+      "notes": "Mobius lists the expanded name and vibration analysis credential in Melaka; employer and job appointment not established.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "mizzat_mkhazar@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:01:03Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/7770/1/2004%20-%20Study%20the%20Failure%20of%20Steam%20Trap%20of%20PETRONAS%20Penapisan%20Melaka%20Sdn.%20Bhd%20%28PPMSB%29.pdf#page=4",
+        "https://mysimsc.org/activities-2022/",
+        "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG"
+      ],
+      "notes": "The 2004 dissertation acknowledgements identify Mohd Izzat bin Khazar as a mechanical engineer in PPMSB Production Services. The university repository text is accessible; screenshot retrieval failed. Later professional society and MRCSB internship posts corroborate the name and refinery context.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "izzat_sulaiman@petronas.com": {
+      "attempted_at": "2026-12-10T21:01:03Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:01:03Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
+      "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
     }
   },
   "processed_batches": {
@@ -5420,7 +5892,8 @@
     "scheduled-20261210T165716Z-operator-role40": "579f4735f421e5935098c576a4ab18ab2fff3f7b5b42bfe746a44a819e010856",
     "scheduled-20261210T175930Z-operator14": "1db757849df37d17e87e8bad72bd2af43d8fdbdf953f0e65d39b98225a403fae",
     "scheduled-20261210T185849Z-refinery11": "9910ac6b7fb47d4a27d99ef9610b353b5d5e9542db2221ddb0b0806a32af8e6f",
-    "scheduled-20261210T195910Z-refinery24": "1a31bc4b1309d35a925df30bee28cdee1b459a6a13fbc1b59cd4917c737de2d1"
+    "scheduled-20261210T195910Z-refinery24": "1a31bc4b1309d35a925df30bee28cdee1b459a6a13fbc1b59cd4917c737de2d1",
+    "connect-research-20261210T210103Z-mrcsb-40": "fad9a54c6455b4f89edb154176ac538cf26db3253f61393f80af77311b4aa1c3"
   },
   "runs": [
     {
@@ -5669,20 +6142,33 @@
       "ambiguous": 7,
       "source_unavailable": 2,
       "no_match": 11
+    },
+    {
+      "run_id": "connect-research-20261210T210103Z-mrcsb-40",
+      "researched_at": "2026-12-10T21:01:03Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 88,
+      "unique_source_urls_checked": 42,
+      "no_match": 17,
+      "ambiguous": 8,
+      "supported": 12,
+      "source_unavailable": 3
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T195910Z-refinery24",
-    "researched_at": "2026-12-10T19:59:10Z",
+    "run_id": "connect-research-20261210T210103Z-mrcsb-40",
+    "researched_at": "2026-12-10T21:01:03Z",
     "researcher": "scheduled_web_research",
-    "attempted": 24,
-    "applied": 24,
-    "queries_checked": 50,
-    "unique_source_urls_checked": 22,
-    "supported": 4,
-    "ambiguous": 7,
-    "source_unavailable": 2,
-    "no_match": 11
+    "attempted": 40,
+    "applied": 40,
+    "queries_checked": 88,
+    "unique_source_urls_checked": 42,
+    "no_match": 17,
+    "ambiguous": 8,
+    "supported": 12,
+    "source_unavailable": 3
   },
-  "updated_at": "2026-12-10T19:59:10Z"
+  "updated_at": "2026-12-10T21:01:03Z"
 }
