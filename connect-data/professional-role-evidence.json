@@ -560,9 +560,99 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "scheduled-20261210T065853Z",
       "first_supported_at": "2026-12-10T06:58:53Z"
+    },
+    "hafizh.jaafar@petronas.com.my": {
+      "verified_role": "HSE practitioner, MRCSB (self-reported)",
+      "verified_discipline": "Health, safety and environment; turnaround operational safety",
+      "classification": "I&C-Related",
+      "role_verification_status": "Self-reported professional role in public indexed profile; exact source date and current appointment not independently confirmed.",
+      "evidence_summary": "The publicly indexed profile explicitly describes HSE practice and work on the refinery's 2026 turnaround. The formal appointment title was not verified from an employer source.",
+      "identity_match_basis": "Name after removing the patronymic particle and MRCSB affiliation match; HSE function agrees with the existing HSSE department.",
+      "name": "A Hafizh B Jaafar",
+      "company": "MRCSB",
+      "verified_role_source": "https://my.linkedin.com/in/a-hafizh-jaafar-61294580",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T07:59:11Z",
+      "person_key": "a hafizh jaafar|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T075911Z",
+      "first_supported_at": "2026-12-10T07:59:11Z"
+    },
+    "hairulizwan.abdulla@petronas.com.my": {
+      "verified_role": "Instrument & Control Engineer, PETRONAS (reported)",
+      "verified_discipline": "Instrumentation and control engineering",
+      "classification": "Core I&C",
+      "role_verification_status": "Third-party role listing dated by its update date; self-reported project history corroborates specialty, not employer confirmation.",
+      "evidence_summary": "Public third-party professional role listing explicitly states the I&C engineering title; the indexed self-reported profile corroborates instrumentation projects and MRCSB asset rejuvenation work.",
+      "identity_match_basis": "Exact full name and PETRONAS/MRCSB project and engineering context match the existing record.",
+      "name": "Hairul Izwan Abdullah",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/hairul-izwan-abdullah%27s-email/181398282",
+      "verified_role_source_date": "2026-11-02",
+      "checked_at": "2026-12-10T07:59:11Z",
+      "person_key": "hairul izwan abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T075911Z",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/hairul-izwan-abdullah-12350617",
+          "source_date": "",
+          "summary": "Indexed professional profile lists PETRONAS Melaka and instrument asset life and MRCSB rejuvenation projects; direct retrieval unavailable."
+        }
+      ],
+      "first_supported_at": "2026-12-10T07:59:11Z"
+    },
+    "haizlin_sulaiman@petronas.com.my": {
+      "verified_role": "Head of Production Department, MRCSB (2025)",
+      "verified_discipline": "Refinery production management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed.",
+      "evidence_summary": "The dated interview identifies the person as leading the production department at MRCSB.",
+      "identity_match_basis": "Matching full name after removing the patronymic particle, exact operating company and production function.",
+      "name": "Haizlin B Sulaiman",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.utusan.com.my/nasional/2025/08/bukti-pendidikan-teknikal-mampu-tingkat-masa-depan-yang-cerah/",
+      "verified_role_source_date": "2025-08-15",
+      "checked_at": "2026-12-10T07:59:11Z",
+      "person_key": "haizlin sulaiman|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T075911Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.trdi.my/instep-buka-peluang-belia-terengganu-teroka-kerjaya-tenaga-bernilai-tinggi",
+          "source_date": "2025",
+          "summary": "Separate coverage reports the same production leadership role."
+        }
+      ],
+      "first_supported_at": "2026-12-10T07:59:11Z"
+    },
+    "hajar_tajuddin@petronas.com.my": {
+      "verified_role": "Maintenance Activity Coordinator, Plant 1, MRCSB (2023–2024)",
+      "verified_discipline": "Maintenance activity coordination",
+      "classification": "I&C-Related",
+      "role_verification_status": "Historical role reported by a former intern; source publication date not independently established; current appointment unconfirmed.",
+      "evidence_summary": "A first-person internship account explicitly names the coordinator and gives the placement dates July 2023 to January 2024. Specific instrumentation specialty is not stated.",
+      "identity_match_basis": "Exact full name with expanded patronymic and the same MRCSB employer; the role is explicitly attributed to this person.",
+      "name": "Siti Hajar Bt Tajuddin",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.linkedin.com/posts/idlankhairi_internshipcompletion-professionalgrowth-activity-7163125495532929026-W_Sy",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T07:59:11Z",
+      "person_key": "siti hajar tajuddin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T075911Z",
+      "first_supported_at": "2026-12-10T07:59:11Z"
     }
   },
-  "updated_at": "2026-12-10T06:58:53Z",
-  "total_people": 19,
-  "total_records": 27
+  "updated_at": "2026-12-10T07:59:11Z",
+  "total_people": 23,
+  "total_records": 31
 }
