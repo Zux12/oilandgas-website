@@ -5871,6 +5871,213 @@
       "sources_checked": [],
       "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match.",
       "research_run_id": "connect-research-20261210T210103Z-mrcsb-40"
+    },
+    "izzudin.zainalrosli@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened names with PETRONAS and refinery terms returned no matching role.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mjamalludin.johar@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "PETRONAS, Melaka refinery and engineer searches returned no matching person and title.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mjamaludin.norazmi@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and Melaka name searches returned no relevant professional identity.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "kairuddin_abdullah@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS Melaka and refinery variants did not establish a matching appointment.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mkhairil.awang@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "PETRONAS Melaka, refinery and PPMSB variants yielded no reliable matching profile.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "khairoolnizam@petronas.com": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:59:04Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/k-20"
+      ],
+      "notes": "A shortened-name LinkedIn directory result lacked an employer/title; direct access failed. Alternate employer and name searches did not corroborate a role.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "khairoolnizam@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:59:04Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/k-20"
+      ],
+      "notes": "Shared unresolved research for same queued name and corporate context; alias identity not independently confirmed.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "shared_research_with": "khairoolnizam@petronas.com"
+    },
+    "khairouladzree@petronas.com": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib"
+      ],
+      "notes": "Inspected the queued role lead directly; exact name and Melaka refinery context match. Technical specialty remains unclear.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "khairul_yazid@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and MRCSB name variants yielded no reliable role match.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "lukman_alhakim@petronas.com": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:59:04Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "https://people.bayt.com/muhammad-lukman-al-hakim-muhammad-82834878/",
+        "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188"
+      ],
+      "notes": "IEM PDF page 2 visually checked; full-name career profile corroborates the historical role. Retained the dated institutional role rather than claiming current employment.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mluqman.mohama@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/luqmanmohd",
+        "https://www.signalhire.com/profiles/mohd-luqman-mohamad-razali%27s-email/181523002"
+      ],
+      "notes": "A similar PETRONAS name in Johor and another with an additional patronymic at PCESB do not establish the MRCSB identity.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "lutfi.mnazari@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 4,
+      "sources_checked": [],
+      "notes": "Melaka, PETRONAS, PPMSB and refinery technician variants yielded no reliable appointment.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mahathirl@petronas.com": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:59:04Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/"
+      ],
+      "notes": "Official visit announcement inspected; title normalized from a typographical error. No I&C specialty inferred.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mahathirl@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T21:59:04Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/"
+      ],
+      "notes": "Same fully named MRCSB maintenance head and independently corroborated corporate context; reused checked source without additional searches.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "muslim.mohdazmi@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T21:59:04Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and PPMSB name variants yielded no credible matching appointment.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mmuzakkir.jailaneeh@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:59:04Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Muzakkir/%2B/my-0-Malaysia",
+        "https://micet.unikl.edu.my/melayu/project/2012-diploma/",
+        "https://theorg.com/people-directory/m-1685"
+      ],
+      "notes": "Indexed PETRONAS Sungai Udang listing and academic record match name, but no professional title is visible; direct LinkedIn access failed and alternatives lacked title.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mohdnaguib@petronas.com": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:59:04Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
+      ],
+      "notes": "Indexed exact-name PETRONAS Sungai Udang directory listing lacks title; direct access failed and alternate searches did not establish role.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18"
+    },
+    "mohdnaguib@petronas.com.my": {
+      "attempted_at": "2026-12-10T21:59:04Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T21:59:04Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
+      ],
+      "notes": "Same queued name and employer context; shared unresolved search, alias identity not confirmed.",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "shared_research_with": "mohdnaguib@petronas.com"
     }
   },
   "processed_batches": {
@@ -5893,7 +6100,8 @@
     "scheduled-20261210T175930Z-operator14": "1db757849df37d17e87e8bad72bd2af43d8fdbdf953f0e65d39b98225a403fae",
     "scheduled-20261210T185849Z-refinery11": "9910ac6b7fb47d4a27d99ef9610b353b5d5e9542db2221ddb0b0806a32af8e6f",
     "scheduled-20261210T195910Z-refinery24": "1a31bc4b1309d35a925df30bee28cdee1b459a6a13fbc1b59cd4917c737de2d1",
-    "connect-research-20261210T210103Z-mrcsb-40": "fad9a54c6455b4f89edb154176ac538cf26db3253f61393f80af77311b4aa1c3"
+    "connect-research-20261210T210103Z-mrcsb-40": "fad9a54c6455b4f89edb154176ac538cf26db3253f61393f80af77311b4aa1c3",
+    "scheduled-20261210t215904z-mrcsb-18": "2994d44ac9e0c6ddf4efdf9c22d9bfb3ae170b229239e82a0ac5b3b7c355eaf3"
   },
   "runs": [
     {
@@ -6155,20 +6363,33 @@
       "ambiguous": 8,
       "supported": 12,
       "source_unavailable": 3
+    },
+    {
+      "run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "researched_at": "2026-12-10T21:59:04Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 18,
+      "applied": 18,
+      "queries_checked": 36,
+      "unique_source_urls_checked": 12,
+      "no_match": 8,
+      "ambiguous": 1,
+      "source_unavailable": 5,
+      "supported": 4
     }
   ],
   "last_run": {
-    "run_id": "connect-research-20261210T210103Z-mrcsb-40",
-    "researched_at": "2026-12-10T21:01:03Z",
+    "run_id": "scheduled-20261210t215904z-mrcsb-18",
+    "researched_at": "2026-12-10T21:59:04Z",
     "researcher": "scheduled_web_research",
-    "attempted": 40,
-    "applied": 40,
-    "queries_checked": 88,
-    "unique_source_urls_checked": 42,
-    "no_match": 17,
-    "ambiguous": 8,
-    "supported": 12,
-    "source_unavailable": 3
+    "attempted": 18,
+    "applied": 18,
+    "queries_checked": 36,
+    "unique_source_urls_checked": 12,
+    "no_match": 8,
+    "ambiguous": 1,
+    "source_unavailable": 5,
+    "supported": 4
   },
-  "updated_at": "2026-12-10T21:01:03Z"
+  "updated_at": "2026-12-10T21:59:04Z"
 }

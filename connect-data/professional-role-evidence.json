@@ -3680,9 +3680,97 @@
         }
       ],
       "first_supported_at": "2026-12-10T21:01:03Z"
+    },
+    "khairouladzree@petronas.com": {
+      "verified_role": "Executive (MRCSB Plant 1 HSE campaign, 2023)",
+      "verified_discipline": "Technical specialty not established",
+      "classification": "Needs role verification",
+      "role_verification_status": "Historical event account; current employment not reconfirmed",
+      "evidence_summary": "The contractor's account of a June 2023 refinery safety campaign explicitly identifies the individual as Executive and describes his safety briefing contribution.",
+      "identity_match_basis": "Exact name including patronymic in an MRCSB Plant 1 event at the PETRONAS Melaka refinery; consistent with queued PPMSB refinery context and existing alias source.",
+      "name": "M Khairouladzree B M Noah",
+      "company": "PPMSB",
+      "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+      "verified_role_source_date": "2023-06-19",
+      "checked_at": "2026-12-10T21:59:04Z",
+      "person_key": "m khairouladzree m noah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "first_supported_at": "2026-12-10T21:59:04Z"
+    },
+    "lukman_alhakim@petronas.com": {
+      "verified_role": "Instrument and Control Specialist, PETRONAS (2025)",
+      "verified_discipline": "Instrumentation, process control and automation",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical IEM speaker biography; current employment not reconfirmed",
+      "evidence_summary": "IEM's August 2025 webinar biography identifies the speaker as PETRONAS instrumentation and control specialist and describes control and safety system experience. Public professional profile lists later Aramco affiliation.",
+      "identity_match_basis": "Full name and professional credentials align with public career profile documenting MRCSB and Sungai Udang I&C roles; IEM biography matches specialty and PETRONAS context.",
+      "name": "M Lukman Al Hakim B Muhammad - Ir. Ts.",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+      "verified_role_source_date": "2025-08-16",
+      "checked_at": "2026-12-10T21:59:04Z",
+      "person_key": "m lukman hakim m|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "secondary_sources": [
+        {
+          "url": "https://people.bayt.com/muhammad-lukman-al-hakim-muhammad-82834878/",
+          "source_date": "",
+          "summary": "Self-reported full name and MRCSB instrumentation career history."
+        },
+        {
+          "url": "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188",
+          "source_date": "",
+          "summary": "Public profile lists PETRONAS Melaka Energy Park experience and Aramco affiliation."
+        }
+      ],
+      "first_supported_at": "2026-12-10T21:59:04Z"
+    },
+    "mahathirl@petronas.com": {
+      "verified_role": "Head of Maintenance, MRCSB (November 2025)",
+      "verified_discipline": "Maintenance management; technical specialty not established",
+      "classification": "Needs role verification",
+      "role_verification_status": "Dated official visit report; current appointment not reconfirmed",
+      "evidence_summary": "The Melaka governor's office names M Mahathir bin Lijong as maintenance head giving a briefing during the 11 November 2025 MRCSB visit.",
+      "identity_match_basis": "Exact name and MRCSB facility named by the official government report; matching corporate context for both queued aliases.",
+      "name": "M Mahathir B Lijong",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/",
+      "verified_role_source_date": "2025-11-12",
+      "checked_at": "2026-12-10T21:59:04Z",
+      "person_key": "m mahathir lijong|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "first_supported_at": "2026-12-10T21:59:04Z"
+    },
+    "mahathirl@petronas.com.my": {
+      "verified_role": "Head of Maintenance, MRCSB (November 2025)",
+      "verified_discipline": "Maintenance management; technical specialty not established",
+      "classification": "Needs role verification",
+      "role_verification_status": "Dated official visit report; current appointment not reconfirmed",
+      "evidence_summary": "The Melaka governor's office names M Mahathir bin Lijong as maintenance head giving a briefing during the 11 November 2025 MRCSB visit.",
+      "identity_match_basis": "Exact name and MRCSB facility named by the official government report; matching corporate context for both queued aliases.",
+      "name": "M Mahathir B Lijong",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/",
+      "verified_role_source_date": "2025-11-12",
+      "checked_at": "2026-12-10T21:59:04Z",
+      "person_key": "m mahathir lijong|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210t215904z-mrcsb-18",
+      "first_supported_at": "2026-12-10T21:59:04Z"
     }
   },
-  "updated_at": "2026-12-10T21:01:03Z",
-  "total_people": 164,
-  "total_records": 176
+  "updated_at": "2026-12-10T21:59:04Z",
+  "total_people": 166,
+  "total_records": 180
 }
