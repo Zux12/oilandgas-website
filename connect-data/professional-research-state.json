@@ -3137,6 +3137,499 @@
       ],
       "notes": "Indexed PETRONAS profile describes a metering project but not the person's job title; similar names also appear.",
       "research_run_id": "scheduled-20261210T115716Z-gts-partial"
+    },
+    "kamilar@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability"
+      ],
+      "notes": "ARC webinar guest speaker listing explicitly identifies his principal engineering position.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mmuhadzdzib.aripin@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Aripin/my-7945-Kawasan-Sekitar-Kuala-Lumpur",
+        "https://link.springer.com/book/10.1007/978-3-031-49544-1?page=3"
+      ],
+      "notes": "Distinctive name found in a LinkedIn directory with Petronnic and in an academic publication, but no inspected source established a PETRONAS appointment or specific role.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nizam_parnoh@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ir-mohd-nizam-parnoh-email/263521447",
+        "https://my.linkedin.com/in/mohd-nizam-parnoh-12186a9b",
+        "https://my.linkedin.com/in/ir-mohd-nizam-parnoh-ceng-miet-167ba736b"
+      ],
+      "notes": "Third-party profile reports principal I&C and previous GTS measurement roles. His public professional profiles independently show GTS and the Kedah fertiliser company.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "norakmal_hamid@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Nor%2BAkmal/%2B/my-7945-Kawasan-Sekitar-Kuala-Lumpur"
+      ],
+      "notes": "LinkedIn directory identifies a similarly expanded name with PETRONAS but does not disclose role; another same-name result relates to municipal administration. No verified technical job title.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mnorazam.mari@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ts-mohd-norazam-md-aris%27s-email/167393444",
+        "https://my.linkedin.com/in/mohdnorazam",
+        "https://www.linkedin.com/posts/mohdnorazam_ir-professionalengineer-bem-activity-7320696540799320066-lRCu"
+      ],
+      "notes": "Third-party listing gives the measurement executive title. His public profile and professional post corroborate PETRONAS instrumentation and metering experience.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "norizan_sanusi@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhd-norizan-sanusi/208719111",
+        "https://www.cidb.gov.my/icw-2023-open-forum/"
+      ],
+      "notes": "Third-party profile reports senior instrument roles within PETRONAS and its Iraq subsidiary. CIDB's 2023 forum lists the expanded name among PETRONAS presenters.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "razzif_farazan@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.gsma.com/about-us/regions/asia-pacific/gsma_events/5g-mining-energy/",
+        "https://my.linkedin.com/in/mohd-razzif-farazan-ali-21589a179"
+      ],
+      "notes": "Indexed GSMA speaker programme explicitly names his telecom role; direct open was unavailable, but his public professional profile corroborates his PETRONAS 5G leadership in 2023.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "ridwan_abubakar@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://abl-group.com/people/ridwan-abu-bakar/"
+      ],
+      "notes": "Same-name marine surveyor found in Singapore, but PETRONAS GTS identity and instrumentation appointment were not substantiated.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "msaufi.yatim@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Muhammad/Yatim/my-0-Malaysia",
+        "https://my.linkedin.com/in/fazren-abd-rahman-05a571a4"
+      ],
+      "notes": "Public directory and professional registration post identify a plausible PETRONAS engineer but do not establish an explicit job title or discipline.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "sazalii@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/eur-ing-m-sazali-ismail"
+      ],
+      "notes": "An explicitly unverified third-party organisation chart reports a principal I&C role; no independent role source was found in these queries.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mohdshafiq@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-shafiq-shaharuddin-a37a84163",
+        "https://my.linkedin.com/in/muhammad-shafiq-shaharuddin-b9924a117"
+      ],
+      "notes": "Matching PETRONAS Technical Services profile describes SIL study work, but its job title is hidden in indexed content; a same-name construction professional is not a match.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "sufiyan.rani@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 4,
+      "sources_checked": [],
+      "notes": "Name and employer search variants did not establish a PETRONAS job title; an academic result alone is insufficient.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "myusni_myusuf@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/elektro-serve-a82729358_operationalexcellence-turnaround-engineering-activity-7430185759841669120-tA9B",
+        "https://my.linkedin.com/in/m-yusni-m-yusuf"
+      ],
+      "notes": "Supplier's official visit account explicitly identifies him as GM of GPU/PGB. A matching professional profile lists PETRONAS Gas.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mzulfadli.ibrahim@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/m-zulfadli-ibrahim%27s-email/181869944",
+        "https://my.linkedin.com/in/mzulfadli-ibrahim"
+      ],
+      "notes": "Third-party role listing matches the individual's public professional profile describing instrument engineering and PETRONAS work.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mazwan.abrahim@petronas.com": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mazwan-ab-rahim-2b7a60a3"
+      ],
+      "notes": "Matching MRCSB professional profile mentions instrumentation interests but does not disclose an explicit job title.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "ngchienhan@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www-prod.isa.org/web/acom/article/deep-dive-into-petronas",
+        "https://athenadynamics.com/event/exciting-speaking-session-recap-ceo-ken-sohs-panel-discussion-osea/",
+        "https://www.osea-asia.com/conference/speakers/"
+      ],
+      "notes": "ISA article author biography explicitly identifies his principal I&C appointment; a 2024 panel report repeats the position. ISA direct open unavailable but indexed biography was readable.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "michelle_lee@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/view/subjects/TK.html"
+      ],
+      "notes": "UTP academic repository lists a matching graduate name but no PETRONAS employment title.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "moesfa@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/moesfa-azlee-mohamad",
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Public indexed professional profile describes principal I&C engineering and PETRONAS experience; event agenda also explicitly names principal I&C role. Direct profile opening unavailable.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mohamadsyukri.suhai@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohamad-syukri-suhaili%27s-email/172024445"
+      ],
+      "notes": "Public third-party profile explicitly reports the measurement title and earlier metering engineering positions.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mohamedelsadig@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohamed-elsadig%27s-email/181511773"
+      ],
+      "notes": "Third-party listing identifies a Mohamed Elsadig as staff instrument engineer at PETRONAS; surname and remaining queued initials were not reliably confirmed.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "mosab.elnour@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mosab-elnour/222731623",
+        "https://my.linkedin.com/in/mosabelnour"
+      ],
+      "notes": "Third-party listing reports lead instrument engineer title; matching public profile describes I&C specialist work at PETRONAS Carigali.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "muadz_mzain@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "UTP's official PETRONAS-UTP 5G lab team page identifies this exact person as PETRONAS telecommunications staff and project manager.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "musreen_azwan@petronas.com": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf",
+        "https://www.aveva.com/en/perspectives/presentations/2019/petronas---rotating-equipment-monitoring/",
+        "https://www.aveva.com/en/perspectives/presentations/2023/petronas--usdp---unlocking-data-silos-by-implementing-unified-data-platform-for-engineering-and-operational-data/"
+      ],
+      "notes": "Queued conference presentation speaker slide visually verified: names him as Manager, Asset Integrity Data. AVEVA conference biography corroborates industrial monitoring and data role.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nadia.hashim@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.fastbase.com/businesscontacts/Malaysia/S/Safety-engineer",
+        "https://www.exida.com.sg/fsp_list/",
+        "https://my.linkedin.com/in/farahashim"
+      ],
+      "notes": "Third-party list names a functional safety engineer at PETRONAS; exida lists a same-name SIL practitioner but without employer. Other similar PETRONAS profiles make identity uncertain.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nazrolikhwan@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name plus employer/engineering searches did not surface reliable role evidence.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "jingci.ng@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/jing-ci-ng-775025108"
+      ],
+      "notes": "Matching name in UTP graduate profile, but no PETRONAS professional appointment documented.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nicholas_philip@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/nicholas-philip",
+        "https://journal.uthm.edu.my/index.php/ijie/article/view/4193"
+      ],
+      "notes": "Third-party organisation profile explicitly reports I&C principal engineer and Bintulu location; a peer-reviewed 2019 article names him in PETRONAS LNG Complex Asset Integrity Department and concerns I&C maintenance.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nizam_hailon@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer/instrumentation variants did not yield a reliable professional appointment.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "noorhasinah_matdaud@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS did not yield an inspectable professional role.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "norashi@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Event organiser's advertised 2027 programme explicitly names her as principal I&C engineer. This is an advertised title, not confirmation of a future or current appointment.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "diana_saleh@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "Same inspected UTP team page independently identifies her as PETRONAS telecommunications staff and programme coordinator. No additional search counted.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "noradzni_nadzrin@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://contactout.com/noradzni-nadzrin-99915",
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Third-party listing explicitly reports staff measurement engineer; event organiser's advertised programme separately gives same title.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "noreen_syazlin@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/noreen-syazlin-sharip%27s-email/181808843"
+      ],
+      "notes": "Third-party professional listing reports executive instrument role and earlier machinery control and instrument-system positions.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nuban_muthukumar@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.exida.com.sg/fsp_list/"
+      ],
+      "notes": "Exida register confirms SIL Verification credential for exact name, but employer and job title not established.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nur_dalila@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://prezi.com/_bpnfzgomt8p/team-members/"
+      ],
+      "notes": "A team presentation mentions PETRONAS career and GTS I&C team membership but does not name a professional position.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nurfarahizzlyn.musli@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with employer and engineering variants did not return a reliable role.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nurfatihahathira.mu@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nur-fatihah-athira-muhamad-848948b5"
+      ],
+      "notes": "Matching public profile lists PETRONAS Carigali but hides title; no professional role established.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nurilieana.millias@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nur-ilieana-illias-ba65b2135",
+        "https://community.uthm.edu.my/ubaidah"
+      ],
+      "notes": "Matching short name found in another employer's profile, but no PETRONAS employment connection established.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nurliyana.suyut@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:02:11Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fke.utm.my/cmed1/what-our-alumni-say/",
+        "https://www.signalhire.com/profiles/nur-liyana-mohd-suyut%27s-email/181450628"
+      ],
+      "notes": "UTM engineering faculty alumni testimonial explicitly identifies her as PETRONAS I&C engineer. Third-party listing corroborates title.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "nurulizzani.saharrud@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:02:11Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:02:11Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nurul-izzani-saharrudin"
+      ],
+      "notes": "Matching professional profile confirms PETRONAS association but does not disclose job title or specialty.",
+      "research_run_id": "scheduled-20261210T140211Z-operator-role40"
     }
   },
   "processed_batches": {
@@ -3151,7 +3644,8 @@
     "ic-pilot-20261210T093837Z": "f9f704263fd0500367c8270e31f0f3e6cd0042cf62b1da5c0d34d1b08e6ec550",
     "scheduled-20261210T095857Z": "ea33e614d1feaf7082f4fc43c3ec291497c7b8985c6946c542284e06551f5690",
     "scheduled-20261210T105719Z-gts-roles": "328ce82e485353ad8cb5619493bfc1c27c7702cd74244bc69d38a0262cde9c73",
-    "scheduled-20261210T115716Z-gts-partial": "8c3b8300fa4eb728669ed18b2040b1a6f3df0a7f13a0ae4aba7b2f626cbb9d02"
+    "scheduled-20261210T115716Z-gts-partial": "8c3b8300fa4eb728669ed18b2040b1a6f3df0a7f13a0ae4aba7b2f626cbb9d02",
+    "scheduled-20261210T140211Z-operator-role40": "c16970a7415dd35dda88a53be19f3f7168c9a22a3424aaa09def4ff97dd6de0d"
   },
   "runs": [
     {
@@ -3309,20 +3803,33 @@
       "supported": 4,
       "source_unavailable": 0,
       "ambiguous": 9
+    },
+    {
+      "run_id": "scheduled-20261210T140211Z-operator-role40",
+      "researched_at": "2026-12-10T14:02:11Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 81,
+      "unique_source_urls_checked": 54,
+      "ambiguous": 7,
+      "source_unavailable": 0,
+      "supported": 19,
+      "no_match": 14
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T115716Z-gts-partial",
-    "researched_at": "2026-12-10T11:57:16Z",
+    "run_id": "scheduled-20261210T140211Z-operator-role40",
+    "researched_at": "2026-12-10T14:02:11Z",
     "researcher": "scheduled_web_research",
-    "attempted": 18,
-    "applied": 18,
-    "queries_checked": 40,
-    "unique_source_urls_checked": 17,
-    "no_match": 5,
-    "supported": 4,
+    "attempted": 40,
+    "applied": 40,
+    "queries_checked": 81,
+    "unique_source_urls_checked": 54,
+    "ambiguous": 7,
     "source_unavailable": 0,
-    "ambiguous": 9
+    "supported": 19,
+    "no_match": 14
   },
-  "updated_at": "2026-12-10T11:57:16Z"
+  "updated_at": "2026-12-10T14:02:11Z"
 }
