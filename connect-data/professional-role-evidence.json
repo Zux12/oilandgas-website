@@ -650,9 +650,123 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "scheduled-20261210T075911Z",
       "first_supported_at": "2026-12-10T07:59:11Z"
+    },
+    "hasnor_abdullah@petronas.com.my": {
+      "verified_role": "General Manager, Utilities and Offsite Facilities, PRPC (documented March 2026)",
+      "verified_discipline": "Utilities and offsite facilities operations management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Documented historical professional role; current employment not reconfirmed",
+      "evidence_summary": "PETRONAS identifies Hasnor Abdullah as the PRPC general manager receiving an industry environmental award.",
+      "identity_match_basis": "Matching name after removal of patronymic, indexed PETRONAS Malacca Refinery affiliation, and corroborated subsequent PETRONAS-group role. No assumption of current MRCSB employment.",
+      "name": "Hasnor B Abdullah",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.petronas.com/pic/news-resources/press-releases/prpc-demonstrates-environmental-stewardship-receives-excellent",
+      "verified_role_source_date": "2026-03-09",
+      "checked_at": "2026-12-10T08:57:18Z",
+      "person_key": "hasnor abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T085718Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.linkedin.com/pub/dir/Hasnor/%2B",
+          "source_date": "",
+          "summary": "Indexed professional directory associates the name with PETRONAS Malacca Refinery; direct directory retrieval was unavailable."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/azman-ahmad-6b341b103_today-we-had-the-privilege-of-visiting-the-activity-7206656582250622977-PdX9",
+          "source_date": "2024",
+          "summary": "External visitor describes the same named PRPC utilities and offsite general manager."
+        }
+      ],
+      "first_supported_at": "2026-12-10T08:57:18Z"
+    },
+    "hilmihusaini.razif@petronas.com.my": {
+      "verified_role": "Rotating Engineer, MRCSB (documented 2019)",
+      "verified_discipline": "Mechanical engineering – rotating equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Documented historical professional role; current employment not reconfirmed",
+      "evidence_summary": "An intern identifies his MRCSB mechanical rotating-unit supervisor by full name and job title during the 2019 training period.",
+      "identity_match_basis": "Full name matches after expanding M and B, and the refinery employer is identical; corroborated by the professional certification body.",
+      "name": "M Hilmihusaini B Razif",
+      "company": "MRCSB",
+      "verified_role_source": "https://eportfolio.utm.my/user/muhamad-aliff-bin-zaharim",
+      "verified_role_source_date": "2019-09-15",
+      "checked_at": "2026-12-10T08:57:18Z",
+      "person_key": "m hilmihusaini razif|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T085718Z",
+      "secondary_sources": [
+        {
+          "url": "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022",
+          "source_date": "2022-12-09",
+          "summary": "ICML lists the same full name and MRCSB affiliation with MLA III certification; this is not a new job title."
+        }
+      ],
+      "first_supported_at": "2026-12-10T08:57:18Z"
+    },
+    "ilifarhana.noorazam@petronas.com.my": {
+      "verified_role": "Executive Chemist, MRCSB (self-reported)",
+      "verified_discipline": "Chemistry; specific analytical instrumentation duties not established",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Self-reported professional role in undated public resume; present appointment not independently confirmed",
+      "evidence_summary": "The resume names the MRCSB executive chemist role and reports a February 2018 start date.",
+      "identity_match_basis": "Full name matches after removal of patronymic; exact employer corroborates the match. Indexed LinkedIn directory also associates the name with PETRONAS.",
+      "name": "Ili Farhana Noor Azam",
+      "company": "MRCSB",
+      "verified_role_source": "https://my.bold.pro/my/ilifarhana-bintinoorazam-251217124007",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T08:57:18Z",
+      "person_key": "ili farhana noor azam|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T085718Z",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/pub/dir/%2B/Noor%2BAzam/my-0-Malaysia",
+          "source_date": "",
+          "summary": "Indexed professional directory corroborates PETRONAS affiliation but does not state a role."
+        }
+      ],
+      "first_supported_at": "2026-12-10T08:57:18Z"
+    },
+    "ismail.zainudin@petronas.com.my": {
+      "verified_role": "HSSE turnaround night shift leader, MRCSB (TA2024)",
+      "verified_discipline": "Health, safety and environment / turnaround safety",
+      "classification": "I&C-Related",
+      "role_verification_status": "Historical self-reported functional responsibility; permanent job title and current employment not confirmed",
+      "evidence_summary": "In the MRCSB TA2024 HSSE team discussion, Ismail Fithri identifies himself as the night shift leader. His own 2023 event account describes presenting MRCSB HSE initiatives.",
+      "identity_match_basis": "Distinctive Ismail Fithri name and MRCSB HSSE context match the record. Colleagues address the author as Ismail Merican on his MRCSB turnaround post.",
+      "name": "M Ismail Fithri Merican Zainudin Merican",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.linkedin.com/posts/muhammad-arif-hafifuddin-b2211a212_mrcsb-petronas-hsse-activity-7171985691076182017-jk1V",
+      "verified_role_source_date": "2024-03",
+      "checked_at": "2026-12-10T08:57:18Z",
+      "person_key": "m ismail fithri merican zainudin merican|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T085718Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7175482578005622787/",
+          "source_date": "2024",
+          "summary": "The author discusses his MRCSB turnaround experience; colleagues address him as Ismail Merican."
+        },
+        {
+          "url": "https://www.linkedin.com/posts/ismail-fithri-221209145_it-has-been-5-years-since-i-left-pengerang-activity-7137461530370965505-z36o",
+          "source_date": "2023",
+          "summary": "The author describes speaking at a 2023 HSE event on MRCSB safety initiatives."
+        }
+      ],
+      "first_supported_at": "2026-12-10T08:57:18Z"
     }
   },
-  "updated_at": "2026-12-10T07:59:11Z",
-  "total_people": 23,
-  "total_records": 31
+  "updated_at": "2026-12-10T08:57:18Z",
+  "total_people": 27,
+  "total_records": 35
 }
