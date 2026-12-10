@@ -1,0 +1,651 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T140211Z-operator-role40",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T14:02:11Z",
+  "records": [
+    {
+      "email": "kamilar@petronas.com.my",
+      "name": "M Kamil B M Arshad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability"
+      ],
+      "notes": "ARC webinar guest speaker listing explicitly identifies his principal engineering position.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Instrument & Control, PETRONAS",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability",
+        "verified_role_source_date": "2023-03-30",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "ARC webinar guest speaker listing explicitly identifies his principal engineering position.",
+        "identity_match_basis": "Expanded Malaysian name matches queued initials, and PETRONAS employer and discipline match the named speaker."
+      }
+    },
+    {
+      "email": "mmuhadzdzib.aripin@petronas.com.my",
+      "name": "M Muhadzdzib Aripin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Aripin/my-7945-Kawasan-Sekitar-Kuala-Lumpur",
+        "https://link.springer.com/book/10.1007/978-3-031-49544-1?page=3"
+      ],
+      "notes": "Distinctive name found in a LinkedIn directory with Petronnic and in an academic publication, but no inspected source established a PETRONAS appointment or specific role."
+    },
+    {
+      "email": "nizam_parnoh@petronas.com.my",
+      "name": "Mohd Nizam B Parnoh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ir-mohd-nizam-parnoh-email/263521447",
+        "https://my.linkedin.com/in/mohd-nizam-parnoh-12186a9b",
+        "https://my.linkedin.com/in/ir-mohd-nizam-parnoh-ceng-miet-167ba736b"
+      ],
+      "notes": "Third-party profile reports principal I&C and previous GTS measurement roles. His public professional profiles independently show GTS and the Kedah fertiliser company.",
+      "evidence": {
+        "verified_role": "Principal Engineer (Instrument & Control), PETRONAS Chemicals Fertiliser Kedah",
+        "verified_discipline": "Instrumentation and control; measurement",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/ir-mohd-nizam-parnoh-email/263521447",
+        "verified_role_source_date": "2026-09-18",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party profile reports principal I&C and previous GTS measurement roles. His public professional profiles independently show GTS and the Kedah fertiliser company.",
+        "identity_match_basis": "Distinctive full name, matching PETRONAS GTS career and matching subsequent PETRONAS subsidiary."
+      }
+    },
+    {
+      "email": "norakmal_hamid@petronas.com.my",
+      "name": "M Nor Akmal B A Hamid",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Nor%2BAkmal/%2B/my-7945-Kawasan-Sekitar-Kuala-Lumpur"
+      ],
+      "notes": "LinkedIn directory identifies a similarly expanded name with PETRONAS but does not disclose role; another same-name result relates to municipal administration. No verified technical job title."
+    },
+    {
+      "email": "mnorazam.mari@petronas.com.my",
+      "name": "M Norazam M Aris",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ts-mohd-norazam-md-aris%27s-email/167393444",
+        "https://my.linkedin.com/in/mohdnorazam",
+        "https://www.linkedin.com/posts/mohdnorazam_ir-professionalengineer-bem-activity-7320696540799320066-lRCu"
+      ],
+      "notes": "Third-party listing gives the measurement executive title. His public profile and professional post corroborate PETRONAS instrumentation and metering experience.",
+      "evidence": {
+        "verified_role": "Instrument Executive – Measurement, PETRONAS",
+        "verified_discipline": "Instrumentation and measurement",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/ts-mohd-norazam-md-aris%27s-email/167393444",
+        "verified_role_source_date": "2026-10-06",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party listing gives the measurement executive title. His public profile and professional post corroborate PETRONAS instrumentation and metering experience.",
+        "identity_match_basis": "Distinctive Norazam Aris name with matching expanded initials and PETRONAS instrumentation context."
+      }
+    },
+    {
+      "email": "norizan_sanusi@petronas.com.my",
+      "name": "M Norizan B Sanusi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhd-norizan-sanusi/208719111",
+        "https://www.cidb.gov.my/icw-2023-open-forum/"
+      ],
+      "notes": "Third-party profile reports senior instrument roles within PETRONAS and its Iraq subsidiary. CIDB's 2023 forum lists the expanded name among PETRONAS presenters.",
+      "evidence": {
+        "verified_role": "Senior Instrument Engineer, PETRONAS Carigali Iraq Holding B.V.",
+        "verified_discipline": "Instrumentation engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/muhd-norizan-sanusi/208719111",
+        "verified_role_source_date": "2026-10-11",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party profile reports senior instrument roles within PETRONAS and its Iraq subsidiary. CIDB's 2023 forum lists the expanded name among PETRONAS presenters.",
+        "identity_match_basis": "Matching distinctive name and PETRONAS project context in two sources."
+      }
+    },
+    {
+      "email": "razzif_farazan@petronas.com.my",
+      "name": "M Razzif B Farazan Ali",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.gsma.com/about-us/regions/asia-pacific/gsma_events/5g-mining-energy/",
+        "https://my.linkedin.com/in/mohd-razzif-farazan-ali-21589a179"
+      ],
+      "notes": "Indexed GSMA speaker programme explicitly names his telecom role; direct open was unavailable, but his public professional profile corroborates his PETRONAS 5G leadership in 2023.",
+      "evidence": {
+        "verified_role": "Telecommunication Staff Engineer, Project Delivery & Technology, PETRONAS",
+        "verified_discipline": "Industrial telecommunications and private 5G",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.gsma.com/about-us/regions/asia-pacific/gsma_events/5g-mining-energy/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical programme evidence available in indexed text; current employment not reconfirmed",
+        "evidence_summary": "Indexed GSMA speaker programme explicitly names his telecom role; direct open was unavailable, but his public professional profile corroborates his PETRONAS 5G leadership in 2023.",
+        "identity_match_basis": "Full expanded name, PETRONAS PD&T and self-reported 5G project context match."
+      }
+    },
+    {
+      "email": "ridwan_abubakar@petronas.com.my",
+      "name": "M Ridwan Abu Bakar",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://abl-group.com/people/ridwan-abu-bakar/"
+      ],
+      "notes": "Same-name marine surveyor found in Singapore, but PETRONAS GTS identity and instrumentation appointment were not substantiated."
+    },
+    {
+      "email": "msaufi.yatim@petronas.com.my",
+      "name": "M Saufi Yatim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Muhammad/Yatim/my-0-Malaysia",
+        "https://my.linkedin.com/in/fazren-abd-rahman-05a571a4"
+      ],
+      "notes": "Public directory and professional registration post identify a plausible PETRONAS engineer but do not establish an explicit job title or discipline."
+    },
+    {
+      "email": "sazalii@petronas.com.my",
+      "name": "M Sazali B Ismail",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/eur-ing-m-sazali-ismail"
+      ],
+      "notes": "An explicitly unverified third-party organisation chart reports a principal I&C role; no independent role source was found in these queries."
+    },
+    {
+      "email": "mohdshafiq@petronas.com.my",
+      "name": "M Shafiq B Shaharuddin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-shafiq-shaharuddin-a37a84163",
+        "https://my.linkedin.com/in/muhammad-shafiq-shaharuddin-b9924a117"
+      ],
+      "notes": "Matching PETRONAS Technical Services profile describes SIL study work, but its job title is hidden in indexed content; a same-name construction professional is not a match."
+    },
+    {
+      "email": "sufiyan.rani@petronas.com.my",
+      "name": "M Sufiyan B Rani",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 4,
+      "sources_checked": [],
+      "notes": "Name and employer search variants did not establish a PETRONAS job title; an academic result alone is insufficient."
+    },
+    {
+      "email": "myusni_myusuf@petronas.com.my",
+      "name": "M Yusni B M Yusuf",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/elektro-serve-a82729358_operationalexcellence-turnaround-engineering-activity-7430185759841669120-tA9B",
+        "https://my.linkedin.com/in/m-yusni-m-yusuf"
+      ],
+      "notes": "Supplier's official visit account explicitly identifies him as GM of GPU/PGB. A matching professional profile lists PETRONAS Gas.",
+      "evidence": {
+        "verified_role": "General Manager, GPU/PETRONAS Gas Berhad",
+        "verified_discipline": "Gas processing operations management; specific technical specialty not established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.linkedin.com/posts/elektro-serve-a82729358_operationalexcellence-turnaround-engineering-activity-7430185759841669120-tA9B",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public professional role evidence; current employment not reconfirmed",
+        "evidence_summary": "Supplier's official visit account explicitly identifies him as GM of GPU/PGB. A matching professional profile lists PETRONAS Gas.",
+        "identity_match_basis": "Exact abbreviated name and employer subsidiary in visit account and professional profile."
+      }
+    },
+    {
+      "email": "mzulfadli.ibrahim@petronas.com.my",
+      "name": "M Zulfadli B Ibrahim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/m-zulfadli-ibrahim%27s-email/181869944",
+        "https://my.linkedin.com/in/mzulfadli-ibrahim"
+      ],
+      "notes": "Third-party role listing matches the individual's public professional profile describing instrument engineering and PETRONAS work.",
+      "evidence": {
+        "verified_role": "Instrument Engineer, PETRONAS",
+        "verified_discipline": "Instrumentation and control systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/m-zulfadli-ibrahim%27s-email/181869944",
+        "verified_role_source_date": "2026-10-23",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party role listing matches the individual's public professional profile describing instrument engineering and PETRONAS work.",
+        "identity_match_basis": "Matching abbreviated name, employer and documented control-system career."
+      }
+    },
+    {
+      "email": "mazwan.abrahim@petronas.com",
+      "name": "Mazwan Ab Rahim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mazwan-ab-rahim-2b7a60a3"
+      ],
+      "notes": "Matching MRCSB professional profile mentions instrumentation interests but does not disclose an explicit job title."
+    },
+    {
+      "email": "ngchienhan@petronas.com.my",
+      "name": "Michael Ng Chien Han",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www-prod.isa.org/web/acom/article/deep-dive-into-petronas",
+        "https://athenadynamics.com/event/exciting-speaking-session-recap-ceo-ken-sohs-panel-discussion-osea/",
+        "https://www.osea-asia.com/conference/speakers/"
+      ],
+      "notes": "ISA article author biography explicitly identifies his principal I&C appointment; a 2024 panel report repeats the position. ISA direct open unavailable but indexed biography was readable.",
+      "evidence": {
+        "verified_role": "Principal Engineer, Instrument and Control, PETRONAS GTS",
+        "verified_discipline": "Instrumentation and control; OT cybersecurity",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www-prod.isa.org/web/acom/article/deep-dive-into-petronas",
+        "verified_role_source_date": "2023-11-02",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "ISA article author biography explicitly identifies his principal I&C appointment; a 2024 panel report repeats the position. ISA direct open unavailable but indexed biography was readable.",
+        "identity_match_basis": "Exact full name, employer and GTS role across independent industry sources."
+      }
+    },
+    {
+      "email": "michelle_lee@petronas.com.my",
+      "name": "Michelle Lee Kim Xin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/view/subjects/TK.html"
+      ],
+      "notes": "UTP academic repository lists a matching graduate name but no PETRONAS employment title."
+    },
+    {
+      "email": "moesfa@petronas.com.my",
+      "name": "Moesfa Azlee B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/moesfa-azlee-mohamad",
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Public indexed professional profile describes principal I&C engineering and PETRONAS experience; event agenda also explicitly names principal I&C role. Direct profile opening unavailable.",
+      "evidence": {
+        "verified_role": "Principal Instrumentation and Controls Engineer, PETRONAS",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.linkedin.com/in/moesfa-azlee-mohamad",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported undated professional evidence with event-listing corroboration; current employment not reconfirmed",
+        "evidence_summary": "Public indexed professional profile describes principal I&C engineering and PETRONAS experience; event agenda also explicitly names principal I&C role. Direct profile opening unavailable.",
+        "identity_match_basis": "Distinctive full name, PETRONAS project experience and matching role across profile and agenda."
+      }
+    },
+    {
+      "email": "mohamadsyukri.suhai@petronas.com.my",
+      "name": "Mohamad Syukri Suhaili",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohamad-syukri-suhaili%27s-email/172024445"
+      ],
+      "notes": "Public third-party profile explicitly reports the measurement title and earlier metering engineering positions.",
+      "evidence": {
+        "verified_role": "Senior Executive Measurement, PETRONAS",
+        "verified_discipline": "Measurement and metering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/mohamad-syukri-suhaili%27s-email/172024445",
+        "verified_role_source_date": "2026-10-15",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Public third-party profile explicitly reports the measurement title and earlier metering engineering positions.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS measurement context; no independent appointment confirmation."
+      }
+    },
+    {
+      "email": "mohamedelsadig@petronas.com.my",
+      "name": "Mohamed Elsadig B M",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mohamed-elsadig%27s-email/181511773"
+      ],
+      "notes": "Third-party listing identifies a Mohamed Elsadig as staff instrument engineer at PETRONAS; surname and remaining queued initials were not reliably confirmed."
+    },
+    {
+      "email": "mosab.elnour@petronas.com.my",
+      "name": "Mosab Elnour",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/mosab-elnour/222731623",
+        "https://my.linkedin.com/in/mosabelnour"
+      ],
+      "notes": "Third-party listing reports lead instrument engineer title; matching public profile describes I&C specialist work at PETRONAS Carigali.",
+      "evidence": {
+        "verified_role": "Lead Instrument Engineer, PETRONAS Carigali",
+        "verified_discipline": "Instrumentation and control; functional safety",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/mosab-elnour/222731623",
+        "verified_role_source_date": "2026-09-30",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party listing reports lead instrument engineer title; matching public profile describes I&C specialist work at PETRONAS Carigali.",
+        "identity_match_basis": "Exact name, subsidiary, location and functional safety qualification match."
+      }
+    },
+    {
+      "email": "muadz_mzain@petronas.com.my",
+      "name": "Muadz M Zain",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "UTP's official PETRONAS-UTP 5G lab team page identifies this exact person as PETRONAS telecommunications staff and project manager.",
+      "evidence": {
+        "verified_role": "Staff (Telecommunication), PETRONAS; Project Manager, PER5ONA",
+        "verified_discipline": "Telecommunications and industrial 5G",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public professional role evidence; current employment not reconfirmed",
+        "evidence_summary": "UTP's official PETRONAS-UTP 5G lab team page identifies this exact person as PETRONAS telecommunications staff and project manager.",
+        "identity_match_basis": "Exact queued name and employer in institutional team entry."
+      }
+    },
+    {
+      "email": "musreen_azwan@petronas.com",
+      "name": "Musreen Azwan Mustafa",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf",
+        "https://www.aveva.com/en/perspectives/presentations/2019/petronas---rotating-equipment-monitoring/",
+        "https://www.aveva.com/en/perspectives/presentations/2023/petronas--usdp---unlocking-data-silos-by-implementing-unified-data-platform-for-engineering-and-operational-data/"
+      ],
+      "notes": "Queued conference presentation speaker slide visually verified: names him as Manager, Asset Integrity Data. AVEVA conference biography corroborates industrial monitoring and data role.",
+      "evidence": {
+        "verified_role": "Manager, Asset Integrity Data, PETRONAS",
+        "verified_discipline": "Industrial asset integrity data and equipment monitoring",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf",
+        "verified_role_source_date": "2019",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Queued conference presentation speaker slide visually verified: names him as Manager, Asset Integrity Data. AVEVA conference biography corroborates industrial monitoring and data role.",
+        "identity_match_basis": "Exact full name and PETRONAS employer in original presentation."
+      }
+    },
+    {
+      "email": "nadia.hashim@petronas.com.my",
+      "name": "Nadia Hashim",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.fastbase.com/businesscontacts/Malaysia/S/Safety-engineer",
+        "https://www.exida.com.sg/fsp_list/",
+        "https://my.linkedin.com/in/farahashim"
+      ],
+      "notes": "Third-party list names a functional safety engineer at PETRONAS; exida lists a same-name SIL practitioner but without employer. Other similar PETRONAS profiles make identity uncertain."
+    },
+    {
+      "email": "nazrolikhwan@petronas.com.my",
+      "name": "Nazrol Ikhwan B Yahaya",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name plus employer/engineering searches did not surface reliable role evidence."
+    },
+    {
+      "email": "jingci.ng@petronas.com.my",
+      "name": "Ng Jing Ci",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/jing-ci-ng-775025108"
+      ],
+      "notes": "Matching name in UTP graduate profile, but no PETRONAS professional appointment documented."
+    },
+    {
+      "email": "nicholas_philip@petronas.com.my",
+      "name": "Nicholas Philip",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/nicholas-philip",
+        "https://journal.uthm.edu.my/index.php/ijie/article/view/4193"
+      ],
+      "notes": "Third-party organisation profile explicitly reports I&C principal engineer and Bintulu location; a peer-reviewed 2019 article names him in PETRONAS LNG Complex Asset Integrity Department and concerns I&C maintenance.",
+      "evidence": {
+        "verified_role": "Instrument & Control Principal Engineer, PETRONAS",
+        "verified_discipline": "Instrumentation and control; asset integrity",
+        "classification": "Core I&C",
+        "verified_role_source": "https://theorg.com/org/petronas/person/nicholas-philip",
+        "verified_role_source_date": "",
+        "role_verification_status": "Unverified third-party title with independently corroborated employer and I&C context; current employment not confirmed",
+        "evidence_summary": "Third-party organisation profile explicitly reports I&C principal engineer and Bintulu location; a peer-reviewed 2019 article names him in PETRONAS LNG Complex Asset Integrity Department and concerns I&C maintenance.",
+        "identity_match_basis": "Exact name, employer, site and I&C context corroborated in technical publication."
+      }
+    },
+    {
+      "email": "nizam_hailon@petronas.com.my",
+      "name": "Nizam B Hailon",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer/instrumentation variants did not yield a reliable professional appointment."
+    },
+    {
+      "email": "noorhasinah_matdaud@petronas.com.my",
+      "name": "Noor Hasinah Bt Mat Daud",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS did not yield an inspectable professional role."
+    },
+    {
+      "email": "norashi@petronas.com.my",
+      "name": "Nor Ashikin Bt Ishak",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Event organiser's advertised 2027 programme explicitly names her as principal I&C engineer. This is an advertised title, not confirmation of a future or current appointment.",
+      "evidence": {
+        "verified_role": "Principal Engineer (Instrument & Control), PETRONAS",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda",
+        "verified_role_source_date": "",
+        "role_verification_status": "Advertised speaker title in future conference programme; current employment not independently confirmed",
+        "evidence_summary": "Event organiser's advertised 2027 programme explicitly names her as principal I&C engineer. This is an advertised title, not confirmation of a future or current appointment.",
+        "identity_match_basis": "Exact name including patronymic and employer in organiser's own speaker entry."
+      }
+    },
+    {
+      "email": "diana_saleh@petronas.com.my",
+      "name": "Nor Diana Bt M Saleh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "Same inspected UTP team page independently identifies her as PETRONAS telecommunications staff and programme coordinator. No additional search counted.",
+      "evidence": {
+        "verified_role": "Staff (Telecommunication), PETRONAS; Program Coordinator, PER5ONA",
+        "verified_discipline": "Telecommunications and industrial 5G",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public professional role evidence; current employment not reconfirmed",
+        "evidence_summary": "Same inspected UTP team page independently identifies her as PETRONAS telecommunications staff and programme coordinator. No additional search counted.",
+        "identity_match_basis": "Exact name and employer in separate named entry on institutional page."
+      }
+    },
+    {
+      "email": "noradzni_nadzrin@petronas.com.my",
+      "name": "Noradzni Bt Nadzrin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://contactout.com/noradzni-nadzrin-99915",
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ],
+      "notes": "Third-party listing explicitly reports staff measurement engineer; event organiser's advertised programme separately gives same title.",
+      "evidence": {
+        "verified_role": "Staff Engineer (Measurement), PETRONAS",
+        "verified_discipline": "Measurement engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://contactout.com/noradzni-nadzrin-99915",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party listing explicitly reports staff measurement engineer; event organiser's advertised programme separately gives same title.",
+        "identity_match_basis": "Distinctive matching name and employer with two independent listings."
+      }
+    },
+    {
+      "email": "noreen_syazlin@petronas.com.my",
+      "name": "Noreen Syazlin Bt M Sharip",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/noreen-syazlin-sharip%27s-email/181808843"
+      ],
+      "notes": "Third-party professional listing reports executive instrument role and earlier machinery control and instrument-system positions.",
+      "evidence": {
+        "verified_role": "Executive (Instrument), PETRONAS",
+        "verified_discipline": "Instrumentation and machinery control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/noreen-syazlin-sharip%27s-email/181808843",
+        "verified_role_source_date": "2026-11-13",
+        "role_verification_status": "Third-party reported professional role; current employment not independently confirmed",
+        "evidence_summary": "Third-party professional listing reports executive instrument role and earlier machinery control and instrument-system positions.",
+        "identity_match_basis": "Distinctive Noreen Syazlin Sharip name and PETRONAS instrument career; patronymic omitted in listing."
+      }
+    },
+    {
+      "email": "nuban_muthukumar@petronas.com.my",
+      "name": "Nuban AL Muthukumar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.exida.com.sg/fsp_list/"
+      ],
+      "notes": "Exida register confirms SIL Verification credential for exact name, but employer and job title not established."
+    },
+    {
+      "email": "nur_dalila@petronas.com.my",
+      "name": "Nur Dalila Bt Din",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://prezi.com/_bpnfzgomt8p/team-members/"
+      ],
+      "notes": "A team presentation mentions PETRONAS career and GTS I&C team membership but does not name a professional position."
+    },
+    {
+      "email": "nurfarahizzlyn.musli@petronas.com.my",
+      "name": "Nur Farah Izzlyn Musliman",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with employer and engineering variants did not return a reliable role."
+    },
+    {
+      "email": "nurfatihahathira.mu@petronas.com.my",
+      "name": "Nur Fatihah Athira Muhamad",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nur-fatihah-athira-muhamad-848948b5"
+      ],
+      "notes": "Matching public profile lists PETRONAS Carigali but hides title; no professional role established."
+    },
+    {
+      "email": "nurilieana.millias@petronas.com.my",
+      "name": "Nur Ilieana M Illias",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nur-ilieana-illias-ba65b2135",
+        "https://community.uthm.edu.my/ubaidah"
+      ],
+      "notes": "Matching short name found in another employer's profile, but no PETRONAS employment connection established."
+    },
+    {
+      "email": "nurliyana.suyut@petronas.com.my",
+      "name": "Nur Liyana M Suyut",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fke.utm.my/cmed1/what-our-alumni-say/",
+        "https://www.signalhire.com/profiles/nur-liyana-mohd-suyut%27s-email/181450628"
+      ],
+      "notes": "UTM engineering faculty alumni testimonial explicitly identifies her as PETRONAS I&C engineer. Third-party listing corroborates title.",
+      "evidence": {
+        "verified_role": "Instrument & Control Engineer, PETRONAS",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://fke.utm.my/cmed1/what-our-alumni-say/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated public professional role evidence; current employment not reconfirmed",
+        "evidence_summary": "UTM engineering faculty alumni testimonial explicitly identifies her as PETRONAS I&C engineer. Third-party listing corroborates title.",
+        "identity_match_basis": "Expanded exact name and employer in university testimonial."
+      }
+    },
+    {
+      "email": "nurulizzani.saharrud@petronas.com.my",
+      "name": "Nurul Izzani Saharrudin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nurul-izzani-saharrudin"
+      ],
+      "notes": "Matching professional profile confirms PETRONAS association but does not disclose job title or specialty."
+    }
+  ]
+}
