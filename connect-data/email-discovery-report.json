@@ -1,36 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T04:21:48+00:00",
+  "updated_at": "2026-12-10T19:54:54+00:00",
   "no_outreach": true,
   "notice": "Public metadata only. No personal email addresses stored in this report, no messages sent.",
   "sources_checked": [
     {
-      "source_id": "approved-contact-013",
+      "source_id": "approved-contact-017",
       "company": "ABB",
-      "url": "https://new.abb.com/my/about/contact-center",
-      "status": "unavailable",
-      "reason": "TimeoutError"
-    },
-    {
-      "source_id": "approved-contact-014",
-      "company": "Endress+Hauser",
-      "url": "https://www.my.endress.com/en/contact",
+      "url": "https://www.abb.com/global/en/areas/robotics/contact-us",
       "status": "scanned",
       "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-015",
-      "company": "OEG",
-      "url": "https://www.oeg.group/asia-pacific",
-      "status": "scanned",
-      "matched_professionals": 0
-    },
-    {
-      "source_id": "approved-contact-016",
-      "company": "Yokogawa",
-      "url": "https://tmi.yokogawa.com/uk/contact/",
-      "status": "unavailable",
-      "reason": "ValueError"
     }
   ],
   "lead_statuses": [
