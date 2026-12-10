@@ -3,7 +3,7 @@
   "provider": "API-free public website crawler",
   "provider_status": "active",
   "run_status": "completed",
-  "updated_at": "2026-12-09T13:24:09+00:00",
+  "updated_at": "2026-12-10T04:21:38+00:00",
   "notice": "Public company-page evidence only; not verified personnel or contactable emails. No messages sent.",
   "sources_total": 17,
   "pages_attempted_this_run": 1,
@@ -193,18 +193,11 @@
   ],
   "queue": [
     {
-      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
-      "seed_host": "totalenergies.com",
-      "company": "TotalEnergies",
-      "depth": 2,
-      "checked_at": "2026-12-09T13:24:09+00:00"
-    },
-    {
       "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/renowed-expertise-oil-and-gas-production-lng-deep-offshore",
       "seed_host": "totalenergies.com",
       "company": "TotalEnergies",
       "depth": 2,
-      "checked_at": null
+      "checked_at": "2026-12-10T04:21:38+00:00"
     },
     {
       "url": "https://totalenergies.com/fr/compagnie/expertise-energies/explorer-produire/energies-renouvelables",
@@ -1269,6 +1262,13 @@
       "company": "ConocoPhillips",
       "depth": 2,
       "checked_at": "2026-12-09T01:29:51+00:00"
+    },
+    {
+      "url": "https://totalenergies.com/company/energy-expertise/explore-produce/oil-gas/our-ambition-oil-and-gas",
+      "seed_host": "totalenergies.com",
+      "company": "TotalEnergies",
+      "depth": 2,
+      "checked_at": "2026-12-09T13:24:09+00:00"
     }
   ]
 }
