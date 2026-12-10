@@ -387,9 +387,61 @@
         }
       ],
       "first_supported_at": "2026-12-10T02:05:08Z"
+    },
+    "aizatrasli@petronas.com": {
+      "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+      "verified_discipline": "Mechanical static equipment and storage tank integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+      "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+      "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+      "name": "M Aizat B Rasli",
+      "company": "MRCSB",
+      "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+      "verified_role_source_date": "2025-10-08",
+      "checked_at": "2026-12-10T02:59:29Z",
+      "person_key": "m aizat rasli|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T025929Z",
+      "secondary_sources": [
+        {
+          "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+          "source_date": "2025-02-26",
+          "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:59:29Z"
+    },
+    "aizatrasli@petronas.com.my": {
+      "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+      "verified_discipline": "Mechanical static equipment and storage tank integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+      "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+      "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+      "name": "M Aizat B Rasli",
+      "company": "MRCSB",
+      "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+      "verified_role_source_date": "2025-10-08",
+      "checked_at": "2026-12-10T02:59:29Z",
+      "person_key": "m aizat rasli|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T025929Z",
+      "secondary_sources": [
+        {
+          "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+          "source_date": "2025-02-26",
+          "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:59:29Z"
     }
   },
-  "updated_at": "2026-12-10T02:05:08Z",
-  "total_people": 12,
-  "total_records": 19
+  "updated_at": "2026-12-10T02:59:29Z",
+  "total_people": 13,
+  "total_records": 21
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T02:06:27Z",
+  "updated_at": "2026-12-10T03:00:27Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -2955,7 +2955,10 @@
       "name": "Ahnuar Bahari B Abdullah",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "aida.rasid@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -3212,7 +3215,10 @@
       "name": "Aimi Yusri B A Kudus",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "aimisyairah.safarudd@petronas.com": {
       "historical_department": "Unspecified",
@@ -3277,7 +3283,10 @@
       "name": "Qurratu 'Ain Bt M Sapian",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "ain_sapian@petronas.com.my": {
       "historical_department": "BPP/MRCSB",
@@ -3327,7 +3336,10 @@
       "name": "Aini Atiqa Moktar Abdullah",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "ainiharyati@petronas.com": {
       "historical_department": "LNGA/GAS",
@@ -3544,7 +3556,10 @@
       "name": "Aizad B Abdullah",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "aizal.baharuddin@petronas.com.my": {
       "historical_department": "SR/PETH",
@@ -3657,7 +3672,32 @@
       "name": "M Aizat B Rasli",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+      "verified_discipline": "Mechanical static equipment and storage tank integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+      "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+      "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+      "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+      "verified_role_source_date": "2025-10-08",
+      "checked_at": "2026-12-10T02:59:29Z",
+      "person_key": "m aizat rasli|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T025929Z",
+      "secondary_sources": [
+        {
+          "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+          "source_date": "2025-02-26",
+          "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:59:29Z",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:59:29Z"
     },
     "aizatrasli@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -3666,7 +3706,32 @@
       "name": "M Aizat B Rasli",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Principal Engineer, Mechanical Static Equipment, PETRONAS Group Technical Solutions (documented 2025)",
+      "verified_discipline": "Mechanical static equipment and storage tank integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical professional role supported by conference biography and technical publication; current employment unconfirmed",
+      "evidence_summary": "The 2025 conference booklet identifies the person as a mechanical static equipment principal engineer at PETRONAS GTS; a February 2025 technical article also identifies the principal engineer appointment.",
+      "identity_match_basis": "Full conference speaker name Muhammad Aizat Bin Rasli matches the abbreviated directory name M Aizat B Rasli, with PETRONAS group and refinery engineering context. The technical publication independently corroborates name and group role.",
+      "verified_role_source": "https://fliphtml5.com/wxyqp/leie/TTA_Conference_Booklet/",
+      "verified_role_source_date": "2025-10-08",
+      "checked_at": "2026-12-10T02:59:29Z",
+      "person_key": "m aizat rasli|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T025929Z",
+      "secondary_sources": [
+        {
+          "url": "https://heat-exchanger-world.com/special-enclosure-high-pressure-heat-exchanger-chronicles-tales-of-triumphs-and-tribulations/",
+          "source_date": "2025-02-26",
+          "summary": "The publisher identifies Muhammad Aizat Rasli as a principal engineer in the PETRONAS technical article byline."
+        }
+      ],
+      "first_supported_at": "2026-12-10T02:59:29Z",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:59:29Z"
     },
     "aizuddin.abdnasir@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -3707,7 +3772,10 @@
       "name": "Ajwad B Zaidan",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "akarim@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -3916,7 +3984,10 @@
       "name": "M Akram Safiq M Noor Azmi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "akramuddin.rakib@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -4157,7 +4228,10 @@
       "name": "Ahmad Alif 'Adli M Suhaimi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "alifahilyana.mfaridz@petronas.com.my": {
       "historical_department": "AIM/MRCSB",
@@ -4335,7 +4409,10 @@
       "name": "Alrafaie Sahak",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "alvin.yikhong@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -4805,7 +4882,10 @@
       "name": "Amir Aiman Aziz Zabidi",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "amiraiman.mawal@petronas.com": {
       "historical_department": "DX-DAD/DIGITAL",
@@ -4910,7 +4990,10 @@
       "name": "Amirrul Afiq Azizan",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "amirrulafiq.azizan@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -5128,7 +5211,10 @@
       "name": "Amizi Zain B Mustapa",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "ammar.hasbollah@petronas.com": {
       "historical_department": "GPU/PGB",
@@ -5169,7 +5255,10 @@
       "name": "M Ammar B M Zin",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "ammarnazirul.myasi@petronas.com.my": {
       "historical_department": "GHSE/PETH",
@@ -5349,7 +5438,10 @@
       "name": "Amyra Izzati Zainol",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "amyzaila@petronas.com": {
       "historical_department": "JVM/Upstream",
@@ -5654,7 +5746,10 @@
       "name": "Anita Leong Su Juan",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "anita@petronas.com.my": {
       "historical_department": "GSC/PETH",
@@ -5807,7 +5902,10 @@
       "name": "Khairul Anuar A Talib",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:59:29Z"
     },
     "anuar_ahmad@petronas.com": {
       "historical_department": "SBA/Upstream",
@@ -6071,7 +6169,10 @@
       "name": "Aqilah Alzakri",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "aqilahjuani.ahalim@petronas.com": {
       "historical_department": "PMO/Upstream",
@@ -6096,7 +6197,10 @@
       "name": "A Rahim B Saeman",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:59:29Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T02:59:29Z"
     },
     "arahimbahar@petronas.com": {
       "historical_department": "GPD/PD&T",
