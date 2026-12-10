@@ -7,7 +7,8 @@ on:
     paths:
       - "scripts/connect_enrich.py"
       - "scripts/connect_professional_research.py"
-      - "tests/test_connect_professional_research.py"
+      - "scripts/connect_research_metrics.py"
+      - "tests/test_connect*.py"
       - "connect-data/research-batches/*.json"
       - "connect-data/professional-role-evidence.json"
       - "connect-data/contact-directory-manifest.json"
@@ -32,8 +33,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate research acceptance and queue behaviour
-        run: python3 -m unittest discover -s tests -p test_connect_professional_research.py
+        run: python3 -m unittest discover -s tests -p 'test_connect*.py'
       - name: Import evidence and publish the next research queue
+        id: publication
         env:
           CONNECT_BRANCH: main
         run: |
@@ -52,12 +54,14 @@ jobs:
             fi
             git commit -m "Publish validated Connect professional research"
             if git push origin "HEAD:$CONNECT_BRANCH"; then
+              echo "published=true" >> "$GITHUB_OUTPUT"
               exit 0
             fi
           done
           echo "::error::Could not publish after three concurrent-update retries."
           exit 1
       - name: Request a GitHub Pages rebuild
+        if: steps.publication.outputs.published == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -22,6 +22,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 UTC = dt.timezone.utc
+BATCH_SIZE = 40
 CLASSES = {"Core I&C", "I&C-Related", "Other Disciplines", "Needs role verification"}
 OUTCOMES = {"supported", "no_match", "ambiguous", "source_unavailable"}
 RETRY_DAYS = {"supported": 90, "no_match": 7, "ambiguous": 7, "source_unavailable": 1}
@@ -339,21 +340,174 @@ def apply_report(report, directory, evidence, state, now):
 
 
 def priority(person):
+    """Rank the employer; a contractor on an operator's project is still a contractor."""
     company = norm(person["company"])
-    if re.search(r"mrcsb|ppmsb|malaysian refining|melaka refining", company):
-        return 0
-    if "petronas" in company or "gts" in company:
-        return 1
-    if re.search(r"exxon|shell|bp|chevron|totalenergies|santos|aramco|qatar|adnoc", company):
-        return 2
-    if re.search(r"emerson|honeywell|yokogawa|endress|pepperl|abb", company):
+    if re.search(r"emerson|honeywell|yokogawa|endress|pepperl|\babb\b|contractor|siemens|\bhima\b|vinson", company):
         return 3
+    if re.search(r"universit|training|instep", company):
+        return 4
+    if re.search(r"mrcsb|ppmsb|malaysian refining|melaka refining|penapisan \(melaka\)", company):
+        return 0
+    if re.search(r"petronas|\bgts\b|\bprpc\b|\bpepsb\b|\bpc ina\b|prefchem", company):
+        return 1
+    if re.search(r"exxon|shell|\bbp\b|chevron|totalenergies|santos|aramco|qatar|adnoc|pttep|engen|misc", company):
+        return 2
     return 4
 
 
-def research_queue(directory, state, evidence, now, limit=20):
+# These terms order searches only. A directory label, department or successful
+# keyword match never writes a professional role or changes classification.
+SPECIALTIES = (
+    (r"\b(?:metering|measurement|flow ?meters?|custody transfer|tank gauging)\b", "measurement / metering"),
+    (r"\b(?:analy[sz]ers?|analy[sz]er systems|cems|pems|tdls|ftnir)\b", "analyser / analyzer"),
+    (r"\b(?:process control|process automation|control systems?|control engineer|industrial automation|apc|dcs|plc|scada|paco|sis)\b", "process control / automation"),
+    (r"\b(?:instruments?|instrumentation|i\s*&\s*c|control valves?)\b", "instrumentation and control"),
+)
+SOURCE_TYPES = ("employer biographies and project news", "public LinkedIn profiles and posts",
+                "conference agendas and speaker biographies", "technical papers and presentations",
+                "professional association programmes")
+
+
+def specialty_terms(person):
+    # "Mechanical maintenance; not I&C" and training/recruitment contacts
+    # must not outrank genuine technical specialists by keyword alone.
+    if person["classification"] == "Other Disciplines":
+        return []
+    role = person.get("role", "")
+    if re.fullmatch(r"[A-Z&]+/PLC", role):
+        role = ""  # Historical department codes such as LEO/PLC are not controls roles.
+    text = norm(role + "; " + person.get("discipline", ""))
+    if re.search(r"recruitment|training coordination|programme coordination", text):
+        return []
+    text = " ".join(part for part in text.split(";")
+                    if not re.search(r"\b(?:not|unconfirmed|unverified)\b", part))
+    return [term for pattern, term in SPECIALTIES if re.search(pattern, text)]
+
+
+def search_rank(person):
+    employer = priority(person)
+    specialties = specialty_terms(person)
+    core = person["classification"] == "Core I&C"
+    # Within the operator pool, move strong specialty leads above generic
+    # unresolved contacts. Keep suppliers and other groups behind operators.
+    focus = (0 if core or specialties else 1 if person["classification"] == "I&C-Related"
+             else 2 if person["classification"] == "Needs role verification" else 3)
+    return (max(2, employer), focus, employer, not core,
+            not any(term != "instrumentation and control" for term in specialties))
+
+
+def name_variants(name):
+    """Produce search spellings only, preserving the directory identity exactly."""
+    words = re.findall(r"[^\W_]+", name, flags=re.UNICODE)
+    titles = {"ir", "ts", "dr", "prof", "professor", "dato", "datuk", "ceng"}
+    plain = [word for word in words if word.lower() not in titles]
+    short = [word for word in plain if word.lower() not in {"bin", "binti", "bt", "b", "hj", "haji"}]
+    forms = {"b": "Bin", "bin": "B", "bt": "Binti", "binti": "Bt", "hj": "Haji", "haji": "Hj"}
+    variants = [" ".join(plain), " ".join(short), " ".join(forms.get(w.lower(), w) for w in plain)]
+    for expansion in ("Mohd", "Muhammad", "M"):
+        spelling = [expansion if w.lower() in {"m", "mohd", "mohammad", "mohamad", "muhammad"}
+                    else "Abdul" if w.lower() == "abd" else w for w in short]
+        variants.append(" ".join(spelling))
+    if len(short) > 2 and len(short[0]) > 1:
+        variants.append(" ".join([short[0][0] + ".", *short[1:]]))
+    return list(dict.fromkeys(x for x in variants if x))
+
+
+def employer_terms(person):
+    company = person["company"]
+    context = norm(company + " " + person.get("role", ""))
+    terms = [company]
+    if priority(person) == 0 or priority(person) == 1:
+        if re.search(r"mrcsb|malaysian refining", context):
+            terms.extend(["MRCSB", "Malaysian Refining Company", "Sungai Udang"])
+        if re.search(r"ppmsb|penapisan \(melaka\)", context):
+            terms.extend(["PPMSB", "PETRONAS Penapisan Melaka", "Melaka refinery"])
+        if re.search(r"\bgts\b|group technical solutions", context):
+            terms.extend(["GTS", "Group Technical Solutions"])
+        if re.search(r"petronas|mrcsb|ppmsb|malaysian refining|\bgts\b", context):
+            terms.append("PETRONAS")
+    return list(dict.fromkeys(terms))
+
+
+def alias_key(person):
+    # The directory contains both corporate domains. Exact mailbox, employer
+    # family AND name are required even to suggest a link. No aliases generated.
+    mailbox, _, domain = person["email"].rpartition("@")
+    key = person_key(person["name"], person["company"])
+    if domain in {"petronas.com", "petronas.com.my"} and key.endswith("|petronas"):
+        return (key, mailbox)
+    return ("", person["email"])
+
+
+def candidate_aliases(person, aliases):
+    for other in aliases[alias_key(person)]:
+        if other["email"] == person["email"]:
+            continue
+        # Never suggest that the same name at two different sites is one
+        # person. A generic PETRONAS label must share the department as well.
+        org, other_org = norm(person["company"]), norm(other["company"])
+        role, other_role = norm(person.get("role")), norm(other.get("role"))
+        if org != other_org and not ("petronas" in {org, other_org} and role and role == other_role):
+            continue
+        if role and other_role and role != other_role:
+            continue
+        yield other
+
+
+def queue_entry(person, aliases, selected, state, evidence):
+    email = person["email"]
+    previous = state["contacts"].get(email, {})
+    profile = evidence.get(email, {})
+    leads = [person.get("source_url"), profile.get("verified_role_source")]
+    sources = list(SOURCE_TYPES)
+    row = {"email": email, "name": person["name"], "company": person["company"],
+           "classification": person["classification"], "existing_role": person.get("role", ""),
+           "existing_discipline": person.get("discipline", ""),
+           "search_name": " ".join(name_tokens(person["name"])), "name_variants": name_variants(person["name"]),
+           "employer_terms": employer_terms(person), "specialty_terms": specialty_terms(person),
+           "previous_outcome": previous.get("outcome"), "previous_attempted_at": previous.get("attempted_at")}
+    candidates = []
+    for other in candidate_aliases(person, aliases):
+        other_email = other["email"]
+        prior = state["contacts"].get(other_email, {})
+        ref = evidence.get(other_email, {}).get("verified_role_source")
+        candidate = {"email": other_email, "in_batch": other_email in selected}
+        if public_https(ref):
+            candidate["role_source"] = ref
+            leads.append(ref)
+        if prior:
+            candidate["previous_outcome"] = prior["outcome"]
+            candidate["previous_sources"] = prior.get("sources_checked", [])
+        candidates.append(candidate)
+    if candidates:
+        row["alias_candidates"] = candidates
+    if previous or profile:
+        outcome = previous.get("outcome", "supported")
+        routes = {
+            "source_unavailable": (2, "Seek an accessible independent source. Do not repeat a blocked request."),
+            "ambiguous": (0, "Disambiguate with the full name, site, employer and dated project evidence."),
+            "no_match": (3, "Use a different name variant, employer name, source type and search engine."),
+            "supported": (0, "Check for a newer dated role. Preserve accepted evidence on an unsuccessful refresh."),
+        }
+        start, approach = routes[outcome]
+        start = (start + max(previous.get("attempt_count", 1) - 1, 0)) % len(sources)
+        sources = sources[start:] + sources[:start]
+        checked = previous.get("sources_checked", [])
+        row["retry"] = {"previous_sources": checked, "previous_notes": previous.get("notes", ""),
+                        "approach": approach, "prior_attempts": previous.get("attempt_count", 1)}
+        if outcome == "source_unavailable":
+            leads = [url for url in leads if url not in checked]
+    row["source_types"] = sources
+    row["source_leads"] = list(dict.fromkeys(url for url in leads if public_https(url)))
+    return row
+
+
+def research_queue(directory, state, evidence, now, limit=BATCH_SIZE):
+    limit = max(0, min(limit, BATCH_SIZE))
     fresh, retries, ineligible = [], [], []
+    aliases = {}
     for email, person in directory.items():
+        aliases.setdefault(alias_key(person), []).append(person)
         if len([word for word in name_tokens(person["name"]) if len(word) > 1]) < 2:
             ineligible.append(email)
             continue
@@ -364,33 +518,39 @@ def research_queue(directory, state, evidence, now, limit=20):
                 retries.append((due, person))
         elif email in evidence:
             checked = evidence[email].get("checked_at")
-            if checked and checked_timestamp(checked) + dt.timedelta(days=90) > now:
-                continue
-            retries.append((checked_timestamp(checked) if checked else dt.datetime(1970, 1, 1, tzinfo=UTC), person))
+            due = checked_timestamp(checked) + dt.timedelta(days=90) if checked else dt.datetime(1970, 1, 1, tzinfo=UTC)
+            if due <= now:
+                retries.append((due, person))
         else:
             fresh.append(person)
-    fresh.sort(key=lambda p: (priority(p), p["classification"] != "Needs role verification", p["email"]))
-    retries.sort(key=lambda item: (item[0], priority(item[1]), item[1]["email"]))
-    retry_count = min(len(retries), max(1, limit // 4)) if retries else 0
-    fresh_count = min(len(fresh), max(0, limit - retry_count))
-    selected = fresh[:fresh_count] + [p for _, p in retries[:retry_count]]
-    extra_fresh = min(len(fresh) - fresh_count, limit - len(selected))
-    selected += fresh[fresh_count:fresh_count + extra_fresh]
-    if len(selected) < limit:
-        selected += [p for _, p in retries[retry_count:retry_count + limit - len(selected)]]
-    return [{"email": p["email"], "name": p["name"], "company": p["company"], "classification": p["classification"],
-             "existing_role": p["role"], "existing_discipline": p["discipline"], "search_name": " ".join(name_tokens(p["name"])),
-             "previous_outcome": state["contacts"].get(p["email"], {}).get("outcome"),
-             "previous_attempted_at": state["contacts"].get(p["email"], {}).get("attempted_at")} for p in selected], ineligible
+    # Queue neighbouring rows for compatible aliases of equal priority.
+    # Keep every email as its own attempt and never consume a future retry.
+    fresh.sort(key=lambda p: (search_rank(p), alias_key(p), p["email"]))
+    retries.sort(key=lambda item: (item[0], search_rank(item[1]), alias_key(item[1]), item[1]["email"]))
+    reserve = min(len(retries), max(1, limit // 4)) if limit > 1 else 0
+    selected = fresh[:limit - reserve]
+    selected += [p for _, p in retries[:limit - len(selected)]]
+    emails = {p["email"] for p in selected}
+    return [queue_entry(p, aliases, emails, state, evidence) for p in selected], ineligible
 
 
 def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
     now = now or now_utc()
     directory, source_rows = load_directory(root)
     evidence, state, combined = evidence_and_state(root, directory)
-    imports = list(import_paths if import_paths is not None else sorted((root / "connect-data/research-batches").glob("*.json")))
-    reports = [json.loads(Path(path).read_text(encoding="utf-8")) for path in imports]
-    for report in sorted(reports, key=lambda value: value.get("researched_at", "")):
+    # A one-file CLI import still needs the original reports for historical
+    # metrics. Identical run IDs are idempotent, conflicting records are not.
+    imports = sorted((root / "connect-data/research-batches").glob("*.json"))
+    imports.extend(import_paths or [])
+    by_id = {}
+    for path in imports:
+        report = json.loads(Path(path).read_text(encoding="utf-8"))
+        run_id = report.get("run_id")
+        if run_id in by_id and by_id[run_id] != report:
+            raise ValueError("An imported run_id was changed; submit a new correction report")
+        by_id[run_id] = report
+    reports = sorted(by_id.values(), key=lambda value: parse_timestamp(value.get("researched_at")))
+    for report in reports:
         apply_report(report, directory, evidence, state, now)
     combined.update(evidence["profiles"])
     old = read_json(root, ENRICHMENT_PATH, {"profiles": {}})
@@ -418,7 +578,7 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
                    for email, ev in combined.items())
     reclassified = sum(directory[email]["classification"] != ev.get("classification", directory[email]["classification"]) for email, ev in combined.items())
     people = {person_key(directory[email]["name"], directory[email]["company"]) for email in combined}
-    queue, ineligible = research_queue(directory, state, combined, now, limit=40)
+    queue, ineligible = research_queue(directory, state, combined, now)
     last_run = state.get("last_run", {})
     previous = read_json(root, PROGRESS_PATH, {})
     metadata_attempts = sum(bool(entry.get("last_researched_at")) for entry in enriched.values())
@@ -434,18 +594,25 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
                 "research_unique_attempted": len(attempted), "research_remaining": len(directory) - len(attempted),
                 "research_eligible_records": len(directory) - len(ineligible), "research_name_review_required": len(ineligible),
                 "research_status_counts": counts, "last_professional_research_at": last_run.get("researched_at"),
-                "professional_research_batch_size": 20, "professional_research_schedule": "Hourly public-source research",
+                "professional_research_batch_size": BATCH_SIZE, "professional_research_schedule": "Hourly public-source research",
                 "professional_research_this_run": {key: last_run.get(key, 0) for key in ("attempted", "supported", "no_match", "ambiguous", "source_unavailable", "queries_checked", "unique_source_urls_checked")},
                 "research_attempted_this_run": last_run.get("attempted", 0), "legacy_metadata_unique_attempted": metadata_attempts,
                 "legacy_metadata_last_batch": previous.get("legacy_metadata_last_batch", previous.get("research_attempted_this_run", 0)),
                 "legacy_metadata_updated_at": previous.get("legacy_metadata_updated_at", previous.get("updated_at")),
-                "research_source": "Public LinkedIn evidence, company biographies, conference material and technical publications",
+                "priority_order": "Operator I&C and measurement first, led by MRCSB/PPMSB and PETRONAS, then other operators, vendors and remaining contacts",
+                "research_source": "Public LinkedIn evidence, employer pages, conference biographies, technical publications and professional associations",
                 "verification_note": "Professional sources support documented roles or disciplines; current employment is not presumed.",
                 "updated_by": "validated_professional_research_pipeline"}
+    if __package__:
+        from .connect_research_metrics import enrich_progress
+    else:
+        from connect_research_metrics import enrich_progress
+    enrich_progress(progress, directory, state, combined, reports, now, person_key=person_key,
+                    ineligible=ineligible, legacy=read_json(root, LEGACY_PATH, {"profiles": {}})["profiles"])
     evidence.update({"schema_version": 2, "total_people": len({person_key(directory[e]["name"], directory[e]["company"]) for e in evidence["profiles"]}),
                      "total_records": len(evidence["profiles"])})
-    queue_doc = {"schema_version": 1, "generated_at": iso(now), "batch_size": 20, "records": queue,
-                 "name_review_required_count": len(ineligible), "selection": "Unattempted priority operators plus due retries; supported evidence refreshed after 90 days"}
+    queue_doc = {"schema_version": 1, "generated_at": iso(now), "batch_size": BATCH_SIZE, "records": queue,
+                 "name_review_required_count": len(ineligible), "selection": "Operator I&C first, with room for due retries. Verify every identity, alias and role independently. Hints are not evidence."}
     # Reconciliation alone is not new research. Keep publication timestamps (and
     # multi-megabyte output files) unchanged when their actual contents are equal.
     if {k: v for k, v in progress.items() if k != "updated_at"} == {k: v for k, v in previous.items() if k != "updated_at"}:
@@ -466,7 +633,7 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["queue", "import", "rebuild", "validate"], nargs="?", default="rebuild")
-    parser.add_argument("--limit", type=int, default=20)
+    parser.add_argument("--limit", type=int, default=BATCH_SIZE)
     parser.add_argument("--input", type=Path)
     parser.add_argument("--root", type=Path, default=ROOT)
     args = parser.parse_args()
@@ -474,7 +641,7 @@ def main():
         if args.command == "queue":
             directory, _ = load_directory(args.root)
             _, state, evidence = evidence_and_state(args.root, directory)
-            rows, ineligible = research_queue(directory, state, evidence, now_utc(), max(1, min(args.limit, 50)))
+            rows, ineligible = research_queue(directory, state, evidence, now_utc(), args.limit)
             print(json.dumps({"records": rows, "name_review_required_count": len(ineligible)}, ensure_ascii=False, indent=2))
             return
         if args.command == "import" and not args.input:

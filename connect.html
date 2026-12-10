@@ -12,6 +12,77 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 .tablebox{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden}.table-scroll{overflow-x:auto}.data{border-collapse:collapse;width:100%;min-width:825px;text-align:left}.data th{background:#f3f5f2;color:#66716e;text-transform:uppercase;font-size:10px;letter-spacing:.55px;font-weight:750;padding:12px 13px;white-space:nowrap;border-bottom:1px solid var(--line)}.data td{padding:12px 13px;border-bottom:1px solid #edf0ed;vertical-align:middle;font-size:12px}.data tbody tr:last-child td{border-bottom:0}.data tbody tr:hover{background:#fff9f5}.data td .name{font-size:13px;font-weight:700;color:var(--ink)}.data td .secondary{font-size:11px;color:var(--muted);display:block;max-width:240px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pill{display:inline-block;border-radius:20px;padding:4px 8px;background:#eff2ee;color:#45564f;font-size:10px;white-space:nowrap}.pill.core{background:#eaf3eb;color:#2b6743}.pill.missing{background:#fff2e7;color:#965017}.pill.related{background:#eef2fb;color:#405c88}.rowlink{background:none;color:var(--ink);border:0;text-align:left;padding:0;font-weight:700}.rowlink:hover{text-decoration:underline;color:#b8531d}.table-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:12px 16px;font-size:12px;color:var(--muted)}.pager{display:flex;gap:7px;align-items:center}.subheading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px}.hint{font-size:12px;color:var(--muted)}.empty{padding:35px 18px;text-align:center;color:var(--muted)}
 .drawer-back{position:fixed;inset:0;background:#14221b80;z-index:30}.drawer{position:fixed;z-index:31;right:0;top:0;bottom:0;width:min(470px,100vw);background:white;box-shadow:-5px 0 28px #0001;overflow:auto;padding:27px}.drawer-top{display:flex;align-items:center;justify-content:space-between}.drawer h2{margin:16px 0 4px}.detail{border-top:1px solid var(--line);padding:14px 0}.detail .dlabel{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:var(--muted);font-weight:750}.detail .dvalue{font-size:13px;margin-top:5px;overflow-wrap:anywhere}.drawer-actions{display:flex;flex-wrap:wrap;gap:8px}.notice{background:#fff6ef;border-left:3px solid var(--accent);padding:12px 14px;margin-top:18px;color:#745440;font-size:12px}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.admin-section{background:white;border:1px solid var(--line);border-radius:9px;padding:18px;min-width:0}.admin-section h3{margin:0 0 10px;font-size:16px}.admin-section p{font-size:12px}.admin-table{width:100%;border-collapse:collapse;font-size:12px}.admin-table td{padding:9px 3px;border-bottom:1px solid var(--line)}.admin-table td:last-child{text-align:right}.intro-wrap{max-width:760px}.demo{background:white;border:1px solid var(--line);border-radius:9px;padding:22px}.modal{border:0;border-radius:8px;padding:25px;max-width:680px;width:calc(100% - 26px);max-height:90vh;overflow:auto}.modal::backdrop{background:#17231cb3}.modal-head{display:flex;align-items:start;justify-content:space-between}.close{border:0;background:none;font-size:25px}.meeting-fields{display:grid;grid-template-columns:1fr 1fr;gap:13px}.full{grid-column:1/-1}footer{border-top:1px solid var(--line);padding:23px 0 42px;font-size:12px;color:var(--muted)}.noscript{padding:20px;background:#fff0e5}
 @media(max-width:1050px){.filters{grid-template-columns:repeat(3,1fr)}.filters .search{grid-column:span 3}}@media(max-width:650px){.wrap{padding:0 14px}.mast{align-items:start;flex-direction:column}.headline{padding-top:20px;flex-direction:column;align-items:start}.status-note{text-align:left}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.tabs button{padding:11px 12px}.filters{grid-template-columns:repeat(2,1fr)}.filters .search{grid-column:span 2}.filters .field:last-child{grid-column:span 2}.admin-grid{grid-template-columns:1fr}.meeting-fields{grid-template-columns:1fr}.full{grid-column:auto}.panel-heading{flex-direction:column;align-items:start}.table-foot{flex-wrap:wrap}.drawer{padding:18px}.directory-update{align-items:start;flex-direction:column}}
+
+/* Research summary and evidence review */
+.research-heading,.recent-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#admin .panel-heading{margin-bottom:12px}#admin .panel-heading p{margin-bottom:0}
+#admin .admin-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#admin .research-summary{padding:0;min-width:0;margin-bottom:16px;overflow:hidden}
+.research-body{display:grid;grid-template-columns:1.04fr 1fr}
+.research-body>section{min-width:0;padding:18px 21px}
+.research-body>section+section{border-left:1px solid var(--line)}
+#admin .research-body h3,.recent-header h3{margin:0}
+.research-percent{font:normal 31px/1 Georgia,serif;letter-spacing:-.7px}
+.research-progress{display:block;width:100%;height:9px;margin:12px 0 7px;accent-color:var(--accent);appearance:none;overflow:hidden;border:none;background:#ebeee9;border-radius:8px}
+.research-progress::-webkit-progress-bar{background:#ebeee9}
+.research-progress::-webkit-progress-value{background:var(--accent);border-radius:8px}
+.research-progress::-moz-progress-bar{background:var(--accent);border-radius:8px}
+.research-progress:indeterminate{opacity:.4}
+.research-body p{margin:5px 0 0;line-height:1.5}
+.research-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0}
+.research-metrics>div{display:flex;flex-direction:column;gap:2px;padding:1px 14px;min-width:0;border-left:1px solid var(--line)}
+.research-metrics>div:first-child{border-left:none;padding-left:0}
+.research-metrics>div:last-child{padding-right:0}
+.research-metrics dt{font-size:12px;line-height:1.4;color:var(--muted);font-weight:600}
+.research-metrics dd{margin:0;order:-1;font:normal 25px/1.2 Georgia,serif;letter-spacing:-.3px;overflow-wrap:anywhere}
+.research-metrics small{display:block;color:var(--muted);font-size:11px}
+#admin .research-today-label{font-size:11px;letter-spacing:.7px;text-transform:uppercase;font-weight:750;margin:16px 0 7px}
+.research-rates{margin-top:13px}
+.research-today dd{color:#216144}
+.research-rates>div:last-child dd{color:#99511e}
+.research-pending{background:#f4f6f3;padding:12px 21px;display:grid;grid-template-columns:1.04fr 1fr;gap:38px;border-top:1px solid var(--line)}
+.research-pending strong{font-weight:700;font-size:13px}
+#admin .research-pending p{margin:3px 0 0}
+#admin .recent-profiles{margin-bottom:16px;padding:0;overflow:hidden}
+.recent-header{padding:15px 21px 11px}.recent-header p{margin:3px 0 0}
+.recent-table{overflow:auto;max-height:365px;scrollbar-width:thin}
+.recent-table:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.recent-table .data{min-width:0;table-layout:fixed}
+.recent-table .data th{position:sticky;top:0;color:#4f605a;z-index:1}
+.recent-table .data th,.recent-table .data td{padding:10px 14px;overflow-wrap:anywhere}
+.recent-table .data th:first-child,.recent-table .data td:first-child{width:26%;padding-left:21px}
+.recent-table .data th:nth-child(2){width:39%}
+.recent-table .data th:nth-child(3){width:16%}
+.recent-table .data .pill{white-space:normal}
+.recent-table .data .rowlink{overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:#ccd7d0;text-underline-offset:3px}
+.recent-table .data .rowlink:hover{text-decoration-color:currentColor}
+.recent-table .data .small{font-size:11px;margin-top:3px}
+.recent-table .data td:last-child{color:var(--muted);font-size:11px}
+#admin-research-warning{margin:0 0 14px}
+@media(max-width:925px){
+ .research-body,.research-pending{grid-template-columns:minmax(0,1fr)}
+ .research-body>section+section{border-left:0;border-top:1px solid var(--line)}
+ .research-pending{gap:10px}
+ .recent-table .data th,.recent-table .data td{padding:9px}
+ .recent-table .data th:nth-child(2){width:33%}
+ .recent-table .data th:nth-child(3){width:20%}
+}
+@media(max-width:650px){
+ #admin .admin-grid{grid-template-columns:minmax(0,1fr)}
+ #admin .panel-heading{gap:6px}
+ .research-body>section,.recent-header,.research-pending{padding:14px}
+ .research-metrics>div{padding:0 8px}
+ .research-metrics dd{font-size:22px}
+ .research-metrics dt,.research-metrics small{font-size:11px}
+ .research-percent{font-size:25px}
+ .recent-table .data,.recent-table .data tbody{display:block;width:100%}
+ .recent-table .data thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ .recent-table .data tr{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:6px 8px;padding:12px 14px;border-top:1px solid var(--line)}
+ .recent-table .data td,.recent-table .data td:first-child{display:block;width:100%;padding:0;border:0}
+ .recent-table .data td:nth-child(3){grid-area:1/2;max-width:112px;text-align:right}
+ .recent-table .data td:nth-child(2),.recent-table .data td:last-child{grid-column:1/-1}
+ .recent-table .data td:last-child:not(.empty):before{content:"Checked "}
+}
 </style></head>
 <body>
 <header class="wrap mast"><a class="brand" href="/"><span>oil & gas<b>.</b> connect</span><small>Knowledge · Expertise · Exchange</small></a><nav aria-label="Site"><a href="/">Home</a><a href="/membership.html">Membership</a><a href="#workspace">Workspace</a></nav></header>
@@ -34,9 +105,49 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 <div class="controls"><div class="filters"><div class="field search"><label for="org-search">Search organisation</label><input id="org-search" type="search" placeholder="PETRONAS, Shell, ExxonMobil…"></div><div class="field"><label for="org-kind">Category</label><select id="org-kind"><option value="">All categories</option><option>Operator</option><option>Technology vendor</option><option>EPC / engineering</option><option>Inspection / services</option><option>Research</option><option value="Other / unspecified">Other / unspecified</option></select></div></div></div>
 <div class="tablebox"><div class="table-scroll"><table class="data"><thead><tr><th>Organisation</th><th>Category</th><th>Named records</th><th>Published emails</th><th></th></tr></thead><tbody id="org-body"></tbody></table></div><div class="table-foot"><span id="org-summary">—</span><div class="pager"><button class="btn ghost" id="org-prev" disabled>Previous</button><span id="org-page-number">1</span><button class="btn ghost" id="org-next" disabled>Next</button></div></div></div></section>
 <section id="introductions" role="tabpanel" class="panel" hidden><div class="intro-wrap"><h2>My introductions</h2><p>Draft an online or face-to-face meeting request for preview. This development version does not send emails, schedule calendars or save requests to a server.</p><div class="demo"><strong>Meeting request demonstration</strong><p>Try the existing meeting workflow with a fictional recipient. Real contact invitations will be enabled only after the subscription and secure delivery workflow are configured.</p><button id="demo-meeting" class="btn accent">Preview meeting request</button></div><div id="meeting-previews" style="margin-top:16px"></div></div></section>
-<section id="admin" role="tabpanel" class="panel" hidden><div class="panel-heading"><div><h2>Admin &amp; discovery monitoring</h2><p>Data provenance, source discovery and contact coverage, without hundreds of source cards.</p></div></div><div class="admin-grid">
+<section id="admin" role="tabpanel" class="panel" hidden>
+<div class="panel-heading"><div><h2>Research dashboard</h2><p id="admin-enrichment-status" role="status">Retrieving research progress…</p></div><button type="button" class="btn ghost" id="admin-refresh">Refresh dashboard</button></div>
+<p id="admin-research-warning" class="notice" role="status" hidden></p>
+<div class="research-summary admin-section">
+ <div class="research-body">
+  <section aria-labelledby="research-coverage-title">
+   <div class="research-heading"><h3 id="research-coverage-title">Directory checked</h3><strong id="research-pct" class="research-percent">—</strong></div>
+   <progress class="research-progress" id="research-progress" max="100" aria-labelledby="research-coverage-title"></progress>
+   <p id="research-checked-summary">Loading record counts…</p>
+   <p id="research-day" class="research-today-label">Today · Malaysia time</p>
+   <dl class="research-metrics research-today">
+    <div><dt>Records checked</dt><dd id="research-today">—</dd></div>
+    <div><dt>New Core I&amp;C</dt><dd id="research-core">—</dd><small>People</small></div>
+    <div><dt>New I&amp;C-related</dt><dd id="research-related">—</dd><small>People</small></div>
+   </dl>
+  </section>
+  <section aria-labelledby="research-results-title">
+   <h3 id="research-results-title">Role identification</h3>
+   <dl class="research-metrics research-rates">
+    <div><dt>Overall match rate</dt><dd id="research-overall-rate">—</dd><small id="research-overall-base"></small></div>
+    <div><dt>Automated match rate</dt><dd id="research-auto-rate">—</dd><small id="research-auto-base"></small></div>
+    <div><dt>Unresolved records</dt><dd id="research-unresolved">—</dd><small>Latest outcome</small></div>
+   </dl>
+   <p id="research-outcomes"></p>
+   <p>Each match has a source for the role. The overall rate uses each record’s latest result. The automated rate includes all scheduled attempts.</p>
+  </section>
+ </div>
+ <div class="research-pending">
+  <div><strong id="research-pending-count">Awaiting research</strong><p id="research-pending-detail"></p></div>
+  <div><strong id="research-estimate">Estimating the first pass…</strong><p id="research-pace"></p></div>
+ </div>
+</div>
+<section class="admin-section recent-profiles" aria-labelledby="recent-title">
+ <div class="recent-header"><div><h3 id="recent-title">Latest profile updates</h3><p>Select a name to see the evidence. A dated role may have changed since publication.</p></div><span class="chip" id="recent-count">Loading profiles…</span></div>
+ <div class="recent-table" role="region" aria-label="Recent profiles with documented roles" tabindex="0">
+  <table class="data"><thead><tr><th scope="col">Professional</th><th scope="col">Documented role</th><th scope="col">Discipline</th><th scope="col">Checked · MYT</th></tr></thead>
+   <tbody id="recent-profiles-body"><tr><td class="empty" colspan="4">Loading supported profiles…</td></tr></tbody>
+  </table>
+ </div>
+</section>
+<div class="admin-grid">
 <div class="admin-section"><h3>Directory health</h3><table class="admin-table"><tbody><tr><td>Email source files loaded</td><td id="admin-email-files">—</td></tr><tr><td>Lead source files loaded</td><td id="admin-lead-files">—</td></tr><tr><td>Duplicate email rows removed</td><td id="admin-duplicates">—</td></tr><tr><td>Historical / unverified contact notice</td><td>Active</td></tr><tr><td>Automatic outreach</td><td>Disabled</td></tr></tbody></table><p id="admin-errors" class="small"></p></div>
-<div class="admin-section"><h3>Professional role research</h3><p id="admin-enrichment-status">Retrieving research progress…</p><table class="admin-table"><tbody>
+<div class="admin-section"><h3>Professional role research</h3><table class="admin-table"><tbody>
 <tr><td>Email records in this directory</td><td id="enrich-total">—</td></tr>
 <tr><td>Unique records researched</td><td id="enrich-unique-researched">—</td></tr>
 <tr><td>Awaiting first research check</td><td id="enrich-remaining">—</td></tr>
@@ -133,8 +244,90 @@ function applyProfessionalEvidence(people,evidenceMap){
   person.secondary_sources=(Array.isArray(evidence.secondary_sources)?evidence.secondary_sources:[]).map(source=>({url:safeURL(source&&source.url),source_date:textValue(source&&source.source_date),summary:textValue(source&&source.summary)})).filter(source=>source.url);
  }
 }
+const nonNegative=value=>typeof value==='number'&&Number.isFinite(value)&&value>=0;
+const dashboardCount=value=>nonNegative(value)?reportedCount(value):'—';
+const pctLabel=(value,digits=1)=>nonNegative(value)&&value<=100?Number(value.toFixed(digits)).toLocaleString('en-GB',{maximumFractionDigits:digits})+'%':'—';
+function mytDay(value){
+ const time=new Date(value);
+ if(!Number.isFinite(time.getTime()))return '';
+ return new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kuala_Lumpur',year:'numeric',month:'2-digit',day:'2-digit'}).format(time);
+}
+function dayLabel(day){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(day||''))return '';
+ const d=new Date(day+'T00:00:00+08:00');
+ return Number.isFinite(d.getTime())?d.toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'}):'';
+}
+function renderRecentProfiles(supported){
+ // Show distinct people, while preserving each email record's own role and source.
+ const byPerson=new Map(),stamp=p=>Date.parse(p.role_checked_at)||0;
+ const ordered=supported.slice().sort((a,b)=>stamp(b)-stamp(a)||a.name.localeCompare(b.name,'en')||a.id.localeCompare(b.id,'en'));
+ for(const p of ordered){
+  if(!byPerson.has(p.person_key))byPerson.set(p.person_key,p);
+  if(byPerson.size===20)break;
+ }
+ const body=$('recent-profiles-body');
+ const next=[...byPerson.values()].map(p=>{
+  const source=p.verified_role_source_date?'Source dated '+p.verified_role_source_date:'Source undated';
+  const checked=dateLabel(p.role_checked_at).replace(/ MYT$/,'');
+  return '<tr><td><button type="button" class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button><div class="small">'+esc(p.company)+'</div></td>'+
+   '<td>'+esc(p.verified_role)+'<div class="small">'+esc(source)+'</div></td>'+
+   '<td><span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span></td><td>'+esc(checked)+'</td></tr>';
+ }).join('')||'<tr><td colspan="4" class="empty">No supported profiles are available.</td></tr>';
+ // Do not disrupt focus, scroll position or reading when a refresh yields identical rows.
+ if(body.innerHTML!==next){
+  const focused=document.activeElement?.closest?.('tbody')===body?document.activeElement.dataset.person:'';
+  body.innerHTML=next;
+  if(focused){
+   const replacement=[...body.querySelectorAll('[data-person]')].find(button=>button.dataset.person===focused);
+   if(replacement)replacement.focus({preventScroll:true});
+  }
+ }
+ $('recent-count').textContent=byPerson.size+' '+(byPerson.size===1?'person':'people');
+}
+function renderDashboard(p,supported){
+ const m=p.research_dashboard||{},c=p.research_status_counts||{},n=p.research_unique_attempted,total=p.total_records;
+ const set=(id,value)=>{$(id).textContent=value};
+ const coverage=nonNegative(m.first_pass_pct)?m.first_pass_pct:nonNegative(n)&&total>0?n*100/total:null;
+ set('research-pct',pctLabel(coverage,2));
+ const bar=$('research-progress');
+ if(nonNegative(coverage)&&coverage<=100)bar.value=coverage;
+ else bar.removeAttribute('value');
+ set('research-checked-summary',nonNegative(n)&&nonNegative(total)?reportedCount(n)+' of '+reportedCount(total)+' email records checked for a professional role.':'Research coverage is unavailable.');
+ const day=textValue(m.myt_date),formatted=dayLabel(day);
+ set('research-day',formatted?(day===mytDay(Date.now())?'Today · ':'Last reported day · ')+formatted+' MYT':'Daily results pending');
+ set('research-today',dashboardCount(m.checked_today));
+ set('research-core',dashboardCount(m.core_today));
+ set('research-related',dashboardCount(m.related_today));
+ const overall=nonNegative(m.overall_match_pct)?m.overall_match_pct:nonNegative(c.supported)&&n>0?c.supported*100/n:null;
+ set('research-overall-rate',pctLabel(overall));
+ set('research-auto-rate',pctLabel(m.scheduled_match_pct));
+ const fraction=(num,den,label)=>nonNegative(num)&&nonNegative(den)?reportedCount(num)+' of '+reportedCount(den)+' '+label:'Awaiting results';
+ set('research-overall-base',fraction(c.supported,n,'records'));
+ set('research-auto-base',fraction(m.scheduled_supported,m.scheduled_attempts,'attempts'));
+ const unresolved=[c.no_match,c.ambiguous,c.source_unavailable];
+ set('research-unresolved',dashboardCount(nonNegative(m.unresolved)?m.unresolved:unresolved.every(nonNegative)?unresolved.reduce((sum,num)=>sum+num,0):null));
+ set('research-outcomes',unresolved.every(nonNegative)?reportedCount(c.no_match)+' without a match · '+reportedCount(c.ambiguous)+' ambiguous · '+reportedCount(c.source_unavailable)+' source unavailable':'Research outcomes are pending.');
+ set('research-pending-count',nonNegative(p.research_remaining)?reportedCount(p.research_remaining)+' awaiting a first check in this process':'First checks pending');
+ const pending=[];
+ for(const [key,label]of [['eligible_remaining','eligible'],['name_review_remaining','need name review'],['legacy_covered','already have earlier evidence']]){
+  if(nonNegative(m[key]))pending.push(reportedCount(m[key])+' '+label);
+ }
+ set('research-pending-detail',pending.join(' · ')||'The queue breakdown is pending.');
+ const days=m.estimated_days,finish=dayLabel(m.estimated_finish_myt);
+ const stale=finish&&m.estimated_finish_myt<mytDay(Date.now())&&m.eligible_remaining>0;
+ const estimate=m.eligible_remaining===0?'First pass complete for eligible records':stale?'First pass estimate needs an update':nonNegative(days)&&days>0?'Estimated first pass in '+reportedCount(days)+(days===1?' day':' days')+(finish?' · '+finish:''):'First pass estimate pending';
+ set('research-estimate',estimate);
+ const pace=m.observed_records_per_day,hours=m.observation_hours;
+ const sample=nonNegative(hours)&&hours>0?' from '+reportedCount(hours)+(hours===1?' hour':' hours')+' of automated research':' based on recent automated research';
+ set('research-pace',nonNegative(pace)&&pace>0?'About '+Math.round(pace).toLocaleString()+' first checks per day'+sample+'. Estimate covers eligible records only.':'An estimate will appear when enough automated checks have been recorded.');
+ const warning=$('admin-research-warning');
+ warning.textContent=evidenceLoadNote;
+ warning.hidden=!evidenceLoadNote;
+ renderRecentProfiles(supported);
+}
 function renderResearchStatus(){
  const p=enrichmentProgress||{},supported=records.filter(r=>r.verified_role&&r.verified_role_source),batch=p.professional_research_this_run||{};
+ renderDashboard(p,supported);
  $('enrich-total').textContent=new Set(records.filter(r=>r.email).map(r=>norm(r.email))).size.toLocaleString();
  $('enrich-unique-researched').textContent=reportedCount(p.research_unique_attempted);
  $('enrich-remaining').textContent=reportedCount(p.research_remaining);
@@ -143,8 +336,8 @@ function renderResearchStatus(){
  $('enrich-reclassified').textContent=supported.filter(r=>r.classification_changed).length.toLocaleString();
  $('enrich-verified').textContent=supported.filter(r=>r.resolved_role_verification).length.toLocaleString();
  $('enrich-researched').textContent=reportedCount(batch.attempted);
- const schedule=textValue(p.professional_research_schedule)||'Hourly; run status pending';
- $('admin-enrichment-status').textContent='Last professional research: '+dateLabel(p.last_professional_research_at)+' · '+schedule+(typeof p.professional_research_batch_size==='number'?' · Up to '+reportedCount(p.professional_research_batch_size)+' records per run':'');
+ const schedule=textValue(p.professional_research_schedule)||'Research schedule pending';
+ $('admin-enrichment-status').textContent='Last check · '+dateLabel(p.last_professional_research_at)+' · '+schedule+(typeof p.professional_research_batch_size==='number'?' · Up to '+reportedCount(p.professional_research_batch_size)+' records per run':'');
  $('admin-research-results').textContent=typeof batch.attempted==='number'?'Last batch: '+reportedCount(batch.supported)+' supported · '+reportedCount(batch.no_match)+' no reliable match · '+reportedCount(batch.ambiguous)+' ambiguous · '+reportedCount(batch.source_unavailable)+' source unavailable.':'No professional research batch has been reported yet.';
  const counts=p.research_status_counts||{},coverage=[];
  for(const [key,label]of [['supported','supported'],['no_match','no reliable match'],['ambiguous','ambiguous'],['source_unavailable','source unavailable']])if(typeof counts[key]==='number')coverage.push(reportedCount(counts[key])+' '+label);
@@ -161,7 +354,14 @@ function renderResearchStatus(){
 document.querySelectorAll('[data-tab]').forEach(btn=>btn.addEventListener('click',()=>{
  document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b===btn)));
  document.querySelectorAll('[role=tabpanel]').forEach(el=>el.hidden=(el.id!==btn.dataset.tab));
+ if(window.location?.hash==='#admin'&&btn.dataset.tab!=='admin')window.history.replaceState(null,'','#workspace');
+ else if(btn.dataset.tab==='admin'&&window.location?.hash!=='#admin')window.history.replaceState(null,'','#admin');
 }));
+function openResearchDashboard(){
+ if(window.location?.hash==='#admin')document.querySelector('[data-tab=admin]').click();
+}
+openResearchDashboard();
+window.addEventListener('hashchange',openResearchDashboard);
 function describeType(r){
  const direct=String(r.classification||'');
  if(['Core I&C','I&C-Related','Other Disciplines','Needs role verification'].includes(direct))return direct;
@@ -333,7 +533,7 @@ async function loadDirectory(){
 async function refreshDirectory(){
  if(refreshInFlight)return refreshInFlight;
  researchSourceFallbacks=new Set();
- $('directory-refresh').disabled=true;
+ $('directory-refresh').disabled=true;$('admin-refresh').disabled=true;
  if(hasLoadedDirectory)$('directory-status').textContent='Checking for updates…';
  refreshInFlight=(async()=>{
   const results=await Promise.allSettled([loadDirectory(),loadAdmin()]);
@@ -343,13 +543,15 @@ async function refreshDirectory(){
    $('directory-status').textContent=hasLoadedDirectory?'Refresh unavailable':'Directory unavailable';
    $('directory-updated').textContent=hasLoadedDirectory?'Showing the last loaded details. The next update check will retry automatically.':'Could not load directory data. Please try Refresh directory.';
    $('admin-errors').textContent=String(directory.reason&&directory.reason.message||directory.reason);
+   $('admin-research-warning').textContent=$('directory-updated').textContent;$('admin-research-warning').hidden=false;
    if(!hasLoadedDirectory)$('people-body').innerHTML='<tr><td colspan="6" class="empty">Could not load directory data. Please try Refresh directory.</td></tr>';
   }
   if(results[1].status==='rejected')$('admin-discovery').textContent='Discovery information unavailable.';
  })();
- try{await refreshInFlight}finally{refreshInFlight=null;$('directory-refresh').disabled=false}
+ try{await refreshInFlight}finally{refreshInFlight=null;$('directory-refresh').disabled=false;$('admin-refresh').disabled=false}
 }
 $('directory-refresh').addEventListener('click',()=>refreshDirectory());
+$('admin-refresh').addEventListener('click',()=>refreshDirectory());
 setInterval(()=>{if(!document.hidden)refreshDirectory()},REFRESH_INTERVAL);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastRefreshAt>=REFRESH_INTERVAL)refreshDirectory()});
 async function loadAdmin(){

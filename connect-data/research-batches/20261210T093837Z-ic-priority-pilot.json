@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "run_id": "ic-pilot-20261210T093837Z",
+  "researcher": "interactive_web_research",
+  "researched_at": "2026-12-10T09:38:37Z",
+  "records": [
+    {
+      "name": "Azura Binti Azahar",
+      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "email": "azuraa@petronas.com.my",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.digitalrefining.com/data/page/fck/magazine/113.pdf#page=47",
+        "https://cdn.osisoft.com/corp/sg/media/presentation/2012/RegionalSeminars/Asia/PDF/2012_Asia_Petronas_Syazwan_Delivering_extraordinary_value_in_refinery_Operations.pdf"
+      ],
+      "notes": "The later author biography establishes a documented progression from the 2012 role.",
+      "evidence": {
+        "verified_role": "Principal APC Engineer, Melaka refinery (2020)",
+        "verified_discipline": "Advanced process control and optimisation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://cdn.digitalrefining.com/data/page/fck/magazine/113.pdf#page=47",
+        "verified_role_source_date": "2020",
+        "role_verification_status": "Historical role documented by the cited source. Current employment has not been reconfirmed.",
+        "evidence_summary": "PTQ Q2 2020, printed page 41, identifies her as the engineer leading the Melaka refinery APC and optimisation team.",
+        "identity_match_basis": "The full author name and Melaka refinery match the directory. The earlier PETRONAS Penapisan Melaka presentation identifies her as Azura Azahar in process control.",
+        "secondary_sources": [
+          {
+            "url": "https://cdn.osisoft.com/corp/sg/media/presentation/2012/RegionalSeminars/Asia/PDF/2012_Asia_Petronas_Syazwan_Delivering_extraordinary_value_in_refinery_Operations.pdf",
+            "source_date": "2012",
+            "summary": "The first slide identifies Azura Azahar as a Process Control Staff Engineer at PETRONAS Penapisan Melaka."
+          }
+        ]
+      }
+    },
+    {
+      "name": "M Lukman Al Hakim B Muhammad - Ir. Ts.",
+      "company": "MRCSB",
+      "email": "lukman_alhakim@petronas.com.my",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "https://ftkek.utem.edu.my/menu-1/industrial-advisory-panel-iap.html",
+        "https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hug/2021-HUG-Tech-Talks-High-Level-Agenda-V-June-15.pdf#page=5",
+        "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188"
+      ],
+      "notes": "The 2025 role is documented at PETRONAS group level. University listing names PPMSB. No exact MRCSB appointment or present employer is asserted.",
+      "evidence": {
+        "verified_role": "Instrument and Control Specialist, PETRONAS (2025)",
+        "verified_discipline": "Instrumentation and control systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "verified_role_source_date": "2025-08-16",
+        "role_verification_status": "Historical role documented by the cited source. Current employment has not been reconfirmed.",
+        "evidence_summary": "The Institution of Engineers, Malaysia names him in its 16 August 2025 speaker biography and describes his control systems work.",
+        "identity_match_basis": "UTeM lists the full name Muhammad Lukman Al Hakim Bin Muhammad, matching the initials and professional titles. The Honeywell agenda corroborates the name and PETRONAS role.",
+        "secondary_sources": [
+          {
+            "url": "https://ftkek.utem.edu.my/menu-1/industrial-advisory-panel-iap.html",
+            "source_date": "",
+            "summary": "The university advisory panel lists the full name, I&C specialty and PETRONAS Penapisan Melaka affiliation."
+          },
+          {
+            "url": "https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hug/2021-HUG-Tech-Talks-High-Level-Agenda-V-June-15.pdf#page=5",
+            "source_date": "2021",
+            "summary": "The Honeywell conference programme lists the full name and PETRONAS I&C specialist role."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ammar Zulfadhli Sotiman",
+      "company": "MRCSB",
+      "email": "ammarzulfadhli.s@petronas.com.my",
+      "outcome": "supported",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ammar-zulfadhli-sotiman%27s-email/181791835",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees?page=2",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+        "https://utpedia.utp.edu.my/id/eprint/15573/1/Dissertation_Ammar%20Zulfadhli_14762.pdf#page=2"
+      ],
+      "notes": "The source date is the public profile update date. Academic credentials alone were not used to establish the appointment.",
+      "evidence": {
+        "verified_role": "Instrumentation and Control Engineer, MRCSB (reported)",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.signalhire.com/profiles/ammar-zulfadhli-sotiman%27s-email/181791835",
+        "verified_role_source_date": "2026-09-22",
+        "role_verification_status": "Third-party professional listing updated September 2026. Current employment has not been independently confirmed.",
+        "evidence_summary": "The listing attributes the engineering role to Ammar Zulfadhli Bin Sotiman at Malaysian Refining Company.",
+        "identity_match_basis": "Full name matches after removing Bin. The named refinery company and Sungai Udang location align with the MRCSB record."
+      }
+    },
+    {
+      "name": "M Fakhrurrazi B M Salleh",
+      "company": "MRCSB",
+      "email": "fakhrurrazi@petronas.com.my",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/"
+      ],
+      "notes": "Rechecked the original public profile against this existing directory row. The other email has identical name, company and department.",
+      "evidence": {
+        "verified_role": "Staff Engineer, PETRONAS (self-reported)",
+        "verified_discipline": "Turbomachinery control and instrumentation maintenance",
+        "classification": "Core I&C",
+        "verified_role_source": "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported profile. Current employment has not been independently confirmed.",
+        "evidence_summary": "The engineer describes responsibility for refinery turbomachinery instrumentation and controls in Sungai Udang.",
+        "identity_match_basis": "Mohd Fakhrurrazi Mohd Salleh matches the initials and PETRONAS refinery context, consistent with the directory name and MRCSB production department."
+      }
+    },
+    {
+      "name": "M Farhan B M Jafri",
+      "company": "MRCSB",
+      "email": "farhan.jafri@petronas.com",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+        "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG",
+        "https://my.linkedin.com/in/mohd-farhan-mohd-jafri-9a8780107"
+      ],
+      "notes": "The source supports the title. The existing Core I&C tag is retained from the owner classification and is not newly inferred from Lead MTS.",
+      "evidence": {
+        "verified_role": "Lead MTS, MRCSB (June 2023)",
+        "verified_discipline": "Instrumentation (owner classification only, specialty not independently established)",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+        "verified_role_source_date": "2023-06-19",
+        "role_verification_status": "Documented historical title only. Instrumentation reflects the existing owner classification. Current employment has not been reconfirmed.",
+        "evidence_summary": "An account of the 19 June 2023 MRCSB event identifies M Farhan B M Jafri as Lead MTS.",
+        "identity_match_basis": "The abbreviated name is identical and the MRCSB context matches. A second MRCSB account supplies the full name Mohd Farhan bin Mohd Jafri.",
+        "secondary_sources": [
+          {
+            "url": "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG",
+            "source_date": "2023",
+            "summary": "The internship account independently connects the full name with the refinery. It does not establish a specialty."
+          }
+        ]
+      }
+    },
+    {
+      "name": "Ahmad Humaizi B Dol Patah",
+      "company": "PPMSB",
+      "email": "humaizi_dolpatah@petronas.com.my",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-humaizi%27s-email/181479292",
+        "https://my.linkedin.com/in/ahmad-humaizi-rajab-00b12662"
+      ],
+      "notes": "The technician listing gives only Ahmad Humaizi and a different refinery entity. Other results include a different patronymic. The full name and PPMSB identity could not be confirmed."
+    }
+  ]
+}
