@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T115716Z-gts-partial",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T11:57:16Z",
+  "records": [
+    {
+      "email": "khamis@petronas.com.my",
+      "name": "Khamis B A Kadir",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name and GTS/instrumentation variants did not establish a professional role."
+    },
+    {
+      "email": "kosimtamsi@petronas.com.my",
+      "name": "Kosim B Tamsi",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Tamsi/my-0-Malaysia"
+      ],
+      "notes": "Indexed name and refinery affiliation found, but no job title established."
+    },
+    {
+      "email": "wengkeat.lai@petronas.com.my",
+      "name": "Lai Weng Keat",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://apec-emf.org/members.html"
+      ],
+      "notes": "Same-name civil professional listed at an engineering consultancy; no reliable PETRONAS identity link."
+    },
+    {
+      "email": "madam.mazhar@petronas.com.my",
+      "name": "M Adam M Azhar",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adam-azhar-44383419",
+        "https://my.linkedin.com/in/adam-syafiq-shamsul-azhar"
+      ],
+      "notes": "Similar names at PETRONAS, but the full identity and technical role are not established."
+    },
+    {
+      "email": "ariff_khalid@petronas.com.my",
+      "name": "M Ariff B Khalid",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Shortened name and employer/GTS/engineering searches yielded no reliable identity and role."
+    },
+    {
+      "email": "azri.talibe@petronas.com.my",
+      "name": "M Azri Talibe",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fliphtml5.com/pheon/BUKU-PROGRAM-IAP-2026/",
+        "https://my.linkedin.com/in/mohammad-azri-talibe-40657a192"
+      ],
+      "notes": "Industry advisory panel programme and indexed profile agree on name and Carigali context.",
+      "evidence": {
+        "verified_role": "Instrument Engineer, PETRONAS Carigali Sdn Bhd",
+        "verified_discipline": "Instrumentation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://fliphtml5.com/pheon/BUKU-PROGRAM-IAP-2026/",
+        "verified_role_source_date": "2026-09-08",
+        "role_verification_status": "Dated event programme; current employment not reconfirmed",
+        "evidence_summary": "Politeknik Kota Kinabalu industry advisory panel programme lists Mohammad Azri bin Talibe as an instrument engineer at PETRONAS Carigali.",
+        "identity_match_basis": "Distinctive name including Talibe, matching employer and Sabah context in indexed professional profile."
+      }
+    },
+    {
+      "email": "fadli.shamsuddin@petronas.com.my",
+      "name": "M Azrul Fadli Shamsuddin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-azrul-fadli-bin-shamsuddin-2ba42740"
+      ],
+      "notes": "Indexed public profile text explicitly describes historical project roles; direct page opening unavailable.",
+      "evidence": {
+        "verified_role": "Instrument & Control Engineer (project roles through January 2023)",
+        "verified_discipline": "Instrumentation and control; project engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.linkedin.com/in/mohd-azrul-fadli-bin-shamsuddin-2ba42740",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported historical project roles; current appointment unconfirmed",
+        "evidence_summary": "Indexed profile describes instrument and control engineering during Duyong Shallow engineering from April 2022 to January 2023 and other offshore projects.",
+        "identity_match_basis": "Full distinctive name and PETRONAS affiliation on indexed profile; role explicitly stated for named projects."
+      }
+    },
+    {
+      "email": "fahmie.mnor@petronas.com.my",
+      "name": "M Fahmie B M Nor",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/M/Nor/my-0-Malaysia"
+      ],
+      "notes": "Indexed directory gives matching abbreviated name and PETRONAS but no specific employment title; degree evidence does not establish role."
+    },
+    {
+      "email": "fairumz@petronas.com.my",
+      "name": "M Fairusham B Che Mat Zain",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and instrumentation produced no reliable professional role evidence."
+    },
+    {
+      "email": "mfaizal.m@petronas.com.my",
+      "name": "M Faizal Mustafa",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/faizal-mustafa-6579ab135",
+        "https://fliphtml5.com/znhxy/TECHNICAL---ICES---2026/29/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287291/"
+      ],
+      "notes": "Conference and indexed paper establish a similarly named PETRONAS contributor on metering topics, but no job title; another similar name is a contractor. Paper direct access challenged."
+    },
+    {
+      "email": "faizulaziz@petronas.com.my",
+      "name": "M Faizul B M Aziz",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://kulliyyah.iium.edu.my/koe/wp-content/uploads/sites/5/2025/10/E-book-kerice_23-10-25-compressed.pdf#page=12"
+      ],
+      "notes": "IIUM judge biography explicitly supplies role. Extracted page text inspected; screenshot unavailable.",
+      "evidence": {
+        "verified_role": "Senior Staff Instrument Engineer, PETRONAS",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://kulliyyah.iium.edu.my/koe/wp-content/uploads/sites/5/2025/10/E-book-kerice_23-10-25-compressed.pdf#page=12",
+        "verified_role_source_date": "2025-10",
+        "role_verification_status": "Dated historical institutional biography; current employment not reconfirmed",
+        "evidence_summary": "IIUM KERICE 2025 judge biography identifies Mohamad Faizul Mohamad Aziz as a senior staff instrument engineer and describes Bokor EOR project experience.",
+        "identity_match_basis": "Full name corresponds to the queued abbreviated Malaysian name; employer and named instrumentation role match."
+      }
+    },
+    {
+      "email": "fariznordin@petronas.com.my",
+      "name": "M Fariz B Nordin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.kemalak.com.my/systems/"
+      ],
+      "notes": "Similar PETRONAS name includes Nik and has offshore security background; identity not corroborated."
+    },
+    {
+      "email": "fariz_othman@petronas.com.my",
+      "name": "M Fariz B Othman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Fariz/%2B/my-7945-Kawasan-Sekitar-Kuala-Lumpur"
+      ],
+      "notes": "Indexed directory lists Fariz Othman at PETRONAS but no explicit role; other matches insufficient."
+    },
+    {
+      "email": "firdaus_fadzil@petronas.com.my",
+      "name": "M Firdaus B Fadzil",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/muhammad-firdaus-fadzil-10273295"
+      ],
+      "notes": "Public professional profile states role; telecommunications classified related, not core instrumentation.",
+      "evidence": {
+        "verified_role": "Head of Telecommunications and Lead Telecom Engineer, PETRONAS",
+        "verified_discipline": "Telecommunications engineering",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.gulftalent.com/people/muhammad-firdaus-fadzil-10273295",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported professional profile; current employment not independently confirmed",
+        "evidence_summary": "Public profile lists the PETRONAS telecommunications leadership and engineering role.",
+        "identity_match_basis": "Muhammad Firdaus Fadzil matches the expanded queued name and PETRONAS employment."
+      }
+    },
+    {
+      "email": "mfitri_abdullah@petronas.com.my",
+      "name": "M Fitri B Abdullah",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/fitri-abdullah-7a9578129"
+      ],
+      "notes": "Similar abbreviated name at another employer; no corroborated PETRONAS MTBE role."
+    },
+    {
+      "email": "mhakim.mhassanaltoha@petronas.com.my",
+      "name": "M Hakim M Hassan Al Tohamy",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Distinctive surname variants with PETRONAS and engineering did not establish a role."
+    },
+    {
+      "email": "mikram.ismail@petronas.com.my",
+      "name": "M Ikram Ismail",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened name with instrumentation and GTS did not establish a role."
+    },
+    {
+      "email": "mizwan.ismail@petronas.com.my",
+      "name": "M Izwan Ismail",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-izwan-ismail-4306a255"
+      ],
+      "notes": "Indexed PETRONAS profile describes a metering project but not the person's job title; similar names also appear."
+    }
+  ]
+}
