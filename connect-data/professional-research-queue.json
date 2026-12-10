@@ -1,666 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T11:01:33Z",
+  "generated_at": "2026-12-10T11:59:15Z",
   "batch_size": 40,
   "records": [
-    {
-      "email": "khamis@petronas.com.my",
-      "name": "Khamis B A Kadir",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "khamis a kadir",
-      "name_variants": [
-        "Khamis B A Kadir",
-        "Khamis A Kadir",
-        "Khamis Bin A Kadir",
-        "K. A Kadir"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "khamis@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "kosimtamsi@petronas.com.my",
-      "name": "Kosim B Tamsi",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "kosim tamsi",
-      "name_variants": [
-        "Kosim B Tamsi",
-        "Kosim Tamsi",
-        "Kosim Bin Tamsi"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "wengkeat.lai@petronas.com.my",
-      "name": "Lai Weng Keat",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "lai weng keat",
-      "name_variants": [
-        "Lai Weng Keat",
-        "L. Weng Keat"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "wengkeat.lai@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "madam.mazhar@petronas.com.my",
-      "name": "M Adam M Azhar",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation & Control",
-      "search_name": "m adam m azhar",
-      "name_variants": [
-        "M Adam M Azhar",
-        "Mohd Adam Mohd Azhar",
-        "Muhammad Adam Muhammad Azhar"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ariff_khalid@petronas.com.my",
-      "name": "M Ariff B Khalid",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m ariff khalid",
-      "name_variants": [
-        "M Ariff B Khalid",
-        "M Ariff Khalid",
-        "M Ariff Bin Khalid",
-        "Mohd Ariff Khalid",
-        "Muhammad Ariff Khalid"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "ariff_khalid@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "azri.talibe@petronas.com.my",
-      "name": "M Azri Talibe",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "SBA/Upstream",
-      "existing_discipline": "Instrumentation & Control",
-      "search_name": "m azri talibe",
-      "name_variants": [
-        "M Azri Talibe",
-        "Mohd Azri Talibe",
-        "Muhammad Azri Talibe"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "fadli.shamsuddin@petronas.com.my",
-      "name": "M Azrul Fadli Shamsuddin",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m azrul fadli shamsuddin",
-      "name_variants": [
-        "M Azrul Fadli Shamsuddin",
-        "Mohd Azrul Fadli Shamsuddin",
-        "Muhammad Azrul Fadli Shamsuddin"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "fadli.shamsuddin@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "fahmie.mnor@petronas.com.my",
-      "name": "M Fahmie B M Nor",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m fahmie m nor",
-      "name_variants": [
-        "M Fahmie B M Nor",
-        "M Fahmie M Nor",
-        "M Fahmie Bin M Nor",
-        "Mohd Fahmie Mohd Nor",
-        "Muhammad Fahmie Muhammad Nor"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "fahmie.mnor@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "fairumz@petronas.com.my",
-      "name": "M Fairusham B Che Mat Zain",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m fairusham che mat zain",
-      "name_variants": [
-        "M Fairusham B Che Mat Zain",
-        "M Fairusham Che Mat Zain",
-        "M Fairusham Bin Che Mat Zain",
-        "Mohd Fairusham Che Mat Zain",
-        "Muhammad Fairusham Che Mat Zain"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "fairumz@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mfaizal.m@petronas.com.my",
-      "name": "M Faizal Mustafa",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m faizal mustafa",
-      "name_variants": [
-        "M Faizal Mustafa",
-        "Mohd Faizal Mustafa",
-        "Muhammad Faizal Mustafa"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "mfaizal.m@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "faizulaziz@petronas.com.my",
-      "name": "M Faizul B M Aziz",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m faizul m aziz",
-      "name_variants": [
-        "M Faizul B M Aziz",
-        "M Faizul M Aziz",
-        "M Faizul Bin M Aziz",
-        "Mohd Faizul Mohd Aziz",
-        "Muhammad Faizul Muhammad Aziz"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "faizulaziz@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "fariznordin@petronas.com.my",
-      "name": "M Fariz B Nordin",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m fariz nordin",
-      "name_variants": [
-        "M Fariz B Nordin",
-        "M Fariz Nordin",
-        "M Fariz Bin Nordin",
-        "Mohd Fariz Nordin",
-        "Muhammad Fariz Nordin"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "fariznordin@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "fariz_othman@petronas.com.my",
-      "name": "M Fariz B Othman",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m fariz othman",
-      "name_variants": [
-        "M Fariz B Othman",
-        "M Fariz Othman",
-        "M Fariz Bin Othman",
-        "Mohd Fariz Othman",
-        "Muhammad Fariz Othman"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "fariz_othman@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "firdaus_fadzil@petronas.com.my",
-      "name": "M Firdaus B Fadzil",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m firdaus fadzil",
-      "name_variants": [
-        "M Firdaus B Fadzil",
-        "M Firdaus Fadzil",
-        "M Firdaus Bin Fadzil",
-        "Mohd Firdaus Fadzil",
-        "Muhammad Firdaus Fadzil"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "firdaus_fadzil@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mfitri_abdullah@petronas.com.my",
-      "name": "M Fitri B Abdullah",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "MTN/MTBE",
-      "existing_discipline": "Instrumentation & Control",
-      "search_name": "m fitri abdullah",
-      "name_variants": [
-        "M Fitri B Abdullah",
-        "M Fitri Abdullah",
-        "M Fitri Bin Abdullah",
-        "Mohd Fitri Abdullah",
-        "Muhammad Fitri Abdullah"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mhakim.mhassanaltoha@petronas.com.my",
-      "name": "M Hakim M Hassan Al Tohamy",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation & Control",
-      "search_name": "m hakim m hassan tohamy",
-      "name_variants": [
-        "M Hakim M Hassan Al Tohamy",
-        "Mohd Hakim Mohd Hassan Al Tohamy",
-        "Muhammad Hakim Muhammad Hassan Al Tohamy"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mikram.ismail@petronas.com.my",
-      "name": "M Ikram Ismail",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m ikram ismail",
-      "name_variants": [
-        "M Ikram Ismail",
-        "Mohd Ikram Ismail",
-        "Muhammad Ikram Ismail"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mizwan.ismail@petronas.com.my",
-      "name": "M Izwan Ismail",
-      "company": "PETRONAS",
-      "classification": "Core I&C",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
-      "search_name": "m izwan ismail",
-      "name_variants": [
-        "M Izwan Ismail",
-        "Mohd Izwan Ismail",
-        "Muhammad Izwan Ismail"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "mizwan.ismail@petronas.com",
-          "in_batch": false
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
     {
       "email": "kamilar@petronas.com.my",
       "name": "M Kamil B M Arshad",
@@ -1468,6 +810,652 @@
           "in_batch": false
         }
       ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "musreen_azwan@petronas.com",
+      "name": "Musreen Azwan Mustafa",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "Manager, Asset Integrity Data — 2019 technical conference speaker",
+      "existing_discipline": "Asset integrity digital monitoring, real-time instrumentation data",
+      "search_name": "musreen azwan mustafa",
+      "name_variants": [
+        "Musreen Azwan Mustafa",
+        "M. Azwan Mustafa"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf"
+      ]
+    },
+    {
+      "email": "nadia.hashim@petronas.com.my",
+      "name": "Nadia Hashim",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nadia hashim",
+      "name_variants": [
+        "Nadia Hashim"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nadia.hashim@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nazrolikhwan@petronas.com.my",
+      "name": "Nazrol Ikhwan B Yahaya",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nazrol ikhwan yahaya",
+      "name_variants": [
+        "Nazrol Ikhwan B Yahaya",
+        "Nazrol Ikhwan Yahaya",
+        "Nazrol Ikhwan Bin Yahaya",
+        "N. Ikhwan Yahaya"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nazrolikhwan@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "jingci.ng@petronas.com.my",
+      "name": "Ng Jing Ci",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "ng jing ci",
+      "name_variants": [
+        "Ng Jing Ci",
+        "N. Jing Ci"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "jingci.ng@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nicholas_philip@petronas.com.my",
+      "name": "Nicholas Philip",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nicholas philip",
+      "name_variants": [
+        "Nicholas Philip"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nicholas_philip@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nizam_hailon@petronas.com.my",
+      "name": "Nizam B Hailon",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nizam hailon",
+      "name_variants": [
+        "Nizam B Hailon",
+        "Nizam Hailon",
+        "Nizam Bin Hailon"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nizam_hailon@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "noorhasinah_matdaud@petronas.com.my",
+      "name": "Noor Hasinah Bt Mat Daud",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "noor hasinah mat daud",
+      "name_variants": [
+        "Noor Hasinah Bt Mat Daud",
+        "Noor Hasinah Mat Daud",
+        "Noor Hasinah Binti Mat Daud",
+        "N. Hasinah Mat Daud"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "noorhasinah_matdaud@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "norashi@petronas.com.my",
+      "name": "Nor Ashikin Bt Ishak",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nor ashikin ishak",
+      "name_variants": [
+        "Nor Ashikin Bt Ishak",
+        "Nor Ashikin Ishak",
+        "Nor Ashikin Binti Ishak",
+        "N. Ashikin Ishak"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "norashi@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "diana_saleh@petronas.com.my",
+      "name": "Nor Diana Bt M Saleh",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nor diana m saleh",
+      "name_variants": [
+        "Nor Diana Bt M Saleh",
+        "Nor Diana M Saleh",
+        "Nor Diana Binti M Saleh",
+        "Nor Diana Mohd Saleh",
+        "Nor Diana Muhammad Saleh",
+        "N. Diana M Saleh"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "diana_saleh@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "noradzni_nadzrin@petronas.com.my",
+      "name": "Noradzni Bt Nadzrin",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "noradzni nadzrin",
+      "name_variants": [
+        "Noradzni Bt Nadzrin",
+        "Noradzni Nadzrin",
+        "Noradzni Binti Nadzrin"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "noradzni_nadzrin@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "noreen_syazlin@petronas.com.my",
+      "name": "Noreen Syazlin Bt M Sharip",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "noreen syazlin m sharip",
+      "name_variants": [
+        "Noreen Syazlin Bt M Sharip",
+        "Noreen Syazlin M Sharip",
+        "Noreen Syazlin Binti M Sharip",
+        "Noreen Syazlin Mohd Sharip",
+        "Noreen Syazlin Muhammad Sharip",
+        "N. Syazlin M Sharip"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "noreen_syazlin@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nuban_muthukumar@petronas.com.my",
+      "name": "Nuban AL Muthukumar",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nuban muthukumar",
+      "name_variants": [
+        "Nuban AL Muthukumar",
+        "N. AL Muthukumar"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nuban_muthukumar@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nur_dalila@petronas.com.my",
+      "name": "Nur Dalila Bt Din",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "not specified in import",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nur dalila din",
+      "name_variants": [
+        "Nur Dalila Bt Din",
+        "Nur Dalila Din",
+        "Nur Dalila Binti Din",
+        "N. Dalila Din"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurfarahizzlyn.musli@petronas.com.my",
+      "name": "Nur Farah Izzlyn Musliman",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nur farah izzlyn musliman",
+      "name_variants": [
+        "Nur Farah Izzlyn Musliman",
+        "N. Farah Izzlyn Musliman"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurfatihahathira.mu@petronas.com.my",
+      "name": "Nur Fatihah Athira Muhamad",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nur fatihah athira muhamad",
+      "name_variants": [
+        "Nur Fatihah Athira Muhamad",
+        "N. Fatihah Athira Muhamad"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurilieana.millias@petronas.com.my",
+      "name": "Nur Ilieana M Illias",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nur ilieana m illias",
+      "name_variants": [
+        "Nur Ilieana M Illias",
+        "Nur Ilieana Mohd Illias",
+        "Nur Ilieana Muhammad Illias",
+        "N. Ilieana M Illias"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurliyana.suyut@petronas.com.my",
+      "name": "Nur Liyana M Suyut",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nur liyana m suyut",
+      "name_variants": [
+        "Nur Liyana M Suyut",
+        "Nur Liyana Mohd Suyut",
+        "Nur Liyana Muhammad Suyut",
+        "N. Liyana M Suyut"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "nurliyana.suyut@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurulizzani.saharrud@petronas.com.my",
+      "name": "Nurul Izzani Saharrudin",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nurul izzani saharrudin",
+      "name_variants": [
+        "Nurul Izzani Saharrudin",
+        "N. Izzani Saharrudin"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
         "public LinkedIn profiles and posts",

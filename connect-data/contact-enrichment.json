@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T11:01:33Z",
+  "updated_at": "2026-12-10T11:59:15Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -6597,7 +6597,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Ariff B Khalid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "ariffadhli_aaziz@petronas.com": {
       "historical_department": "ZLNG/GAS",
@@ -9342,7 +9345,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Azri Talibe",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Instrument Engineer, PETRONAS Carigali Sdn Bhd",
+      "verified_discipline": "Instrumentation",
+      "classification": "Core I&C",
+      "role_verification_status": "Dated event programme; current employment not reconfirmed",
+      "evidence_summary": "Politeknik Kota Kinabalu industry advisory panel programme lists Mohammad Azri bin Talibe as an instrument engineer at PETRONAS Carigali.",
+      "identity_match_basis": "Distinctive name including Talibe, matching employer and Sabah context in indexed professional profile.",
+      "verified_role_source": "https://fliphtml5.com/pheon/BUKU-PROGRAM-IAP-2026/",
+      "verified_role_source_date": "2026-09-08",
+      "checked_at": "2026-12-10T11:57:16Z",
+      "person_key": "m azri talibe|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T115716Z-gts-partial",
+      "first_supported_at": "2026-12-10T11:57:16Z",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T11:57:16Z"
     },
     "azri_arabi@petronas.com": {
       "historical_department": "TSD/PCFKSB",
@@ -13318,7 +13339,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Azrul Fadli Shamsuddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Instrument & Control Engineer (project roles through January 2023)",
+      "verified_discipline": "Instrumentation and control; project engineering",
+      "classification": "Core I&C",
+      "role_verification_status": "Self-reported historical project roles; current appointment unconfirmed",
+      "evidence_summary": "Indexed profile describes instrument and control engineering during Duyong Shallow engineering from April 2022 to January 2023 and other offshore projects.",
+      "identity_match_basis": "Full distinctive name and PETRONAS affiliation on indexed profile; role explicitly stated for named projects.",
+      "verified_role_source": "https://my.linkedin.com/in/mohd-azrul-fadli-bin-shamsuddin-2ba42740",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T11:57:16Z",
+      "person_key": "m azrul fadli shamsuddin|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T115716Z-gts-partial",
+      "first_supported_at": "2026-12-10T11:57:16Z",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T11:57:16Z"
     },
     "fadli_alias@petronas.com": {
       "historical_department": "IVA/Upstream",
@@ -13591,7 +13630,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Fahmie B M Nor",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "faieez.mjupri@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -13719,7 +13761,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Fairusham B Che Mat Zain",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "fairus.hasan@petronas.com.my": {
       "historical_department": "FINANCE/PETCO",
@@ -14316,7 +14361,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Faizul B M Aziz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Senior Staff Instrument Engineer, PETRONAS",
+      "verified_discipline": "Instrumentation and control",
+      "classification": "Core I&C",
+      "role_verification_status": "Dated historical institutional biography; current employment not reconfirmed",
+      "evidence_summary": "IIUM KERICE 2025 judge biography identifies Mohamad Faizul Mohamad Aziz as a senior staff instrument engineer and describes Bokor EOR project experience.",
+      "identity_match_basis": "Full name corresponds to the queued abbreviated Malaysian name; employer and named instrumentation role match.",
+      "verified_role_source": "https://kulliyyah.iium.edu.my/koe/wp-content/uploads/sites/5/2025/10/E-book-kerice_23-10-25-compressed.pdf#page=12",
+      "verified_role_source_date": "2025-10",
+      "checked_at": "2026-12-10T11:57:16Z",
+      "person_key": "m faizul m aziz|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T115716Z-gts-partial",
+      "first_supported_at": "2026-12-10T11:57:16Z",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T11:57:16Z"
     },
     "faizulikram.mnoo@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -15428,7 +15491,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Fariz B Othman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "farizan_ahmad@petronas.com": {
       "historical_department": "IRQ/Upstream",
@@ -15468,7 +15534,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Fariz B Nordin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "farizr@petronas.com.my": {
       "historical_department": "MLNG/GAS",
@@ -16279,7 +16348,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Firdaus B Fadzil",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head of Telecommunications and Lead Telecom Engineer, PETRONAS",
+      "verified_discipline": "Telecommunications engineering",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated self-reported professional profile; current employment not independently confirmed",
+      "evidence_summary": "Public profile lists the PETRONAS telecommunications leadership and engineering role.",
+      "identity_match_basis": "Muhammad Firdaus Fadzil matches the expanded queued name and PETRONAS employment.",
+      "verified_role_source": "https://www.gulftalent.com/people/muhammad-firdaus-fadzil-10273295",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T11:57:16Z",
+      "person_key": "m firdaus fadzil|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T115716Z-gts-partial",
+      "first_supported_at": "2026-12-10T11:57:16Z",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T11:57:16Z"
     },
     "firdaus_halim@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -24877,7 +24964,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Khamis B A Kadir",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "khanif_mbell@petronas.com": {
       "historical_department": "SKA/Upstream",
@@ -25213,7 +25303,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Kosim B Tamsi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "kris.kimmel@yzsystems.com": {
       "historical_organisation": "YZ Systems",
@@ -26390,7 +26483,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Adam M Azhar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "madib.mnasir@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -28983,7 +29079,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Faizal Mustafa",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "mfaizal.mohamadsarb@petronas.com": {
       "historical_department": "Unspecified",
@@ -29319,7 +29418,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Fitri B Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "mfitri_mzain@petronas.com": {
       "historical_department": "CAD/GAS",
@@ -29687,7 +29789,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Hakim M Hassan Al Tohamy",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "mhalim_arais-capt@petronas.com": {
       "historical_department": "GHSE/PETH",
@@ -30167,7 +30272,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Ikram Ismail",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "mikram_mustafa@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -30487,7 +30595,10 @@
       "historical_organisation": "PETRONAS",
       "name": "M Izwan Ismail",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "mizwan.kansani@petronas.com.my": {
       "historical_department": "EXT/DIGITAL",
@@ -52852,7 +52963,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Lai Weng Keat",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T11:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T11:57:16Z"
     },
     "wenhan.teoh@endress.com": {
       "historical_department": "Endress+Hauser",
