@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T020508Z",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T02:05:08Z",
+  "records": [
+    {
+      "email": "abdullah_su@petronas.com.my",
+      "name": "Abdullah B Su",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched name with PETRONAS, PPMSB and Penapisan variants; no usable full-name employer and role match."
+    },
+    {
+      "email": "abdwahid@petronas.com",
+      "name": "A Wahid B A Majid",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Wahid and Majid with MRCSB and Malaysian Refining Company; no reliable matching role."
+    },
+    {
+      "email": "abusoffian.ahmadi@petronas.com.my",
+      "name": "Abu Soffian B Ahmadi",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abu-soffian-256531249"
+      ],
+      "notes": "Indexed profile for Abu Soffian reports rotating technician experience at PETRONAS, but omits Ahmadi and does not establish the PPMSB identity. No title assigned."
+    },
+    {
+      "email": "adami_muda@petronas.com.my",
+      "name": "M Adami B Muda",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ir.uitm.edu.my/id/eprint/21020/"
+      ],
+      "notes": "University project identifies Mohd Adami Muda but does not link its author to MRCSB or establish an employment role."
+    },
+    {
+      "email": "adidahanim_ahamid@petronas.com.my",
+      "name": "Adida Hanim Bt A Hamid",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Hanim/Abdul/my-0-Malaysia"
+      ],
+      "notes": "Public directory matches expanded name and PETRONAS in Sungai Udang, but gives no professional title or specialty."
+    },
+    {
+      "email": "adzam.azizan@petronas.com.my",
+      "name": "M Nur Adzam Azizan",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Adzam Azizan and Nur Adzam Azizan with PETRONAS; no usable role evidence."
+    },
+    {
+      "email": "afeeq_fadhlan@petronas.com.my",
+      "name": "Afeeq Fadhlan B A Rahman",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.comfori.com/confer.php?con_id=61",
+        "https://www.signalhire.com/profiles/afeeq-fadhlan-ab-rahman%27s-email/151997248",
+        "https://www.linkedin.com/posts/julia-athirah-abdullah-08768219a_had-the-opportunity-to-visit-the-second-largest-activity-6902862582613463040-RPH2"
+      ],
+      "notes": "Full name and MRCSB history match; the organizer's 2026 listing establishes a later professional role. Historical mechanical role is reported by a third-party profile. No email verification attempted.",
+      "evidence": {
+        "verified_role": "Managing Director, AFAR Productions Enterprise (2026 conference listing); former Mechanical Engineer, MRCSB (2022–2024, reported)",
+        "verified_discipline": "Mechanical engineering / business management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.comfori.com/confer.php?con_id=61",
+        "verified_role_source_date": "2026",
+        "role_verification_status": "Conference organizer supports later role; historical MRCSB role reported by third-party profile; current employment not independently reconfirmed",
+        "evidence_summary": "The 2026 M&E conference organizer lists this person as managing director of AFAR Productions and technical director of MyBrickster. The public career profile reports an earlier MRCSB mechanical engineering role.",
+        "identity_match_basis": "Distinctive full name, explicit MRCSB career history and public comment on a refinery visit agree with the queued name and organization.",
+        "secondary_sources": [
+          {
+            "url": "https://www.signalhire.com/profiles/afeeq-fadhlan-ab-rahman%27s-email/151997248",
+            "source_date": "2026-11-20",
+            "summary": "Public career history reports mechanical engineering at MRCSB during 2022–2024."
+          },
+          {
+            "url": "https://www.linkedin.com/posts/julia-athirah-abdullah-08768219a_had-the-opportunity-to-visit-the-second-largest-activity-6902862582613463040-RPH2",
+            "source_date": "",
+            "summary": "Public professional comment corroborates familiarity with the MRCSB site."
+          }
+        ]
+      }
+    },
+    {
+      "email": "afidiahaisyah.salleh@petronas.com.my",
+      "name": "Afidiahaisyah Salleh",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/afidiahaisyah-salleh-93257510b"
+      ],
+      "notes": "Indexed profile matches distinctive name but direct page is inaccessible. Visible certification and employer text do not establish the MRCSB role."
+    },
+    {
+      "email": "afiqhidayat.madnor@petronas.com.my",
+      "name": "Afiq Hidayat Mad Nor",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched full name and separate Mad Nor name variants with refinery and PETRONAS; no reliable matching role."
+    },
+    {
+      "email": "ahmad_farid@petronas.com.my",
+      "name": "Ahmad Farid B Yaacob",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.jccp.or.jp/en/technical/activity-report/t-09/",
+        "https://www.yayasanpetronas.com.my/2024/02/09/yayasan-petronas-sebarkan-keceriaan-sempena-tahun-baru-cina/"
+      ],
+      "notes": "Two institutional sources independently corroborate the historic MRCSB executive appointment.",
+      "evidence": {
+        "verified_role": "Chief Executive Officer, MRCSB (documented February 2025)",
+        "verified_discipline": "Executive management / refinery leadership",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.jccp.or.jp/en/technical/activity-report/t-09/",
+        "verified_role_source_date": "2025-03-31",
+        "role_verification_status": "Dated institutional evidence; current employment not reconfirmed",
+        "evidence_summary": "JCCP identifies the MRCSB CEO at the 28 February 2025 refinery-waste project debriefing; Yayasan PETRONAS also names him as CEO in February 2024.",
+        "identity_match_basis": "Full name Ahmad Farid B Yaacob and exact MRCSB employer match the queued record and its historical management department.",
+        "secondary_sources": [
+          {
+            "url": "https://www.yayasanpetronas.com.my/2024/02/09/yayasan-petronas-sebarkan-keceriaan-sempena-tahun-baru-cina/",
+            "source_date": "2024-02-09",
+            "summary": "PETRONAS foundation release names the MRCSB chief executive."
+          }
+        ]
+      }
+    },
+    {
+      "email": "ahmad_jamhari@petronas.com.my",
+      "name": "Ahmad B Jamhari",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-jamhari-01107a88"
+      ],
+      "notes": "A same-name Sungai Udang profile lists FX without a visible PPMSB role; identity and technical specialty not established."
+    },
+    {
+      "email": "ahmad_khairi@petronas.com.my",
+      "name": "Ahmad Khairi B Abdullah",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ahmad-Khairi-Abdullah",
+        "https://my.linkedin.com/in/ahmad-khairi-abdullah"
+      ],
+      "notes": "Public research profile and indexed professional biography agree on HSE and industrial hygiene; exact current seniority not accepted.",
+      "evidence": {
+        "verified_role": "Industrial Hygienist, PETRONAS (undated professional research profile)",
+        "verified_discipline": "Industrial hygiene / occupational health and safety",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.researchgate.net/profile/Ahmad-Khairi-Abdullah",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated professional profile supports role and discipline; current employment not reconfirmed",
+        "evidence_summary": "ResearchGate identifies the person as an industrial hygienist in PETRONAS HSE. Indexed LinkedIn biography corroborates industrial HSE expertise.",
+        "identity_match_basis": "Full name apart from patronymic particle, PETRONAS affiliation, Melaka context and the historical HSSE department are consistent.",
+        "secondary_sources": [
+          {
+            "url": "https://my.linkedin.com/in/ahmad-khairi-abdullah",
+            "source_date": "",
+            "summary": "Public search-index biography describes industrial HSE experience; direct page retrieval unavailable."
+          }
+        ]
+      }
+    },
+    {
+      "email": "ahmadaqil.izuddiin@petronas.com.my",
+      "name": "Ahmad Aqil Izuddin",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-aqil/208733998"
+      ],
+      "notes": "Shorter-name MRCSB profile has no Izuddin component; insufficient identity evidence for a role change."
+    },
+    {
+      "email": "ahmadfairuz@petronas.com",
+      "name": "Ahmad Fairuz B Anuar",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched name variants with PETRONAS and PPMSB/refinery; no full-name matching role evidence."
+    },
+    {
+      "email": "ahmadhelmi.abdhadi@petronas.com",
+      "name": "Ahmad Helmi Abd Hadi",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad%2BHelmi/%2B/my-0-Malaysia"
+      ],
+      "notes": "Public directory gives full name and MRCSB employer but no role or specialty."
+    },
+    {
+      "email": "ahmadrashimi@petronas.com",
+      "name": "Ahmad Rashimi B A Hamid",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Ahmad Rashimi with Hamid and PETRONAS variants; no usable role evidence."
+    },
+    {
+      "email": "ahmadrasydan@petronas.com",
+      "name": "Ahmad Rasydan B Ramli",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Ahmad Rasydan Ramli with refinery and PETRONAS; returned other names, no matching role."
+    },
+    {
+      "email": "ahmadrazin.mohamedr@petronas.com.my",
+      "name": "Ahmad Razin Mohamed@Razlan",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Razin/my-0-Malaysia"
+      ],
+      "notes": "Short-name directory entry refers to Petronas Penapisan Melaka but does not establish the full name or exact role; multiple same-name entries."
+    },
+    {
+      "email": "ahmadridhzwan.mraza@petronas.com.my",
+      "name": "Ahmad Ridhzwan M Razali",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Ahmad Ridhzwan Razali name variants with PETRONAS and refinery; no usable role evidence."
+    },
+    {
+      "email": "ahmadsyahiran.jalil@petronas.com.my",
+      "name": "Ahmad Syahiran Jalil",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Ahmad Syahiran Jalil with PETRONAS and refinery variants; no reliable role evidence."
+    }
+  ]
+}
