@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-research-20261210T210103Z-mrcsb-40",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T21:01:03Z",
+  "records": [
+    {
+      "email": "mafizakwan.mkhaidzi@petronas.com.my",
+      "name": "M 'Afi Zakwan M Khaidzir",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhammad-afi-zakwan-mohd-khaidzir%27s-email/152016615",
+        "https://www.linkedin.com/pub/dir/%2B/Khaidzir"
+      ],
+      "notes": "The listing records a product scheduling appointment from July 2025, following operation engineering work at the same refinery.",
+      "evidence": {
+        "verified_role": "Product Scheduler, Malaysian Refining Company",
+        "verified_discipline": "Production scheduling",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/muhammad-afi-zakwan-mohd-khaidzir%27s-email/152016615",
+        "verified_role_source_date": "2026-09-26",
+        "role_verification_status": "Third-party listing updated September 2026; current employment not independently confirmed",
+        "evidence_summary": "The listing records a product scheduling appointment from July 2025, following operation engineering work at the same refinery.",
+        "identity_match_basis": "Distinctive expanded full name, MRCSB and Sungai Udang match; LinkedIn directory corroborates the employer.",
+        "secondary_sources": [
+          {
+            "url": "https://www.linkedin.com/pub/dir/%2B/Khaidzir",
+            "summary": "Directory lists the distinctive full name at Malaysian Refining Company.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mafiq.raza@petronas.com.my",
+      "name": "M Afiq Razali",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/afiq-razali-8a8995ab/ms"
+      ],
+      "notes": "Public profile matches name and refinery but the experience title is not exposed. Posts on learning and change management do not establish a formal title. Other similarly named people are not accepted."
+    },
+    {
+      "email": "maimanirfan.omarbakr@petronas.com.my",
+      "name": "M Aiman Irfan Omar Bakri",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohdaimanirfan",
+        "https://utpedia.utp.edu.my/view/subjects/TP.html"
+      ],
+      "notes": "The profile explicitly describes an executive process engineer working in distillation and lists PETRONAS in Melaka.",
+      "evidence": {
+        "verified_role": "Process Engineer (Executive), Distillation",
+        "verified_discipline": "Refinery process engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/mohdaimanirfan",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported profile; current appointment not independently confirmed",
+        "evidence_summary": "The profile explicitly describes an executive process engineer working in distillation and lists PETRONAS in Melaka.",
+        "identity_match_basis": "Exact full abbreviated name and employer/location match; the UTP repository confirms the expanded name and technical education.",
+        "secondary_sources": [
+          {
+            "url": "https://utpedia.utp.edu.my/view/subjects/TP.html",
+            "summary": "UTP lists the expanded name for a 2021 process simulation project.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "maiman.mnorhilmi@petronas.com.my",
+      "name": "M Aiman M Nor Hilmi",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/siti-nura_chemicalengineering-oilandgas-utp-activity-7492778354379673601-TLkH"
+      ],
+      "notes": "Exact name identified as an MRCSB industrial training co-supervisor in August 2026. That duty does not establish the person's job title."
+    },
+    {
+      "email": "maizad.mohamadamri@petronas.com",
+      "name": "M Aizad Hj Mohamad Amri",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aizad-amri-3189798b",
+        "https://www.signalhire.com/profiles/aizad-amri%27s-email/157341088"
+      ],
+      "notes": "The short-name Aizad Amri is listed at ExxonMobil and previously PETRONAS, but no full-name or MRCSB evidence establishes the match to this contact. The earlier alias remains context only."
+    },
+    {
+      "email": "maizat.kattni@petronas.com.my",
+      "name": "M Aizat Kattni",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "maliffhariz.mzakaria@petronas.com.my",
+      "name": "M Aliff Hariz M Zakaria Bhuiyan",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aliff/Zakaria/my-0-Malaysia"
+      ],
+      "notes": "A shortened Aliff Hariz Zakaria appears with PETRONAS Carigali; no evidence ties the Bhuiyan name or MRCSB appointment to that profile."
+    },
+    {
+      "email": "mamirul.rosl@petronas.com.my",
+      "name": "M Amirul Rosli",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-amirul-rosli-b96769344"
+      ],
+      "notes": "The public profile identifies the person as a field operator with oil and gas experience and lists PETRONAS in Melaka.",
+      "evidence": {
+        "verified_role": "Field operator (self-described)",
+        "verified_discipline": "Plant operations",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/muhammad-amirul-rosli-b96769344",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-description; specific refinery appointment and current employment not independently confirmed",
+        "evidence_summary": "The public profile identifies the person as a field operator with oil and gas experience and lists PETRONAS in Melaka.",
+        "identity_match_basis": "Matching expanded name and PETRONAS/Melaka context; not a verified MRCSB-specific appointment."
+      }
+    },
+    {
+      "email": "mamsyaralffian.kamal@petronas.com.my",
+      "name": "M Amsyar Alffian Kamal",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "marief_mddan@petronas.com.my",
+      "name": "M Arief B Mad Dan",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Mohd/Mad/my-0-Malaysia",
+        "https://www.linkedin.com/posts/m-rizal-abd-rahman-b3581065_refining-business-has-been-perceived-as-sun-set-activity-7225702077161725954-866j"
+      ],
+      "notes": "PETRONAS affiliation is visible in a directory and a colleague credits the person with leading a refining discussion session. A formal employment title is not available."
+    },
+    {
+      "email": "mashraf.msidik@petronas.com.my",
+      "name": "M Ashraf M Sidik",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://merits.mmc.gov.my/viewDoctor/39917/search"
+      ],
+      "notes": "The Malaysian Medical Council records the practitioner at the Melaka refinery occupational health centre in 2026.",
+      "evidence": {
+        "verified_role": "Registered medical practitioner, Occupational Health Centre, PETRONAS Penapisan (Melaka)",
+        "verified_discipline": "Occupational health / medicine",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://merits.mmc.gov.my/viewDoctor/39917/search",
+        "verified_role_source_date": "2026",
+        "role_verification_status": "Official professional register lists place of practice for 2026; employment title beyond practitioner not confirmed",
+        "evidence_summary": "The Malaysian Medical Council records the practitioner at the Melaka refinery occupational health centre in 2026.",
+        "identity_match_basis": "Expanded full name and the Sungai Udang PETRONAS refinery context match; source identifies PPMSB rather than MRCSB."
+      }
+    },
+    {
+      "email": "mazmi_awang@petronas.com",
+      "name": "M Azmi B Awang",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mazwan.mnizam@petronas.com",
+      "name": "M Azwan M Nizam",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/muhammad-azwan-bin-mohd-nizam/216005374",
+        "https://www.linkedin.com/pub/dir/Azwan/Nizam"
+      ],
+      "notes": "The listing describes prior electrical engineering planning at PETRONAS and an earlier electrical engineering internship at PPMSB.",
+      "evidence": {
+        "verified_role": "Electrical Engineer Planner, PETRONAS (Dec 2021–Jan 2025)",
+        "verified_discipline": "Electrical maintenance planning",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.signalhire.com/profiles/muhammad-azwan-bin-mohd-nizam/216005374",
+        "verified_role_source_date": "2026-10-12",
+        "role_verification_status": "Historical third-party listing; exact MRCSB appointment not independently confirmed",
+        "evidence_summary": "The listing describes prior electrical engineering planning at PETRONAS and an earlier electrical engineering internship at PPMSB.",
+        "identity_match_basis": "Distinctive expanded full name and Melaka refinery history match; professional directory corroborates the full name.",
+        "secondary_sources": [
+          {
+            "url": "https://www.linkedin.com/pub/dir/Azwan/Nizam",
+            "summary": "Directory lists Muhammad Azwan Bin Mohd Nizam in Melaka and Brodie Oil & Gas.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mdinies_fazir@petronas.com.my",
+      "name": "M Dinie Safwan B M Fazir",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mfadzil.ishtiaq@petronas.com.my",
+      "name": "M Fadzil Ishtiaq",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mfadzlee@petronas.com",
+      "name": "M Fadzlee B Samsubaha",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://www.techscience.com/sv/v57n1/54905/html",
+        "https://eprints.utem.edu.my/id/eprint/27214/",
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A"
+      ],
+      "notes": "The listing identifies a staff engineer; a 2023 paper confirms the engineering department affiliation and a vibration study, not a formal specialty title.",
+      "evidence": {
+        "verified_role": "Staff Engineer, Malaysian Refining Company",
+        "verified_discipline": "Engineering; exact appointment specialty not specified",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title; current appointment and precise specialty not confirmed",
+        "evidence_summary": "The listing identifies a staff engineer; a 2023 paper confirms the engineering department affiliation and a vibration study, not a formal specialty title.",
+        "identity_match_basis": "Distinctive name, same refinery and engineering department independently corroborated by the publisher and university repository.",
+        "secondary_sources": [
+          {
+            "url": "https://www.techscience.com/sv/v57n1/54905/html",
+            "summary": "2023 article identifies M. Fadzlee Samsubaha in the refinery engineering department.",
+            "source_date": "2023-12-20"
+          },
+          {
+            "url": "https://eprints.utem.edu.my/id/eprint/27214/",
+            "summary": "University repository expands the author's full name.",
+            "source_date": ""
+          },
+          {
+            "url": "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A",
+            "summary": "Professional registry lists the full name and vibration analysis certification.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mfadzlee@petronas.com.my",
+      "name": "M Fadzlee B Samsubaha",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://www.techscience.com/sv/v57n1/54905/html",
+        "https://eprints.utem.edu.my/id/eprint/27214/",
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A"
+      ],
+      "notes": "Same distinctive name and MRCSB employer as the primary record, independently corroborated by the paper and directory. Reuses the same inspected evidence; no extra searches.",
+      "evidence": {
+        "verified_role": "Staff Engineer, Malaysian Refining Company",
+        "verified_discipline": "Engineering; exact appointment specialty not specified",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title; current appointment and precise specialty not confirmed",
+        "evidence_summary": "The listing identifies a staff engineer; a 2023 paper confirms the engineering department affiliation and a vibration study, not a formal specialty title.",
+        "identity_match_basis": "Distinctive name, same refinery and engineering department independently corroborated by the publisher and university repository.",
+        "secondary_sources": [
+          {
+            "url": "https://www.techscience.com/sv/v57n1/54905/html",
+            "summary": "2023 article identifies M. Fadzlee Samsubaha in the refinery engineering department.",
+            "source_date": "2023-12-20"
+          },
+          {
+            "url": "https://eprints.utem.edu.my/id/eprint/27214/",
+            "summary": "University repository expands the author's full name.",
+            "source_date": ""
+          },
+          {
+            "url": "https://www.mobiusinstitute.com/certified-professionals/?cat=2&country=MY&tech=%2A",
+            "summary": "Professional registry lists the full name and vibration analysis certification.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mfaiz.amalek@petronas.com.my",
+      "name": "M Faiz B A Malek",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/executive-support",
+        "https://my.linkedin.com/in/faizmalek",
+        "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022"
+      ],
+      "notes": "The organisation directory lists this executive assistant role. The public profile documents prior refinery service and maintenance experience, not a technical specialty for this role.",
+      "evidence": {
+        "verified_role": "Executive Assistant to Senior Vice President, PETRONAS",
+        "verified_discipline": "Technical specialty of this appointment unspecified",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://theorg.com/org/petronas/teams/executive-support",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; exact current appointment not independently confirmed",
+        "evidence_summary": "The organisation directory lists this executive assistant role. The public profile documents prior refinery service and maintenance experience, not a technical specialty for this role.",
+        "identity_match_basis": "Expanded name and PETRONAS match; the person's profile explicitly documents over ten years at MRCSB.",
+        "secondary_sources": [
+          {
+            "url": "https://my.linkedin.com/in/faizmalek",
+            "summary": "Self-reported MRCSB career and later PETRONAS affiliation.",
+            "source_date": ""
+          },
+          {
+            "url": "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022",
+            "summary": "Certification listing confirms full name and MRCSB affiliation.",
+            "source_date": "2022-12"
+          }
+        ]
+      }
+    },
+    {
+      "email": "mfaizalmdin@petronas.com",
+      "name": "M Faizal B M Din",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mfauzi.amat@petronas.com.my",
+      "name": "M Fauzi B Amat",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mfirdaus.moktar@petronas.com.my",
+      "name": "M Firdaus Moktar",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-firdaus-moktar-63b264170"
+      ],
+      "notes": "A profile with a matching name lists Tenaga Nasional but supplies no MRCSB or PETRONAS history; identity not established."
+    },
+    {
+      "email": "mfuad.arifin@petronas.com.my",
+      "name": "M Fuad Arifin",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mhafizul.arifin@petronas.com.my",
+      "name": "M Hafizul Arifin",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mohd_hamdan@petronas.com.my",
+      "name": "M Hamdan B Hamzah",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.kopetro.com.my/mesyuarat-agung-kawasan-melaka-negeri-sembilan/",
+        "https://www.cicm.org.my/membership/cicm-directory/131-malaysian-refining-company-sdn-bhd"
+      ],
+      "notes": "KOPETRO's event report names this person as MRCSB Head of HSE at the 14 January meeting. CICM separately identifies Head of HSSE.",
+      "evidence": {
+        "verified_role": "Head of HSE, MRCSB",
+        "verified_discipline": "Health, safety and environment management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.kopetro.com.my/mesyuarat-agung-kawasan-melaka-negeri-sembilan/",
+        "verified_role_source_date": "2026-01-21",
+        "role_verification_status": "Dated event-organiser evidence for January 2026; current appointment not reconfirmed",
+        "evidence_summary": "KOPETRO's event report names this person as MRCSB Head of HSE at the 14 January meeting. CICM separately identifies Head of HSSE.",
+        "identity_match_basis": "Name including patronymic and MRCSB match both sources.",
+        "secondary_sources": [
+          {
+            "url": "https://www.cicm.org.my/membership/cicm-directory/131-malaysian-refining-company-sdn-bhd",
+            "summary": "Industry association directory names M Hamdan b Hamzah as Head of HSSE.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mhamidi_zakariah@petronas.com.my",
+      "name": "M Hamidi B Zakariah",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mhanafiah.teh@petronas.com.my",
+      "name": "M Hanafiah Teh",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mhanif.abdhadi@petronas.com.my",
+      "name": "M Hanif Abd Hadi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mhanif.hamzah@petronas.com.my",
+      "name": "M Hanif Hamzah",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Hanif/Hamzah/my-0-Malaysia",
+        "https://www.signalhire.com/profiles/hanif-hamzah%27s-email/199648103"
+      ],
+      "notes": "Public directory contains more than one Hanif Hamzah associated with PETRONAS. Third-party executive listing lacks a full name or specific MRCSB affiliation."
+    },
+    {
+      "email": "mhariz.abdhalid@petronas.com.my",
+      "name": "M Hariz Abd Halid",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/najwa-qistina",
+        "https://my.linkedin.com/pub/dir/%2B/Halid/my-0-Malaysia",
+        "https://my.linkedin.com/in/siti-noor-ain-haron-70244338"
+      ],
+      "notes": "The person's post on TA2026 explicitly contrasts earlier operation engineering with process technologist duties. A separate post discusses MRCSB sustainability work.",
+      "evidence": {
+        "verified_role": "Process Technologist; previously Operation Engineer",
+        "verified_discipline": "Refinery process technology and operations",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/najwa-qistina",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-authored post visible in another public profile's activity; exact date and current employment not independently confirmed",
+        "evidence_summary": "The person's post on TA2026 explicitly contrasts earlier operation engineering with process technologist duties. A separate post discusses MRCSB sustainability work.",
+        "identity_match_basis": "Exact abbreviated name and MRCSB context established from the directory and person's attributed posts.",
+        "secondary_sources": [
+          {
+            "url": "https://my.linkedin.com/pub/dir/%2B/Halid/my-0-Malaysia",
+            "summary": "Lists M Hariz Abd Halid at Malaysian Refining Company.",
+            "source_date": ""
+          },
+          {
+            "url": "https://my.linkedin.com/in/siti-noor-ain-haron-70244338",
+            "summary": "Contains the person's attributed post on MRCSB sustainability strategy.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mhaziq.hashim@petronas.com.my",
+      "name": "M Haziq Hashim",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "https://my.linkedin.com/in/khairul-amirin-976b15271",
+        "https://people.bayt.com/haziq-hashim-23041237/",
+        "https://my.linkedin.com/posts/muhammadsofwanzulkepli_project-petronas-mrcsb-activity-6976198247555997696-RqSQ",
+        "https://sa.linkedin.com/in/haziqhashim"
+      ],
+      "notes": "Career profile states senior I&C engineer in Melaka from 2019. A self-authored dated greeting identifies engineering manager at MRCSB in April 2024; project post documents instrumentation/control scope. Later profile lists Sadara, so older appointments remain historical.",
+      "evidence": {
+        "verified_role": "Senior Instrument and Control Engineer, PETRONAS (historical); Manager (Engineering), PCD MRCSB (2024)",
+        "verified_discipline": "Instrumentation and control engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical self-reported career profile; more recent management role and later employer indications mean current I&C appointment not presumed",
+        "evidence_summary": "Career profile states senior I&C engineer in Melaka from 2019. A self-authored dated greeting identifies engineering manager at MRCSB in April 2024; project post documents instrumentation/control scope. Later profile lists Sadara, so older appointments remain historical.",
+        "identity_match_basis": "Exact name, PETRONAS, MRCSB project and Melaka location match independent public career/project sources.",
+        "secondary_sources": [
+          {
+            "url": "https://my.linkedin.com/in/khairul-amirin-976b15271",
+            "summary": "Public activity reproduces the person's dated signature as Manager (Engineering), PCD MRCSB.",
+            "source_date": "2024-04-13"
+          },
+          {
+            "url": "https://people.bayt.com/haziq-hashim-23041237/",
+            "summary": "Career profile identifies senior I&C engineer in Sungai Udang.",
+            "source_date": ""
+          },
+          {
+            "url": "https://my.linkedin.com/posts/muhammadsofwanzulkepli_project-petronas-mrcsb-activity-6976198247555997696-RqSQ",
+            "summary": "Person's attributed post documents MRCSB instrumentation project leadership.",
+            "source_date": ""
+          },
+          {
+            "url": "https://sa.linkedin.com/in/haziqhashim",
+            "summary": "Public profile identifies later employer and prior MRCSB rejuvenation project.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "mhaziq.razali@petronas.com.my",
+      "name": "M Haziq Razali",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mhelmi_abu@petronas.com.my",
+      "name": "M Helmi B Abu",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-helmi-abu-10a876134"
+      ],
+      "notes": "Profile matches full name and MRCSB and describes refinery experience, but individual role titles are not exposed."
+    },
+    {
+      "email": "mhisamuddinkeliwon@petronas.com",
+      "name": "M Hisamuddin B Keliwon",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mibrahim.arahim@petronas.com",
+      "name": "M Ibrahim A Rahim",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-ibrahim-miar-abdul-rahim-59a61141",
+        "https://my.linkedin.com/in/rahim-ibrahim-9133a2383"
+      ],
+      "notes": "A similar name with an additional name element appears at PETRONAS Gas Berhad with instrumentation experience; no reliable MRCSB match or formal title."
+    },
+    {
+      "email": "mibrahim.arahim@petronas.com.my",
+      "name": "M Ibrahim A Rahim",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-ibrahim-miar-abdul-rahim-59a61141",
+        "https://my.linkedin.com/in/rahim-ibrahim-9133a2383"
+      ],
+      "notes": "Same queued name and employer; reuses unresolved primary research. No additional search or independent role match.",
+      "shared_research_with": "mibrahim.arahim@petronas.com"
+    },
+    {
+      "email": "mikmal.mahat@petronas.com.my",
+      "name": "M Ikmal Mahat",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mirwan.msait@petronas.com.my",
+      "name": "M Irwan M Sait",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    },
+    {
+      "email": "mohamadizwan.ali@petronas.com.my",
+      "name": "M Izwan Ali - Ismail",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.mobiusinstitute.com/certified-professionals/?cat=3&certnumber=&country=MY&lastname=&tech=%2A"
+      ],
+      "notes": "Mobius lists the expanded name and vibration analysis credential in Melaka; employer and job appointment not established."
+    },
+    {
+      "email": "mizzat_mkhazar@petronas.com.my",
+      "name": "M Izzat B M Khazar",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/7770/1/2004%20-%20Study%20the%20Failure%20of%20Steam%20Trap%20of%20PETRONAS%20Penapisan%20Melaka%20Sdn.%20Bhd%20%28PPMSB%29.pdf#page=4",
+        "https://mysimsc.org/activities-2022/",
+        "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG"
+      ],
+      "notes": "The 2004 dissertation acknowledgements identify Mohd Izzat bin Khazar as a mechanical engineer in PPMSB Production Services. The university repository text is accessible; screenshot retrieval failed. Later professional society and MRCSB internship posts corroborate the name and refinery context.",
+      "evidence": {
+        "verified_role": "Mechanical Engineer, Production Services Department, PPMSB (2004)",
+        "verified_discipline": "Mechanical engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://utpedia.utp.edu.my/id/eprint/7770/1/2004%20-%20Study%20the%20Failure%20of%20Steam%20Trap%20of%20PETRONAS%20Penapisan%20Melaka%20Sdn.%20Bhd%20%28PPMSB%29.pdf#page=4",
+        "verified_role_source_date": "2004-06",
+        "role_verification_status": "Historical institutional dissertation evidence; current employment not reconfirmed",
+        "evidence_summary": "The 2004 dissertation acknowledgements identify Mohd Izzat bin Khazar as a mechanical engineer in PPMSB Production Services. The university repository text is accessible; screenshot retrieval failed. Later professional society and MRCSB internship posts corroborate the name and refinery context.",
+        "identity_match_basis": "Distinctive Izzat/Khazar name, 2022 PPMSB workshop speaker and 2023 MRCSB supervisor evidence with full expanded name.",
+        "secondary_sources": [
+          {
+            "url": "https://mysimsc.org/activities-2022/",
+            "summary": "Professional society identifies Muhammad Izzat bin Mhd Khazar of PPMSB as a speaker.",
+            "source_date": "2022-03-06"
+          },
+          {
+            "url": "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG",
+            "summary": "Intern identifies the full name as MRCSB industrial supervisor in 2023.",
+            "source_date": ""
+          }
+        ]
+      }
+    },
+    {
+      "email": "izzat_sulaiman@petronas.com",
+      "name": "M Izzat B Sulaiman",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches using PETRONAS and the refinery/site context returned no reliable professional-role match."
+    }
+  ]
+}
