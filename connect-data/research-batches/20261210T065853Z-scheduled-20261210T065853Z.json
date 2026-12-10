@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210T065853Z",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T06:58:53Z",
+  "records": [
+    {
+      "email": "fadzlde@petronas.com.my",
+      "name": "M Fazli B Deraman",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/cidb-malaysia_cidbmalaysia-petronas-malaysiamadani-activity-7302580345105747968-d-G2"
+      ],
+      "notes": "The dated role is at PP(T)SB, not the historical MRCSB company field; retain the existing company field and explicitly distinguish the historical appointment.",
+      "evidence": {
+        "verified_role": "Managing Director / CEO, PETRONAS Penapisan (Terengganu) Sdn Bhd (March 2025)",
+        "verified_discipline": "Refinery executive management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.linkedin.com/posts/cidb-malaysia_cidbmalaysia-petronas-malaysiamadani-activity-7302580345105747968-d-G2",
+        "verified_role_source_date": "2025-03-03",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "CIDB's official account identifies the MD/CEO leading a refinery delegation on 3 March 2025.",
+        "identity_match_basis": "The full name Mohd Fazli Bin Deraman matches the abbreviated directory name; the source identifies a PETRONAS refinery appointment, consistent with the directory's refining context. It does not establish the date of transfer from MRCSB."
+      }
+    },
+    {
+      "email": "fahmi.misa@petronas.com.my",
+      "name": "Fahmi M Isa",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://careercentre.umpsa.edu.my/index.php/li/documents/pdf/confirmation-of-placement-2022/97-confirmation-or-placement-july-august-oktober-01072022-08072022/file#page=166"
+      ],
+      "notes": "A 2022 university placement letter identifies a matching MRCSB addressee, but does not establish job title or specialty."
+    },
+    {
+      "email": "fahmi_narsri@petronas.com.my",
+      "name": "M Fahmi B Narsri",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery variants yielded no reliable professional role source."
+    },
+    {
+      "email": "fairus.sabian@petronas.com.my",
+      "name": "M Fairus B Sabian",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable role found using name and PETRONAS/refinery variants."
+    },
+    {
+      "email": "faiz.hishamuddin@petronas.com.my",
+      "name": "M Faiz Hishamuddin",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable matching professional role in refinery or engineering results."
+    },
+    {
+      "email": "faiz.jaafarzahri@petronas.com.my",
+      "name": "M Faiz B Jaafar Zahri",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No matching public professional role from full-name and engineering searches."
+    },
+    {
+      "email": "faiz_yusof@petronas.com.my",
+      "name": "M Faiz B M Yusof",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Broad and employer-specific searches did not establish a matching professional role."
+    },
+    {
+      "email": "faizfarhan.fuard@petronas.com.my",
+      "name": "M Faiz Farhan M Fuard",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/faizfarhanfuard_had-the-chance-to-join-sdds-ofwp-network-activity-7074344485354172416-F7ka"
+      ],
+      "notes": "A public post by the matching full name describes participation in a PETRONAS network meeting and indexed LinkedIn results show affiliation, but no specific title is established."
+    },
+    {
+      "email": "faizuddin_zaki@petronas.com.my",
+      "name": "M Faizuddin B A Zaki",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants did not establish the matching refinery professional; unrelated academic result excluded."
+    },
+    {
+      "email": "fakhrurrazi@petronas.com",
+      "name": "M Fakhrurrazi B M Salleh",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/"
+      ],
+      "notes": "Public professional profile is self-reported and undated; the listed start date is not the publication date. No current employment assertion.",
+      "evidence": {
+        "verified_role": "Staff Engineer, PETRONAS (self-reported profile)",
+        "verified_discipline": "Turbomachinery control and instrumentation maintenance",
+        "classification": "Core I&C",
+        "verified_role_source": "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported professional profile; current employment not independently confirmed",
+        "evidence_summary": "The profile explicitly describes responsibility for refinery turbomachinery controls and instrumentation maintenance in Sungai Udang.",
+        "identity_match_basis": "The full name Mohd Fakhrurrazi Mohd Salleh matches the abbreviated record and the PETRONAS refinery location agrees with MRCSB context."
+      }
+    },
+    {
+      "email": "farahan_jabarullah@petronas.com.my",
+      "name": "M Farahan B Mohammed Jabarullah - Ir. Ts.",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ir.uitm.edu.my/id/eprint/80927/1/80927.pdf#page=19"
+      ],
+      "notes": "The 2022 UiTM industrial training report identifies a technical professional in the fractionation/distillation team; the report is not a current employer directory.",
+      "evidence": {
+        "verified_role": "Technical Professional, Fractionation / Distillation Technical Support, MRCSB (April 2022)",
+        "verified_discipline": "Refinery process technology and technical support",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://ir.uitm.edu.my/id/eprint/80927/1/80927.pdf#page=19",
+        "verified_role_source_date": "2022-04",
+        "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "The report's week-nine entry explicitly states the supervisor's technical professional role and fractionation responsibilities within Technical Services Division.",
+        "identity_match_basis": "Full name and MRCSB employer appear in the report's cover and dated activity entry, matching the directory record."
+      }
+    },
+    {
+      "email": "farahdila_laziz@petronas.com.my",
+      "name": "Farah Dila Bt M Laziz",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Historical student membership result does not establish a refinery role."
+    },
+    {
+      "email": "farhan_ismail@petronas.com.my",
+      "name": "M Farhan B Ismail",
+      "company": "PPMSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammadfarhanismail"
+      ],
+      "notes": "A similar-name public engineering profile did not establish employment at PPMSB; no identity merge."
+    },
+    {
+      "email": "farhani.zulhairi@petronas.com",
+      "name": "Nur Farhani Bt M Zulhairi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Matching university project confirms a name but not a professional refinery role."
+    },
+    {
+      "email": "faridyh@petronas.com.my",
+      "name": "M Farid B Yahya",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.sciopen.com/article/10.32604/sv.2023.045029?issn=1541-0161",
+        "https://my.linkedin.com/in/farid-yahya-bb866b210"
+      ],
+      "notes": "A journal article identifies M. Farid Yahya in MRCSB engineering and a profile lists PETRONAS; the sources do not explicitly state a professional job title. A similarly named Qatar professional is not assumed to be the same person."
+    },
+    {
+      "email": "farouekfahlavi.kadir@petronas.com.my",
+      "name": "Farouek Fahlavi B A Kadir",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "No matching professional role located; unrelated similarly named results excluded."
+    },
+    {
+      "email": "fatini_shalahudin@petronas.com.my",
+      "name": "Nurul Fatini Bt Shalahudin",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Professional society membership alone does not establish an employer or job title."
+    },
+    {
+      "email": "fauziho@petronas.com.my",
+      "name": "Fauziah Bt Mohamad",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable role established from name and MRCSB employer context."
+    },
+    {
+      "email": "firdaus.ramli@petronas.com",
+      "name": "M Firdaus M Ramli",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and MRCSB searches did not establish a reliable matching role."
+    },
+    {
+      "email": "firdaus.ramli@petronas.com.my",
+      "name": "M Firdaus M Ramli",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Same full directory name and MRCSB affiliation; shared search outcome, no additional search counted.",
+      "shared_research_with": "firdaus.ramli@petronas.com"
+    }
+  ]
+}
