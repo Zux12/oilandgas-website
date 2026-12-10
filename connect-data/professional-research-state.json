@@ -3630,6 +3630,182 @@
       ],
       "notes": "Matching professional profile confirms PETRONAS association but does not disclose job title or specialty.",
       "research_run_id": "scheduled-20261210T140211Z-operator-role40"
+    },
+    "wahida_adzman@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/wahida-adzman-303a34329"
+      ],
+      "notes": "Short-name profile lists PETRONAS Technical Services but role hidden and direct access failed; no title accepted.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "nurulaini.jamaludin@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name with PETRONAS, engineer and controls variants yielded no reliable matching professional role.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "nurulhuda_nawam@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://mtsfb.org.my/wp-content/uploads/2024/08/MTSFB2306R0_Communications-Infrastructure-Asset-Management.pdf#page=74"
+      ],
+      "notes": "Indexed standards contributor list matches name and employer but gives no occupational title; telecommunications title not established.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "pavanjeet.sidhu@petronas.com": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/pavanjeetsingh"
+      ],
+      "notes": "Public indexed profile announces a Shell assurance role and UTP background, but PETRONAS employment and identity link to the queued surname were not sufficiently corroborated; direct profile unavailable.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rabibah_samawe@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:59:07Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muhammad-farhan-azwar-784012383",
+        "https://my.linkedin.com/in/ir-rabibah-ahmad-samawe-ceng-miet-00678753"
+      ],
+      "notes": "Indexed public internship account explicitly names the role; matching professional profile corroborates employer. Direct access to the internship account was unavailable.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "radifakhri.razali@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://new.abb.com/docs/librariesprovider72/default-document-library/1st-isa-malaysia-agenda.pdf?sfvrsn=b8ecd13_2#page=1",
+        "https://www.linkedin.com/posts/ts-azyyati-johari-92ab0a89_it-was-an-honor-to-have-you-ts-radi-fakhri-activity-7072199748262268928-5XqZ"
+      ],
+      "notes": "Indexed ISA agenda suggests a matching role but PDF direct access failed; public career event post corroborates employer but not title. Excluded nonpublic-looking material.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rahaizad_jabar@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Name, employer and engineer variants produced no reliable title-bearing match.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rahimi_zaman@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 6,
+      "sources_checked": [
+        "https://pubmed.ncbi.nlm.nih.gov/40702037/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287291/"
+      ],
+      "notes": "Indexed research paper corroborates extended name and measurement work; full text blocked by challenge. No sufficiently reliable publicly accessible occupational title; excluded uncertain programme provenance.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "raissuddin_bakar@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Shortened and full name with PETRONAS and instrumentation variants yielded no reliable title.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rasidi_mohamed@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:59:07Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.utp.edu.my/Pages/Research/PETRONAS-UTP-5G-INNOVATION-LAB/Team.aspx"
+      ],
+      "notes": "Institutional lab team page explicitly identifies the role.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rohaini.reubencariag@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/rohainireuben"
+      ],
+      "notes": "Shortened name and PETRONAS affiliation visible in indexed profile; job title hidden and direct access failed.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "ronniebugi@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T14:59:07Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and instrumentation produced no reliable occupational title.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "rozazilainidawati@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-rozazilainidawati-binti-ahmad-5981a1396"
+      ],
+      "notes": "Matching name and employer visible in index; no title and direct profile inaccessible.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "saifulimran.berahim@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T14:59:07Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/saiful-imran-berahim-39871681"
+      ],
+      "notes": "Matching public profile lists PETRONAS and broad industry experience but no title; direct profile inaccessible.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
+    },
+    "shahrizal.iskandarr@petronas.com.my": {
+      "attempted_at": "2026-12-10T14:59:07Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T14:59:07Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://people.bayt.com/shahrizal-iskandar-ridhuan-39009700/",
+        "https://iq.linkedin.com/in/shahrizaliskandar"
+      ],
+      "notes": "Historical contractor-side I&C role established; indexed matching profile lists PETRONAS Carigali Iraq, but current PETRONAS title is not confirmed.",
+      "research_run_id": "scheduled-20261210T145907Z-petronas-15"
     }
   },
   "processed_batches": {
@@ -3645,7 +3821,8 @@
     "scheduled-20261210T095857Z": "ea33e614d1feaf7082f4fc43c3ec291497c7b8985c6946c542284e06551f5690",
     "scheduled-20261210T105719Z-gts-roles": "328ce82e485353ad8cb5619493bfc1c27c7702cd74244bc69d38a0262cde9c73",
     "scheduled-20261210T115716Z-gts-partial": "8c3b8300fa4eb728669ed18b2040b1a6f3df0a7f13a0ae4aba7b2f626cbb9d02",
-    "scheduled-20261210T140211Z-operator-role40": "c16970a7415dd35dda88a53be19f3f7168c9a22a3424aaa09def4ff97dd6de0d"
+    "scheduled-20261210T140211Z-operator-role40": "c16970a7415dd35dda88a53be19f3f7168c9a22a3424aaa09def4ff97dd6de0d",
+    "scheduled-20261210T145907Z-petronas-15": "8b972c3c4b29637b440e1b9ba9f4e3048acf43613776851f681daa1a5d14ac1d"
   },
   "runs": [
     {
@@ -3816,20 +3993,33 @@
       "source_unavailable": 0,
       "supported": 19,
       "no_match": 14
+    },
+    {
+      "run_id": "scheduled-20261210T145907Z-petronas-15",
+      "researched_at": "2026-12-10T14:59:07Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 15,
+      "applied": 15,
+      "queries_checked": 45,
+      "unique_source_urls_checked": 15,
+      "no_match": 5,
+      "ambiguous": 1,
+      "source_unavailable": 6,
+      "supported": 3
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T140211Z-operator-role40",
-    "researched_at": "2026-12-10T14:02:11Z",
+    "run_id": "scheduled-20261210T145907Z-petronas-15",
+    "researched_at": "2026-12-10T14:59:07Z",
     "researcher": "scheduled_web_research",
-    "attempted": 40,
-    "applied": 40,
-    "queries_checked": 81,
-    "unique_source_urls_checked": 54,
-    "ambiguous": 7,
-    "source_unavailable": 0,
-    "supported": 19,
-    "no_match": 14
+    "attempted": 15,
+    "applied": 15,
+    "queries_checked": 45,
+    "unique_source_urls_checked": 15,
+    "no_match": 5,
+    "ambiguous": 1,
+    "source_unavailable": 6,
+    "supported": 3
   },
-  "updated_at": "2026-12-10T14:02:11Z"
+  "updated_at": "2026-12-10T14:59:07Z"
 }
