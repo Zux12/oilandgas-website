@@ -4988,6 +4988,141 @@
       ],
       "notes": "Historical university seminar biography, April 2024; current title unconfirmed.",
       "research_run_id": "scheduled-20261210T175930Z-operator14"
+    },
+    "kahar.mad@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with PETRONAS, PPMSB and refinery context did not yield a matching professional role.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "muiz.aziz@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muiz-aziz-7a8876331",
+        "https://my.linkedin.com/in/muiz-aziz-67600a128",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees"
+      ],
+      "notes": "Several similar names surfaced. The Melaka MRCSB profile matches the shortened name and employer but does not expose a title. A third-party indexed planning listing was not present on the directly opened page; no reliable title accepted.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "rahimjalil@petronas.com": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Abdul%2BRahim/Jalil"
+      ],
+      "notes": "A compatible name is associated with Pengerang refinery, but no inspected material establishes the MRCSB identity and title. Multiple namesakes.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "razifrashid@petronas.com": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T18:58:49Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees"
+      ],
+      "notes": "Qualified third-party title with corroborating self-reported refinery and electrical context; not classified as process I&C.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "razifrashid@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T18:58:49Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees"
+      ],
+      "notes": "Same full queued name and employer as primary record; corroborated by the inspected professional profile and role listing. Shared searches counted once.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "shared_research_with": "razifrashid@petronas.com"
+    },
+    "termizis@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-termizi-bin-salleh-420b49355",
+        "https://ms.chemical.eng.usm.my/sce-alumni/alumni-list"
+      ],
+      "notes": "Compatible expanded name appears at PETRONAS Chemicals and in an alumni list, but no inspected source ties this person to MRCSB and states a role.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "khalis.ismail@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T18:58:49Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/khalismail"
+      ],
+      "notes": "Full-name profile links to PETRONAS Penapisan Melaka but job titles are not exposed in the public index. Course attendance does not establish the role.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "zazruddin@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T18:58:49Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Distinctive name and refinery/employer variants returned no usable matching role.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "zulhilmi.murshid@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/zulhilmi-murshid-a8132b283"
+      ],
+      "notes": "Shortened name and employer match a public MRCSB profile, but the job title is not exposed; alternative search did not establish it.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "rasid.saad@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T18:58:49Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/amirnurrasid"
+      ],
+      "notes": "Exact name and PPMSB employer are visible, but the role is hidden. Instrumentation training alone does not establish employment specialty.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
+    },
+    "nizam.mdyusof@petronas.com.my": {
+      "attempted_at": "2026-12-10T18:58:49Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T18:58:49Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azrul-nizam-md-yusof-593906112",
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees"
+      ],
+      "notes": "Public employer profile corroborates the third-party listing's shortened name and refinery context; appointment remains unconfirmed.",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11"
     }
   },
   "processed_batches": {
@@ -5007,7 +5142,8 @@
     "scheduled-20261210T145907Z-petronas-15": "8b972c3c4b29637b440e1b9ba9f4e3048acf43613776851f681daa1a5d14ac1d",
     "scheduled-20261210T160117Z-operator-40": "c822be91c8d3a10fad39be614f5ef03de9d0881a0ba18685fc7d5a8ed185e0a4",
     "scheduled-20261210T165716Z-operator-role40": "579f4735f421e5935098c576a4ab18ab2fff3f7b5b42bfe746a44a819e010856",
-    "scheduled-20261210T175930Z-operator14": "1db757849df37d17e87e8bad72bd2af43d8fdbdf953f0e65d39b98225a403fae"
+    "scheduled-20261210T175930Z-operator14": "1db757849df37d17e87e8bad72bd2af43d8fdbdf953f0e65d39b98225a403fae",
+    "scheduled-20261210T185849Z-refinery11": "9910ac6b7fb47d4a27d99ef9610b353b5d5e9542db2221ddb0b0806a32af8e6f"
   },
   "runs": [
     {
@@ -5230,20 +5366,33 @@
       "ambiguous": 0,
       "no_match": 0,
       "supported": 11
+    },
+    {
+      "run_id": "scheduled-20261210T185849Z-refinery11",
+      "researched_at": "2026-12-10T18:58:49Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 11,
+      "applied": 11,
+      "queries_checked": 28,
+      "unique_source_urls_checked": 12,
+      "no_match": 2,
+      "source_unavailable": 4,
+      "ambiguous": 2,
+      "supported": 3
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T175930Z-operator14",
-    "researched_at": "2026-12-10T17:59:30Z",
+    "run_id": "scheduled-20261210T185849Z-refinery11",
+    "researched_at": "2026-12-10T18:58:49Z",
     "researcher": "scheduled_web_research",
-    "attempted": 14,
-    "applied": 14,
-    "queries_checked": 21,
-    "unique_source_urls_checked": 21,
-    "source_unavailable": 3,
-    "ambiguous": 0,
-    "no_match": 0,
-    "supported": 11
+    "attempted": 11,
+    "applied": 11,
+    "queries_checked": 28,
+    "unique_source_urls_checked": 12,
+    "no_match": 2,
+    "source_unavailable": 4,
+    "ambiguous": 2,
+    "supported": 3
   },
-  "updated_at": "2026-12-10T17:59:30Z"
+  "updated_at": "2026-12-10T18:58:49Z"
 }

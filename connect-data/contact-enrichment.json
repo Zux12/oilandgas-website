@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T17:59:43Z",
+  "updated_at": "2026-12-10T18:59:02Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -23688,7 +23688,10 @@
       "historical_organisation": "PPMSB",
       "name": "A Kahar B Mad Shah",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T18:58:49Z"
     },
     "kahhoe.ong@endress.com": {
       "historical_department": "Vendor",
@@ -25038,7 +25041,10 @@
       "historical_organisation": "MRCSB",
       "name": "Ahmad Khalis B Ismail",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T18:58:49Z"
     },
     "khamis@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -34075,7 +34081,10 @@
       "historical_organisation": "MRCSB",
       "name": "A Muiz Aziz",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T18:58:49Z"
     },
     "muizuddin.talib@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -37009,7 +37018,32 @@
       "historical_organisation": "MRCSB",
       "name": "Azrul Nizam B M Yusof",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Mechanical Supervisor",
+      "verified_discipline": "Mechanical supervision",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party role listing; current employment not independently confirmed",
+      "evidence_summary": "The MRCSB employee directory lists Azrul Nizam Yusof as Mechanical Supervisor. A public profile for Azrul Nizam Md Yusof identifies the same refinery employer.",
+      "identity_match_basis": "Distinctive name including patronymic variant Md/M and matching MRCSB employer in the public profile and third-party listing.",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "azrul nizam m yusof|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/azrul-nizam-md-yusof-593906112",
+          "source_date": "",
+          "summary": "Public profile corroborates fuller name and MRCSB employment context."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T18:58:49Z"
     },
     "nizam.misa@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -42996,7 +43030,10 @@
       "historical_organisation": "MRCSB",
       "name": "A Rahim B Jalil",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T18:58:49Z"
     },
     "rahiml@petronas.com.my": {
       "historical_department": "MANUFACTURING/PRPC",
@@ -43399,7 +43436,10 @@
       "historical_organisation": "PPMSB",
       "name": "Amir Nur Rasid Saad",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T18:58:49Z"
     },
     "rasidi_mohamed@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -43633,7 +43673,32 @@
       "historical_organisation": "MRCSB",
       "name": "A Razif B A Rashid",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer (Protection & Control)",
+      "verified_discipline": "Electrical equipment and protection/control",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated third-party role listing, corroborated by self-reported employer and electrical experience; current appointment not confirmed",
+      "evidence_summary": "The MRCSB employee listing attributes this title to Ir Abdul Razif Rashid. His public profile gives the fuller name and MRCSB employment plus electrical equipment maintenance/design experience. This is electrical protection/control, not established process I&C.",
+      "identity_match_basis": "Abdul Razif Abd Rashid is a compatible expansion of the queued name; both independent public pages identify the same refinery employer and electrical engineering context. Both queued corporate records have identical names and company.",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "a razif a rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+          "source_date": "",
+          "summary": "Public profile confirms fuller name, MRCSB and electrical equipment experience."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T18:58:49Z"
     },
     "razifrashid@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -43641,7 +43706,32 @@
       "historical_organisation": "MRCSB",
       "name": "A Razif B A Rashid",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer (Protection & Control)",
+      "verified_discipline": "Electrical equipment and protection/control",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated third-party role listing, corroborated by self-reported employer and electrical experience; current appointment not confirmed",
+      "evidence_summary": "The MRCSB employee listing attributes this title to Ir Abdul Razif Rashid. His public profile gives the fuller name and MRCSB employment plus electrical equipment maintenance/design experience. This is electrical protection/control, not established process I&C.",
+      "identity_match_basis": "Abdul Razif Abd Rashid is a compatible expansion of the queued name; both independent public pages identify the same refinery employer and electrical engineering context. Both queued corporate records have identical names and company.",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "a razif a rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+          "source_date": "",
+          "summary": "Public profile confirms fuller name, MRCSB and electrical equipment experience."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T18:58:49Z"
     },
     "razifsaat@petronas.com": {
       "historical_department": "GTR/PGB",
@@ -52060,7 +52150,10 @@
       "historical_organisation": "MRCSB",
       "name": "A Termizi B Salleh",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T18:58:49Z"
     },
     "tgazzizat@petronas.com": {
       "historical_department": "GPU/PGB",
@@ -56038,7 +56131,10 @@
       "historical_organisation": "PPMSB",
       "name": "Ahmad Zazruddin B M Fauzi",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T18:58:49Z"
     },
     "zazureen.abdaziz@petronas.com": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -56504,7 +56600,10 @@
       "historical_organisation": "MRCSB",
       "name": "Ahmad Zulhilmi B Ahmad Murshid",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T18:58:49Z"
     },
     "zulhilmi.zaid@dialogasia.com": {
       "historical_department": "Dialog",

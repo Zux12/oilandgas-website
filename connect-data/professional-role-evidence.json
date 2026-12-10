@@ -3157,9 +3157,87 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "scheduled-20261210T175930Z-operator14",
       "first_supported_at": "2026-12-10T17:59:30Z"
+    },
+    "razifrashid@petronas.com": {
+      "verified_role": "Principal Engineer (Protection & Control)",
+      "verified_discipline": "Electrical equipment and protection/control",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated third-party role listing, corroborated by self-reported employer and electrical experience; current appointment not confirmed",
+      "evidence_summary": "The MRCSB employee listing attributes this title to Ir Abdul Razif Rashid. His public profile gives the fuller name and MRCSB employment plus electrical equipment maintenance/design experience. This is electrical protection/control, not established process I&C.",
+      "identity_match_basis": "Abdul Razif Abd Rashid is a compatible expansion of the queued name; both independent public pages identify the same refinery employer and electrical engineering context. Both queued corporate records have identical names and company.",
+      "name": "A Razif B A Rashid",
+      "company": "MRCSB",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "a razif a rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+          "source_date": "",
+          "summary": "Public profile confirms fuller name, MRCSB and electrical equipment experience."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z"
+    },
+    "razifrashid@petronas.com.my": {
+      "verified_role": "Principal Engineer (Protection & Control)",
+      "verified_discipline": "Electrical equipment and protection/control",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated third-party role listing, corroborated by self-reported employer and electrical experience; current appointment not confirmed",
+      "evidence_summary": "The MRCSB employee listing attributes this title to Ir Abdul Razif Rashid. His public profile gives the fuller name and MRCSB employment plus electrical equipment maintenance/design experience. This is electrical protection/control, not established process I&C.",
+      "identity_match_basis": "Abdul Razif Abd Rashid is a compatible expansion of the queued name; both independent public pages identify the same refinery employer and electrical engineering context. Both queued corporate records have identical names and company.",
+      "name": "A Razif B A Rashid",
+      "company": "MRCSB",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "a razif a rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ir-abdul-razif-abd-rashid-82019136",
+          "source_date": "",
+          "summary": "Public profile confirms fuller name, MRCSB and electrical equipment experience."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z"
+    },
+    "nizam.mdyusof@petronas.com.my": {
+      "verified_role": "Mechanical Supervisor",
+      "verified_discipline": "Mechanical supervision",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party role listing; current employment not independently confirmed",
+      "evidence_summary": "The MRCSB employee directory lists Azrul Nizam Yusof as Mechanical Supervisor. A public profile for Azrul Nizam Md Yusof identifies the same refinery employer.",
+      "identity_match_basis": "Distinctive name including patronymic variant Md/M and matching MRCSB employer in the public profile and third-party listing.",
+      "name": "Azrul Nizam B M Yusof",
+      "company": "MRCSB",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T18:58:49Z",
+      "person_key": "azrul nizam m yusof|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T185849Z-refinery11",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/azrul-nizam-md-yusof-593906112",
+          "source_date": "",
+          "summary": "Public profile corroborates fuller name and MRCSB employment context."
+        }
+      ],
+      "first_supported_at": "2026-12-10T18:58:49Z"
     }
   },
-  "updated_at": "2026-12-10T17:59:30Z",
-  "total_people": 148,
-  "total_records": 157
+  "updated_at": "2026-12-10T18:58:49Z",
+  "total_people": 150,
+  "total_records": 160
 }
