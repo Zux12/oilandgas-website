@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-09",
+  "schema_version": 2,
+  "updated_at": "2026-12-10T02:03:12Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -46,7 +46,8 @@
       "verified_role_source": "https://otcs.isa.org/program",
       "verified_role_source_date": "2026-06-18",
       "role_verification_status": "Dated professional role supported by ISA programme",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "checked_at": "2026-12-09"
     },
     "wfurlow@isa.org": {
       "historical_department": "ISA-PETRONAS committee correspondence recipient (2023)",
@@ -84,7 +85,8 @@
       "verified_role_source": "https://www.isa.org/events-and-conferences/event-sponsorship",
       "verified_role_source_date": "2026",
       "role_verification_status": "Official ISA event listing documents professional function; not current status",
-      "classification": "Other Disciplines"
+      "classification": "Other Disciplines",
+      "checked_at": "2026-12-09"
     },
     "anas.daud@dwisolar.com.my": {
       "historical_department": "Dwisolar",
@@ -170,7 +172,8 @@
       "verified_role_source": "https://my.linkedin.com/in/ahmad-farith-ismail-47603a7a",
       "verified_role_source_date": "2026-12-09",
       "role_verification_status": "Employer and technical-commercial specialism supported by public LinkedIn profile",
-      "classification": "I&C-Related"
+      "classification": "I&C-Related",
+      "checked_at": "2026-12-09"
     },
     "m.asyraf@eniworks.com": {
       "historical_department": "Eniworks",
@@ -298,7 +301,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Nooraznita A Rashid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "raenyrazlee@petronas.com.my": {
       "historical_department": "GTCM/PD&T",
@@ -306,7 +312,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Raeny Razlee B Zohary",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "rosnani_jaapar@petronas.com.my": {
       "historical_department": "GTCM/PD&T",
@@ -330,7 +339,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Ariff Ariffin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, ICT Commercialization, PETRONAS (2024)",
+      "verified_discipline": "ICT commercialisation / digital technology",
+      "classification": "I&C-Related",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Official agenda records PETRONAS ICT commercial leadership.",
+      "identity_match_basis": "Mohd Ariff Ariffin matches M Ariff Ariffin and the existing mohdariff.ariffin email local part; PETRONAS employer and digital department agree.",
+      "verified_role_source": "https://www.tmone.com.my/event/energising-innovation-in-oil-gas/",
+      "verified_role_source_date": "2024-11-19",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "m ariff ariffin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "cheemeng.loo@petronas.com.my": {
       "historical_department": "DE-IS/DIGITAL",
@@ -338,7 +365,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Loo Chee Meng",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "jessie.khoh@petronas.com.my": {
       "historical_department": "EDX-PCC/DIGITAL",
@@ -370,7 +400,10 @@
       "historical_organisation": "PETRONAS Group Digital",
       "name": "Amir Aminuddin Azland Azaluddin",
       "company": "PETRONAS Group Digital",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "mtermidzi.mahmo@petronas.com.my": {
       "historical_department": "ED-DEL/DIGITAL",
@@ -378,7 +411,10 @@
       "historical_organisation": "PETRONAS Group Digital",
       "name": "M Termidzi Mahmod",
       "company": "PETRONAS Group Digital",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "sudesh.padmanathan@petronas.com.my": {
       "historical_department": "EXT/DIGITAL",
@@ -386,7 +422,10 @@
       "historical_organisation": "PETRONAS Group Digital",
       "name": "Sudesh Padmanathan",
       "company": "PETRONAS Group Digital",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "sitinurshahidah.zama@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -1848,7 +1887,9 @@
       "historical_organisation": "PETRONAS historical",
       "name": "ahmad khanifar",
       "company": "PETRONAS historical",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "ahmad_aj@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -2271,7 +2312,9 @@
       "historical_organisation": "Emerson",
       "name": "ahmadlutpi ibrahim",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "ahmadmahmud_msidek@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -2437,7 +2480,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "ahmadradzuri",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "ahmadramzi_adam@petronas.com": {
       "historical_department": "SPV/PCGB",
@@ -3449,7 +3494,10 @@
       "name": "Aizat Farhan Rohizat",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "aizatfarhan.rohizat@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -3458,7 +3506,10 @@
       "name": "Aizat Farhan Rohizat",
       "company": "PETRONAS",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "aizatfikri.salleh@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -3748,7 +3799,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "alaqsa malek",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "alatif_mohamed@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -3946,7 +3999,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "alif aaziz",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "alif.faisalabdullah@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -4245,7 +4300,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Alzakri B Ekhwan - Ir",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Group Technical Authority and Custodian, Static Unfired, PETRONAS (2024)",
+      "verified_discipline": "Static equipment / mechanical engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Keynote: static equipment authority.",
+      "identity_match_basis": "Alzakri Bin Ekhwan matches Alzakri B Ekhwan; Ir honorific and PETRONAS employer agree.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "alzakri ekhwan|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "alzakri@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -4253,7 +4326,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Alzakri B Ekhwan - Ir",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Group Technical Authority and Custodian, Static Unfired, PETRONAS (2024)",
+      "verified_discipline": "Static equipment / mechanical engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Keynote: static equipment authority.",
+      "identity_match_basis": "Alzakri Bin Ekhwan matches Alzakri B Ekhwan; Ir honorific and PETRONAS employer agree.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "alzakri ekhwan|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "amaleena.hasshi@petronas.com.my": {
       "historical_department": "IAD/PGB",
@@ -4419,7 +4510,9 @@
       "historical_organisation": "Emerson",
       "name": "amerul amiruddin",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "amiefatiha_adnan@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -4469,7 +4562,10 @@
       "name": "Aminuddin B Noh",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "aminuddin_noh@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -4478,7 +4574,10 @@
       "name": "Aminuddin B Noh",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "aminudin_ahamed@petronas.com.my": {
       "historical_department": "GHSSE/PETH",
@@ -4995,7 +5094,9 @@
       "historical_organisation": "Yokogawa",
       "name": "amos ho",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "amran_osman@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -5219,7 +5320,9 @@
       "historical_organisation": "Yokogawa",
       "name": "andrew pinelli",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "andrew.wong@pli-petronas.com": {
       "historical_department": "Andrew",
@@ -5442,7 +5545,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "anita j",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "anizah.jaafar@my.abb.com": {
       "historical_department": "Unspecified",
@@ -5633,7 +5738,8 @@
       "verified_role_source": "https://www.linkedin.com/posts/vectorinfotechsdnbhd_vector-infotech-participation-in-the-petronas-activity-7132991087320698881-cVdK",
       "verified_role_source_date": "2023-11-21",
       "role_verification_status": "Historical role documented in 2023 event report",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "checked_at": "2026-12-09"
     },
     "anuaral@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -6397,7 +6503,9 @@
       "historical_organisation": "IndianOil Petronas",
       "name": "arunavasasmal",
       "company": "IndianOil Petronas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "arutyunova@petronas.com.my": {
       "historical_department": "S&C/Upstream",
@@ -7009,7 +7117,9 @@
       "historical_organisation": "Emerson",
       "name": "atul mistry",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "audrey.low@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -7103,7 +7213,9 @@
       "historical_organisation": "TMS Sales",
       "name": "ayassan",
       "company": "TMS Sales",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "ayatollah@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -7626,7 +7738,9 @@
       "historical_organisation": "Sanggul Emas",
       "name": "azim",
       "company": "Sanggul Emas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "azimah_arshad@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -7778,7 +7892,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "azizinasir",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "azizot@petronas.com.my": {
       "historical_department": "SVP G&P/GAS",
@@ -8434,7 +8550,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Azmi B Hashim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer, Instrumentation & Control, MRCSB (2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: senior instrumentation engineer.",
+      "identity_match_basis": "Azmi Hashim matches Azmi B Hashim after removing the patronymic abbreviation; PETRONAS group affiliation and instrumentation context corroborate the match.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "azmi hashim|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "azmihh@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -8442,7 +8576,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Azmi B Hashim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer, Instrumentation & Control, MRCSB (2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: senior instrumentation engineer.",
+      "identity_match_basis": "Azmi Hashim matches Azmi B Hashim after removing the patronymic abbreviation; PETRONAS group affiliation and instrumentation context corroborate the match.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "azmi hashim|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "azmil.aris@petronas.com.my": {
       "historical_department": "AIM/MRCSB",
@@ -9860,7 +10012,9 @@
       "historical_organisation": "LC Tech Engineering",
       "name": "bp chen",
       "company": "LC Tech Engineering",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "brandon.bromberek@emerson.com": {
       "historical_department": "Emerson",
@@ -9898,13 +10052,17 @@
       "historical_organisation": "TeraComm",
       "name": "bsicotte",
       "company": "TeraComm",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "btreadway@tmssales.com": {
       "historical_organisation": "TMS Sales",
       "name": "btreadway",
       "company": "TMS Sales",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "budimawardi@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -9958,7 +10116,9 @@
       "historical_organisation": "TeraComm",
       "name": "camcyr",
       "company": "TeraComm",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "camillus.jainal@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -10044,13 +10204,17 @@
       "historical_organisation": "TeraComm",
       "name": "ccyr",
       "company": "TeraComm",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "cdavis@tmssales.com": {
       "historical_organisation": "TMS Sales",
       "name": "cdavis",
       "company": "TMS Sales",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "cecelia_lakai@petronas.com": {
       "historical_department": "SKA/Upstream",
@@ -10266,7 +10430,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Loo Chee Meng",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "cheengkumrizal@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -10616,13 +10783,17 @@
       "historical_organisation": "TAE Technologies Sales Representatives",
       "name": "chris henson",
       "company": "TAE Technologies Sales Representatives",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "chris.vanasten@yokogawa.com": {
       "historical_organisation": "Yokogawa",
       "name": "chris vanasten",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "chris.wong@petronas.com.my": {
       "historical_department": "DE-SWE/DIGITAL",
@@ -10748,7 +10919,9 @@
       "historical_organisation": "ELSO Technologies",
       "name": "clementlau",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "clementlow.fuxing@petronas.com.my": {
       "historical_department": "DS/DIGITAL",
@@ -10810,7 +10983,9 @@
       "historical_organisation": "Yokogawa",
       "name": "coty harrison",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "crajalin@aet-tankers.com": {
       "historical_department": "Unspecified",
@@ -10864,13 +11039,17 @@
       "historical_organisation": "SMA Inc.",
       "name": "culmer",
       "company": "SMA Inc.",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "cwchong@elsotech.com": {
       "historical_organisation": "ELSO Technologies",
       "name": "cwchong",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "cwkhairiah@petronas.com": {
       "historical_department": "TSD/MTBE",
@@ -10956,7 +11135,9 @@
       "historical_organisation": "Yokogawa",
       "name": "daniel ortman",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "dannel.buyong@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -11027,7 +11208,9 @@
       "historical_organisation": "TEC-REP",
       "name": "dave martens",
       "company": "TEC-REP",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "davidhaward.gree@petronas.com": {
       "historical_department": "SKA/Upstream",
@@ -11105,7 +11288,9 @@
       "historical_organisation": "Tritek Solutions",
       "name": "deanshipman",
       "company": "Tritek Solutions",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "debasis.das@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -11292,7 +11477,25 @@
       "name": "Divakaran Shanmugam",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "verified_role": "Principal, Instrument/Control, MRCSB (2022)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Attendee caption identifies an instrumentation/control principal.",
+      "identity_match_basis": "Exact full name Divakaran Shanmugam and Malaysian Refining Company employer match the existing MRCSB records.",
+      "verified_role_source": "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/",
+      "verified_role_source_date": "2022-11-15",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "divakaran shanmugam|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "divakar@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -11301,7 +11504,25 @@
       "name": "Divakaran Shanmugam",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "verified_role": "Principal, Instrument/Control, MRCSB (2022)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Attendee caption identifies an instrumentation/control principal.",
+      "identity_match_basis": "Exact full name Divakaran Shanmugam and Malaysian Refining Company employer match the existing MRCSB records.",
+      "verified_role_source": "https://nipt.ru/en/news/nipt-na-mezhdunarodnoj-neftegazovoj-vystavke-i-konferenczii-adipec-2022/",
+      "verified_role_source_date": "2022-11-15",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "divakaran shanmugam|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "diyaldin.binandika@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -11339,7 +11560,9 @@
       "historical_organisation": "Ward/Davis Associates",
       "name": "dlorelli",
       "company": "Ward/Davis Associates",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "domenico.ciaglia@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -11369,7 +11592,9 @@
       "historical_organisation": "Measure-Inst",
       "name": "drandolph",
       "company": "Measure-Inst",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "drhah.eyeclinic@gmail.com": {
       "historical_department": "Unspecified",
@@ -11399,7 +11624,9 @@
       "historical_organisation": "SMA Inc.",
       "name": "dshipley",
       "company": "SMA Inc.",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "duali.munsin@petronas.com": {
       "historical_department": "MAINT/PC Methanol",
@@ -11977,7 +12204,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "eric soo",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "eric_siew@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -12695,7 +12924,9 @@
       "historical_organisation": "PETRONAS",
       "name": "fairiz rahim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "fairos@petronas.com.my": {
       "historical_department": "GPU/PGB",
@@ -13573,7 +13804,9 @@
       "historical_organisation": "PETRONAS Carigali",
       "name": "fallah mohamed",
       "company": "PETRONAS Carigali",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "famin.razak@petronas.com": {
       "historical_department": "GPU/PGB",
@@ -14003,7 +14236,8 @@
       "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
       "verified_role_source_date": "2023-06-19",
       "role_verification_status": "Historical role supported; instrument specialty remains user-classified",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "checked_at": "2026-12-09"
     },
     "farhan.mfoad@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -14569,7 +14803,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "faten fuad",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "fathiaf.agusalim@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -15005,7 +15241,10 @@
       "verified_role_source": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
       "verified_role_source_date": "2023-06",
       "role_verification_status": "Historical role corroborated by institutional LinkedIn post",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory",
+      "checked_at": "2026-12-09"
     },
     "feizal@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -15019,7 +15258,8 @@
       "verified_role_source": "https://www.linkedin.com/posts/national-metrology-institute-of-malaysia_sirim-nmim-petronas-activity-7075485612539064322-zD3B",
       "verified_role_source_date": "2023-06",
       "role_verification_status": "Historical role corroborated by institutional LinkedIn post",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "checked_at": "2026-12-09"
     },
     "fengjie.tan@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -15233,7 +15473,9 @@
       "historical_organisation": "PETRONAS",
       "name": "firdaus kamilrudin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "firdaus_mamat@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -16415,7 +16657,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "haikal lokman",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "hailmi@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -16597,7 +16841,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "hajar mdramly",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "hajar_tajuddin@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -17163,7 +17409,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "hanisah ahmadfuad",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "hanisah.ibrahim@petronas.com": {
       "historical_department": "MPM/Upstream",
@@ -17449,7 +17697,9 @@
       "historical_organisation": "OEG",
       "name": "harris saleh",
       "company": "OEG",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "harris_ars@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -17823,7 +18073,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "hasnizam hassan",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "hasnol_hady@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -19173,7 +19425,9 @@
       "historical_organisation": "Emerson",
       "name": "husaini mohamedhasan",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "husaini.rasid@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -20091,7 +20345,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "irwantarmizi",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "irzamir.ismail@petronas.com": {
       "historical_department": "DE-ERP/DIGITAL",
@@ -20225,7 +20481,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "ismail mhassan",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "ismail.runggai@petronas.com.my": {
       "historical_department": "COE/Upstream",
@@ -21207,7 +21465,9 @@
       "historical_organisation": "HGA New England",
       "name": "jason",
       "company": "HGA New England",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jastin.ahmadtarmizi@petronas.com": {
       "historical_department": "DX-DAD/DIGITAL",
@@ -21277,7 +21537,9 @@
       "historical_organisation": "SMA Inc.",
       "name": "jcampione",
       "company": "SMA Inc.",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jeevaneswary.m@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -21467,7 +21729,9 @@
       "historical_organisation": "Yokogawa",
       "name": "jerry huang",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jerry.seetoh@mahkotamedical.com": {
       "historical_department": "Unspecified",
@@ -21545,13 +21809,17 @@
       "historical_organisation": "Yokogawa",
       "name": "jev malcevs",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jgwinn@meas-inst.com": {
       "historical_organisation": "Measure-Inst",
       "name": "jgwinn",
       "company": "Measure-Inst",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jia.guo@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -21581,7 +21849,9 @@
       "historical_organisation": "Milton Roy",
       "name": "jimmy teo",
       "company": "Milton Roy",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jimmy_mali@petronas.com": {
       "historical_department": "OLEF/PC OLEF",
@@ -21731,7 +22001,9 @@
       "historical_organisation": "OEG",
       "name": "john aw",
       "company": "OEG",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "jonathan_juni@petronas.com": {
       "historical_department": "PFLNG/GAS",
@@ -21785,7 +22057,9 @@
       "historical_organisation": "Yokogawa",
       "name": "jose benitez",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "joseph_edwin@petronas.com.my": {
       "historical_department": "GSC/PETH",
@@ -22719,7 +22993,9 @@
       "historical_organisation": "Emerson",
       "name": "khairil a",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "khairilasraf.amat@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -22813,7 +23089,8 @@
       "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
       "verified_role_source_date": "2023-06-19",
       "role_verification_status": "Historical Executive designation supported; exact technical position unconfirmed",
-      "classification": "Core I&C"
+      "classification": "Core I&C",
+      "checked_at": "2026-12-09"
     },
     "khairuddin.ismail@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -23155,7 +23432,9 @@
       "historical_organisation": "Emerson",
       "name": "khairulnizam ibrahim",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "khairulnizam_mzaini@petronas.com.my": {
       "historical_department": "COE/Upstream",
@@ -23609,7 +23888,9 @@
       "historical_organisation": "Yokogawa",
       "name": "kl tey",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "kmtan@phoenixcontact.com.my": {
       "historical_department": "not specified in import",
@@ -23719,7 +24000,9 @@
       "historical_organisation": "YZ Systems",
       "name": "kris kimmel",
       "company": "YZ Systems",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "kuadriazhan_kumohama@petronas.com": {
       "historical_department": "TSD/PCFKSB",
@@ -24021,7 +24304,9 @@
       "historical_organisation": "Yokogawa",
       "name": "lee thomas",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "lee.yeefern@petronas.com.my": {
       "historical_department": "LEGAL/PETH",
@@ -24891,7 +25176,9 @@
       "historical_organisation": "PETRONAS historical",
       "name": "madwim mahamud",
       "company": "PETRONAS historical",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "madzim.jafri@petronas.com": {
       "historical_department": "PFLNG/GAS",
@@ -24905,7 +25192,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "madzril abdrazak",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "madzril_arazak@petronas.com": {
       "historical_department": "ENG/PPMSB",
@@ -25183,7 +25472,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "maisarah fuad",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "maisarah.mustafa@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -25229,7 +25520,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "maizat abdrahman",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "maizat.abdrahman@petronas.com.my": {
       "historical_department": "GTCM/PD&T",
@@ -26467,7 +26760,9 @@
       "historical_organisation": "Yokogawa",
       "name": "matt remmes",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "matteus.narang@petronas.com.my": {
       "historical_department": "SKA/Upstream",
@@ -27249,7 +27544,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "mfahmi ahamid",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mfahmi.rosnanrosnani@petronas.com": {
       "historical_department": "Unspecified",
@@ -29991,7 +30288,9 @@
       "historical_organisation": "PETRONAS",
       "name": "mohamadjamalu jamal",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mohamadkasim.tawil@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -30109,7 +30408,9 @@
       "historical_organisation": "Emerson",
       "name": "mohamadzaid zaini",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mohamadzaidi.mohamad@petronas.com": {
       "historical_department": "ENG/MRCSB",
@@ -30171,7 +30472,9 @@
       "historical_organisation": "OEG",
       "name": "mohammad yeo",
       "company": "OEG",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mohammadfahmy.saub@emerson.com": {
       "historical_department": "Emerson",
@@ -30361,7 +30664,9 @@
       "historical_organisation": "Emerson",
       "name": "mohdhalme ahmad",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mohdharisal@petronas.com": {
       "historical_department": "OPERATIONS/PRPC",
@@ -30519,7 +30824,9 @@
       "historical_organisation": "Emerson",
       "name": "mohdshazwan daud",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mohdtaufik@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -30583,7 +30890,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Zurix B Mohamed - Ir Dr",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Custodian Engineer (Instrumentation & Control)",
+      "verified_discipline": "Instrumentation and control",
+      "classification": "Core I&C",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "Speaker: instrumentation custodian.",
+      "identity_match_basis": "The speaker name matches M Zurix B Mohamed after removing titles and the patronymic particle. MRCSB is consistent with the existing PETRONAS record; no current employment claim is made.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "m zurix mohamed|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "mohdzurix@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -30591,7 +30916,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Zurix B Mohamed - Ir Dr",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Custodian Engineer (Instrumentation & Control)",
+      "verified_discipline": "Instrumentation and control",
+      "classification": "Core I&C",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "Speaker: instrumentation custodian.",
+      "identity_match_basis": "The speaker name matches M Zurix B Mohamed after removing titles and the patronymic particle. MRCSB is consistent with the existing PETRONAS record; no current employment claim is made.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "m zurix mohamed|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "mohsein@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -30925,7 +31268,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "mridzuan salleh",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "mrizal.mamat@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -33349,7 +33694,25 @@
       "historical_organisation": "MRCSB",
       "name": "Najah Bt M Jamal",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer, MRCSB (2024)",
+      "verified_discipline": "Engineering (specialty unspecified)",
+      "classification": "Needs role verification",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: senior engineering appointment.",
+      "identity_match_basis": "Najah Mohd Jamal is consistent with Najah Bt M Jamal and the same MRCSB employer; abbreviated patronymic is normalized.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "najah m jamal|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "naji.zuhdi@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -33427,7 +33790,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "nanthe muthusamy",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "nanthini.yanamsekara@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -35219,7 +35584,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Nooraznita A Rashid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "noorazwin.abdwahab@petronas.com.my": {
       "historical_department": "EXT/PET-ICT",
@@ -36651,7 +37019,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Norhisyam B Awang",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "TP Principal (Static Unfired)",
+      "verified_discipline": "Static unfired equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "Speaker: static equipment principal.",
+      "identity_match_basis": "The source matches M Norhisyam B Awang and PETRONAS. The Awang name component distinguishes this contact from the separate Norhisyam Mat records; no identity is inferred from an email pattern.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "m norhisyam awang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "norhisyam@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -36659,7 +37045,25 @@
       "historical_organisation": "PETRONAS",
       "name": "M Norhisyam B Awang",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "TP Principal (Static Unfired)",
+      "verified_discipline": "Static unfired equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "Speaker: static equipment principal.",
+      "identity_match_basis": "The source matches M Norhisyam B Awang and PETRONAS. The Awang name component distinguishes this contact from the separate Norhisyam Mat records; no identity is inferred from an email pattern.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "m norhisyam awang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "norhisyammat@petronas.com": {
       "historical_department": "OPERATIONS/PRPC",
@@ -38097,7 +38501,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "nuremelina ahs",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "nurezdiani@petronas.com.my": {
       "historical_department": "HRM/PETH",
@@ -39079,7 +39485,9 @@
       "historical_organisation": "Sanggul Emas",
       "name": "nurulamalina",
       "company": "Sanggul Emas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "nurulamanina.mtaim@petronas.com.my": {
       "historical_department": "OEf/MRCSB",
@@ -39853,7 +40261,9 @@
       "historical_organisation": "ELSO Technologies",
       "name": "pengseng",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "penguang_nyanggau@petronas.com.my": {
       "historical_department": "MLNG/GNE",
@@ -40099,7 +40509,9 @@
       "historical_organisation": "IndianOil Petronas",
       "name": "prithwishchaudhuri",
       "company": "IndianOil Petronas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "puegiokchu@petronas.com": {
       "historical_department": "ED-PM/DIGITAL",
@@ -40459,13 +40871,18 @@
       "historical_organisation": "PETRONAS",
       "name": "Raeny Razlee B Zohary - Ts.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T02:00:27Z"
     },
     "rafe.ramli@petronas.com": {
       "historical_organisation": "PETRONAS",
       "name": "rafe ramli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "rafendie_cmatyaman@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -41191,7 +41608,9 @@
       "historical_organisation": "PETRONAS historical",
       "name": "razakw",
       "company": "PETRONAS historical",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "razali_majid@petronas.com.my": {
       "historical_department": "ENG/PPMSB",
@@ -41813,7 +42232,9 @@
       "historical_organisation": "TAE Technologies Sales Representatives",
       "name": "robert labombard",
       "company": "TAE Technologies Sales Representatives",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "robertking@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -41971,7 +42392,9 @@
       "historical_organisation": "TEC-REP",
       "name": "ron kleinschmidt",
       "company": "TEC-REP",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "rondham@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -42161,7 +42584,9 @@
       "historical_organisation": "PETRONAS historical domain",
       "name": "rosilin logihad",
       "company": "PETRONAS historical domain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "roslan.abdrahma@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -43471,7 +43896,9 @@
       "historical_organisation": "ELSO Technologies",
       "name": "sales02",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "salha_ahmaddahlan@petronas.com.my": {
       "historical_department": "HR/KLCCPH",
@@ -44181,7 +44608,9 @@
       "historical_organisation": "OEG",
       "name": "selvi",
       "company": "OEG",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "sengkiat.ong@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -44491,7 +44920,9 @@
       "historical_organisation": "PETRONAS",
       "name": "shahirawafa",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "shahma@petronas.com.my": {
       "historical_department": "GCEO/KLCCH",
@@ -45105,7 +45536,9 @@
       "historical_organisation": "PETRONAS",
       "name": "shalina s",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "shalita_aman@petronas.com": {
       "historical_department": "MPM/Upstream",
@@ -45489,7 +45922,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Sharul B A Rashid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Technical Excellence; Custodian, Instrumentation and Control, PETRONAS (2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: technical excellence leader.",
+      "identity_match_basis": "Sharul A Rashid matches Sharul B A Rashid after removing the patronymic abbreviation; both records identify PETRONAS GTS.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "sharul a rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "sharul@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -45497,7 +45948,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Sharul B A Rashid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Technical Excellence; Custodian, Instrumentation and Control, PETRONAS (2024)",
+      "verified_discipline": "Instrumentation and Control",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: technical excellence leader.",
+      "identity_match_basis": "Sharul A Rashid matches Sharul B A Rashid after removing the patronymic abbreviation; both records identify PETRONAS GTS.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "sharul a rashid|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "sharulniza@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -46039,7 +46508,9 @@
       "historical_organisation": "Emerson",
       "name": "shukor agil",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "shukor_mahat@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -46189,7 +46660,9 @@
       "historical_organisation": "OEG",
       "name": "sirinrat jantakan",
       "company": "OEG",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "sirwan@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -46915,7 +47388,9 @@
       "historical_organisation": "ELSO Technologies",
       "name": "stephen",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "stephenlangie.bansa@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -47697,7 +48172,9 @@
       "historical_organisation": "ELSO Technologies",
       "name": "suzana",
       "company": "ELSO Technologies",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "suzanaahmad@petronas.com": {
       "historical_department": "MTCE/PCEPE",
@@ -48927,7 +49404,9 @@
       "historical_organisation": "Shell",
       "name": "t mikalsen",
       "company": "Shell",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "taariq_hamid@petronas.com.my": {
       "historical_department": "IVA/Upstream",
@@ -49221,7 +49700,9 @@
       "historical_organisation": "Emerson",
       "name": "tariq habib",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "tariqashra@petronas.com.my": {
       "historical_department": "RBD/PDB",
@@ -49675,7 +50156,9 @@
       "historical_organisation": "TeraComm",
       "name": "tmahoney",
       "company": "TeraComm",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "tohcs@sumisaujana.com": {
       "historical_department": "Unspecified",
@@ -49777,7 +50260,9 @@
       "historical_organisation": "TMS Sales",
       "name": "twilkins",
       "company": "TMS Sales",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "tyee_fong@petronas.com.my": {
       "historical_department": "SKA/Upstream",
@@ -50439,7 +50924,9 @@
       "historical_organisation": "Emerson",
       "name": "wanainoljefri wanabdkhalid",
       "company": "Emerson",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "wanamni@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -51589,7 +52076,9 @@
       "historical_organisation": "Sanggul Emas",
       "name": "yinwong",
       "company": "Sanggul Emas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "yipch@petronas.com": {
       "historical_department": "DE-IS/DIGITAL",
@@ -51987,7 +52476,9 @@
       "historical_organisation": "Yokogawa",
       "name": "yusuf chitalwala",
       "company": "Yokogawa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory"
     },
     "yusuf.ibrahim@petronas.com": {
       "historical_department": "DX-PORTFOLIO/DIGITAL",
@@ -53899,13 +54390,51 @@
       "historical_organisation": "MRCSB",
       "name": "Zulkarnain B Mokhtar - Ts.",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Staff Engineer (Measurement), MRCSB (2024)",
+      "verified_discipline": "Measurement / instrumentation",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: measurement engineer.",
+      "identity_match_basis": "Matching Zulkarnain B Mokhtar name, professional honorific and MRCSB employer in existing record and organiser biography.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "zulkarnain mokhtar|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "zulkarnain_mokhtar@petronas.com.my": {
       "historical_organisation": "MRCSB",
       "name": "Ts. Zulkarnain B. Mokhtar",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "historical_department": "Historical source contact",
+      "historical_department_source": "existing_collected_directory",
+      "verified_role": "Staff Engineer (Measurement), MRCSB (2024)",
+      "verified_discipline": "Measurement / instrumentation",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical role supported by dated primary source; current role unconfirmed",
+      "evidence_summary": "Speaker: measurement engineer.",
+      "identity_match_basis": "Matching Zulkarnain B Mokhtar name, professional honorific and MRCSB employer in existing record and organiser biography.",
+      "verified_role_source": "https://mediacomz.com/events/5th-tank-and-terminal-tech-asia-2024/",
+      "verified_role_source_date": "2024-10-01",
+      "checked_at": "2026-12-10T02:00:27Z",
+      "person_key": "zulkarnain mokhtar|petronas",
+      "prior_classification": "Core I&C",
+      "classification_changed": false,
+      "researcher": "interactive_web_research",
+      "research_run_id": "initial-20261210",
+      "first_supported_at": "2026-12-10T02:00:27Z",
+      "last_professional_researched_at": "2026-12-10T02:00:27Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T02:00:27Z"
     },
     "zulkeffly@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -54491,191 +55020,285 @@
     },
     "ulrich.schmitz@shell.com": {
       "name": "Ulrich Schmitz",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "rodney.k.bane@exxonmobil.com": {
       "name": "Rodney K. Bane",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "chris.horan@exxonmobil.com": {
       "name": "Chris Horan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "bob.i.botto@exxonmobil.com": {
       "name": "Robert I. Botto",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "aqilah_amir@petronas.com": {
       "name": "Aqilah Amir Jamalullail",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "ongsweekeong@petronas.com": {
       "name": "Ong Swee Keong",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "tmsyazwan@petronas.com": {
       "name": "Tengku Mohd Syazwan Tengku Hassan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "detchaii@pttep.com": {
       "name": "Detchai Ittharat",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "phalaphoomt@pttep.com": {
       "name": "Phalaphoom Thamniyom",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "suphawicht@pttep.com": {
       "name": "Suphawich Thanudamrong",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "krongraths@pttep.com": {
       "name": "Krongrath Suwannasri",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "phakhachonh@pttep.com": {
       "name": "Phakhachon Hoonsuwan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "wisitp@pttep.com": {
       "name": "Wisit Promrak",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "seehapolu@pttep.com": {
       "name": "Seehapol Utitsan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "vitoon@pttep.com": {
       "name": "Vitoon Chaisomboonpan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "helges@pttep.com": {
       "name": "Helge Ivar Sognnes",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "christopherk@pttep.com": {
       "name": "Chris K. Morley",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "orapanli@pttep.com": {
       "name": "Orapan Limpornpipat",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "kanjanak@pttep.com": {
       "name": "Kanjana Krisadasima",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "suwitp@pttep.com": {
       "name": "Suwit Pabchanda",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "puntirah@pttep.com": {
       "name": "Puntira Henglai",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PTTEP",
+      "historical_organisation": "PTTEP"
     },
     "mnazmi.mizan@petronas.com": {
       "name": "M Nazmi Mizan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "INSTEP / PETRONAS",
+      "historical_organisation": "INSTEP / PETRONAS"
     },
     "hasif.sheikhali@petronas.com.my": {
       "name": "Hasif Sheikh Ali",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "yusuf.hussain@petronas.com": {
       "name": "Ahmad Yusuf Hussain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "yusuf.hussain@petronas.com.my": {
       "name": "Ahmad Yusuf Hussain",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "mnaim.abu@petronas.com.my": {
       "name": "M Naim Abu",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "sitisuhaili.shuib@petronas.com": {
       "name": "Siti Suhaili Shuib",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "nornishaathirah.azmi@petronas.com": {
       "name": "Nor Nisha Athirah Binti Azmi",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "nurulaliadiyana.alias@petronas.com": {
       "name": "Nurul Alia Diyana Binti Alias",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "suhaili.hamahmuding@petronas.com.my": {
       "name": "Suhaili Hamah Muding-Muhamad",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "sitiaishahaina.ahma@petronas.com.my": {
       "name": "Siti Aishah Aina Binti Ahmad Shafri",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "fadhilaizad.ismail@prefchem.com.my": {
       "name": "Fadhil Aizad Ismail",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PRefChem",
+      "historical_organisation": "PRefChem"
     },
     "chan.kokmeng@petronas.com": {
       "name": "Dr Chan Kok Meng",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "riaz.khan@petronas.com": {
       "name": "Riaz Khan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "riduan_shariff@petronas.com": {
       "name": "Mohd Riduan Mohd Shariff",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "hamzali_azizan@petronas.com": {
       "name": "Hamzali Azizan",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "PETRONAS",
+      "historical_organisation": "PETRONAS"
     },
     "nathan.markham@exxonmobil.com": {
       "name": "Nathan Markham",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "kelly.k.keim@exxonmobil.com": {
       "name": "Kelly K. Keim",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "scott.w.ostrowski@exxonmobil.com": {
       "name": "Scott W. Ostrowski",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "ExxonMobil",
+      "historical_organisation": "ExxonMobil"
     },
     "omer.alpak@shell.com": {
       "name": "Faruk O. Alpak",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "jonathan.w.smith@shell.com": {
       "name": "Jonathan W. N. Smith",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "wim.mulder@shell.com": {
       "name": "W. A. Mulder",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "michael.golombok@shell.com": {
       "name": "M. Golombok",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "m.ueda@shell.com": {
       "name": "Mao Ueda",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "Shell",
+      "historical_organisation": "Shell"
     },
     "wanadrisyafi.wanmah@petronas.com": {
       "name": "Wan Adri Syafi Wan Mahadi",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "INSTEP / PETRONAS",
+      "historical_organisation": "INSTEP / PETRONAS"
     },
     "musliha.mustafa@petronas.com.my": {
       "name": "Musliha Mustafa",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "INSTEP / PETRONAS",
+      "historical_organisation": "INSTEP / PETRONAS"
     },
     "mohamadnazri.zawawi@petronas.com.my": {
       "name": "Mohamad Nazri Zawawi",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "company": "INSTEP / PETRONAS",
+      "historical_organisation": "INSTEP / PETRONAS"
     },
     "fawnizu@utp.edu.my": {
       "historical_organisation": "Universiti Teknologi PETRONAS",
