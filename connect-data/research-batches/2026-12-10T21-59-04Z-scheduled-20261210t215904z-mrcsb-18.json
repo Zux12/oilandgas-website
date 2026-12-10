@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261210t215904z-mrcsb-18",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-10T21:59:04Z",
+  "records": [
+    {
+      "email": "izzudin.zainalrosli@petronas.com.my",
+      "name": "M Izzudin B Zainal Rosli",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened names with PETRONAS and refinery terms returned no matching role."
+    },
+    {
+      "email": "mjamalludin.johar@petronas.com.my",
+      "name": "M Jamalludin Johar",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "PETRONAS, Melaka refinery and engineer searches returned no matching person and title."
+    },
+    {
+      "email": "mjamaludin.norazmi@petronas.com.my",
+      "name": "M Jamaludin Norazmi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and Melaka name searches returned no relevant professional identity."
+    },
+    {
+      "email": "kairuddin_abdullah@petronas.com.my",
+      "name": "M Kairuddin B Abdullah",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS Melaka and refinery variants did not establish a matching appointment."
+    },
+    {
+      "email": "mkhairil.awang@petronas.com.my",
+      "name": "M Khairil Awang",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "PETRONAS Melaka, refinery and PPMSB variants yielded no reliable matching profile."
+    },
+    {
+      "email": "khairoolnizam@petronas.com",
+      "name": "M Khairoolnizam B Ahmad Latib",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/k-20"
+      ],
+      "notes": "A shortened-name LinkedIn directory result lacked an employer/title; direct access failed. Alternate employer and name searches did not corroborate a role."
+    },
+    {
+      "email": "khairoolnizam@petronas.com.my",
+      "name": "M Khairoolnizam B Ahmad Latib",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/k-20"
+      ],
+      "notes": "Shared unresolved research for same queued name and corporate context; alias identity not independently confirmed.",
+      "shared_research_with": "khairoolnizam@petronas.com"
+    },
+    {
+      "email": "khairouladzree@petronas.com",
+      "name": "M Khairouladzree B M Noah",
+      "company": "PPMSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib"
+      ],
+      "notes": "Inspected the queued role lead directly; exact name and Melaka refinery context match. Technical specialty remains unclear.",
+      "evidence": {
+        "verified_role": "Executive (MRCSB Plant 1 HSE campaign, 2023)",
+        "verified_discipline": "Technical specialty not established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+        "verified_role_source_date": "2023-06-19",
+        "role_verification_status": "Historical event account; current employment not reconfirmed",
+        "evidence_summary": "The contractor's account of a June 2023 refinery safety campaign explicitly identifies the individual as Executive and describes his safety briefing contribution.",
+        "identity_match_basis": "Exact name including patronymic in an MRCSB Plant 1 event at the PETRONAS Melaka refinery; consistent with queued PPMSB refinery context and existing alias source."
+      }
+    },
+    {
+      "email": "khairul_yazid@petronas.com.my",
+      "name": "M Khairul B Abu Yazid",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and MRCSB name variants yielded no reliable role match."
+    },
+    {
+      "email": "lukman_alhakim@petronas.com",
+      "name": "M Lukman Al Hakim B Muhammad - Ir. Ts.",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "https://people.bayt.com/muhammad-lukman-al-hakim-muhammad-82834878/",
+        "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188"
+      ],
+      "notes": "IEM PDF page 2 visually checked; full-name career profile corroborates the historical role. Retained the dated institutional role rather than claiming current employment.",
+      "evidence": {
+        "verified_role": "Instrument and Control Specialist, PETRONAS (2025)",
+        "verified_discipline": "Instrumentation, process control and automation",
+        "classification": "Core I&C",
+        "verified_role_source": "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "verified_role_source_date": "2025-08-16",
+        "role_verification_status": "Historical IEM speaker biography; current employment not reconfirmed",
+        "evidence_summary": "IEM's August 2025 webinar biography identifies the speaker as PETRONAS instrumentation and control specialist and describes control and safety system experience. Public professional profile lists later Aramco affiliation.",
+        "identity_match_basis": "Full name and professional credentials align with public career profile documenting MRCSB and Sungai Udang I&C roles; IEM biography matches specialty and PETRONAS context.",
+        "secondary_sources": [
+          {
+            "url": "https://people.bayt.com/muhammad-lukman-al-hakim-muhammad-82834878/",
+            "source_date": "",
+            "summary": "Self-reported full name and MRCSB instrumentation career history."
+          },
+          {
+            "url": "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188",
+            "source_date": "",
+            "summary": "Public profile lists PETRONAS Melaka Energy Park experience and Aramco affiliation."
+          }
+        ]
+      }
+    },
+    {
+      "email": "mluqman.mohama@petronas.com.my",
+      "name": "M Luqman Mohamad",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/luqmanmohd",
+        "https://www.signalhire.com/profiles/mohd-luqman-mohamad-razali%27s-email/181523002"
+      ],
+      "notes": "A similar PETRONAS name in Johor and another with an additional patronymic at PCESB do not establish the MRCSB identity."
+    },
+    {
+      "email": "lutfi.mnazari@petronas.com.my",
+      "name": "M Lutfi B M Nazari",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 4,
+      "sources_checked": [],
+      "notes": "Melaka, PETRONAS, PPMSB and refinery technician variants yielded no reliable appointment."
+    },
+    {
+      "email": "mahathirl@petronas.com",
+      "name": "M Mahathir B Lijong",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/"
+      ],
+      "notes": "Official visit announcement inspected; title normalized from a typographical error. No I&C specialty inferred.",
+      "evidence": {
+        "verified_role": "Head of Maintenance, MRCSB (November 2025)",
+        "verified_discipline": "Maintenance management; technical specialty not established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/",
+        "verified_role_source_date": "2025-11-12",
+        "role_verification_status": "Dated official visit report; current appointment not reconfirmed",
+        "evidence_summary": "The Melaka governor's office names M Mahathir bin Lijong as maintenance head giving a briefing during the 11 November 2025 MRCSB visit.",
+        "identity_match_basis": "Exact name and MRCSB facility named by the official government report; matching corporate context for both queued aliases."
+      }
+    },
+    {
+      "email": "mahathirl@petronas.com.my",
+      "name": "M Mahathir B Lijong",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/"
+      ],
+      "notes": "Same fully named MRCSB maintenance head and independently corroborated corporate context; reused checked source without additional searches.",
+      "evidence": {
+        "verified_role": "Head of Maintenance, MRCSB (November 2025)",
+        "verified_discipline": "Maintenance management; technical specialty not established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.tytmelaka.gov.my/lawatan-ke-malaysia-refining-company-sdn-bhd-mrcsb-di-melaka-energy-park-sungai-udang/",
+        "verified_role_source_date": "2025-11-12",
+        "role_verification_status": "Dated official visit report; current appointment not reconfirmed",
+        "evidence_summary": "The Melaka governor's office names M Mahathir bin Lijong as maintenance head giving a briefing during the 11 November 2025 MRCSB visit.",
+        "identity_match_basis": "Exact name and MRCSB facility named by the official government report; matching corporate context for both queued aliases."
+      }
+    },
+    {
+      "email": "muslim.mohdazmi@petronas.com.my",
+      "name": "M Muslim B M Azmi",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "PETRONAS and PPMSB name variants yielded no credible matching appointment."
+    },
+    {
+      "email": "mmuzakkir.jailaneeh@petronas.com.my",
+      "name": "M Muzakkir Jailaneeh",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Muzakkir/%2B/my-0-Malaysia",
+        "https://micet.unikl.edu.my/melayu/project/2012-diploma/",
+        "https://theorg.com/people-directory/m-1685"
+      ],
+      "notes": "Indexed PETRONAS Sungai Udang listing and academic record match name, but no professional title is visible; direct LinkedIn access failed and alternatives lacked title."
+    },
+    {
+      "email": "mohdnaguib@petronas.com",
+      "name": "M Naguib B Nor Kamal",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
+      ],
+      "notes": "Indexed exact-name PETRONAS Sungai Udang directory listing lacks title; direct access failed and alternate searches did not establish role."
+    },
+    {
+      "email": "mohdnaguib@petronas.com.my",
+      "name": "M Naguib B Nor Kamal",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
+      ],
+      "notes": "Same queued name and employer context; shared unresolved search, alias identity not confirmed.",
+      "shared_research_with": "mohdnaguib@petronas.com"
+    }
+  ]
+}
