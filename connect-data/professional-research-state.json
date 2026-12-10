@@ -1010,13 +1010,243 @@
       "sources_checked": [],
       "notes": "No reliable matching professional role for name and refinery variants.",
       "research_run_id": "scheduled-20261210T035817Z"
+    },
+    "azrifikri.mohamad@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact name and employer plus PPMSB variant did not yield a relevant professional role.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "azrin_mohamatdin@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searched Mohamat and Mohamad Din spellings with PETRONAS/refinery; no corroborated role.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "azrul_zahari@petronas.com": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same-name results had unrelated employers; no reliable MRCSB role.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "azrulnizam.ghafar@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and refinery searches did not reveal professional employer-role evidence.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "bakeriwahab@petronas.com": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Wahab/Wahab/my-0-Malaysia"
+      ],
+      "notes": "Indexed name entry did not establish employer or title.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "balamurugan.krishna@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same-name professional profiles had unrelated employers; no PPMSB role corroboration.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "balasubramaniam.msu@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/bala-subramaniam-m-suppiah-20856341"
+      ],
+      "notes": "Indexed profile matches employer and name, but exact employer-linked title not exposed and direct retrieval unavailable. Certification alone does not establish role.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "bobina.bakli@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T05:58:56Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Bakli"
+      ],
+      "notes": "Indexed directory matches MRCSB affiliation, not title; direct retrieval unavailable.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "dannel.buyong@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dannel-buyong-895868201"
+      ],
+      "notes": "Indexed profile matches name and PETRONAS, but no position displayed and direct retrieval unavailable.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "deeliban.jaiyarama@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name plus PETRONAS and refinery searches found no usable professional role evidence.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "eainanahris.matezam@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T05:58:56Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/eaina-nahrisha-mat-ezam%27s-email/181810807"
+      ],
+      "notes": "Secondary directory reports a role but the individual source could not be directly retrieved; no independently corroborated title accepted.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "eddya@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://www.akademiabaru.com/doc/ARFMTSV56_N1_P78_87.pdf",
+        "https://mediacomz.com/2026/11/20/7th-tank-terminal-asia-2026-conference-report/"
+      ],
+      "notes": "Technical publication search establishes MRCSB author affiliation, not job title. Conference report retrieval unavailable; no role inferred from paper topic.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "edzadzul.mnoor@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://icmlonline.com/blog_post.aspx?slug=recently-certified-professionals-dec-2022",
+        "https://my.linkedin.com/in/mohd-edzadzul-mohd-noor-16421195"
+      ],
+      "notes": "Certification list gives a longer similar name and MRCSB affiliation; another name match has another employer. Certification is not a job title and identity is not resolved.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "ehsannawan_hashim@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T05:58:56Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://pdfcoffee.com/syah-hafiz-sit-report-ppm-pdf-free.html",
+        "https://www.signalhire.com/profiles/ehsannawan-hashim/210165419"
+      ],
+      "notes": "Dated 2014 training report explicitly identifies the mechanical project engineer and refinery department; later secondary profile corroborates the mechanical/project background. No current role claimed.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "elliza_haris@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full-name and refinery variants did not yield reliable professional role evidence.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "elyana_rashid@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/elyana-hse-ppmsb-3954a351"
+      ],
+      "notes": "Short-name HSE profile has refinery context but insufficient full-name and exact role corroboration.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "erni_myusop@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variants and refinery planning searches returned no corroborated role.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "evon_tan@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T05:58:56Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pulse/visit-petronas-tharshinye-soomaran-she-her-"
+      ],
+      "notes": "IChemE country manager's dated visit report explicitly identifies this person as Technical Professional Staff. Specific technical discipline not stated.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "fadzilharman@petronas.com": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-fadzil-johar-63946524"
+      ],
+      "notes": "Shortened-name MRCSB profile and third-party role listings are plausible, but full-name identity and exact title not independently established. Direct profile unavailable.",
+      "research_run_id": "scheduled-20261210T055856Z"
+    },
+    "fadzilharman@petronas.com.my": {
+      "attempted_at": "2026-12-10T05:58:56Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T05:58:56Z",
+      "queries_checked": 7,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-fadzil-johar-63946524",
+        "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+        "https://mediacomz.com/2026/11/20/7th-tank-terminal-asia-2026-conference-report/"
+      ],
+      "notes": "Searches using short and extended names and conference context found plausible MRCSB static-equipment professional; no direct source linking the full queued name to exact role. Conference report unavailable. No alias merger.",
+      "research_run_id": "scheduled-20261210T055856Z"
     }
   },
   "processed_batches": {
     "initial-20261210": "9cdb6f346f322edcb608b9bc0c6b1b4682555d449a5e33039627a42a37c3afb0",
     "scheduled-20261210T020508Z": "fa565075da583f5ff5263cecf33707703537d9594b297f0f38b39fc895faf9c0",
     "scheduled-20261210T025929Z": "e1c8145ef2ff5d1e9a7728d61eae3489d3d201c822873ed501b99f58cf8ff8b7",
-    "scheduled-20261210T035817Z": "7fe45adc83b6f4aeee59b9a3e896e7c6181925b49c511c15a2cb19294650ed63"
+    "scheduled-20261210T035817Z": "7fe45adc83b6f4aeee59b9a3e896e7c6181925b49c511c15a2cb19294650ed63",
+    "scheduled-20261210T055856Z": "ba8991f6d3ce86cf93a0954e49e5c5cb810f142dd460b4d7b1e332fea1e55252"
   },
   "runs": [
     {
@@ -1070,20 +1300,33 @@
       "source_unavailable": 5,
       "ambiguous": 3,
       "supported": 1
+    },
+    {
+      "run_id": "scheduled-20261210T055856Z",
+      "researched_at": "2026-12-10T05:58:56Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 20,
+      "applied": 20,
+      "queries_checked": 57,
+      "unique_source_urls_checked": 15,
+      "no_match": 8,
+      "ambiguous": 6,
+      "supported": 2,
+      "source_unavailable": 4
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T035817Z",
-    "researched_at": "2026-12-10T03:58:17Z",
+    "run_id": "scheduled-20261210T055856Z",
+    "researched_at": "2026-12-10T05:58:56Z",
     "researcher": "scheduled_web_research",
     "attempted": 20,
     "applied": 20,
-    "queries_checked": 43,
-    "unique_source_urls_checked": 9,
-    "no_match": 11,
-    "source_unavailable": 5,
-    "ambiguous": 3,
-    "supported": 1
+    "queries_checked": 57,
+    "unique_source_urls_checked": 15,
+    "no_match": 8,
+    "ambiguous": 6,
+    "supported": 2,
+    "source_unavailable": 4
   },
-  "updated_at": "2026-12-10T03:58:17Z"
+  "updated_at": "2026-12-10T05:58:56Z"
 }

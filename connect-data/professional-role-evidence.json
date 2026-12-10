@@ -458,9 +458,54 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "scheduled-20261210T035817Z",
       "first_supported_at": "2026-12-10T03:58:17Z"
+    },
+    "ehsannawan_hashim@petronas.com.my": {
+      "verified_role": "Project Engineer (Mechanical), Project Engineering & Services Department, PP(M)SB (2014)",
+      "verified_discipline": "Mechanical project engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical role documented in a dated training report reproduced on a third-party site; current employment unconfirmed",
+      "evidence_summary": "The supervisor designation in the dated training report identifies the mechanical project engineering function.",
+      "identity_match_basis": "Exact distinctive full name and refinery employer group match the MRCSB record; department is consistent with existing PESD/MRCSB entry.",
+      "name": "Ehsannawan B Hashim",
+      "company": "MRCSB",
+      "verified_role_source": "https://pdfcoffee.com/syah-hafiz-sit-report-ppm-pdf-free.html",
+      "verified_role_source_date": "2014-04-04",
+      "checked_at": "2026-12-10T05:58:56Z",
+      "person_key": "ehsannawan hashim|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T055856Z",
+      "secondary_sources": [
+        {
+          "url": "https://www.signalhire.com/profiles/ehsannawan-hashim/210165419",
+          "source_date": "2023-07-26",
+          "summary": "Secondary professional directory independently lists project engineering and mechanical static work; current title not independently verified."
+        }
+      ],
+      "first_supported_at": "2026-12-10T05:58:56Z"
+    },
+    "evon_tan@petronas.com.my": {
+      "verified_role": "Technical Professional Staff, PETRONAS Group Technical Solutions (September 2022)",
+      "verified_discipline": "Technical professional; specific discipline not stated",
+      "classification": "Needs role verification",
+      "role_verification_status": "Dated historical role reported by a participant in the IChemE visit; specialty and current employment unconfirmed",
+      "evidence_summary": "The report on the 20 September 2022 visit names the professional as a member of the GTS team and states the staff-level technical designation.",
+      "identity_match_basis": "Exact full name Evon Tan Fang Lin and PETRONAS group context match the existing PPMSB entry; historical business unit is not presumed current.",
+      "name": "Evon Tan Fang Lin",
+      "company": "PPMSB",
+      "verified_role_source": "https://www.linkedin.com/pulse/visit-petronas-tharshinye-soomaran-she-her-",
+      "verified_role_source_date": "2022-10-18",
+      "checked_at": "2026-12-10T05:58:56Z",
+      "person_key": "evon tan fang lin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T055856Z",
+      "first_supported_at": "2026-12-10T05:58:56Z"
     }
   },
-  "updated_at": "2026-12-10T03:58:17Z",
-  "total_people": 14,
-  "total_records": 22
+  "updated_at": "2026-12-10T05:58:56Z",
+  "total_people": 16,
+  "total_records": 24
 }
