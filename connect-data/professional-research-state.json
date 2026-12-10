@@ -1916,6 +1916,88 @@
       ],
       "notes": "Public posts establish the MRCSB HSSE turnaround function and explicitly self-described night shift leader responsibility. Formal permanent job grade is not asserted.",
       "research_run_id": "scheduled-20261210T085718Z"
+    },
+    "azuraa@petronas.com.my": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T09:38:37Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.digitalrefining.com/data/page/fck/magazine/113.pdf#page=47",
+        "https://cdn.osisoft.com/corp/sg/media/presentation/2012/RegionalSeminars/Asia/PDF/2012_Asia_Petronas_Syazwan_Delivering_extraordinary_value_in_refinery_Operations.pdf"
+      ],
+      "notes": "The later author biography establishes a documented progression from the 2012 role.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
+    },
+    "lukman_alhakim@petronas.com.my": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T09:38:37Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.myiem.org.my/download/downloadlink.aspx?fn=31452_EETD+-+Webinar+Talk+-+16th+August+2025.pdf&id=31452#page=2",
+        "https://ftkek.utem.edu.my/menu-1/industrial-advisory-panel-iap.html",
+        "https://www.honeywell.com/content/dam/honeywellbt/en/documents/downloads/hug/2021-HUG-Tech-Talks-High-Level-Agenda-V-June-15.pdf#page=5",
+        "https://sa.linkedin.com/in/ir-ts-muhammad-lukman-al-hakim-muhammad-miem-sce-peng-38bb52188"
+      ],
+      "notes": "The 2025 role is documented at PETRONAS group level. University listing names PPMSB. No exact MRCSB appointment or present employer is asserted.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
+    },
+    "ammarzulfadhli.s@petronas.com.my": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T09:38:37Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ammar-zulfadhli-sotiman%27s-email/181791835",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees?page=2",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+        "https://utpedia.utp.edu.my/id/eprint/15573/1/Dissertation_Ammar%20Zulfadhli_14762.pdf#page=2"
+      ],
+      "notes": "The source date is the public profile update date. Academic credentials alone were not used to establish the appointment.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
+    },
+    "fakhrurrazi@petronas.com.my": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T09:38:37Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://people.bayt.com/mohd-fakhrurrazi-mohd-salleh-77911733/"
+      ],
+      "notes": "Rechecked the original public profile against this existing directory row. The other email has identical name, company and department.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
+    },
+    "farhan.jafri@petronas.com": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T09:38:37Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amar-afif-al-ma-amor-544791265_activity-hse-campaign-binding-de-blinding-activity-7078365716910899200-w1ib",
+        "https://www.linkedin.com/posts/hazeeq-akmal-fuad-hilmi-8437ba214_hello-linkedin-members-my-internship-with-activity-7122431286379483136-HzwG",
+        "https://my.linkedin.com/in/mohd-farhan-mohd-jafri-9a8780107"
+      ],
+      "notes": "The source supports the title. The existing Core I&C tag is retained from the owner classification and is not newly inferred from Lead MTS.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
+    },
+    "humaizi_dolpatah@petronas.com.my": {
+      "attempted_at": "2026-12-10T09:38:37Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T09:38:37Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-humaizi%27s-email/181479292",
+        "https://my.linkedin.com/in/ahmad-humaizi-rajab-00b12662"
+      ],
+      "notes": "The technician listing gives only Ahmad Humaizi and a different refinery entity. Other results include a different patronymic. The full name and PPMSB identity could not be confirmed.",
+      "research_run_id": "ic-pilot-20261210T093837Z"
     }
   },
   "processed_batches": {
@@ -1926,7 +2008,8 @@
     "scheduled-20261210T055856Z": "ba8991f6d3ce86cf93a0954e49e5c5cb810f142dd460b4d7b1e332fea1e55252",
     "scheduled-20261210T065853Z": "4540ded70edd91a3ea38803475e0ecf51d411be7a6a71c325d68adff5c4f4f96",
     "scheduled-20261210T075911Z": "18abd83c8bdc2e32db9cebd5a978fcce7c673107f884587882bf23cc5a6064c2",
-    "scheduled-20261210T085718Z": "1033a09f531f3bfcf22447484e1f71de09f8c06b2b66215cbfc114166304d63f"
+    "scheduled-20261210T085718Z": "1033a09f531f3bfcf22447484e1f71de09f8c06b2b66215cbfc114166304d63f",
+    "ic-pilot-20261210T093837Z": "f9f704263fd0500367c8270e31f0f3e6cd0042cf62b1da5c0d34d1b08e6ec550"
   },
   "runs": [
     {
@@ -2032,20 +2115,33 @@
       "source_unavailable": 2,
       "no_match": 8,
       "supported": 4
+    },
+    {
+      "run_id": "ic-pilot-20261210T093837Z",
+      "researched_at": "2026-12-10T09:38:37Z",
+      "researcher": "interactive_web_research",
+      "attempted": 6,
+      "applied": 6,
+      "queries_checked": 19,
+      "unique_source_urls_checked": 16,
+      "ambiguous": 1,
+      "no_match": 0,
+      "supported": 5,
+      "source_unavailable": 0
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T085718Z",
-    "researched_at": "2026-12-10T08:57:18Z",
-    "researcher": "scheduled_web_research",
-    "attempted": 20,
-    "applied": 20,
-    "queries_checked": 70,
-    "unique_source_urls_checked": 20,
-    "ambiguous": 6,
-    "source_unavailable": 2,
-    "no_match": 8,
-    "supported": 4
+    "run_id": "ic-pilot-20261210T093837Z",
+    "researched_at": "2026-12-10T09:38:37Z",
+    "researcher": "interactive_web_research",
+    "attempted": 6,
+    "applied": 6,
+    "queries_checked": 19,
+    "unique_source_urls_checked": 16,
+    "ambiguous": 1,
+    "no_match": 0,
+    "supported": 5,
+    "source_unavailable": 0
   },
-  "updated_at": "2026-12-10T08:57:18Z"
+  "updated_at": "2026-12-10T09:38:37Z"
 }

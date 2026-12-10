@@ -1,449 +1,1437 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T08:59:56Z",
-  "batch_size": 20,
+  "generated_at": "2026-12-10T09:40:56Z",
+  "batch_size": 40,
   "records": [
     {
-      "email": "ismail_mat@petronas.com",
-      "name": "Ismail B Mat A",
+      "email": "ahmadhelmi.abdhadi@petronas.com.my",
+      "name": "Ahmad Helmi Abd Hadi",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ATSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ismail mat a",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "ismayati_ismail@petronas.com.my",
-      "name": "Ismayati Bt Ismail",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ismayati ismail",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "ahmad helmi abd hadi",
+      "name_variants": [
+        "Ahmad Helmi Abd Hadi",
+        "Ahmad Helmi Abdul Hadi",
+        "A. Helmi Abd Hadi"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "ahmadhelmi.abdhadi@petronas.com",
+          "in_batch": false,
+          "previous_outcome": "ambiguous",
+          "previous_sources": [
+            "https://my.linkedin.com/pub/dir/Ahmad%2BHelmi/%2B/my-0-Malaysia"
+          ]
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "izzat_sulaiman@petronas.com",
-      "name": "M Izzat B Sulaiman",
+      "email": "sharmas@petronas.com.my",
+      "name": "Ahmad Sharman B Sharif",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m izzat sulaiman",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "ahmad sharman sharif",
+      "name_variants": [
+        "Ahmad Sharman B Sharif",
+        "Ahmad Sharman Sharif",
+        "Ahmad Sharman Bin Sharif",
+        "A. Sharman Sharif"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "izzudin.zainalrosli@petronas.com.my",
-      "name": "M Izzudin B Zainal Rosli",
+      "email": "amirrulafiq.azizan@petronas.com.my",
+      "name": "Amirrul Afiq Azizan",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m izzudin zainal rosli",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "amirrul afiq azizan",
+      "name_variants": [
+        "Amirrul Afiq Azizan",
+        "A. Afiq Azizan"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "amirrulafiq.azizan@petronas.com",
+          "in_batch": false,
+          "previous_outcome": "no_match",
+          "previous_sources": []
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "jamaliah.abdullah@petronas.com.my",
-      "name": "Jamaliah Bt Abdullah",
+      "email": "dhiyabatrisyia.rosma@petronas.com.my",
+      "name": "Dhiya Batrisyia Rosmadi",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "jamaliah abdullah",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "dhiya batrisyia rosmadi",
+      "name_variants": [
+        "Dhiya Batrisyia Rosmadi",
+        "D. Batrisyia Rosmadi"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "joelpang.weiyu@petronas.com.my",
-      "name": "Joel Pang Wei Yu",
+      "email": "faizul_suboh@petronas.com.my",
+      "name": "Faizul B Suboh",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "joel pang wei yu",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "faizul suboh",
+      "name_variants": [
+        "Faizul B Suboh",
+        "Faizul Suboh",
+        "Faizul Bin Suboh"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "faizul_suboh@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "julianazakaria@petronas.com.my",
-      "name": "Juliana Bt M Zakaria",
+      "email": "faridshalaby@petronas.com.my",
+      "name": "Farid Shalaby B Zainal",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "juliana m zakaria",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "farid shalaby zainal",
+      "name_variants": [
+        "Farid Shalaby B Zainal",
+        "Farid Shalaby Zainal",
+        "Farid Shalaby Bin Zainal",
+        "F. Shalaby Zainal"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "faridshalaby@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "kahar.mad@petronas.com.my",
-      "name": "A Kahar B Mad Shah",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "a kahar mad shah",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kairuddin_abdullah@petronas.com.my",
-      "name": "M Kairuddin B Abdullah",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m kairuddin abdullah",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamalhalim.kamarudin@petronas.com.my",
-      "name": "Kamal Halim B Kamarudin",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamal halim kamarudin",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamarulzaman_hasan@petronas.com.my",
-      "name": "Kamarulzaman B Hasan",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamarulzaman hasan",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamaruzaman.jamil@petronas.com.my",
-      "name": "Kamaruzaman Jamil",
+      "email": "shariman.kalid@petronas.com.my",
+      "name": "Khairul Shariman B Kalid",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamaruzaman jamil",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamaruzaman.rahman@petronas.com.my",
-      "name": "Kamaruzaman A Rahman",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamaruzaman a rahman",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamaruzzaman_kasim@petronas.com.my",
-      "name": "Kamaruzzaman B Kasim",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "HSE/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamaruzzaman kasim",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kamilizan@petronas.com",
-      "name": "Kamilizan B Jupri",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "kamilizan jupri",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairoolnizam@petronas.com",
-      "name": "M Khairoolnizam B Ahmad Latib",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairoolnizam ahmad latib",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairoolnizam@petronas.com.my",
-      "name": "M Khairoolnizam B Ahmad Latib",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairoolnizam ahmad latib",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairouladzree@petronas.com",
-      "name": "M Khairouladzree B M Noah",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairouladzree m noah",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairuddin.ismail@petronas.com.my",
-      "name": "Khairuddin Ismail",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairuddin ismail",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairul_yazid@petronas.com.my",
-      "name": "M Khairul B Abu Yazid",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairul abu yazid",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairulanas.abdrahma@petronas.com.my",
-      "name": "Khairul Anas Abd Rahman @ Sabri",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "OEX/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul anas abd rahman sabri",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "khairul shariman kalid",
+      "name_variants": [
+        "Khairul Shariman B Kalid",
+        "Khairul Shariman Kalid",
+        "Khairul Shariman Bin Kalid",
+        "K. Shariman Kalid"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "khairulanwar.abdaziz@petronas.com.my",
-      "name": "Khairul Anwar Abd Aziz",
+      "email": "maizad.mohamadamri@petronas.com.my",
+      "name": "M Aizad Hj Mohamad Amri",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul anwar abd aziz",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khairulanwar.zainud@petronas.com.my",
-      "name": "Khairulanwar Zainudin",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairulanwar zainudin",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m aizad hj mohamad amri",
+      "name_variants": [
+        "M Aizad Hj Mohamad Amri",
+        "M Aizad Mohamad Amri",
+        "M Aizad Haji Mohamad Amri",
+        "Mohd Aizad Mohd Amri",
+        "Muhammad Aizad Muhammad Amri",
+        "M Aizad M Amri"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "maizad.mohamadamri@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "khairulzahirin.ismai@petronas.com.my",
-      "name": "Khairul Zahirin Ismail",
+      "email": "mfaez.zulkepli@petronas.com.my",
+      "name": "M Faez Zulkepli",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul zahirin ismail",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m faez zulkepli",
+      "name_variants": [
+        "M Faez Zulkepli",
+        "Mohd Faez Zulkepli",
+        "Muhammad Faez Zulkepli"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "mfaez.zulkepli@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "khalim.ismail@petronas.com.my",
-      "name": "Khairul Halim B Ismail",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PESD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul halim ismail",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khalis.ismail@petronas.com.my",
-      "name": "Ahmad Khalis B Ismail",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad khalis ismail",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khanuar_jaafar@petronas.com.my",
-      "name": "Khairul Anuar B Md Jaafar",
+      "email": "laminyusof@petronas.com.my",
+      "name": "M Lamin B Yusoff",
       "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul anuar md jaafar",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "khnizam_aghani@petronas.com.my",
-      "name": "Khairul Nizam B A Ghani",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "khairul nizam a ghani",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "kunangseh_akahar@petronas.com.my",
-      "name": "Ku Nangseh B A Kahar",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ku nangseh a kahar",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "linasyahirah.amirudd@petronas.com.my",
-      "name": "Lina Syahirah Amiruddin",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "lina syahirah amiruddin",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "lukman_alhakim@petronas.com",
-      "name": "M Lukman Al Hakim B Muhammad - Ir. Ts.",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m lukman hakim m",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "lutfi.mnazari@petronas.com.my",
-      "name": "M Lutfi B M Nazari",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m lutfi m nazari",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "mabdillah.said@petronas.com.my",
-      "name": "M Abdillah Said",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ATSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m abdillah said",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "madzril_arazak@petronas.com.my",
-      "name": "M Adzril B A Razak",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m adzril a razak",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m lamin yusoff",
+      "name_variants": [
+        "M Lamin B Yusoff",
+        "M Lamin Yusoff",
+        "M Lamin Bin Yusoff",
+        "Mohd Lamin Yusoff",
+        "Muhammad Lamin Yusoff"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "mafiq.raza@petronas.com.my",
-      "name": "M Afiq Razali",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m afiq razali",
+      "email": "maulana_razali@petronas.com.my",
+      "name": "M Maulana B Razali",
+      "company": "PPMSB",
+      "classification": "Core I&C",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m maulana razali",
+      "name_variants": [
+        "M Maulana B Razali",
+        "M Maulana Razali",
+        "M Maulana Bin Razali",
+        "Mohd Maulana Razali",
+        "Muhammad Maulana Razali"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "maulana_razali@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "mafizakwan.mkhaidzi@petronas.com.my",
-      "name": "M 'Afi Zakwan M Khaidzir",
+      "email": "mnajmi.abdhalim@petronas.com.my",
+      "name": "M Najmi Abd Halim",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m afi zakwan m khaidzir",
-      "previous_outcome": null,
-      "previous_attempted_at": null
-    },
-    {
-      "email": "mahathirl@petronas.com",
-      "name": "M Mahathir B Lijong",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m mahathir lijong",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m najmi abd halim",
+      "name_variants": [
+        "M Najmi Abd Halim",
+        "Mohd Najmi Abdul Halim",
+        "Muhammad Najmi Abdul Halim",
+        "M Najmi Abdul Halim"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "mnajmi.abdhalim@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "mahathirl@petronas.com.my",
-      "name": "M Mahathir B Lijong",
+      "email": "mnizaam.ismail@petronas.com.my",
+      "name": "M Nizaam B Ismail",
       "company": "MRCSB",
-      "classification": "Needs role verification",
+      "classification": "Core I&C",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m nizaam ismail",
+      "name_variants": [
+        "M Nizaam B Ismail",
+        "M Nizaam Ismail",
+        "M Nizaam Bin Ismail",
+        "Mohd Nizaam Ismail",
+        "Muhammad Nizaam Ismail"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "mnizaam.ismail@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "mnurulhuda@petronas.com.my",
+      "name": "M Nurulhuda B M Saleh",
+      "company": "MRCSB",
+      "classification": "Core I&C",
       "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m mahathir lijong",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "m nurulhuda m saleh",
+      "name_variants": [
+        "M Nurulhuda B M Saleh",
+        "M Nurulhuda M Saleh",
+        "M Nurulhuda Bin M Saleh",
+        "Mohd Nurulhuda Mohd Saleh",
+        "Muhammad Nurulhuda Muhammad Saleh"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "mnurulhuda@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "mahendran.gopal@petronas.com.my",
-      "name": "Mahendran AL Gopal - Ts.",
+      "email": "saniahmad@petronas.com.my",
+      "name": "M Sani B Ahmad",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "mahendran gopal",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m sani ahmad",
+      "name_variants": [
+        "M Sani B Ahmad",
+        "M Sani Ahmad",
+        "M Sani Bin Ahmad",
+        "Mohd Sani Ahmad",
+        "Muhammad Sani Ahmad"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "saniahmad@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     },
     {
-      "email": "maiman.mnorhilmi@petronas.com.my",
-      "name": "M Aiman M Nor Hilmi",
+      "email": "msyahidan.shaari@petronas.com.my",
+      "name": "M Syahidan Shaari",
       "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m aiman m nor hilmi",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "m syahidan shaari",
+      "name_variants": [
+        "M Syahidan Shaari",
+        "Mohd Syahidan Shaari",
+        "Muhammad Syahidan Shaari"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
       "previous_outcome": null,
-      "previous_attempted_at": null
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "msyahidan.shaari@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nge.kiat@petronas.com.my",
+      "name": "Nge Kiat Soon",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "nge kiat soon",
+      "name_variants": [
+        "Nge Kiat Soon",
+        "N. Kiat Soon"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "rizqinnaim.rizal@petronas.com.my",
+      "name": "Rizqin Naim Rizal",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "rizqin naim rizal",
+      "name_variants": [
+        "Rizqin Naim Rizal",
+        "R. Naim Rizal"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "rizqinnaim.rizal@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sazlis@petronas.com.my",
+      "name": "Sazli B Salam",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "sazli salam",
+      "name_variants": [
+        "Sazli B Salam",
+        "Sazli Salam",
+        "Sazli Bin Salam"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "sazlis@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shahrizalsaad@petronas.com.my",
+      "name": "Shahrizal B Saad",
+      "company": "PPMSB",
+      "classification": "Core I&C",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "shahrizal saad",
+      "name_variants": [
+        "Shahrizal B Saad",
+        "Shahrizal Saad",
+        "Shahrizal Bin Saad"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "shahrizalsaad@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "asfarina.nizamudin@petronas.com.my",
+      "name": "Siti Asfarina Nizamuddin",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "siti asfarina nizamuddin",
+      "name_variants": [
+        "Siti Asfarina Nizamuddin",
+        "S. Asfarina Nizamuddin"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitinorain.sulaiman@petronas.com.my",
+      "name": "Siti Nor Ain Sulaiman",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "siti nor ain sulaiman",
+      "name_variants": [
+        "Siti Nor Ain Sulaiman",
+        "S. Nor Ain Sulaiman"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitinurshahidah.zama@petronas.com.my",
+      "name": "Siti Nur Shahidah Zaman Shah",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "siti nur shahidah zaman shah",
+      "name_variants": [
+        "Siti Nur Shahidah Zaman Shah",
+        "S. Nur Shahidah Zaman Shah"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "vijayan_muthusamy@petronas.com.my",
+      "name": "Vijayan AL Muthusamy",
+      "company": "MRCSB",
+      "classification": "Core I&C",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "vijayan muthusamy",
+      "name_variants": [
+        "Vijayan AL Muthusamy",
+        "V. AL Muthusamy"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "vijayan_muthusamy@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "nurhidayah.kamarudi@prefchem.com.my",
+      "name": "Nurhidayah Kamarudin",
+      "company": "PRefChem",
+      "classification": "Core I&C",
+      "existing_role": "Engineer (APC, PIMS & OTS)",
+      "existing_discipline": "Advanced Process Control, Process Information Management System, Operator Training Simulator",
+      "search_name": "nurhidayah kamarudin",
+      "name_variants": [
+        "Nurhidayah Kamarudin"
+      ],
+      "employer_terms": [
+        "PRefChem"
+      ],
+      "specialty_terms": [
+        "process control / automation"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE08-PRefChem-Kamarudin-Pengerang-Refining-Leveraging--PI-System-towards-minimizing-flaring.pdf"
+      ]
+    },
+    {
+      "email": "farhana.akaher@petronas.com",
+      "name": "Izyan Farhana A Kaher",
+      "company": "Malaysia LNG / PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "Technical Services — Advanced Process Control (publication affiliation)",
+      "existing_discipline": "APC, multivariable predictive control, LNG fractionation",
+      "search_name": "izyan farhana a kaher",
+      "name_variants": [
+        "Izyan Farhana A Kaher",
+        "I. Farhana A Kaher"
+      ],
+      "employer_terms": [
+        "Malaysia LNG / PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "process control / automation"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/51/37/95"
+      ]
+    },
+    {
+      "email": "vikneswaran.analagan@petronas.com",
+      "name": "Vikneswaran Analagan",
+      "company": "Malaysia LNG / PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "Technical Services — Advanced Process Control (publication affiliation)",
+      "existing_discipline": "DCS level control, APC and LNG process stability",
+      "search_name": "vikneswaran analagan",
+      "name_variants": [
+        "Vikneswaran Analagan"
+      ],
+      "employer_terms": [
+        "Malaysia LNG / PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [
+        "process control / automation"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/52/38/97"
+      ]
+    },
+    {
+      "email": "aiman.kamaluddin@petronas.com.my",
+      "name": "Nik Ahmad Aiman B Nik Kamaluddin",
+      "company": "PC INA",
+      "classification": "Core I&C",
+      "existing_role": "MTN/PC INA",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "nik ahmad aiman nik kamaluddin",
+      "name_variants": [
+        "Nik Ahmad Aiman B Nik Kamaluddin",
+        "Nik Ahmad Aiman Nik Kamaluddin",
+        "Nik Ahmad Aiman Bin Nik Kamaluddin",
+        "N. Ahmad Aiman Nik Kamaluddin"
+      ],
+      "employer_terms": [
+        "PC INA"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "feisala@petronas.com.my",
+      "name": "Feisal B A Ghani",
+      "company": "PRPC",
+      "classification": "Core I&C",
+      "existing_role": "MANUFACTURING/PRPC UF",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "feisal a ghani",
+      "name_variants": [
+        "Feisal B A Ghani",
+        "Feisal A Ghani",
+        "Feisal Bin A Ghani",
+        "F. A Ghani"
+      ],
+      "employer_terms": [
+        "PRPC"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "khalid_abunaim@petronas.com.my",
+      "name": "Khalid B Abu Naim",
+      "company": "PEPSB",
+      "classification": "Core I&C",
+      "existing_role": "MTNC/PEPSB",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "khalid abu naim",
+      "name_variants": [
+        "Khalid B Abu Naim",
+        "Khalid Abu Naim",
+        "Khalid Bin Abu Naim",
+        "K. Abu Naim"
+      ],
+      "employer_terms": [
+        "PEPSB"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sharuna@petronas.com.my",
+      "name": "M Sharuddin B M Nasir",
+      "company": "PRPC",
+      "classification": "Core I&C",
+      "existing_role": "MANUFACTURING/PRPC UF",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "m sharuddin m nasir",
+      "name_variants": [
+        "M Sharuddin B M Nasir",
+        "M Sharuddin M Nasir",
+        "M Sharuddin Bin M Nasir",
+        "Mohd Sharuddin Mohd Nasir",
+        "Muhammad Sharuddin Muhammad Nasir"
+      ],
+      "employer_terms": [
+        "PRPC"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "suhajum@petronas.com.my",
+      "name": "Suhaimi B Jumri",
+      "company": "PC INA",
+      "classification": "Core I&C",
+      "existing_role": "MTN/PC INA",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "suhaimi jumri",
+      "name_variants": [
+        "Suhaimi B Jumri",
+        "Suhaimi Jumri",
+        "Suhaimi Bin Jumri"
+      ],
+      "employer_terms": [
+        "PC INA"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "vr.harindran@prefchem.com",
+      "name": "VR Harindran",
+      "company": "PRefChem",
+      "classification": "Core I&C",
+      "existing_role": "M&E/PRefChem",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "vr harindran",
+      "name_variants": [
+        "VR Harindran"
+      ],
+      "employer_terms": [
+        "PRefChem"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "wanmtermizi@petronas.com.my",
+      "name": "W M Termizi B Sulaiman",
+      "company": "PC INA",
+      "classification": "Core I&C",
+      "existing_role": "MTN/PC INA",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "w m termizi sulaiman",
+      "name_variants": [
+        "W M Termizi B Sulaiman",
+        "W M Termizi Sulaiman",
+        "W M Termizi Bin Sulaiman",
+        "W Mohd Termizi Sulaiman",
+        "W Muhammad Termizi Sulaiman"
+      ],
+      "employer_terms": [
+        "PC INA"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "zuraimi@petronas.com.my",
+      "name": "Zuraimi B M Idris",
+      "company": "PRPC",
+      "classification": "Core I&C",
+      "existing_role": "ENGINEERING_PD/PRPC",
+      "existing_discipline": "Instrumentation & Control",
+      "search_name": "zuraimi m idris",
+      "name_variants": [
+        "Zuraimi B M Idris",
+        "Zuraimi M Idris",
+        "Zuraimi Bin M Idris",
+        "Zuraimi Mohd Idris",
+        "Zuraimi Muhammad Idris",
+        "Z. M Idris"
+      ],
+      "employer_terms": [
+        "PRPC"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "fahim.ibrahimyim@petronas.com.my",
+      "name": "A Fahim Ibrahim Yim",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "a fahim ibrahim yim",
+      "name_variants": [
+        "A Fahim Ibrahim Yim"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "fahim.ibrahimyim@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "syukur_rahman@petronas.com.my",
+      "name": "A Syukur B A Rahman",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "a syukur a rahman",
+      "name_variants": [
+        "A Syukur B A Rahman",
+        "A Syukur A Rahman",
+        "A Syukur Bin A Rahman"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "syukur_rahman@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "wahid.halim@petronas.com",
+      "name": "A Wahid B M Halim",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "a wahid m halim",
+      "name_variants": [
+        "A Wahid B M Halim",
+        "A Wahid M Halim",
+        "A Wahid Bin M Halim",
+        "A Wahid Mohd Halim",
+        "A Wahid Muhammad Halim"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "abdelaziz_izzeldin@petronas.com.my",
+      "name": "Abdel Aziz Hussein Izzeldin",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "abdel aziz hussein izzeldin",
+      "name_variants": [
+        "Abdel Aziz Hussein Izzeldin",
+        "A. Aziz Hussein Izzeldin"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "abdelaziz_izzeldin@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "bakaro@petronas.com.my",
+      "name": "Abu Bakar B Osman",
+      "company": "PETRONAS",
+      "classification": "Core I&C",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Instrumentation (user classified, Feb 2023)",
+      "search_name": "abu bakar osman",
+      "name_variants": [
+        "Abu Bakar B Osman",
+        "Abu Bakar Osman",
+        "Abu Bakar Bin Osman",
+        "A. Bakar Osman"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [
+        "instrumentation and control"
+      ],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "bakaro@petronas.com",
+          "in_batch": false
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
     }
   ],
   "name_review_required_count": 125,
-  "selection": "Unattempted priority operators plus due retries; supported evidence refreshed after 90 days"
+  "selection": "Operator I&C first, with room for due retries. Verify every identity, alias and role independently. Hints are not evidence."
 }
