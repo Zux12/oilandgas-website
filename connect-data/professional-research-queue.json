@@ -1,51 +1,24 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:01:32Z",
+  "generated_at": "2026-12-10T17:01:34Z",
   "batch_size": 40,
   "records": [
     {
-      "email": "ghulam.farooq@aramco.com",
-      "name": "Ghulam Farooq",
-      "company": "Saudi Aramco",
-      "classification": "Core I&C",
-      "existing_role": "",
-      "existing_discipline": "Instrument engineer, control valves and gas detection",
-      "search_name": "ghulam farooq",
+      "email": "sitinadiah.msapihie@petronas.com.my",
+      "name": "Siti Nadiah Mohd Sapihie",
+      "company": "PETRONAS",
+      "classification": "I&C-Related",
+      "existing_role": "Research co-author on model predictive control based energy management",
+      "existing_discipline": "Model predictive control / energy system optimisation",
+      "search_name": "siti nadiah m sapihie",
       "name_variants": [
-        "Ghulam Farooq"
+        "Siti Nadiah Mohd Sapihie",
+        "Siti Nadiah Muhammad Sapihie",
+        "Siti Nadiah M Sapihie",
+        "S. Nadiah Mohd Sapihie"
       ],
       "employer_terms": [
-        "Saudi Aramco"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
-      ]
-    },
-    {
-      "email": "j.yu@shell.com",
-      "name": "Jie Yu",
-      "company": "Shell Global Solutions (US)",
-      "classification": "Core I&C",
-      "existing_role": "Corresponding author — multimode process monitoring",
-      "existing_discipline": "Process monitoring, Bayesian inference, plant data analytics",
-      "search_name": "jie yu",
-      "name_variants": [
-        "Jie Yu"
-      ],
-      "employer_terms": [
-        "Shell Global Solutions (US)"
+        "PETRONAS"
       ],
       "specialty_terms": [],
       "previous_outcome": null,
@@ -58,27 +31,28 @@
         "professional association programmes"
       ],
       "source_leads": [
-        "https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/aic.11515"
+        "https://www.researchgate.net/publication/380948897_Analysis_of_Model_Predictive_Control-Based_Energy_Management_System_Performance_to_Enhance_Energy_Transmission"
       ]
     },
     {
-      "email": "jason.lookyee@shell.com",
-      "name": "Jason Look Yee",
-      "company": "Shell Trinidad and Tobago",
-      "classification": "Core I&C",
-      "existing_role": "Controls & Instrument Specialist (public professional reference)",
-      "existing_discipline": "Instrumentation and control",
-      "search_name": "jason look yee",
+      "email": "suriateerosli@petronas.com.my",
+      "name": "Suriatee Saikhol Rosli",
+      "company": "PETRONAS Group Technical Solutions",
+      "classification": "I&C-Related",
+      "existing_role": "Electrical Engineering technical author, 2023",
+      "existing_discipline": "VSD diagnostics and condition monitoring",
+      "search_name": "suriatee saikhol rosli",
       "name_variants": [
-        "Jason Look Yee",
-        "J. Look Yee"
+        "Suriatee Saikhol Rosli",
+        "S. Saikhol Rosli"
       ],
       "employer_terms": [
-        "Shell Trinidad and Tobago"
+        "PETRONAS Group Technical Solutions",
+        "GTS",
+        "Group Technical Solutions",
+        "PETRONAS"
       ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
+      "specialty_terms": [],
       "previous_outcome": null,
       "previous_attempted_at": null,
       "source_types": [
@@ -89,26 +63,80 @@
         "professional association programmes"
       ],
       "source_leads": [
-        "https://tt.bold.pro/my/60c3-260103155639"
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
       ]
     },
     {
-      "email": "mark.j.brower@exxonmobil.com",
-      "name": "Mark Brower",
-      "company": "ExxonMobil Chemical Company",
-      "classification": "Core I&C",
-      "existing_role": "Instrumentation Planner — Baytown Olefins",
-      "existing_discipline": "Instrumentation planning and maintenance",
-      "search_name": "mark brower",
+      "email": "uthayaraja.mariappan@petronas.com",
+      "name": "Uthayaraja Mariappan",
+      "company": "PETRONAS",
+      "classification": "I&C-Related",
+      "existing_role": "Executive (Engineering Data Management)",
+      "existing_discipline": "Engineering data management",
+      "search_name": "uthayaraja mariappan",
       "name_variants": [
-        "Mark Brower"
+        "Uthayaraja Mariappan"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://pedms.petronas.com/PEDM"
+      ]
+    },
+    {
+      "email": "haroon.s.kheshgi@exxonmobil.com",
+      "name": "Haroon Kheshgi",
+      "company": "ExxonMobil Research and Engineering",
+      "classification": "I&C-Related",
+      "existing_role": "Corresponding author — carbon dioxide capture and storage",
+      "existing_discipline": "Carbon capture and storage / technology research",
+      "search_name": "haroon kheshgi",
+      "name_variants": [
+        "Haroon Kheshgi"
+      ],
+      "employer_terms": [
+        "ExxonMobil Research and Engineering"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://link.springer.com/article/10.1007/s11027-012-9391-5"
+      ]
+    },
+    {
+      "email": "jeffrey.k.kovacs@exxonmobil.com",
+      "name": "Jeff Kovacs",
+      "company": "ExxonMobil Chemical Company",
+      "classification": "I&C-Related",
+      "existing_role": "Environmental, Health & Safety Manager — Baytown Olefins",
+      "existing_discipline": "Plant EHS and process safety",
+      "search_name": "jeff kovacs",
+      "name_variants": [
+        "Jeff Kovacs"
       ],
       "employer_terms": [
         "ExxonMobil Chemical Company"
       ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
+      "specialty_terms": [],
       "previous_outcome": null,
       "previous_attempted_at": null,
       "source_types": [
@@ -123,332 +151,18 @@
       ]
     },
     {
-      "email": "saleh.ghamdi.28@aramco.com",
-      "name": "Saleh M. AlGhamdi",
-      "company": "Saudi Aramco",
-      "classification": "Core I&C",
-      "existing_role": "",
-      "existing_discipline": "Instrument engineer; gas detection, wireless instrumentation",
-      "search_name": "saleh m alghamdi",
-      "name_variants": [
-        "Saleh M AlGhamdi",
-        "Saleh Mohd AlGhamdi",
-        "Saleh Muhammad AlGhamdi",
-        "S. M AlGhamdi"
-      ],
-      "employer_terms": [
-        "Saudi Aramco"
-      ],
-      "specialty_terms": [
-        "instrumentation and control"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
-      ]
-    },
-    {
-      "email": "ashutosh.tewari@exxonmobil.com",
-      "name": "Ashutosh Tewari",
-      "company": "ExxonMobil Research and Engineering",
+      "email": "justin.rahamut@shell.com",
+      "name": "Justin Rahamut",
+      "company": "Shell Trinidad and Tobago",
       "classification": "I&C-Related",
-      "existing_role": "Technical research author — production surveillance using probabilistic models",
-      "existing_discipline": "Production surveillance, multiphase flow measurement and sensor data",
-      "search_name": "ashutosh tewari",
+      "existing_role": "Engineering Manager (public professional reference)",
+      "existing_discipline": "Oil and gas plant engineering management; I&C specialty not established",
+      "search_name": "justin rahamut",
       "name_variants": [
-        "Ashutosh Tewari"
+        "Justin Rahamut"
       ],
       "employer_terms": [
-        "ExxonMobil Research and Engineering"
-      ],
-      "specialty_terms": [
-        "measurement / metering"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646"
-      ]
-    },
-    {
-      "email": "hsu.chiang@exxonmobil.com",
-      "name": "Hsu Chiang",
-      "company": "ExxonMobil Technology and Engineering",
-      "classification": "I&C-Related",
-      "existing_role": "Corresponding author — gas-phase polyethylene catalyst-ratio estimation",
-      "existing_discipline": "Chemical process modelling and measurement, polyethylene production",
-      "search_name": "hsu chiang",
-      "name_variants": [
-        "Hsu Chiang"
-      ],
-      "employer_terms": [
-        "ExxonMobil Technology and Engineering"
-      ],
-      "specialty_terms": [
-        "measurement / metering"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://onlinelibrary.wiley.com/doi/abs/10.1002/mren.202200029"
-      ]
-    },
-    {
-      "email": "khalid.usail@aramco.com",
-      "name": "Khalid Y. Alusail",
-      "company": "Saudi Aramco",
-      "classification": "I&C-Related",
-      "existing_role": "",
-      "existing_discipline": "Process and control systems, plant networks",
-      "search_name": "khalid y alusail",
-      "name_variants": [
-        "Khalid Y Alusail",
-        "K. Y Alusail"
-      ],
-      "employer_terms": [
-        "Saudi Aramco"
-      ],
-      "specialty_terms": [
-        "process control / automation"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems"
-      ]
-    },
-    {
-      "email": "mohammed.saeed.4@aramco.com",
-      "name": "Mohammed A. Al-Saeed",
-      "company": "Saudi Aramco",
-      "classification": "I&C-Related",
-      "existing_role": "",
-      "existing_discipline": "Process and control systems OT network specialist",
-      "search_name": "mohammed a saeed",
-      "name_variants": [
-        "Mohammed A Al Saeed",
-        "M. A Al Saeed"
-      ],
-      "employer_terms": [
-        "Saudi Aramco"
-      ],
-      "specialty_terms": [
-        "process control / automation"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems"
-      ]
-    },
-    {
-      "email": "mohan.kalyanaraman@exxonmobil.com",
-      "name": "Mohan Kalyanaraman",
-      "company": "ExxonMobil Research and Engineering",
-      "classification": "I&C-Related",
-      "existing_role": "Technology Acquisition Advisor, Strategic Planning",
-      "existing_discipline": "Open Process Automation / industrial control architecture",
-      "search_name": "mohan kalyanaraman",
-      "name_variants": [
-        "Mohan Kalyanaraman"
-      ],
-      "employer_terms": [
-        "ExxonMobil Research and Engineering"
-      ],
-      "specialty_terms": [
-        "process control / automation"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf"
-      ]
-    },
-    {
-      "email": "onno.denoord@shell.com",
-      "name": "Onno E. de Noord",
-      "company": "Shell Global Solutions International",
-      "classification": "I&C-Related",
-      "existing_role": "Corresponding author — multilevel component analysis of chemical process data",
-      "existing_discipline": "Process data analytics, chemometrics, plant measurement and monitoring",
-      "search_name": "onno e de noord",
-      "name_variants": [
-        "Onno E de Noord",
-        "O. E de Noord"
-      ],
-      "employer_terms": [
-        "Shell Global Solutions International"
-      ],
-      "specialty_terms": [
-        "measurement / metering"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/cem.933"
-      ]
-    },
-    {
-      "email": "soliman.walaie@aramco.com",
-      "name": "Soliman Al-Walaie",
-      "company": "Saudi Aramco",
-      "classification": "I&C-Related",
-      "existing_role": "",
-      "existing_discipline": "Plant industrial networks and process control communications",
-      "search_name": "soliman walaie",
-      "name_variants": [
-        "Soliman Al Walaie",
-        "S. Al Walaie"
-      ],
-      "employer_terms": [
-        "Saudi Aramco"
-      ],
-      "specialty_terms": [
-        "process control / automation"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems"
-      ]
-    },
-    {
-      "email": "steve.bitar@exxonmobil.com",
-      "name": "Steve Bitar",
-      "company": "ExxonMobil Research and Engineering",
-      "classification": "I&C-Related",
-      "existing_role": "R&D Program Manager",
-      "existing_discipline": "Open process automation and industrial R&D",
-      "search_name": "steve bitar",
-      "name_variants": [
-        "Steve Bitar"
-      ],
-      "employer_terms": [
-        "ExxonMobil Research and Engineering"
-      ],
-      "specialty_terms": [
-        "process control / automation"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf"
-      ]
-    },
-    {
-      "email": "stijn.dewaele@exxonmobil.com",
-      "name": "Stijn de Waele",
-      "company": "ExxonMobil Research and Engineering",
-      "classification": "I&C-Related",
-      "existing_role": "Technical research author — production surveillance using probabilistic models",
-      "existing_discipline": "Production surveillance, multiphase flow measurement and sensor data",
-      "search_name": "stijn de waele",
-      "name_variants": [
-        "Stijn de Waele",
-        "S. de Waele"
-      ],
-      "employer_terms": [
-        "ExxonMobil Research and Engineering"
-      ],
-      "specialty_terms": [
-        "measurement / metering"
-      ],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646"
-      ]
-    },
-    {
-      "email": "mhaziq.hashim@petronas.com",
-      "name": "M Haziq Hashim",
-      "company": "Malaysian Refining Company / PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Public invitation for vendors to present technology for refinery operations",
-      "existing_discipline": "Refinery technology adoption / automation vendor engagement",
-      "search_name": "m haziq hashim",
-      "name_variants": [
-        "M Haziq Hashim",
-        "Mohd Haziq Hashim",
-        "Muhammad Haziq Hashim"
-      ],
-      "employer_terms": [
-        "Malaysian Refining Company / PETRONAS",
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
+        "Shell Trinidad and Tobago"
       ],
       "specialty_terms": [],
       "previous_outcome": null,
@@ -461,27 +175,247 @@
         "professional association programmes"
       ],
       "source_leads": [
-        "https://www.linkedin.com/posts/haziqhashim_technology-petronas-oilandgas-activity-6987975794878763008-S1yU"
+        "https://tt.bold.pro/my/60c3-260103155639"
       ]
     },
     {
-      "email": "rafiq.ramlee@petronas.com.my",
-      "name": "Mohd Rafiq Bin Ramlee",
-      "company": "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+      "email": "lei.jin@exxonmobil.com",
+      "name": "Lei Jin",
+      "company": "ExxonMobil Technology and Engineering",
       "classification": "I&C-Related",
-      "existing_role": "Published Analytical Technology Services Department contact",
-      "existing_discipline": "Analytical services; process analyzer engineering specialty not confirmed",
-      "search_name": "m rafiq ramlee",
+      "existing_role": "Corresponding author — hydro-mechanical monitoring and seismicity analysis",
+      "existing_discipline": "Upstream engineering / geomechanics / monitoring",
+      "search_name": "lei jin",
       "name_variants": [
-        "Mohd Rafiq Bin Ramlee",
-        "Mohd Rafiq Ramlee",
-        "Mohd Rafiq B Ramlee",
-        "Muhammad Rafiq Ramlee",
-        "M Rafiq Ramlee",
-        "M. Rafiq Ramlee"
+        "Lei Jin"
       ],
       "employer_terms": [
-        "PETRONAS Penapisan (Melaka) Sdn Bhd (PPMSB)",
+        "ExxonMobil Technology and Engineering"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://link.springer.com/article/10.1007/s00603-024-04124-w"
+      ]
+    },
+    {
+      "email": "matt.reeves@exxonmobil.com",
+      "name": "Matt Reeves",
+      "company": "ExxonMobil Chemical Company",
+      "classification": "I&C-Related",
+      "existing_role": "Engineering Manager / Capital Projects Manager — Baytown Olefins",
+      "existing_discipline": "Plant engineering and capital projects",
+      "search_name": "matt reeves",
+      "name_variants": [
+        "Matt Reeves"
+      ],
+      "employer_terms": [
+        "ExxonMobil Chemical Company"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf"
+      ]
+    },
+    {
+      "email": "passaworns@pttep.com",
+      "name": "Passaworn Silakorn",
+      "company": "PTTEP",
+      "classification": "I&C-Related",
+      "existing_role": "Research author — offshore pipeline corrosion prediction using ANN",
+      "existing_discipline": "Pipeline integrity / corrosion modelling / analytics",
+      "search_name": "passaworn silakorn",
+      "name_variants": [
+        "Passaworn Silakorn"
+      ],
+      "employer_terms": [
+        "PTTEP"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://www.mtec.or.th/msat-9/files/msat-9-abstract-book-add-canclled.pdf"
+      ]
+    },
+    {
+      "email": "rapheephanl@pttep.com",
+      "name": "Rapheephan Laochamroonvorapongse",
+      "company": "PTTEP",
+      "classification": "I&C-Related",
+      "existing_role": "Corresponding author — polymer-enhanced CO₂ injection and reservoir simulation",
+      "existing_discipline": "Reservoir engineering / CO₂ enhanced oil recovery",
+      "search_name": "rapheephan laochamroonvorapongse",
+      "name_variants": [
+        "Rapheephan Laochamroonvorapongse"
+      ],
+      "employer_terms": [
+        "PTTEP"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://link.springer.com/article/10.1007/s13202-024-01917-1"
+      ]
+    },
+    {
+      "email": "sandra.jurkova@exxonmobil.com",
+      "name": "Sandra Jurkova",
+      "company": "ExxonMobil",
+      "classification": "I&C-Related",
+      "existing_role": "Published recruitment contact — Instrument Engineer, Augusta Refinery (2018)",
+      "existing_discipline": "Recruitment contact for refinery instrumentation engineering position",
+      "search_name": "sandra jurkova",
+      "name_variants": [
+        "Sandra Jurkova"
+      ],
+      "employer_terms": [
+        "ExxonMobil"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://www.careerservice.unict.it/sites/default/files/files/Instrument%20Engineer%20-%20NEW.PDF"
+      ]
+    },
+    {
+      "email": "stephen.varghese@shell.com",
+      "name": "Stephen Varghese",
+      "company": "Shell India Markets Private Limited",
+      "classification": "I&C-Related",
+      "existing_role": "Corresponding author — LNG plant leak detection using process sensor data",
+      "existing_discipline": "Process sensors, LNG leak detection and data analytics",
+      "search_name": "stephen varghese",
+      "name_variants": [
+        "Stephen Varghese"
+      ],
+      "employer_terms": [
+        "Shell India Markets Private Limited"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://conferences.enbis.org/event/32/attachments/107/163/ENBIS23Booklet_Final2.pdf"
+      ]
+    },
+    {
+      "email": "tanethp@pttep.com",
+      "name": "Taneth Puncreobutr",
+      "company": "PTTEP",
+      "classification": "I&C-Related",
+      "existing_role": "Research author — offshore pipeline corrosion prediction using ANN",
+      "existing_discipline": "Pipeline integrity / corrosion modelling / analytics",
+      "search_name": "taneth puncreobutr",
+      "name_variants": [
+        "Taneth Puncreobutr"
+      ],
+      "employer_terms": [
+        "PTTEP"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://www.mtec.or.th/msat-9/files/msat-9-abstract-book-add-canclled.pdf"
+      ]
+    },
+    {
+      "email": "yunlong.zhang@exxonmobil.com",
+      "name": "Yunlong Zhang",
+      "company": "ExxonMobil Research and Engineering",
+      "classification": "I&C-Related",
+      "existing_role": "Research author/editor — petroleum phase behaviour and fouling",
+      "existing_discipline": "Hydrocarbon phase behaviour, spectroscopy, energy fuels research",
+      "search_name": "yunlong zhang",
+      "name_variants": [
+        "Yunlong Zhang"
+      ],
+      "employer_terms": [
+        "ExxonMobil Research and Engineering"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://pubs.acs.org/doi/10.1021/acs.energyfuels.2c01434"
+      ]
+    },
+    {
+      "email": "kahar.mad@petronas.com.my",
+      "name": "A Kahar B Mad Shah",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a kahar mad shah",
+      "name_variants": [
+        "A Kahar B Mad Shah",
+        "A Kahar Mad Shah",
+        "A Kahar Bin Mad Shah"
+      ],
+      "employer_terms": [
         "PPMSB",
         "PETRONAS Penapisan Melaka",
         "Melaka refinery",
@@ -497,24 +431,23 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://science.utm.my/undergraduate/list-of-employers/"
-      ]
+      "source_leads": []
     },
     {
-      "email": "mutalib_ismail@petronas.com.my",
-      "name": "A Mutalib B Ismail",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Published conference technical author (actual engineering role unverified)",
-      "existing_discipline": "Hazardous area classification NFPA 497 / EI15",
-      "search_name": "a mutalib ismail",
+      "email": "muiz.aziz@petronas.com.my",
+      "name": "A Muiz Aziz",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "HSSE/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a muiz aziz",
       "name_variants": [
-        "A Mutalib B Ismail",
-        "A Mutalib Ismail",
-        "A Mutalib Bin Ismail"
+        "A Muiz Aziz"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -527,24 +460,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
-      ]
+      "source_leads": []
     },
     {
-      "email": "shukor_mahat@petronas.com.my",
-      "name": "A Shukor Bin Mahat",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Published conference technical author (actual engineering role unverified)",
-      "existing_discipline": "Hazardous area classification NFPA 497 / EI15",
-      "search_name": "a shukor mahat",
+      "email": "rahimjalil@petronas.com",
+      "name": "A Rahim B Jalil",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "REF_PLN/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a rahim jalil",
       "name_variants": [
-        "A Shukor Bin Mahat",
-        "A Shukor Mahat",
-        "A Shukor B Mahat"
+        "A Rahim B Jalil",
+        "A Rahim Jalil",
+        "A Rahim Bin Jalil"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -557,26 +491,99 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
-      ]
+      "source_leads": []
     },
     {
-      "email": "rahim.norman@petronas.com",
-      "name": "Abdul Rahim Norman",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Process Department research corresponding author",
-      "existing_discipline": "Dynamic simulation, steam system operational analysis",
-      "search_name": "abdul rahim norman",
+      "email": "razifrashid@petronas.com",
+      "name": "A Razif B A Rashid",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a razif a rashid",
       "name_variants": [
-        "Abdul Rahim Norman",
-        "A. Rahim Norman"
+        "A Razif B A Rashid",
+        "A Razif A Rashid",
+        "A Razif Bin A Rashid"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "razifrashid@petronas.com.my",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "razifrashid@petronas.com.my",
+      "name": "A Razif B A Rashid",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a razif a rashid",
+      "name_variants": [
+        "A Razif B A Rashid",
+        "A Razif A Rashid",
+        "A Razif Bin A Rashid"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "razifrashid@petronas.com",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "termizis@petronas.com.my",
+      "name": "A Termizi B Salleh",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "TSD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a termizi salleh",
+      "name_variants": [
+        "A Termizi B Salleh",
+        "A Termizi Salleh",
+        "A Termizi Bin Salleh"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -589,23 +596,26 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant"
-      ]
+      "source_leads": []
     },
     {
-      "email": "ridhwan_hassan@petronas.com.my",
-      "name": "Ts. Ahmad Ridhwan Hassan",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Head of Process & Operations Data",
-      "existing_discipline": "Process historian and operations data",
-      "search_name": "ahmad ridhwan hassan",
+      "email": "khalis.ismail@petronas.com.my",
+      "name": "Ahmad Khalis B Ismail",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad khalis ismail",
       "name_variants": [
-        "Ahmad Ridhwan Hassan",
-        "A. Ridhwan Hassan"
+        "Ahmad Khalis B Ismail",
+        "Ahmad Khalis Ismail",
+        "Ahmad Khalis Bin Ismail",
+        "A. Khalis Ismail"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -618,22 +628,28 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "ainiafifi@petronas.com.my",
-      "name": "Aini Fadhilah",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management",
-      "search_name": "aini fadhilah",
+      "email": "zazruddin@petronas.com.my",
+      "name": "Ahmad Zazruddin B M Fauzi",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zazruddin m fauzi",
       "name_variants": [
-        "Aini Fadhilah"
+        "Ahmad Zazruddin B M Fauzi",
+        "Ahmad Zazruddin M Fauzi",
+        "Ahmad Zazruddin Bin M Fauzi",
+        "Ahmad Zazruddin Mohd Fauzi",
+        "Ahmad Zazruddin Muhammad Fauzi",
+        "A. Zazruddin M Fauzi"
       ],
       "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -646,23 +662,26 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/PEDM"
-      ]
+      "source_leads": []
     },
     {
-      "email": "azmi_mdlasin@petronas.com.my",
-      "name": "Azmi Md Lasin",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Principal Engineer, Rotating",
-      "existing_discipline": "Equipment reliability and predictive analytics",
-      "search_name": "azmi md lasin",
+      "email": "zulhilmi.murshid@petronas.com.my",
+      "name": "Ahmad Zulhilmi B Ahmad Murshid",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zulhilmi ahmad murshid",
       "name_variants": [
-        "Azmi Md Lasin",
-        "A. Md Lasin"
+        "Ahmad Zulhilmi B Ahmad Murshid",
+        "Ahmad Zulhilmi Ahmad Murshid",
+        "Ahmad Zulhilmi Bin Ahmad Murshid",
+        "A. Zulhilmi Ahmad Murshid"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -675,26 +694,24 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "benjaminkueh.wei@petronas.com",
-      "name": "Benjamin Kueh Wei Bin",
-      "company": "PETRONAS LNG Complex",
-      "classification": "I&C-Related",
-      "existing_role": "Loss Prevention Asia research author",
-      "existing_discipline": "Instrumented Protective Functions, alarm monitoring, control loop performance",
-      "search_name": "benjamin kueh wei",
+      "email": "rasid.saad@petronas.com.my",
+      "name": "Amir Nur Rasid Saad",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "amir nur rasid saad",
       "name_variants": [
-        "Benjamin Kueh Wei Bin",
-        "Benjamin Kueh Wei",
-        "Benjamin Kueh Wei B",
-        "B. Kueh Wei"
+        "Amir Nur Rasid Saad",
+        "A. Nur Rasid Saad"
       ],
       "employer_terms": [
-        "PETRONAS LNG Complex",
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -707,26 +724,28 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "farah_syamim@petronas.com",
-      "name": "Farah Syamim Anwar",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Published technical author, Process Department",
-      "existing_discipline": "Industrial process data analytics, reactor optimisation and PIMS",
-      "search_name": "farah syamim anwar",
+      "email": "nizam.mdyusof@petronas.com.my",
+      "name": "Azrul Nizam B M Yusof",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "azrul nizam m yusof",
       "name_variants": [
-        "Farah Syamim Anwar",
-        "F. Syamim Anwar"
+        "Azrul Nizam B M Yusof",
+        "Azrul Nizam M Yusof",
+        "Azrul Nizam Bin M Yusof",
+        "Azrul Nizam Mohd Yusof",
+        "Azrul Nizam Muhammad Yusof",
+        "A. Nizam M Yusof"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -739,22 +758,26 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/59/45/111"
-      ]
+      "source_leads": []
     },
     {
-      "email": "husny.harun@petronas.com.my",
-      "name": "Husny Harun",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management",
-      "search_name": "husny harun",
+      "email": "ismail_mat@petronas.com",
+      "name": "Ismail B Mat A",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ATSD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ismail mat a",
       "name_variants": [
-        "Husny Harun"
+        "Ismail B Mat A",
+        "Ismail Mat A",
+        "Ismail Bin Mat A",
+        "I. Mat A"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -767,23 +790,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/PEDM"
-      ]
+      "source_leads": []
     },
     {
-      "email": "khairilazhar.hairan@petronas.com",
-      "name": "Khairil Azhar Khairani",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management — operator engineering documentation",
-      "search_name": "khairil azhar khairani",
+      "email": "ismayati_ismail@petronas.com.my",
+      "name": "Ismayati Bt Ismail",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ismayati ismail",
       "name_variants": [
-        "Khairil Azhar Khairani",
-        "K. Azhar Khairani"
+        "Ismayati Bt Ismail",
+        "Ismayati Ismail",
+        "Ismayati Binti Ismail"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -796,25 +821,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/contact"
-      ]
+      "source_leads": []
     },
     {
-      "email": "khairaw@petronas.com",
-      "name": "Khairul Anwar Mohd Nor",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Lead Engineer, Rotating Equipment — 2019 technical conference speaker",
-      "existing_discipline": "Rotating equipment reliability, condition monitoring and process measurements",
-      "search_name": "khairul anwar m nor",
+      "email": "jamaliah.abdullah@petronas.com.my",
+      "name": "Jamaliah Bt Abdullah",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "jamaliah abdullah",
       "name_variants": [
-        "Khairul Anwar Mohd Nor",
-        "Khairul Anwar Muhammad Nor",
-        "Khairul Anwar M Nor",
-        "K. Anwar Mohd Nor"
+        "Jamaliah Bt Abdullah",
+        "Jamaliah Abdullah",
+        "Jamaliah Binti Abdullah"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -827,23 +852,24 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "kumuhamadashman.kua@petronas.com.my",
-      "name": "Ku Muhamad Ashman Ku Aziz",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "System Engineer",
-      "existing_discipline": "Process simulation, operational data integration",
-      "search_name": "ku muhamad ashman ku aziz",
+      "email": "joelpang.weiyu@petronas.com.my",
+      "name": "Joel Pang Wei Yu",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "joel pang wei yu",
       "name_variants": [
-        "Ku Muhamad Ashman Ku Aziz",
-        "K. Muhamad Ashman Ku Aziz"
+        "Joel Pang Wei Yu",
+        "J. Pang Wei Yu"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -856,27 +882,28 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "fikri.basri@petronas.com",
-      "name": "M Amir Fikri Bin Basri",
-      "company": "PETRONAS Project Delivery & Technology",
-      "classification": "I&C-Related",
-      "existing_role": "Commissioning Community of Practice contact",
-      "existing_discipline": "Oil and gas commissioning engineering; I&C specialty not confirmed",
-      "search_name": "m amir fikri basri",
+      "email": "julianazakaria@petronas.com.my",
+      "name": "Juliana Bt M Zakaria",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "juliana m zakaria",
       "name_variants": [
-        "M Amir Fikri Bin Basri",
-        "M Amir Fikri Basri",
-        "M Amir Fikri B Basri",
-        "Mohd Amir Fikri Basri",
-        "Muhammad Amir Fikri Basri"
+        "Juliana Bt M Zakaria",
+        "Juliana M Zakaria",
+        "Juliana Binti M Zakaria",
+        "Juliana Mohd Zakaria",
+        "Juliana Muhammad Zakaria",
+        "J. M Zakaria"
       ],
       "employer_terms": [
-        "PETRONAS Project Delivery & Technology",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -889,28 +916,26 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://www.mbot.org.my/MBOT/files/85/85c098b1-f06d-42b5-9567-4fd34402f40a.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "faiz.hamid@petronas.com.my",
-      "name": "Mohd Faiz Abdul Hamid",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Electrical Engineering technical author, 2023",
-      "existing_discipline": "Electrical drive monitoring and digital diagnostics",
-      "search_name": "m faiz abdul hamid",
+      "email": "kamalhalim.kamarudin@petronas.com.my",
+      "name": "Kamal Halim B Kamarudin",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamal halim kamarudin",
       "name_variants": [
-        "Mohd Faiz Abdul Hamid",
-        "Muhammad Faiz Abdul Hamid",
-        "M Faiz Abdul Hamid",
-        "M. Faiz Abdul Hamid"
+        "Kamal Halim B Kamarudin",
+        "Kamal Halim Kamarudin",
+        "Kamal Halim Bin Kamarudin",
+        "K. Halim Kamarudin"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -923,27 +948,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "farhan.mohd@petronas.com.my",
-      "name": "M Fakhrul Farhan B Mohd",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Published conference technical author (actual engineering role unverified)",
-      "existing_discipline": "Hazardous area classification NFPA 497 / EI15",
-      "search_name": "m fakhrul farhan m",
+      "email": "kamarulzaman_hasan@petronas.com.my",
+      "name": "Kamarulzaman B Hasan",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamarulzaman hasan",
       "name_variants": [
-        "M Fakhrul Farhan B Mohd",
-        "M Fakhrul Farhan Mohd",
-        "M Fakhrul Farhan Bin Mohd",
-        "Mohd Fakhrul Farhan Mohd",
-        "Muhammad Fakhrul Farhan Muhammad",
-        "M Fakhrul Farhan M"
+        "Kamarulzaman B Hasan",
+        "Kamarulzaman Hasan",
+        "Kamarulzaman Bin Hasan"
       ],
       "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -956,28 +979,24 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
-      ]
+      "source_leads": []
     },
     {
-      "email": "fiqri_rahman@petronas.com.my",
-      "name": "Muhammad Fiqri Abdul Rahman",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Electrical Engineering technical author, 2023",
-      "existing_discipline": "Digital drive health assessment and data analytics",
-      "search_name": "m fiqri abdul rahman",
+      "email": "kamaruzaman.rahman@petronas.com.my",
+      "name": "Kamaruzaman A Rahman",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamaruzaman a rahman",
       "name_variants": [
-        "Muhammad Fiqri Abdul Rahman",
-        "Mohd Fiqri Abdul Rahman",
-        "M Fiqri Abdul Rahman",
-        "M. Fiqri Abdul Rahman"
+        "Kamaruzaman A Rahman",
+        "K. A Rahman"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -990,26 +1009,23 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "mfirdaus.habarudin@petronas.com",
-      "name": "Mohd Firdaus Habarudin",
-      "company": "PETRONAS Research",
-      "classification": "I&C-Related",
-      "existing_role": "Research co-author — oil-well geopolymer cement",
-      "existing_discipline": "Materials and well-cement engineering",
-      "search_name": "m firdaus habarudin",
+      "email": "kamaruzaman.jamil@petronas.com.my",
+      "name": "Kamaruzaman Jamil",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamaruzaman jamil",
       "name_variants": [
-        "Mohd Firdaus Habarudin",
-        "Muhammad Firdaus Habarudin",
-        "M Firdaus Habarudin",
-        "M. Firdaus Habarudin"
+        "Kamaruzaman Jamil"
       ],
       "employer_terms": [
-        "PETRONAS Research",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1022,29 +1038,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://www.mdpi.com/2076-3417/12/4/1897"
-      ]
+      "source_leads": []
     },
     {
-      "email": "nazimhamid@petronas.com.my",
-      "name": "M Nazim B Hamid",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Staff Electrical Engineer (Generation), 2023",
-      "existing_discipline": "Electrical substation monitoring and digital twin",
-      "search_name": "m nazim hamid",
+      "email": "kamaruzzaman_kasim@petronas.com.my",
+      "name": "Kamaruzzaman B Kasim",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "HSE/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamaruzzaman kasim",
       "name_variants": [
-        "M Nazim B Hamid",
-        "M Nazim Hamid",
-        "M Nazim Bin Hamid",
-        "Mohd Nazim Hamid",
-        "Muhammad Nazim Hamid"
+        "Kamaruzzaman B Kasim",
+        "Kamaruzzaman Kasim",
+        "Kamaruzzaman Bin Kasim"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1057,24 +1069,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
-      ]
+      "source_leads": []
     },
     {
-      "email": "myusaimir.yusof@petronas.com.my",
-      "name": "M Yusaimir Yusof",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management",
-      "search_name": "m yusaimir yusof",
+      "email": "kamilizan@petronas.com",
+      "name": "Kamilizan B Jupri",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "kamilizan jupri",
       "name_variants": [
-        "M Yusaimir Yusof",
-        "Mohd Yusaimir Yusof",
-        "Muhammad Yusaimir Yusof"
+        "Kamilizan B Jupri",
+        "Kamilizan Jupri",
+        "Kamilizan Bin Jupri"
       ],
       "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1087,24 +1100,23 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/PEDM"
-      ]
+      "source_leads": []
     },
     {
-      "email": "zulfadli_othman@petronas.com",
-      "name": "M Zulfadli Othman",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management — operator engineering documentation",
-      "search_name": "m zulfadli othman",
+      "email": "khairuddin.ismail@petronas.com.my",
+      "name": "Khairuddin Ismail",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "khairuddin ismail",
       "name_variants": [
-        "M Zulfadli Othman",
-        "Mohd Zulfadli Othman",
-        "Muhammad Zulfadli Othman"
+        "Khairuddin Ismail"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1117,22 +1129,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/contact"
-      ]
+      "source_leads": []
     },
     {
-      "email": "m_mansour@petronas.com",
-      "name": "Mansour Elharith",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Corresponding author — reservoir modelling and uncertainty analysis",
-      "existing_discipline": "Subsurface engineering and reservoir simulation",
-      "search_name": "mansour elharith",
+      "email": "khairulanas.abdrahma@petronas.com.my",
+      "name": "Khairul Anas Abd Rahman @ Sabri",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "OEX/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "khairul anas abd rahman sabri",
       "name_variants": [
-        "Mansour Elharith"
+        "Khairul Anas Abd Rahman Sabri",
+        "Khairul Anas Abdul Rahman Sabri",
+        "K. Anas Abd Rahman Sabri"
       ],
       "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1145,26 +1160,26 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://link.springer.com/article/10.1007/s13202-019-0639-4"
-      ]
+      "source_leads": []
     },
     {
-      "email": "mohamadqayyum.mohama@petronas.com.my",
-      "name": "Mohamad Qayyum Mohamad Satar",
-      "company": "PETRONAS",
-      "classification": "I&C-Related",
-      "existing_role": "Executive (Engineering Data Management)",
-      "existing_discipline": "Engineering data management",
-      "search_name": "mohamad qayyum mohamad satar",
+      "email": "khanuar_jaafar@petronas.com.my",
+      "name": "Khairul Anuar B Md Jaafar",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "khairul anuar md jaafar",
       "name_variants": [
-        "Mohamad Qayyum Mohamad Satar",
-        "Mohd Qayyum Mohd Satar",
-        "Muhammad Qayyum Muhammad Satar",
-        "M Qayyum M Satar",
-        "M. Qayyum Mohamad Satar"
+        "Khairul Anuar B Md Jaafar",
+        "Khairul Anuar Md Jaafar",
+        "Khairul Anuar Bin Md Jaafar",
+        "K. Anuar Md Jaafar"
       ],
       "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1177,30 +1192,25 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://pedms.petronas.com/"
-      ]
+      "source_leads": []
     },
     {
-      "email": "ekhsan@petronas.com.my",
-      "name": "Noor Ekhsan B M Isnain",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Principal Electrical Engineer (Distribution), 2023",
-      "existing_discipline": "Electrical distribution and IIoT monitoring",
-      "search_name": "noor ekhsan m isnain",
+      "email": "khairulanwar.abdaziz@petronas.com.my",
+      "name": "Khairul Anwar Abd Aziz",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "khairul anwar abd aziz",
       "name_variants": [
-        "Noor Ekhsan B M Isnain",
-        "Noor Ekhsan M Isnain",
-        "Noor Ekhsan Bin M Isnain",
-        "Noor Ekhsan Mohd Isnain",
-        "Noor Ekhsan Muhammad Isnain",
-        "N. Ekhsan M Isnain"
+        "Khairul Anwar Abd Aziz",
+        "Khairul Anwar Abdul Aziz",
+        "K. Anwar Abd Aziz"
       ],
       "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
         "PETRONAS"
       ],
       "specialty_terms": [],
@@ -1213,45 +1223,7 @@
         "technical papers and presentations",
         "professional association programmes"
       ],
-      "source_leads": [
-        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
-      ]
-    },
-    {
-      "email": "fadzliothman@petronas.com.my",
-      "name": "Noor Mohd Fadzli Bin Othman",
-      "company": "PETRONAS Group Technical Solutions",
-      "classification": "I&C-Related",
-      "existing_role": "Principal Electrical Engineer (Distribution), 2023",
-      "existing_discipline": "Electrical digital twin; smart monitoring",
-      "search_name": "noor m fadzli othman",
-      "name_variants": [
-        "Noor Mohd Fadzli Bin Othman",
-        "Noor Mohd Fadzli Othman",
-        "Noor Mohd Fadzli B Othman",
-        "Noor Muhammad Fadzli Othman",
-        "Noor M Fadzli Othman",
-        "N. Mohd Fadzli Othman"
-      ],
-      "employer_terms": [
-        "PETRONAS Group Technical Solutions",
-        "GTS",
-        "Group Technical Solutions",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
-      ]
+      "source_leads": []
     }
   ],
   "name_review_required_count": 125,

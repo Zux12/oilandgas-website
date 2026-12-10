@@ -4297,6 +4297,521 @@
       ],
       "notes": "Undated self-reported biography describing historical role beginning 2015; no current ExxonMobil appointment asserted.",
       "research_run_id": "scheduled-20261210T160117Z-operator-40"
+    },
+    "ghulam.farooq@aramco.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.controlglobal.com/measure/pressure/article/11294762/how-to-size-and-select-your-next-pressure-relief-valve",
+        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "j.yu@shell.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T16:57:16Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://aiche.onlinelibrary.wiley.com/doi/abs/10.1002/aic.11515"
+      ],
+      "notes": "Wiley article confirms 2008 corresponding authorship and Shell affiliation. Full-name and process engineering search variants did not establish an employment title; authorship is not treated as a job.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "jason.lookyee@shell.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://tt.linkedin.com/in/jason-look-yee-8a938b11",
+        "https://tt.bold.pro/my/60c3-260103155639"
+      ],
+      "notes": "Self-reported indexed profile; undated and current formal appointment unconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mark.j.brower@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.industrialinfo.com/emailtemplates/iirenergy/petchem/petchem2.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "saleh.ghamdi.28@aramco.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2021/april-2021/features/smart-sensors-for-gas-detection"
+      ],
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "ashutosh.tewari@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646",
+        "https://gmd.copernicus.org/articles/18/9279/2025/gmd-18-9279-2025-relations.html",
+        "https://www.linkedin.com/in/ashutosh-tewari-74850b15"
+      ],
+      "notes": "Historical ExxonMobil role; 2025 source reports subsequent Amazon affiliation.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "hsu.chiang@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cheme-show.com/agenda/",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/mren.202200029",
+        "https://onlinelibrary.wiley.com/doi/abs/10.1002/mren.202200067"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "khalid.usail@aramco.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-11T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://www.automation.com/article/secure-industrial-automation-and-control-systems"
+      ],
+      "notes": "ISA and its mirrored article could not be opened directly; indexed biographies identify the plants network department but no exact job title. Alternative name/department query did not establish a title.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mohammed.saeed.4@aramco.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://www.automation.com/article/secure-industrial-automation-and-control-systems"
+      ],
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mohan.kalyanaraman@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "https://stage.arcweb.com/events/arc-industry-forum-asia-2022",
+        "https://www.arcweb.com/events/arc-industry-forum-asia-2023-india-event-presentations"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "onno.denoord@shell.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://dutchchemometricssociety.nl/news?start=11",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/abs/10.1002/cem.933",
+        "https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/10.1002/cem.2453"
+      ],
+      "notes": "Historical Shell role; the 2017 biography explicitly reports retirement.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "soliman.walaie@aramco.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://events.vtools.ieee.org/m/228981",
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems",
+        "https://onegiantleap.com/2026-speakers/soliman-al-walaie"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "steve.bitar@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://web-material3.yokogawa.com/1/32289/files/Yokogawa-understand-promise-open-process-automation.pdf",
+        "https://www.aiche.org/community/bio/steve-bitar"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "stijn.dewaele@exxonmobil.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://papers.phmsociety.org/index.php/ijphm/article/download/2698/1646"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mhaziq.hashim@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.gulftalent.com/people/m-haziq-hashim-4484323",
+        "https://www.linkedin.com/posts/haziqhashim_technology-petronas-oilandgas-activity-6987975794878763008-S1yU"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "rafiq.ramlee@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://science.utm.my/undergraduate/list-of-employers/"
+      ],
+      "notes": "UTM employer list confirms name, mailbox and PPMSB Analytical Technology Services department, but no individual job title. Full and shortened name searches returned no reliable professional title.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mutalib_ismail@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://uevent.utp.edu.my/process-safety-implementation/",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "shukor_mahat@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "rahim.norman@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf#page=10",
+        "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "ridhwan_hassan@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "ainiafifi@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "azmi_mdlasin@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf#page=46",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf",
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/"
+      ],
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "benjaminkueh.wei@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/benjamin-kueh-41a554119",
+        "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf",
+        "https://cdnc.heyzine.com/files/uploaded/v2/62e20226b3cc2501b4fc3e087abb534f7ad39d74-1.pdf#page=36"
+      ],
+      "notes": "Undated indexed self-description; formal current appointment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "farah_syamim@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/download/59/45/111",
+        "https://www.researchgate.net/publication/353065388_Steam_System_Load_Shedding_Operational_Analysis_Using_Dynamics_Simulation_of_a_Fertilizer_Plant",
+        "https://pressjournal.utp.edu.my/index.php/PJST/article/view/59"
+      ],
+      "notes": "UTP 2021 article and coauthored steam simulation publication establish GTS Process Department affiliation and research work, not an individual employment title. Two name/role searches did not establish one.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "husny.harun@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "khairilazhar.hairan@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM",
+        "https://pedms.petronas.com/contact",
+        "https://my.linkedin.com/in/khairil-azhar-hairani-aa468a39"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "khairaw@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2019-uc-gothenburg/UC19EU-D2OG08-Petronas-Azwan-Rotating-Equipment-Monitoring.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "kumuhamadashman.kua@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.aveva.com/en/perspectives/presentations/2022/petronas-portfolio-of-use-cases--accelerating-the-synergy-value-from-aveva-portfolio/",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf",
+        "https://cdn.osisoft.com/osi/presentations/2022-AVEVA-Amsterdam/UC22EU-D2OG090-PETRONAS-Zaini-Consolidated-Presentation.pdf#page=53",
+        "https://my.linkedin.com/in/kumuhamadashman"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "fikri.basri@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.mbot.org.my/MBOT/files/85/85c098b1-f06d-42b5-9567-4fd34402f40a.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "faiz.hamid@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "farhan.mohd@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-fakhrul-farhan-mohd-428910106",
+        "https://mkosymposium.tamu.edu/wp-content/uploads/2023/11/MKO-2022-Abstract-Proceedings.pdf#page=5"
+      ],
+      "notes": "Undated indexed self-description; current formal appointment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "fiqri_rahman@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/93.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mfirdaus.habarudin@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.tandfonline.com/doi/full/10.1080/23311916.2024.2380021",
+        "https://www.mdpi.com/2076-3417/12/4/1897"
+      ],
+      "notes": "Public indexed source text inspected; direct page unavailable. Historical evidence, current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "nazimhamid@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "myusaimir.yusof@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "zulfadli_othman@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/PEDM",
+        "https://pedms.petronas.com/contact"
+      ],
+      "notes": "Undated public profile or listing; current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "m_mansour@petronas.com": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-17T16:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://link.springer.com/article/10.1007/s13202-019-0639-4"
+      ],
+      "notes": "Springer article establishes technical authorship and PETRONAS affiliation in reservoir development modelling. Full name and reservoir engineering searches did not establish an individual job title.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "mohamadqayyum.mohama@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://pedms.petronas.com/",
+        "https://my.linkedin.com/in/mohamad-qayyum-mohamad-satar-aa798a44"
+      ],
+      "notes": "Undated indexed employer listing; direct page unavailable, current appointment not independently reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "ekhsan@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
+    },
+    "fadzliothman@petronas.com.my": {
+      "attempted_at": "2026-12-10T16:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-10T16:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://ieomsociety.org/proceedings/2023australia/126.pdf"
+      ],
+      "notes": "Historical evidence; current employment not reconfirmed.",
+      "research_run_id": "scheduled-20261210T165716Z-operator-role40"
     }
   },
   "processed_batches": {
@@ -4314,7 +4829,8 @@
     "scheduled-20261210T115716Z-gts-partial": "8c3b8300fa4eb728669ed18b2040b1a6f3df0a7f13a0ae4aba7b2f626cbb9d02",
     "scheduled-20261210T140211Z-operator-role40": "c16970a7415dd35dda88a53be19f3f7168c9a22a3424aaa09def4ff97dd6de0d",
     "scheduled-20261210T145907Z-petronas-15": "8b972c3c4b29637b440e1b9ba9f4e3048acf43613776851f681daa1a5d14ac1d",
-    "scheduled-20261210T160117Z-operator-40": "c822be91c8d3a10fad39be614f5ef03de9d0881a0ba18685fc7d5a8ed185e0a4"
+    "scheduled-20261210T160117Z-operator-40": "c822be91c8d3a10fad39be614f5ef03de9d0881a0ba18685fc7d5a8ed185e0a4",
+    "scheduled-20261210T165716Z-operator-role40": "579f4735f421e5935098c576a4ab18ab2fff3f7b5b42bfe746a44a819e010856"
   },
   "runs": [
     {
@@ -4511,20 +5027,33 @@
       "no_match": 4,
       "source_unavailable": 2,
       "supported": 24
+    },
+    {
+      "run_id": "scheduled-20261210T165716Z-operator-role40",
+      "researched_at": "2026-12-10T16:57:16Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 62,
+      "unique_source_urls_checked": 54,
+      "ambiguous": 0,
+      "supported": 35,
+      "no_match": 4,
+      "source_unavailable": 1
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261210T160117Z-operator-40",
-    "researched_at": "2026-12-10T16:01:17Z",
+    "run_id": "scheduled-20261210T165716Z-operator-role40",
+    "researched_at": "2026-12-10T16:57:16Z",
     "researcher": "scheduled_web_research",
     "attempted": 40,
     "applied": 40,
-    "queries_checked": 82,
-    "unique_source_urls_checked": 52,
-    "ambiguous": 10,
+    "queries_checked": 62,
+    "unique_source_urls_checked": 54,
+    "ambiguous": 0,
+    "supported": 35,
     "no_match": 4,
-    "source_unavailable": 2,
-    "supported": 24
+    "source_unavailable": 1
   },
-  "updated_at": "2026-12-10T16:01:17Z"
+  "updated_at": "2026-12-10T16:57:16Z"
 }
