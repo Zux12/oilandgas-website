@@ -439,9 +439,28 @@
         }
       ],
       "first_supported_at": "2026-12-10T02:59:29Z"
+    },
+    "ashraf.ajalil@petronas.com.my": {
+      "verified_role": "Engineer, Production, PETRONAS (undated public profile)",
+      "verified_discipline": "Process engineering and refinery production",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated self-reported professional role; current employment not reconfirmed",
+      "evidence_summary": "Public research profile identifies a production engineer and lists process engineering and refinery expertise.",
+      "identity_match_basis": "Mohd Ashraf Abd Jalil matches the abbreviated name M Ashraf B A Jalil; PETRONAS production context and indexed professional profile showing Melaka work support the match.",
+      "name": "M Ashraf B A Jalil",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.researchgate.net/profile/Mohd_Abd_Jalil",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T03:58:17Z",
+      "person_key": "m ashraf a jalil|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T035817Z",
+      "first_supported_at": "2026-12-10T03:58:17Z"
     }
   },
-  "updated_at": "2026-12-10T02:59:29Z",
-  "total_people": 13,
-  "total_records": 21
+  "updated_at": "2026-12-10T03:58:17Z",
+  "total_people": 14,
+  "total_records": 22
 }

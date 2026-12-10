@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T03:00:27Z",
+  "updated_at": "2026-12-10T03:59:07Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -6531,7 +6531,10 @@
       "name": "Kamarul Ariffin B Abdullah Zauaui",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T03:58:17Z"
     },
     "ariffirfan_zainai@petronas.com": {
       "historical_department": "MPM/Upstream",
@@ -6652,7 +6655,10 @@
       "name": "Arif Qurbani M Noh",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "arifz.ariffin@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6797,7 +6803,10 @@
       "name": "Ahmad Salezan B A Ghani",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "asano.yutaro@jgc.com": {
       "historical_department": "JGC",
@@ -6879,7 +6888,25 @@
       "name": "M Ashraf B A Jalil",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Engineer, Production, PETRONAS (undated public profile)",
+      "verified_discipline": "Process engineering and refinery production",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated self-reported professional role; current employment not reconfirmed",
+      "evidence_summary": "Public research profile identifies a production engineer and lists process engineering and refinery expertise.",
+      "identity_match_basis": "Mohd Ashraf Abd Jalil matches the abbreviated name M Ashraf B A Jalil; PETRONAS production context and indexed professional profile showing Melaka work support the match.",
+      "verified_role_source": "https://www.researchgate.net/profile/Mohd_Abd_Jalil",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-10T03:58:17Z",
+      "person_key": "m ashraf a jalil|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261210T035817Z",
+      "first_supported_at": "2026-12-10T03:58:17Z",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-10T03:58:17Z"
     },
     "ashraf.amin@emerson.com": {
       "historical_department": "Emerson",
@@ -6960,7 +6987,10 @@
       "name": "M Ashroul B Puasa",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "ashwene.g@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -7257,7 +7287,10 @@
       "name": "Khairul Asyraf B Jaapar",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "asyukri_mohamad@petronas.com": {
       "historical_department": "MTNC/PC DERV",
@@ -7338,7 +7371,10 @@
       "name": "Atiqah Kamarudzaman",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "atiqah_jaafar@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -7555,7 +7591,10 @@
       "name": "Ahmad Zamadi B Mohamad",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azami_mnoor@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -7716,7 +7755,10 @@
       "name": "Azhairil B Abidin",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T03:58:17Z"
     },
     "azhamshah_mohamed@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -7861,7 +7903,10 @@
       "name": "Azhar B A Wahab",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "aziah.azahari@petronas.com": {
       "historical_department": "DE-UPS/DIGITAL",
@@ -7886,7 +7931,10 @@
       "name": "Nora Aziela A Rahman",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T03:58:17Z"
     },
     "aziem_sulaiman@petronas.com.my": {
       "historical_department": "CCA/MRCSB",
@@ -7895,7 +7943,10 @@
       "name": "M Aziem B Sulaiman",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T03:58:17Z"
     },
     "aziezie@gmail.com": {
       "historical_department": "Unspecified",
@@ -8048,7 +8099,10 @@
       "name": "Aziz B Salam",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azizab@petronas.com": {
       "historical_department": "GM/PFK",
@@ -8089,7 +8143,10 @@
       "name": "Azizi Abd Wahab",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azizi_mansor@petronas.com.my": {
       "historical_department": "GP/PETH",
@@ -8565,7 +8622,10 @@
       "name": "Azman B Minhad",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azman.aziz@petronas.com.my": {
       "historical_department": "PPC/PRPC",
@@ -8735,7 +8795,10 @@
       "name": "Azmi B Hj Lambak",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azmi_mdlasin@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -8760,7 +8823,10 @@
       "name": "Azmi Murad B A Aziz-Juned",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azmiamran@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -8769,7 +8835,10 @@
       "name": "M Azmi B Amran",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azmibb@petronas.com": {
       "historical_department": "SPV/PCGB",
@@ -8838,7 +8907,10 @@
       "name": "Azmil M Aris",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-11T03:58:17Z"
     },
     "azmil_razali@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -9120,7 +9192,10 @@
       "name": "M Azri B Md Yussoff",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-09"
+      "last_researched_at": "2026-12-09",
+      "last_professional_researched_at": "2026-12-10T03:58:17Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-17T03:58:17Z"
     },
     "azriasyraf.abdaziz@petronas.com": {
       "historical_department": "Unspecified",
