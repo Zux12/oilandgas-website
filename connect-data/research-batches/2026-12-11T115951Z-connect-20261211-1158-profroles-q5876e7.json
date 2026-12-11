@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-20261211-1158-profroles-q5876e7",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T11:59:51Z",
+  "records": [
+    {
+      "email": "azizab@petronas.com.my",
+      "name": "A Aziz B Ahmad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/7388/1/2004%20-%20Fuzzy%20Logic%20for%20pH%20Neutralization%20Process.pdf"
+      ],
+      "notes": "Name and fertilizer site match in January 2004 UTP dissertation; extracted acknowledgement inspected, screenshot unavailable. Separate older executive name result is not treated as the same appointment.",
+      "evidence": {
+        "verified_role": "Staff Engineer Instrument/ System (2004), PETRONAS Fertilizer (Kedah)",
+        "verified_discipline": "Instrumentation and systems",
+        "classification": "Core I&C",
+        "verified_role_source": "https://utpedia.utp.edu.my/id/eprint/7388/1/2004%20-%20Fuzzy%20Logic%20for%20pH%20Neutralization%20Process.pdf",
+        "verified_role_source_date": "2004-01",
+        "role_verification_status": "Historical academic acknowledgement; current employment not reconfirmed",
+        "evidence_summary": "The author acknowledges Abdul Aziz Ahmad in the named instrument/system staff engineering position at the Kedah fertilizer plant for project guidance.",
+        "identity_match_basis": "Expanded A Aziz Ahmad name and specific PETRONAS Fertilizer Kedah employer context match the queued PFK lead; no alias identity claimed."
+      }
+    },
+    {
+      "email": "aziz.msalan@petronas.com",
+      "name": "A Aziz B M Salan",
+      "company": "PETRONAS Gas",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened and expanded Aziz Salan searches with PETRONAS Gas did not establish a matching role."
+    },
+    {
+      "email": "fahim.ibrahimyim@petronas.com",
+      "name": "A Fahim Ibrahim Yim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Distinctive Fahim Ibrahim Yim name searched with PETRONAS and GTS; no matching professional appointment surfaced. Outside-batch alias not updated."
+    },
+    {
+      "email": "faridhusni@petronas.com",
+      "name": "A Farid Husni B Yusof",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://contactout.com/company/petronas-carigali-iraq-holding-b-v-1844/employees",
+        "https://my.linkedin.com/in/ahmad-farid-husni-yusof-62292134",
+        "https://contactout.com/ahmad-farid-husni-yusof-33247"
+      ],
+      "notes": "Self-described pipeline specialty and employer corroborate third-party senior pipeline listing; separate engineering manager listing is not taken as a confirmed newer appointment.",
+      "evidence": {
+        "verified_role": "Senior Pipeline Engineer (third-party listing)",
+        "verified_discipline": "Pipeline engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://contactout.com/company/petronas-carigali-iraq-holding-b-v-1844/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party role listing; current title not employer-confirmed",
+        "evidence_summary": "The employer directory lists Ahmad Farid Husni Yusof as a senior pipeline engineer. His public professional profile describes pipeline engineering experience and the same Iraq operating company.",
+        "identity_match_basis": "Distinctive Farid Husni Yusof name, expanded Ahmad, matches the queued PETRONAS identity and corroborating employer and pipeline specialty."
+      }
+    },
+    {
+      "email": "afatah_hussien@petronas.com",
+      "name": "A Fatah B Hussien",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Fatah Hussien and Abdul Fatah Hussien searches returned no matching role; similarly named people were excluded."
+    },
+    {
+      "email": "fattah_hashim@petronas.com.my",
+      "name": "A Fattah B Hashim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.ihsmarkit.com/www/pdf/0923/CERAWeek23-Future-Energy-Leaders-Program-Guide.pdf",
+        "https://onepetro.org/SPEADIP/proceedings-abstract/15ADIP/15ADIP/D011S010R003/179939"
+      ],
+      "notes": "Inspected page 55 of conference guide visually; 2015 SPE authorship corroborates name and PETRONAS.",
+      "evidence": {
+        "verified_role": "Head, Frontline Excellence (FLEX), PETRONAS Carigali (2023)",
+        "verified_discipline": "Upstream operations and maintenance management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://cdn.ihsmarkit.com/www/pdf/0923/CERAWeek23-Future-Energy-Leaders-Program-Guide.pdf",
+        "verified_role_source_date": "2023-03",
+        "role_verification_status": "Historical dated conference biography; current employment not reconfirmed",
+        "evidence_summary": "The CERAWeek Future Energy Leaders biography identifies his frontline excellence leadership and prior asset/field management responsibilities.",
+        "identity_match_basis": "Abdul Fattah Hashim matches shortened queued name and PETRONAS employment; separate SPE author record corroborates context."
+      }
+    },
+    {
+      "email": "abghani.ismail@petronas.com.my",
+      "name": "A Ghani Ismail",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ab-ghani-ismail-13543769",
+        "https://www.iomm.org.my/wp-content/uploads/2018/11/2014_07-09_8_MM.pdf#page=6"
+      ],
+      "notes": "Melaka PETRONAS profile exposes employer and welding association activity but not actual appointment; association committee role does not establish employer role. Title remains inaccessible."
+    },
+    {
+      "email": "haafidz.ramli@petronas.com",
+      "name": "A Haafidz Ramli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-faizz-mahem-524773276",
+        "https://my.linkedin.com/in/asyraaf-iskandar-anuar-559aaa340",
+        "https://my.linkedin.com/pub/dir/Abdul/Ramli/my-0-Malaysia",
+        "https://ir.unimas.my/id/eprint/17634/"
+      ],
+      "notes": "Full name appears as a mentor in MLNG reliability internship context and a PETRONAS profile directory; no actual role specified. Academic entry does not establish role."
+    },
+    {
+      "email": "haafidz.ramli@petronas.com.my",
+      "name": "A Haafidz Ramli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-faizz-mahem-524773276",
+        "https://my.linkedin.com/in/asyraaf-iskandar-anuar-559aaa340",
+        "https://my.linkedin.com/pub/dir/Abdul/Ramli/my-0-Malaysia",
+        "https://ir.unimas.my/id/eprint/17634/"
+      ],
+      "notes": "Same queued name and corporate alias candidate; shared unresolved research only, not confirmed identity.",
+      "shared_research_with": "haafidz.ramli@petronas.com"
+    },
+    {
+      "email": "hafiz.jamil@petronas.com",
+      "name": "A Hafiz B A Jamil",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Abdul/Jamil/my-0-Malaysia",
+        "https://my.linkedin.com/in/hafiz-jamil"
+      ],
+      "notes": "Hafiz Jamil searches with GTS and expanded Abdul Hafiz Jamil did not establish matching PETRONAS appointment. Other employer profiles not accepted."
+    },
+    {
+      "email": "abdhafiz@petronas.com",
+      "name": "A Hafiz B Ibrahim",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/hafiz-ibrahim-00549936a",
+        "https://theorg.com/org/petronas/person/abdul-hafiz-ibrahim",
+        "https://my.linkedin.com/in/abdul-hafiz-ibrahim-739079114",
+        "https://my.linkedin.com/in/hafiz-ibrahim-96b1ba100",
+        "https://my.linkedin.com/in/mohd-ayub-bin-mohd-hussain-1a402a16b"
+      ],
+      "notes": "Several PETRONAS-linked Hafiz Ibrahim profiles and roles, including project management and instrument technician; insufficient distinguishing context to select a person."
+    },
+    {
+      "email": "abdhafiz@petronas.com.my",
+      "name": "A Hafiz B Ibrahim",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/hafiz-ibrahim-00549936a",
+        "https://theorg.com/org/petronas/person/abdul-hafiz-ibrahim",
+        "https://my.linkedin.com/in/abdul-hafiz-ibrahim-739079114",
+        "https://my.linkedin.com/in/hafiz-ibrahim-96b1ba100",
+        "https://my.linkedin.com/in/mohd-ayub-bin-mohd-hussain-1a402a16b"
+      ],
+      "notes": "Same queued name and corporate alias candidate; unresolved shared research, not confirmed identity.",
+      "shared_research_with": "abdhafiz@petronas.com"
+    },
+    {
+      "email": "hafizmohamed@petronas.com",
+      "name": "A Hafiz B Mohamed",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Hafiz%2BAbdul/%2B/my-7945-Kawasan-Sekitar-Kuala-Lumpur"
+      ],
+      "notes": "Hafiz Mohamed and expanded Abdul Hafiz Mohamed with GTS yielded no corroborated role; similar names excluded."
+    },
+    {
+      "email": "abdhakim.abdulla@petronas.com",
+      "name": "A Hakim Abdullah",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/abdul-hakim-abdullah%27s-email/181751024",
+        "https://my.linkedin.com/in/abdhakimabdullah"
+      ],
+      "notes": "Third-party title with independent public employer and education match; no employer confirmation of current status.",
+      "evidence": {
+        "verified_role": "Executive (Hook-Up Commissioning)",
+        "verified_discipline": "Hook-up and commissioning; mechanical engineering background",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/abdul-hakim-abdullah%27s-email/181751024",
+        "verified_role_source_date": "2026-11-05",
+        "role_verification_status": "Dated third-party professional listing; current appointment not employer-confirmed",
+        "evidence_summary": "The listing reports a commissioning executive appointment beginning May 2024 and earlier mechanical static maintenance work.",
+        "identity_match_basis": "Expanded Abdul Hakim Abdullah matches queued name and PETRONAS; independent public profile matches employer and university background."
+      }
+    },
+    {
+      "email": "abdhalim.abhamid@petronas.com",
+      "name": "A Halim A Hamid",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded Abdul Halim Abdul Hamid searches with employer and engineering terms did not establish a match."
+    },
+    {
+      "email": "ahalim_awang@petronas.com",
+      "name": "A Halim B Awang",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Halim Awang and Abdul Halim Awang with PETRONAS and engineering yielded no role attributable to this person."
+    },
+    {
+      "email": "halim.rosly@petronas.com",
+      "name": "A Halim B Rosly",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Abdul-halim/%2B/my-0-Malaysia",
+        "https://my.linkedin.com/pub/dir/Abdul%2BHalim/%2B/my-0-Malaysia"
+      ],
+      "notes": "Abdul Halim Rosly listed with PETRONAS in public directory but job title unavailable. No technical appointment inferred from academic context."
+    },
+    {
+      "email": "halim.rosly@petronas.com.my",
+      "name": "A Halim B Rosly",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Abdul-halim/%2B/my-0-Malaysia",
+        "https://my.linkedin.com/pub/dir/Abdul%2BHalim/%2B/my-0-Malaysia"
+      ],
+      "notes": "Shared unresolved research for the same queued name and corporate alias candidate; no additional search or confirmed alias identity.",
+      "shared_research_with": "halim.rosly@petronas.com"
+    },
+    {
+      "email": "halim.yusof@petronas.com",
+      "name": "A Halim B Yusof",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-halim-yusof-68a5a992",
+        "https://my.linkedin.com/pub/dir/Abdul%2BHalim/Yusof/my-0-Malaysia"
+      ],
+      "notes": "Directory shows more than one same-name PETRONAS profile, with different locations and no accessible title. Identity and role not resolved."
+    },
+    {
+      "email": "jamalsakimah@petronas.com",
+      "name": "A Jamal B Sakimah",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Jamal Sakimah and expanded Abdul Jamal Sakimah searches with PETRONAS returned no attributable professional role."
+    }
+  ]
+}
