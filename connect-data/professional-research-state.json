@@ -5188,28 +5188,28 @@
       "research_run_id": "scheduled-20261210T195910Z-refinery24"
     },
     "julianazakaria@petronas.com.my": {
-      "attempted_at": "2026-12-10T19:59:10Z",
+      "attempted_at": "2026-12-11T20:58:29Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T19:59:10Z",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T20:58:29Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/pub/dir/Juliana/Mohd/my-0-Malaysia"
       ],
-      "notes": "Indexed directory associates a compatible name with PETRONAS but provides no title; direct lookup inaccessible and MRCSB context remains unconfirmed.",
-      "research_run_id": "scheduled-20261210T195910Z-refinery24"
+      "notes": "Retry varied Melaka refinery and full company searches; only prior indexed directory context remains, with no accessible individual title.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
     },
     "kamalhalim.kamarudin@petronas.com.my": {
-      "attempted_at": "2026-12-10T19:59:10Z",
+      "attempted_at": "2026-12-11T20:58:29Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T19:59:10Z",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T20:58:29Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/pub/dir/Kamal/Kamarudin/my-0-Malaysia"
       ],
-      "notes": "Indexed directory lists the matching name at MRCSB in Melaka, but no role and direct lookup inaccessible.",
-      "research_run_id": "scheduled-20261210T195910Z-refinery24"
+      "notes": "Retry varied refinery and non-LinkedIn search; no accessible independent title. Prior indexed MRCSB context remains unresolved.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
     },
     "kamarulzaman_hasan@petronas.com.my": {
       "attempted_at": "2026-12-10T19:59:10Z",
@@ -12918,6 +12918,472 @@
       "notes": "Queued alias shares the search; independent evidence of the appointment/alias identity remains insufficient.",
       "research_run_id": "connect-20261211T195813Z-21-r11",
       "shared_research_with": "hanif.zainalabidin@petronas.com"
+    },
+    "harislee_abdullah@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Haris/Lee",
+        "https://www.linkedin.com/pub/dir/Ahmad/Lee"
+      ],
+      "notes": "Two same-name PETRONAS directory entries; an unofficial uploaded work document was excluded. No independently corroborated appointment.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmad.hassan@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and digital context search did not return a usable professional profile or title.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadhurairah_jaafar@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened and Pengerang searches returned no usable person-specific title or About excerpt.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "idriszuldin@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-idriszuldin-076a5296",
+        "https://onepetro.org/SPEAPOG/proceedings-abstract/17APOG/17APOG/D021S022R004/194101",
+        "https://www.academia.edu/67312837/SPE_159532_PP_An_Innovative_Static_Modeling_Approach_to_handle_a_Complex_Giant_Mature_Field_within_a_Compressed_Timeframe_A_Case_Study_of_the_Baram_Oil_Field_Offshore_Sarawak_East_Malaysia"
+      ],
+      "notes": "SPE author affiliation confirms full name and PETRONAS Carigali in 2017; indexed profile gives no appointment. Joint research does not identify individual duties.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ikrimah.myunus@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://repository.unhas.ac.id/id/eprint/21499/"
+      ],
+      "notes": "Search returned an unrelated academic name; no PETRONAS professional match.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadizham.salleh@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/engineering-and-design",
+        "https://my.linkedin.com/pub/dir/Ahmad/Salleh/my-0-Malaysia"
+      ],
+      "notes": "Matching name in an explicitly unverified third-party construction engineer listing and indexed directory; no stronger title corroboration.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadizuddin@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.eni.com/en-IT/media/press-release/2025/11/pr-ceremony-biorefinery-petronas-enilive-malaysia.html",
+        "https://mrem.bernama.com/viewsm.php?idm=52712",
+        "https://www.signalhire.com/profiles/ahmad-izuddin-ismail%27s-email/181421805",
+        "https://my.linkedin.com/in/ahmad-izuddin-ismail-b60588b3"
+      ],
+      "notes": "Joint venture partner press release confirms dated appointment; career listing connects refining and trading background.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "jais.akhalid@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/jobs/view/executive-development-at-petronas-3925707585",
+        "https://my.linkedin.com/in/ahmad-jais-abdul-khalid-4b67091a2"
+      ],
+      "notes": "Public job posting identifies him as recruiter, not as the applicant or holder of advertised technical role.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadjazim_zakaria@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/jazimza"
+      ],
+      "notes": "Indexed Perihal excerpt explicitly describes oil and gas plant electrical experience. Direct page inaccessible; no title visible.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "kamal_mnor@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://khub.utp.edu.my/people/e0383-Ahmad%20Kamal.php",
+        "https://my.linkedin.com/in/ahmad-kamal-nor-414a7439",
+        "https://my.linkedin.com/in/ahmad-kamal-mohd-nor-a48358207",
+        "https://my.linkedin.com/in/ahmad-kamal-mohd-nor-27a8b2362"
+      ],
+      "notes": "Several similar names in different organizations; no independent link to the directory person.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "khairi_khalid@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Khairi/Khalid/my-0-Malaysia",
+        "https://www.linkedin.com/pub/dir/Khairi/Khalid"
+      ],
+      "notes": "PRefChem and other similarly named profiles; no supported individual appointment.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "khairi_khalid@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Khairi/Khalid/my-0-Malaysia",
+        "https://www.linkedin.com/pub/dir/Khairi/Khalid"
+      ],
+      "notes": "Unresolved alias shares primary research; no additional search or role inference.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f",
+      "shared_research_with": "khairi_khalid@petronas.com"
+    },
+    "ahmadkhairudin@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Zainon",
+        "https://www.linkedin.com/pub/dir/%2B/Zainon"
+      ],
+      "notes": "Indexed name and PETRONAS employer; no title or individual professional specialty. Academic material was not used as role evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "adri.zakaria@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name search with project and employer context yielded no usable profile.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "anwar.matraai@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Anwar%2BAhmad/%2B/my-0-Malaysia",
+        "https://my.linkedin.com/pub/dir/%2B/Mat/my-7950-Kawasan-Metropolitan-Kota-Kinabalu%2C-Malaysia"
+      ],
+      "notes": "Named PETRONAS Carigali directory entries provide no role; credentials alone do not establish specialty.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmad.khanifar@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.spe-events.org/apogce2026/about/committees",
+        "https://www.linkedin.com/posts/spe-warri-nigeria-section-1721b273_ccs-decarbonization-carboncapture-activity-7388473035449782272-d_75",
+        "https://www.linkedin.com/posts/ahmad-khanifar-1475aa28_iptc2025-aihgor-petronas-activity-7293810606908850177-crr2"
+      ],
+      "notes": "SPE committee and lecturer evidence corroborate the person and role.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmad.khanifar@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.spe-events.org/apogce2026/about/committees",
+        "https://www.linkedin.com/posts/spe-warri-nigeria-section-1721b273_ccs-decarbonization-carboncapture-activity-7388473035449782272-d_75",
+        "https://www.linkedin.com/posts/ahmad-khanifar-1475aa28_iptc2025-aihgor-petronas-activity-7293810606908850177-crr2"
+      ],
+      "notes": "Same distinctive name and PETRONAS context corroborated across independent SPE sources; separate historical email record; no duplicate query.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "lotfi_japar@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://mech.utm.my/alumni-bachelor-of-engineering-mechanical/",
+        "https://my.linkedin.com/directory/people/l-20"
+      ],
+      "notes": "Alumni name alone does not establish appointment; unofficial uploaded work document excluded.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadluqman.aminudin@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/luqman-aminudin%27s-email/150353635",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd"
+      ],
+      "notes": "Third-party professional history matches full name and MRCSB; no independent primary title confirmation.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "luqman_maryani@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmadluqman-maryani"
+      ],
+      "notes": "Profile confirms name and PETRONAS employer, but About excerpt truncates project background and experience titles are hidden; no individual specialty sufficiently established.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadmahmud_msidek@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full expanded and GTS name searches returned no usable evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadmahmud_msidek@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Unresolved alias shares primary search; no extra search.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f",
+      "shared_research_with": "ahmadmahmud_msidek@petronas.com"
+    },
+    "ahmadmortaza@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-mortaza-39646128"
+      ],
+      "notes": "Exact name and employer profile, but no visible job title. Liked maintenance content is not evidence of individual duties.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "muizuddin.talib@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ptnevents.com/blog/transforming-construction-planning-with-xr-for-awp-sequences"
+      ],
+      "notes": "Conference biography establishes individual responsibilities; Project Excellence is a function, not a formal title. Outside-batch alias remains context only.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "mustaza.rusli@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-mustaza-ahmad-rusli-69b4bb201",
+        "https://onepetro.org/SPEMEOS/proceedings-abstract/19MEOS/19MEOS/D021S012R004/218441",
+        "https://www.researchgate.net/publication/390854788_Expert_Corrosion_Design_Basis_Memorandum_E-CDBM-Corrosion_Digital_Solution_at_Your_Fingertips"
+      ],
+      "notes": "SPE confirms name and PETRONAS Research affiliation; coauthorship alone does not establish individual specialty or title.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnaim.khairudin@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and GTS searches did not yield usable person-specific evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnaim.khairudin@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Unresolved alias shares primary search; no extra search.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f",
+      "shared_research_with": "ahmadnaim.khairudin@petronas.com"
+    },
+    "ahmadnaim@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-ahmad-naim-abdul-rahman-ceng-miet-54b56596"
+      ],
+      "notes": "Public indexed About explicitly describes technical director and asset integrity experience.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnaim.mohamad@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-naim-mohamad/218352120"
+      ],
+      "notes": "Third-party profile names exact person and PETRONAS Technical Services; no primary corroboration, title qualified.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "naji.zuhdi@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/naji-zuhdi-52ba8641",
+        "https://www.linkedin.com/posts/activity-7470021923121340417-fPv3"
+      ],
+      "notes": "Short name and PETRONAS conference speaker match, but no title stated; a presentation topic alone does not establish individual specialty.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "najib.rahmad@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.researchgate.net/publication/346506254_Selection_of_Right_Inspection_Tool_for_Challenging_Pipeline"
+      ],
+      "notes": "Coauthor of pipeline inspection paper, with no explicit appointment or individually attributed duties.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "nasri_shafie@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://says.com/my/says/behind-the-scene-petronas-f1-team",
+        "https://my.linkedin.com/in/ahmad-nasri-mohd-shafie-a2899098",
+        "https://contactout.com/ahmad-nasri-mohd-shafie-60207"
+      ],
+      "notes": "Dated interview and own About corroborate historical fluid engineer title; later generic researcher listing not used to replace specific role.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnazarudin.moha@petronas.com.my": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and Pengerang search returned no usable evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "nazhrulhusna.zain@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-nazhrulhusna-mohd-zain-751879234"
+      ],
+      "notes": "Indexed About establishes professional mechanical engineering field; no explicit appointment at employer.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnazir_aminuddin@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and Malaysia LNG search returned no usable professional evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "nazirul.zolkefli@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and digital context search returned no usable professional evidence.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnazmi_muhaidin@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-ts-ahmad-nazmi-muhaidin-360b5b194"
+      ],
+      "notes": "Indexed About identifies petrochemical experience, but no specific discipline or title visible.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
+    },
+    "ahmadnazrene@petronas.com": {
+      "attempted_at": "2026-12-11T20:58:29Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T20:58:29Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.icheme.org/knowledge-networks/communities/special-interest-groups/water/events/17-01-2025-green-water-practices-enhancing-efficiency-and-reducing-environmental-impact/",
+        "https://my.linkedin.com/in/ahmad-nazrene-kamarulzaman"
+      ],
+      "notes": "IChemE speaker bio and self-reported promotion corroborate role.",
+      "research_run_id": "scheduled-20261211-205829-6c2d8f"
     }
   },
   "processed_batches": {
@@ -12962,7 +13428,8 @@
     "connect-professional-20261211T170113Z-a71c": "41cee0d042c7a23f4075371ea830c2286cfcc4edc49890a7bf8de3cda6724c13",
     "connect-professional-20261211T175716Z-e3c9": "69a49561ea677ca453bf142217a0a84f830c1d58892a8b859461f463189ba470",
     "connect-20261211T185851Z-r11-15": "acaec4ca01b2363673100dd6be1e46f74ae29bb1983293d5794cb166b3c72b3b",
-    "connect-20261211T195813Z-21-r11": "6488bd1098b5f94dc74c8ad260cb0c5b04d475d4e62a1043810fd4a6b04497a0"
+    "connect-20261211T195813Z-21-r11": "6488bd1098b5f94dc74c8ad260cb0c5b04d475d4e62a1043810fd4a6b04497a0",
+    "scheduled-20261211-205829-6c2d8f": "75658210ce882aef70d1596cec508792500d6f9d65365c9e9ab4ea0dd9c2c2fa"
   },
   "runs": [
     {
@@ -13510,20 +13977,33 @@
       "no_match": 5,
       "supported": 2,
       "source_unavailable": 10
+    },
+    {
+      "run_id": "scheduled-20261211-205829-6c2d8f",
+      "researched_at": "2026-12-11T20:58:29Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 71,
+      "unique_source_urls_checked": 52,
+      "supported": 9,
+      "no_match": 24,
+      "source_unavailable": 2,
+      "ambiguous": 5
     }
   ],
   "last_run": {
-    "run_id": "connect-20261211T195813Z-21-r11",
-    "researched_at": "2026-12-11T19:58:13Z",
+    "run_id": "scheduled-20261211-205829-6c2d8f",
+    "researched_at": "2026-12-11T20:58:29Z",
     "researcher": "scheduled_web_research",
-    "attempted": 21,
-    "applied": 21,
-    "queries_checked": 48,
-    "unique_source_urls_checked": 27,
-    "ambiguous": 4,
-    "no_match": 5,
-    "supported": 2,
-    "source_unavailable": 10
+    "attempted": 40,
+    "applied": 40,
+    "queries_checked": 71,
+    "unique_source_urls_checked": 52,
+    "supported": 9,
+    "no_match": 24,
+    "source_unavailable": 2,
+    "ambiguous": 5
   },
-  "updated_at": "2026-12-11T19:58:13Z"
+  "updated_at": "2026-12-11T20:58:29Z"
 }
