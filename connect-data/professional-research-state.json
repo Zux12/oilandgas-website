@@ -10516,6 +10516,302 @@
       "sources_checked": [],
       "notes": "Jamal Sakimah and expanded Abdul Jamal Sakimah searches with PETRONAS returned no attributable professional role.",
       "research_run_id": "connect-20261211-1158-profroles-q5876e7"
+    },
+    "akarim@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-karim-abdul-rahman-665b0a31",
+        "https://www.signalhire.com/profiles/abdul-karim-abdul-rahman%27s-email/181573159"
+      ],
+      "notes": "A PETRONAS project-management professional with a similar name is listed as retired in 2010, but the extra trailing name initial and GTS identity are not resolved. Do not assign the retirement or role.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "abdkhaliq.abdsalim@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Khaliq/%2B/my-0-Malaysia",
+        "https://www.linkedin.com/pub/dir/A%2BKhaliq/%2B"
+      ],
+      "notes": "Exact abbreviated name appears in a public directory with PETRONAS Technical Services, but no appointment or discipline is exposed. Expanded names and engineering-context searches did not establish a title.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "alatif_mohamed@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ir-Mohamed",
+        "https://www.mmu.edu.my/2025/01/petronas-adjunct-lecture-inspires-students-across-mechanical-and-robotics-engineering-programmes/"
+      ],
+      "notes": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "alatif_mohamed@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ir-Mohamed",
+        "https://www.mmu.edu.my/2025/01/petronas-adjunct-lecture-inspires-students-across-mechanical-and-robotics-engineering-programmes/"
+      ],
+      "notes": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24",
+      "shared_research_with": "alatif_mohamed@petronas.com"
+    },
+    "abdmtasnim.abdhamid@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Expanded Tasnim/Hamid names and PETRONAS digital variants returned no matched professional role.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "malekmo@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched expanded and shortened name with MRCSB, refinery and Melaka wording; no matched role evidence found.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "matin.malek@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/matinalbarr",
+        "https://theorg.com/org/petronas/person/ir-ts-abdul-matin-al-barr-malek"
+      ],
+      "notes": "Public profile explicitly describes senior mechanical engineering and team leadership; a third-party directory corroborates the mechanical specialty but uses a different grade.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "mumin.rahman@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/health-safety-and-environment",
+        "https://my.linkedin.com/in/abdullah-mu-min-ab-rahman-1971a874"
+      ],
+      "notes": "The PETRONAS HSE team directory lists the title; the matching public profile describes HSE work on Kasawari across project phases.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "ahmadmuqrisyahmi.sh@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-muqri-syahmi-shamsuddin%27s-email/181676757",
+        "https://www.linkedin.com/posts/muqrishamsuddin_petco-raya-townhall-2022-together-with-activity-6938515468706033664-eQdw"
+      ],
+      "notes": "Professional listing records the PETRONAS role for June 2020–July 2024; his own PETCO event post identifies contract management colleagues. The listing reports a later move to bp.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "muradhamzah@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened Murad Hamzah and PETRONAS digital-context searches did not establish a matching title.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "abdmutalib.ahmad@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abd-mutalib-ahmad-300aa394",
+        "https://www.signalhire.com/profiles/mutalib-ahmad%27s-email/181751776"
+      ],
+      "notes": "Public professional description identifies rotating mechanical supervision and inspection and gives PETRONAS Technical Services, RAPID Pengerang context; a third-party profile records mechanical/site supervision.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "mutalib_ismail@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Abd%2BMutalib/%2B"
+      ],
+      "notes": "Similar names are listed with Malaysia Airports and Malakoff rather than a demonstrated PETRONAS GTS appointment. Identity not established.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "amutalib_shafiai@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://doczz.net/doc/1410296/company-profile-dsesb.xlsx---dipetro-synergy-eng-sdn"
+      ],
+      "notes": "A contractor project list identifies a similar shortened name in historical project contact entries, including a PETRONAS Dagangan project. No explicit individual job title or sufficient corroboration of identity.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "amutalib_shafiai@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://doczz.net/doc/1410296/company-profile-dsesb.xlsx---dipetro-synergy-eng-sdn"
+      ],
+      "notes": "Shared unresolved alias research; neither identity nor title independently verified.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24",
+      "shared_research_with": "amutalib_shafiai@petronas.com"
+    },
+    "arahimbahar@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and shortened Baharudin name with PETRONAS and project context produced no matching appointment.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "arahimbahar@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved research with paired corporate-domain record; no separate search counted.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24",
+      "shared_research_with": "arahimbahar@petronas.com"
+    },
+    "rahim.norman@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf",
+        "https://my.linkedin.com/in/rahimnorman"
+      ],
+      "notes": "PETRONAS presentation contact slide visually confirms his name, role and process simulation specialty. Public profile independently confirms employer and expanded name. No direct APC or instrument appointment inferred.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "rahimoh@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.utp.edu.my/wp-content/uploads/2026/10/UTPAR2023_compressed.pdf",
+        "https://www.utp.edu.my/Pages/The-University/Publications/UTP-Impact/Industry-academia-collaboration-for-the-win.aspx"
+      ],
+      "notes": "UTP annual review text lists a matching name and GTS authority title, but the screenshot was inaccessible; another UTP article describes a similarly named academic. Cannot resolve identity or specialty confidently.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "rahimoh@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.utp.edu.my/wp-content/uploads/2026/10/UTPAR2023_compressed.pdf",
+        "https://www.utp.edu.my/Pages/The-University/Publications/UTP-Impact/Industry-academia-collaboration-for-the-win.aspx"
+      ],
+      "notes": "Shared unresolved corporate alias research; no extra search or accepted title.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24",
+      "shared_research_with": "rahimoh@petronas.com"
+    },
+    "arahman_ali@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and abbreviated Rahman Ali with PETRONAS HSE and safety did not identify a matching professional appointment; unrelated fire department result excluded.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "rahman.wmatollah@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://etap.com/case-study/how-petronas-conducted-protection-and-selectivity-studies-for-the-rapid-project-using-etap-modeling",
+        "https://my.linkedin.com/in/abd-rahman-waruah-matollah-a83a93339",
+        "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12823815-20261208.html"
+      ],
+      "notes": "ETAP's RAPID case study attributes the electrical protection role to him. His public profile and PETRONAS-assigned alternator patent independently corroborate electrical context. Not classified as process I&C.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "arani_ahmad@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and abbreviated Rani Ahmad with upstream and Carigali searches produced no matched appointment.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "abdrasyid.abdrahim@petronas.com": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "https://my.linkedin.com/in/rasyidrahim",
+        "https://www.linkedin.com/posts/rasyidrahim_throwback-to-2019-when-i-did-my-internship-activity-6768079802600689664-7SbJ"
+      ],
+      "notes": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24"
+    },
+    "abdrasyid.abdrahim@petronas.com.my": {
+      "attempted_at": "2026-12-11T12:57:17Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T12:57:17Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "https://my.linkedin.com/in/rasyidrahim",
+        "https://www.linkedin.com/posts/rasyidrahim_throwback-to-2019-when-i-did-my-internship-activity-6768079802600689664-7SbJ"
+      ],
+      "notes": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+      "research_run_id": "scheduled-20261211T125717Z-gts-24",
+      "shared_research_with": "abdrasyid.abdrahim@petronas.com"
     }
   },
   "processed_batches": {
@@ -10551,7 +10847,8 @@
     "scheduled-20261211T075716Z-pli-40": "c256acf2ee14624abd444e6ff31e45b5dc416dc25371a510b88c5c7a9cbb6e59",
     "scheduled-20261211T095804Z-pli-role-check": "fbe6707193da4f51849bc4a15d6e1b6425852898e736b835299fd3fc584432b1",
     "scheduled-20261211T105719Z-pli-queue11": "598bf1d2d244a7ded1bfff22b520e489ac66e1d3080c0822978a49501a46b6e6",
-    "connect-20261211-1158-profroles-q5876e7": "85afea8f5f253c632ccff466b40a8e61c330763a832f4115d3b4acc6cf092ac5"
+    "connect-20261211-1158-profroles-q5876e7": "85afea8f5f253c632ccff466b40a8e61c330763a832f4115d3b4acc6cf092ac5",
+    "scheduled-20261211T125717Z-gts-24": "abe10173b6066601e923e151dff43530cb06287dd4e9dec565d35d5e6c4740b5"
   },
   "runs": [
     {
@@ -10982,20 +11279,33 @@
       "ambiguous": 3,
       "no_match": 10,
       "supported": 4
+    },
+    {
+      "run_id": "scheduled-20261211T125717Z-gts-24",
+      "researched_at": "2026-12-11T12:57:17Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 24,
+      "applied": 24,
+      "queries_checked": 36,
+      "unique_source_urls_checked": 26,
+      "no_match": 8,
+      "supported": 10,
+      "source_unavailable": 0,
+      "ambiguous": 6
     }
   ],
   "last_run": {
-    "run_id": "connect-20261211-1158-profroles-q5876e7",
-    "researched_at": "2026-12-11T11:59:51Z",
+    "run_id": "scheduled-20261211T125717Z-gts-24",
+    "researched_at": "2026-12-11T12:57:17Z",
     "researcher": "scheduled_web_research",
-    "attempted": 20,
-    "applied": 20,
-    "queries_checked": 40,
+    "attempted": 24,
+    "applied": 24,
+    "queries_checked": 36,
     "unique_source_urls_checked": 26,
-    "source_unavailable": 3,
-    "ambiguous": 3,
-    "no_match": 10,
-    "supported": 4
+    "no_match": 8,
+    "supported": 10,
+    "source_unavailable": 0,
+    "ambiguous": 6
   },
-  "updated_at": "2026-12-11T11:59:51Z"
+  "updated_at": "2026-12-11T12:57:17Z"
 }
