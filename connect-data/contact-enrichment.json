@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T01:00:20Z",
+  "updated_at": "2026-12-11T02:00:08Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -37639,7 +37639,10 @@
       "historical_organisation": "MRCSB",
       "name": "Ng Chun Kit",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "ng.suhan@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -38062,7 +38065,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nisa Mohamad",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nizam.esa@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -38378,7 +38384,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noor Aine Tukachil",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nooraini_mhd@petronas.com": {
       "historical_department": "EXP/Upstream",
@@ -38394,7 +38403,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nooraini Bt M Yusof",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nooraini_yusof@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -38418,7 +38430,25 @@
       "historical_organisation": "MRCSB",
       "name": "Nooratikah Bt Saari-Awang",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Staff Reliability",
+      "verified_discipline": "Reliability engineering",
+      "classification": "I&C-Related",
+      "role_verification_status": "Self-reported prior appointment; current role not reconfirmed",
+      "evidence_summary": "Public profile includes her own announcement of the Staff Reliability appointment at PETRONAS.",
+      "identity_match_basis": "Distinctive full name, PETRONAS Melaka employment and UTP mechanical engineering research corroborate identity across corporate aliases.",
+      "verified_role_source": "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "nooratikah saari awang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "nooratikah_saari@petronas.com.my": {
       "historical_department": "OEX/MRCSB",
@@ -38426,7 +38456,25 @@
       "historical_organisation": "MRCSB",
       "name": "Nooratikah Bt Saari-Awang",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Staff Reliability",
+      "verified_discipline": "Reliability engineering",
+      "classification": "I&C-Related",
+      "role_verification_status": "Self-reported prior appointment; current role not reconfirmed",
+      "evidence_summary": "Public profile includes her own announcement of the Staff Reliability appointment at PETRONAS.",
+      "identity_match_basis": "Distinctive full name, PETRONAS Melaka employment and UTP mechanical engineering research corroborate identity across corporate aliases.",
+      "verified_role_source": "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "nooratikah saari awang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "noorazalea@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -38549,7 +38597,25 @@
       "historical_organisation": "MRCSB",
       "name": "Noorfadzli Noorhaidi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "HSSE Executive (Safety)",
+      "verified_discipline": "Occupational safety / HSSE",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+      "evidence_summary": "MRCSB listing identifies the individual as HSSE Executive (Safety).",
+      "identity_match_basis": "Exact full name appears on MRCSB public LinkedIn employer page and in the third-party employer list.",
+      "verified_role_source": "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "noorfadzli noorhaidi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "noorfaizal.mohmad@petronas.com.my": {
       "historical_department": "OEX/MRCSB",
@@ -38557,7 +38623,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noor Faizal Mohmad",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T01:59:57Z"
     },
     "noorfarahafiqah.paai@petronas.com.my": {
       "historical_department": "PROD/MRCSB",
@@ -38565,7 +38634,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noor Farah Afiqah Paais",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "noorfarahanida@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -38581,7 +38653,10 @@
       "historical_organisation": "PPMSB",
       "name": "Noorfazeera M Ali",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "noorfuzziha_halin@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -38672,7 +38747,25 @@
       "historical_organisation": "PPMSB",
       "name": "Noor Hazleen Hussin",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "SAP Specialist",
+      "verified_discipline": "SAP / maintenance management systems",
+      "classification": "I&C-Related",
+      "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+      "evidence_summary": "Listing identifies SAP Specialist at PETRONAS Penapisan (Melaka), with CMMS and materials experience.",
+      "identity_match_basis": "Exact full name, PPMSB employer and Masjid Tanah location agree with LinkedIn directory.",
+      "verified_role_source": "https://www.signalhire.com/profiles/noor-hazleen-hussin/219204422",
+      "verified_role_source_date": "2026-11-02",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "noor hazleen hussin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "noorhazreen_zainal@petronas.com.my": {
       "historical_department": "HRM/PD&T",
@@ -38824,7 +38917,25 @@
       "historical_organisation": "MRCSB",
       "name": "Noorulhuda Bt Ismail",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Engineer",
+      "verified_discipline": "Engineering; specific appointment specialty not confirmed",
+      "classification": "Needs role verification",
+      "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+      "evidence_summary": "The unverified PETRONAS engineering team listing names her as Engineer; a supplier testimonial associates the full name with refinery turbine service work but does not state a specialty title.",
+      "identity_match_basis": "Shortened name and PETRONAS Melaka profile agree with supplier's full-name PPMSB reference; corporate aliases share the same documented identity and role context.",
+      "verified_role_source": "https://theorg.com/org/petronas/teams/engineering-department",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "noorulhuda ismail|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "noorulhuda@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -38832,7 +38943,25 @@
       "historical_organisation": "MRCSB",
       "name": "Noorulhuda Bt Ismail",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Engineer",
+      "verified_discipline": "Engineering; specific appointment specialty not confirmed",
+      "classification": "Needs role verification",
+      "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+      "evidence_summary": "The unverified PETRONAS engineering team listing names her as Engineer; a supplier testimonial associates the full name with refinery turbine service work but does not state a specialty title.",
+      "identity_match_basis": "Shortened name and PETRONAS Melaka profile agree with supplier's full-name PPMSB reference; corporate aliases share the same documented identity and role context.",
+      "verified_role_source": "https://theorg.com/org/petronas/teams/engineering-department",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "noorulhuda ismail|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "noorulshigim@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -39056,7 +39185,10 @@
       "historical_organisation": "PPMSB",
       "name": "Noraini Saman",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "noraini_esa@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -39104,7 +39236,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noraini Teho Regaw",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norakmal_hamid@petronas.com": {
       "historical_department": "IRQ/Upstream",
@@ -39131,7 +39266,10 @@
       "historical_organisation": "PPMSB",
       "name": "Norakmal B Kasim",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "noralin@petronas.com.my": {
       "historical_department": "FINANCE/PCGB",
@@ -39171,7 +39309,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noran Suandi Ngadi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "noransuandi_ngadi@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -39179,7 +39320,10 @@
       "historical_organisation": "MRCSB",
       "name": "Noran Suandi Ngadi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norariffin_hjmdin@petronas.com": {
       "historical_department": "MNT/PPTSB",
@@ -39245,7 +39389,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norashikin Bt Ab Samah",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norasiken@petronas.com": {
       "historical_department": "EXT/PETROSAINS",
@@ -39301,7 +39448,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nor Azah Ab Rahim",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T01:59:57Z"
     },
     "norazaha_i@petronas.com": {
       "historical_department": "DE-CORP/DIGITAL",
@@ -39325,7 +39475,10 @@
       "historical_organisation": "PPMSB",
       "name": "Nor Azali B Mamat",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norazan@petronas.com.my": {
       "historical_department": "MPM/Upstream",
@@ -39429,7 +39582,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norazman Shah Nordin",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T01:59:57Z"
     },
     "norazmanz@petronas.com": {
       "historical_department": "Digital/PRPC",
@@ -39477,7 +39633,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norazlinda Bt Yusop",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norbashinatun@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -39509,7 +39668,25 @@
       "historical_organisation": "MRCSB",
       "name": "Nor Dyanna Syarina Bt A M M Nordin",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Executive Secretary",
+      "verified_discipline": "Executive administration",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+      "evidence_summary": "Listing gives Executive Secretary at PETRONAS; public professional profile and directory corroborate employer context.",
+      "identity_match_basis": "Distinctive full name and variant Noordin, PETRONAS/MRCSB employer, Melaka and identical secretarial college.",
+      "verified_role_source": "https://www.signalhire.com/profiles/nor-dyanna-syarina-mohd-noordin-email/285974772",
+      "verified_role_source_date": "2026-12-04",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "nor dyanna syarina a m m nordin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "nordzulpaka.yahya@petronas.com.my": {
       "historical_department": "EDX-FSS/DIGITAL",
@@ -39623,7 +39800,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norfaraain Bt Hamzah",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norfarahamirah.paai@petronas.com": {
       "historical_department": "ENG/MRCSB",
@@ -39631,7 +39811,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norfarah Amirah Paais",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norfarahdiana.aba@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -39799,7 +39982,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norhariti Bt Hassan",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norhariti@petronas.com.my": {
       "historical_department": "AIM/MRCSB",
@@ -39807,7 +39993,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norhariti Bt Hassan",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norharliza.baharom@petronas.com": {
       "historical_department": "LEGAL/PETH",
@@ -39943,7 +40132,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norhidayah Bt Ahmad Sobri",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norhidayah_ismail@petronas.com.my": {
       "historical_department": "P&CS/PD&T",
@@ -40147,7 +40339,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norizan Bt Rabi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norizan_sanusi@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -40293,7 +40488,10 @@
       "historical_organisation": "MRCSB",
       "name": "Norlidah Bt Kamilan",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norlinazira.rosli@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -40389,7 +40587,25 @@
       "historical_organisation": "MRCSB",
       "name": "Norlizayani Bt M Akhir",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Process Engineer",
+      "verified_discipline": "Process engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical institutional programme evidence via accessible flipbook; current appointment not reconfirmed",
+      "evidence_summary": "UTM 66th convocation programme lists her as Process Engineer at MRCSB; later UTP department announcement reproduced in a public profile confirms refinery affiliation but not current title.",
+      "identity_match_basis": "Expanded distinctive name, MRCSB and process engineering context in the institutional programme and later UTP announcement.",
+      "verified_role_source": "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+      "verified_role_source_date": "2022-11",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "norlizayani m akhir|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "norlizayani@petronas.com.my": {
       "historical_department": "TECH/MRCSB",
@@ -40397,7 +40613,25 @@
       "historical_organisation": "MRCSB",
       "name": "Norlizayani Bt M Akhir",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Process Engineer",
+      "verified_discipline": "Process engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical institutional programme evidence via accessible flipbook; current appointment not reconfirmed",
+      "evidence_summary": "UTM 66th convocation programme lists her as Process Engineer at MRCSB; later UTP department announcement reproduced in a public profile confirms refinery affiliation but not current title.",
+      "identity_match_basis": "Expanded distinctive name, MRCSB and process engineering context in the institutional programme and later UTP announcement.",
+      "verified_role_source": "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+      "verified_role_source_date": "2022-11",
+      "checked_at": "2026-12-11T01:59:57Z",
+      "person_key": "norlizayani m akhir|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261211-0158-nor-batch11",
+      "first_supported_at": "2026-12-11T01:59:57Z",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T01:59:57Z"
     },
     "norlizl@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -40429,7 +40663,10 @@
       "historical_organisation": "MRCSB",
       "name": "Normaidah M Hashim",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "normaizuraida.m@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -40541,7 +40778,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nornis Dalina Nawawi",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T01:59:57Z"
     },
     "norqistina.mdali@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -40725,7 +40965,10 @@
       "historical_organisation": "PPMSB",
       "name": "Norulazmi B A Aziz",
       "company": "PPMSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "norulushna@petronas.com": {
       "historical_department": "DE-UPS/DIGITAL",
@@ -41067,7 +41310,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nur' Aisyah Marzuki",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nuraisyahariana.nora@petronas.com": {
       "historical_department": "Unspecified",
@@ -41115,7 +41361,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nur Amalia Athira Ahmad Kamal",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nuramaliaathira.ahma@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -41123,7 +41372,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nur Amalia Athira Ahmad Kamal",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nuramalina.abdrashid@petronas.com.my": {
       "historical_department": "DS/DIGITAL",
@@ -41219,7 +41471,10 @@
       "historical_organisation": "MRCSB",
       "name": "Nur Amirah M Shahar",
       "company": "MRCSB",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T01:59:57Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T01:59:57Z"
     },
     "nuramyrah.fadzlulla@petronas.com": {
       "historical_department": "MANUFACTURING/PRPC UF",
