@@ -1,0 +1,571 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261211T105719Z-pli-queue11",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T10:57:19Z",
+  "records": [
+    {
+      "email": "saddiq.husney@pli-petronas.com",
+      "name": "Saddiq Hassan Husney",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Husney",
+        "https://theorg.com/people-directory/s-4154",
+        "https://www.linkedin.com/posts/mairazailan_petronaslubricantinternational-procurement-activity-7418643308564041728-vgfQ"
+      ],
+      "notes": "Full and shortened name searches locate a PLI affiliation but no explicit role; commenting on a procurement post does not establish an appointment."
+    },
+    {
+      "email": "samuel.shi@pli-petronas.com",
+      "name": "Shuo Shi(Samuel)",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name and English-name variants with PLI and China yielded no role-bearing match."
+    },
+    {
+      "email": "shafuan.abdullah@pli-petronas.com",
+      "name": "Muhamad Shafuan Abdullah",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/m-shafuan%27s-email/181447942",
+        "https://my.linkedin.com/in/muhamad-shafuan-abdullah-74396b21"
+      ],
+      "notes": "Public career listing names a business development directorship and a prior PLI management position ending in 2025; personal profile corroborates the name and career transition.",
+      "evidence": {
+        "verified_role": "Director New Business Development, Stellar Petroleum (listed 2026); former Manager, PETRONAS Lubricants International (2009–2025)",
+        "verified_discipline": "Business development",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/m-shafuan%27s-email/181447942",
+        "verified_role_source_date": "2026-09-22",
+        "role_verification_status": "Dated third-party career listing; later appointment not employer-confirmed",
+        "evidence_summary": "Public career listing names a business development directorship and a prior PLI management position ending in 2025; personal profile corroborates the name and career transition.",
+        "identity_match_basis": "Exact full name and explicit prior PLI employment in career history."
+      }
+    },
+    {
+      "email": "shamsulbahrin.salleh@pli-petronas.com",
+      "name": "Shamsulbahrin Salleh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/teams/base-oil-operations",
+        "https://my.linkedin.com/in/shamsulbahrin-salleh-880922171",
+        "https://contactout.com/shamsulbahrin-salleh-35421"
+      ],
+      "notes": "The unverified team listing assigns the base oil technical leadership title; another listing and public profile corroborate the technical context.",
+      "evidence": {
+        "verified_role": "Head of Technical – Global – Base Oil",
+        "verified_discipline": "Base oil technology",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/petronas-lubricants-international/teams/base-oil-operations",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; current employment not independently confirmed",
+        "evidence_summary": "The unverified team listing assigns the base oil technical leadership title; another listing and public profile corroborate the technical context.",
+        "identity_match_basis": "Exact distinctive name and PLI affiliation across sources."
+      }
+    },
+    {
+      "email": "sharifah.hood@pli-petronas.com",
+      "name": "Sharifah Nur Affni Syed Hood",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/sharifah-nur-affni-syed-hood%27s-email/181417932",
+        "https://theorg.com/org/petronas-lubricants-international/person/sharifah-nur-affni-syed-hood"
+      ],
+      "notes": "The profile explicitly lists the compensation and benefits management position at PLI from 2023, corroborated by the organization listing.",
+      "evidence": {
+        "verified_role": "Manager, Group Compensation and Benefits",
+        "verified_discipline": "Human resources / compensation",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/sharifah-nur-affni-syed-hood%27s-email/181417932",
+        "verified_role_source_date": "2025-05-04",
+        "role_verification_status": "Dated third-party profile; current employment not employer-confirmed",
+        "evidence_summary": "The profile explicitly lists the compensation and benefits management position at PLI from 2023, corroborated by the organization listing.",
+        "identity_match_basis": "Exact full name and PLI employer on both sources."
+      }
+    },
+    {
+      "email": "shuhao.he@pli-petronas.com",
+      "name": "Shuhao He",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/companies/petronas-lubricants-international/employees"
+      ],
+      "notes": "The indexed PLI employee list explicitly pairs the person's name with the project and performance management title.",
+      "evidence": {
+        "verified_role": "Manager, Project Management & Business Performance",
+        "verified_discipline": "Project management and business performance",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/companies/petronas-lubricants-international/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; current employment not independently confirmed",
+        "evidence_summary": "The indexed PLI employee list explicitly pairs the person's name with the project and performance management title.",
+        "identity_match_basis": "Exact name and explicit PLI listing; no other identity details inferred."
+      }
+    },
+    {
+      "email": "simon.liang@pli-petronas.com",
+      "name": "Shoujun Liang(Simon)",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/simon-liang%27s-email/183289331",
+        "https://www.linkedin.com/pub/dir/Simon/Liang"
+      ],
+      "notes": "Simon Liang is listed in OEM sales at PETRONAS Marketing China; no source connects that English name to Shoujun Liang."
+    },
+    {
+      "email": "simon.yang@pli-petronas.com",
+      "name": "Suiqi Yang(Simon)",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.cbbc.org/events/targeting-net-zero-energy-transition-how-can-uk-china-business-accelerate-together"
+      ],
+      "notes": "Simon Yang search returns a BP executive with PETRONAS joint venture history, not independently linked to Suiqi Yang or PLI."
+    },
+    {
+      "email": "sivitha.nakulan@pli-petronas.com",
+      "name": "Sivitha Nakulan",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/sivitha-nakulan%27s-email/194302056"
+      ],
+      "notes": "The career history records a former PLI training management appointment and a later automotive sales training appointment.",
+      "evidence": {
+        "verified_role": "Sales Training Manager, Hyundai Motor Company (listed 2026); former Competency Development & LEAD Academy Manager, PLI (2021–2025)",
+        "verified_discipline": "Training and competency development",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/sivitha-nakulan%27s-email/194302056",
+        "verified_role_source_date": "2026-10-19",
+        "role_verification_status": "Dated third-party career listing; later appointment not employer-confirmed",
+        "evidence_summary": "The career history records a former PLI training management appointment and a later automotive sales training appointment.",
+        "identity_match_basis": "Exact full name and explicit PLI work history."
+      }
+    },
+    {
+      "email": "soosien.lim@pli-petronas.com",
+      "name": "Soo Sien Lim",
+      "company": "PLI PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/soo-sien-ivy-lim-6a3aa243"
+      ],
+      "notes": "Public indexed profile names PLI and describes operations analyst experience, but the actual employer-specific title is not exposed."
+    },
+    {
+      "email": "sureshkumar.manikam@pli-petronas.com",
+      "name": "Sureshkumar Manikam",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Similar name appears in other employer contexts; no corroborated PLI appointment."
+    },
+    {
+      "email": "syafiq.syukri@pli-petronas.com",
+      "name": "Syafiq Syukri Zamani",
+      "company": "PLI PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Syafiq/Zamani"
+      ],
+      "notes": "Directory identifies exact name and PLI but not a job title; alternate profile searches did not reveal an accessible role."
+    },
+    {
+      "email": "thillai.evali@pli-petronas.com",
+      "name": "Thillaiambleswary Evali",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and shortened surname search did not establish an employer-linked role."
+    },
+    {
+      "email": "tianmei.tan@pli-petronas.com",
+      "name": "Tian Mei Tan",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and reordered name searches with PLI did not locate a role-bearing result."
+    },
+    {
+      "email": "udayakumar.kanapady@pli-petronas.com",
+      "name": "Udaya Kumar Kanapady",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.constructiontechnology.in/interview/Oil_Gas/petronas_industrial_solutions_champions_resilience_and_sustainability_in_the_evolving_industrial_landscape",
+        "https://people.equilar.com/bio/person/udaya-kanapady-petronas-lubricants-international/47287243",
+        "https://www.linkedin.com/posts/petronas-international-marketing-thailand-co-ltd_driving-the-next-generation-of-engine-performance-activity-7505447514817474563-nleE"
+      ],
+      "notes": "An interview identifies the industrial business leadership position; the employer event post also names the industrial managing director.",
+      "evidence": {
+        "verified_role": "Group Industrial Managing Director",
+        "verified_discipline": "Industrial lubricants business leadership",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.constructiontechnology.in/interview/Oil_Gas/petronas_industrial_solutions_champions_resilience_and_sustainability_in_the_evolving_industrial_landscape",
+        "verified_role_source_date": "",
+        "role_verification_status": "Trade interview and employer event announcement; current appointment not independently reconfirmed",
+        "evidence_summary": "An interview identifies the industrial business leadership position; the employer event post also names the industrial managing director.",
+        "identity_match_basis": "Exact full name and explicit PLI role in trade interview and company event."
+      }
+    },
+    {
+      "email": "vanessa.bordignon@pli-petronas.com",
+      "name": "Vanessa Bordignon",
+      "company": "PLI PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://it.linkedin.com/in/vanessa-bordignon-158622132"
+      ],
+      "notes": "Public profile matches PLI and industrial chemistry education but hides job titles; patent search did not establish an appointment."
+    },
+    {
+      "email": "varman.ong@pli-petronas.com",
+      "name": "Yu Lee Ong @ Chanturuvarman",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Alternate name forms and Malaysia lubricants searches did not return corroborated role evidence."
+    },
+    {
+      "email": "vivian.zhang@pli-petronas.com",
+      "name": "Mengmeng Zhang(Vivian)",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://cn.linkedin.com/in/mengmeng-zhang-ab299214b",
+        "https://cn.linkedin.com/in/vivian-zhang-50ab68125"
+      ],
+      "notes": "Several similar Chinese and English names with other employers; no PLI linkage."
+    },
+    {
+      "email": "wirat.ph@pli-petronas.com",
+      "name": "Wirat Pherngrat",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full-name searches with PETRONAS, Thailand and lubricants did not reveal a role-bearing match."
+    },
+    {
+      "email": "witold.ruchala@pli-petronas.com",
+      "name": "Witold Lukasz Ruchala",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://w20argentina.com/boletin-oficial/2025/03/13/petronas-lubricants-argentina-sa-5813412",
+        "https://w20argentina.com/boletin-oficial/2022/07/26/petronas-lubricants-argentina-sa-4850868",
+        "https://www.efirma.com.br/socio/witold-lukasz-ruchala"
+      ],
+      "notes": "Reproduced corporate gazette notices name him as board president in 2021 and record his later departure from the Argentine board in the December 2024 resolution.",
+      "evidence": {
+        "verified_role": "Former President of the Board, PETRONAS Lubricants Argentina",
+        "verified_discipline": "Corporate governance",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://w20argentina.com/boletin-oficial/2025/03/13/petronas-lubricants-argentina-sa-5813412",
+        "verified_role_source_date": "2025-03-13",
+        "role_verification_status": "Dated historical evidence; current employment not reconfirmed",
+        "evidence_summary": "Reproduced corporate gazette notices name him as board president in 2021 and record his later departure from the Argentine board in the December 2024 resolution.",
+        "identity_match_basis": "Exact full legal name and explicit PETRONAS Lubricants entity in the corporate notices."
+      }
+    },
+    {
+      "email": "worapot.ch@pli-petronas.com",
+      "name": "Worapot Chintheprachakij",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with Thailand lubricants produced no supported title."
+    },
+    {
+      "email": "yewcheong.chow@pli-petronas.com",
+      "name": "Yew Cheong Chow",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://press.aboutamazon.com/2018/6/sap-on-aws-workloads-accelerate-as-thousands-of-customers-leverage-aws-to-run-sap-solutions-on-aws",
+        "https://theorg.com/org/petronas-lubricants-international/offices/hq",
+        "https://my.linkedin.com/in/yew-cheong-chow-3119861b"
+      ],
+      "notes": "AWS press release directly attributes a statement about the company's enterprise systems to the PLI CIO. Undated third-party listing repeats the title.",
+      "evidence": {
+        "verified_role": "Chief Information Officer, PLI (documented 2018)",
+        "verified_discipline": "Enterprise information technology",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://press.aboutamazon.com/2018/6/sap-on-aws-workloads-accelerate-as-thousands-of-customers-leverage-aws-to-run-sap-solutions-on-aws",
+        "verified_role_source_date": "2018-06",
+        "role_verification_status": "Dated historical evidence; current employment not reconfirmed",
+        "evidence_summary": "AWS press release directly attributes a statement about the company's enterprise systems to the PLI CIO. Undated third-party listing repeats the title.",
+        "identity_match_basis": "Exact full name and named PLI CIO in a dated partner press release."
+      }
+    },
+    {
+      "email": "yinpang.lim@pli-petronas.com",
+      "name": "Yin Pang Lim",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/person/yin-pang-lim-c-a"
+      ],
+      "notes": "The directly opened organization listing now labels this person CEO of the China entity, whereas the older search index describes a strategy leadership role; no employer confirmation located.",
+      "evidence": {
+        "verified_role": "CEO, PETRONAS Lubricants International China Co., Ltd. (listed)",
+        "verified_discipline": "Business leadership",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/petronas-lubricants-international/person/yin-pang-lim-c-a",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; current employment not independently confirmed",
+        "evidence_summary": "The directly opened organization listing now labels this person CEO of the China entity, whereas the older search index describes a strategy leadership role; no employer confirmation located.",
+        "identity_match_basis": "Exact full name and PLI China context in the direct listing."
+      }
+    },
+    {
+      "email": "yohanis.ismail@pli-petronas.com",
+      "name": "Yohanis Ismail",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/yohanis-ismail-99b1a234",
+        "https://www.linkedin.com/pub/dir/Yohanis/%2B"
+      ],
+      "notes": "Multiple same-name PETRONAS listings, neither showing an unambiguous role."
+    },
+    {
+      "email": "zahira.zainuddin@pli-petronas.com",
+      "name": "Zahira Sughra Zainuddin",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/petronas-lubricants-international_petronas-petronaslubricantsinternational-activity-7142447735042998272-r98d",
+        "https://www.linkedin.com/company/marimmalaysia"
+      ],
+      "notes": "PLI's own post identifies her as the group base oil managing director at the 12 December 2023 agreement signing; a 2026 association post describes a later coaching role.",
+      "evidence": {
+        "verified_role": "Managing Director of Group Base Oil, PLI (2023)",
+        "verified_discipline": "Base oil business management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.linkedin.com/posts/petronas-lubricants-international_petronas-petronaslubricantsinternational-activity-7142447735042998272-r98d",
+        "verified_role_source_date": "2023-12",
+        "role_verification_status": "Dated historical evidence; current employment not reconfirmed",
+        "evidence_summary": "PLI's own post identifies her as the group base oil managing director at the 12 December 2023 agreement signing; a 2026 association post describes a later coaching role.",
+        "identity_match_basis": "Exact full name in the employer's announcement."
+      }
+    },
+    {
+      "email": "zamrany.hasral@pli-petronas.com",
+      "name": "Zamrany Hasral Ismail",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/teams/base-oil-operations",
+        "https://my.linkedin.com/in/zamrany-hasral-ismail-08a367b2"
+      ],
+      "notes": "The PLI base oil team listing gives the sales and marketing leadership title. Public profile corroborates the full name and company.",
+      "evidence": {
+        "verified_role": "Global Head Sales and Marketing – Base Oil",
+        "verified_discipline": "Sales and marketing",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/petronas-lubricants-international/teams/base-oil-operations",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; current employment not independently confirmed",
+        "evidence_summary": "The PLI base oil team listing gives the sales and marketing leadership title. Public profile corroborates the full name and company.",
+        "identity_match_basis": "Exact full name and employer across sources."
+      }
+    },
+    {
+      "email": "zulhairi.shariff@pli-petronas.com",
+      "name": "Mohd Zulhairi Shariff",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://aeroleads.com/list/top-senior-executive-in-malaysia",
+        "https://my.linkedin.com/in/mohd-zulhairi-shariff-29599ab7"
+      ],
+      "notes": "An indexed listing explicitly names a senior executive position at PLI; public profile describes project engineering experience and later PETRONAS LNG affiliation without linking an exact title to either employer.",
+      "evidence": {
+        "verified_role": "Senior Executive, PLI (historical listing)",
+        "verified_discipline": "Specialty not independently established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://aeroleads.com/list/top-senior-executive-in-malaysia",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party listing; personal profile indicates a subsequent career transition",
+        "evidence_summary": "An indexed listing explicitly names a senior executive position at PLI; public profile describes project engineering experience and later PETRONAS LNG affiliation without linking an exact title to either employer.",
+        "identity_match_basis": "Exact name and prior PLI employer in listing; matching personal profile names the PETRONAS group."
+      }
+    },
+    {
+      "email": "abbas.zainalarifin@petronas.com.my",
+      "name": "A Abbas Zainal Arifin",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdullah-abbas-bin-zainal-arifin-18a83564/ms"
+      ],
+      "notes": "Indexed profile names a rotating equipment and condition monitoring background at PETRONAS Terengganu; direct page blocked and the precise appointment is not verified."
+    },
+    {
+      "email": "azim.karim@petronas.com",
+      "name": "A Azim B A Karim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and expanded name variants did not establish a PETRONAS appointment."
+    },
+    {
+      "email": "azim.karim@petronas.com.my",
+      "name": "A Azim B A Karim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved search for identical queued name and employer; no independent address ownership claim.",
+      "shared_research_with": "azim.karim@petronas.com"
+    },
+    {
+      "email": "abdazim@petronas.com",
+      "name": "A Azim B Hassan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://research.nu.edu.kz/en/publications/blocked-isocyanate-fluid-system-for-water-shut-off-application/"
+      ],
+      "notes": "A 2010 paper has a similarly named coauthor and multiple institutional affiliations; it does not establish the individual's role or exact identity."
+    },
+    {
+      "email": "azim.ishak@petronas.com",
+      "name": "A Azim B Ishak",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-azim-ishak-299a4656/ms"
+      ],
+      "notes": "Indexed profile matches likely expanded name and PETRONAS structural engineering project experience but does not expose an exact appointment."
+    },
+    {
+      "email": "azizab@petronas.com",
+      "name": "A Aziz B Ahmad",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Several historically documented Abdul Aziz Ahmad identities in PETRONAS contexts; no independent identity link to this record. Uninspected PDFs not accepted as evidence."
+    },
+    {
+      "email": "hasraffiz@petronas.com",
+      "name": "M Hasraffiz B M Noor",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.fastbase.com/businesscontacts/Malaysia/T/Technologist",
+        "https://theorg.com/people-directory/m-1487"
+      ],
+      "notes": "Changed to refinery and conference queries; third-party index repeats the process technologist lead but no independently accessible role-bearing source established."
+    },
+    {
+      "email": "hasraffiz@petronas.com.my",
+      "name": "M Hasraffiz B M Noor",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.fastbase.com/businesscontacts/Malaysia/T/Technologist",
+        "https://theorg.com/people-directory/m-1487"
+      ],
+      "notes": "Shared unresolved retry for identical queued name and employer; no address ownership claim.",
+      "shared_research_with": "hasraffiz@petronas.com"
+    },
+    {
+      "email": "dhiyabatrisyia.rosma@petronas.com.my",
+      "name": "Dhiya Batrisyia Rosmadi",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dhiyabatrisyia5076"
+      ],
+      "notes": "Refinery project and electrical engineering queries return the same indexed profile; direct page unavailable, appointment hidden."
+    },
+    {
+      "email": "rizqinnaim.rizal@petronas.com.my",
+      "name": "Rizqin Naim Rizal",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
+        "https://www.linkedin.com/posts/zainuddin-manan-bb83879b_petronas-utm-partnership-for-the-net-zero-activity-7302569260931784707-yhQs"
+      ],
+      "notes": "UTM engineering search finds a workshop listing and energy transition self-description, but direct role page remains inaccessible."
+    },
+    {
+      "email": "sitinorain.sulaiman@petronas.com.my",
+      "name": "Siti Nor Ain Sulaiman",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/siti-nor-ain-sulaiman-b4868919a"
+      ],
+      "notes": "Refinery-focused query yields indexed first-person administrative clerk post, but direct profile is unavailable and no independent confirmation found."
+    },
+    {
+      "email": "aiman.kamaluddin@petronas.com.my",
+      "name": "Nik Ahmad Aiman B Nik Kamaluddin",
+      "company": "PC INA",
+      "outcome": "source_unavailable",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nikahmadaimankamaluddin"
+      ],
+      "notes": "Maintenance and Indonesia query returns indexed manager self-description and colleague's earlier instrument engineer recommendation; direct page remains blocked."
+    },
+    {
+      "email": "wahid.halim@petronas.com",
+      "name": "A Wahid B M Halim",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abd-wahid-mohd-halim-809a1249"
+      ],
+      "notes": "Iraq instrumentation and conference search returns indexed Senior Instrument & Control Engineer description, but direct page remains inaccessible and no independent source was found."
+    }
+  ]
+}
