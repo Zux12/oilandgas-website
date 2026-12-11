@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-20261211T155716Z-9c7f",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T15:57:16Z",
+  "records": [
+    {
+      "email": "achmadbakhtiar.myun@petronas.com.my",
+      "name": "Achmad Bakhtiar M. Yuni",
+      "company": "PETRONAS historical",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fliphtml5.com/ifrx/rfnc/basic"
+      ],
+      "notes": "Historical Melaka event programme, not a current appointment.",
+      "evidence": {
+        "verified_role": "Executive (Corporate Affairs)",
+        "verified_discipline": "Corporate affairs",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://fliphtml5.com/ifrx/rfnc/basic",
+        "verified_role_source_date": "2020-07-10",
+        "role_verification_status": "Historical role in 2020 event programme; current employment unconfirmed",
+        "evidence_summary": "The published Yayasan PETRONAS school sanitizer donation programme lists him as corporate affairs executive among the PETRONAS delegation.",
+        "identity_match_basis": "Full name including M. Yuni, matching PETRONAS Southern and Melaka context."
+      }
+    },
+    {
+      "email": "achmed.nordin@petronas.com",
+      "name": "Achmed Nahar B Nordin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Nordin/my-7951-Terengganu"
+      ],
+      "notes": "Public directory matches full name and PETRONAS Chemicals Derivatives, but no title established after alternate searches."
+    },
+    {
+      "email": "achmed.nordin@petronas.com.my",
+      "name": "Achmed Nahar B Nordin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Nordin/my-7951-Terengganu"
+      ],
+      "notes": "Unresolved alias; same queued name and corporate context, role not established.",
+      "shared_research_with": "achmed.nordin@petronas.com"
+    },
+    {
+      "email": "adamkarim@petronas.com",
+      "name": "Adam B Abdel Karim",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.csauthors.net/adam-abdel-karim/"
+      ],
+      "notes": "Same-name computing publications lack the PETRONAS GTS employer link; not assigned."
+    },
+    {
+      "email": "hareezi.aziz@petronas.com.my",
+      "name": "Adam Hareezi B A Aziz",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://onepetro.org/SPEBERG/proceedings-abstract/15BERG/15BERG/SPE-173844-MS/181618",
+        "https://utpedia.utp.edu.my/id/eprint/1383/"
+      ],
+      "notes": "SPE paper and UTP repository establish a possible matching technical background and Carigali affiliation, but not an explicit appointment."
+    },
+    {
+      "email": "adamharris.suhaimi@petronas.com.my",
+      "name": "Adam Harris Suhaimi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/adam-suhaimi%27s-email/172054765",
+        "https://my.linkedin.com/in/adamharrissuhaimi/ms"
+      ],
+      "notes": "Third-party title and public profile corroborate name, employer and Johor Bahru.",
+      "evidence": {
+        "verified_role": "Executive (Business Facilitation)",
+        "verified_discipline": "Business facilitation",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/adam-suhaimi%27s-email/172054765",
+        "verified_role_source_date": "2026-10-26",
+        "role_verification_status": "Third-party profile updated October 2026; not employer-confirmed",
+        "evidence_summary": "Listing identifies the business facilitation executive appointment from November 2025, following corporate communications and administration. Public LinkedIn profile corroborates employer and location.",
+        "identity_match_basis": "Exact full name, PETRONAS and Johor Bahru match on two sources."
+      }
+    },
+    {
+      "email": "adamnasir.nawi@petronas.com",
+      "name": "Adam Nasir Nawi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "https://mit-technologies.com/news/2022/03/petronas-cto-visit/",
+        "https://my.linkedin.com/in/adam-nasir-nawi-178365b7"
+      ],
+      "notes": "Use dated historical appointment; public profile now lists MISC Group, so no current PETRONAS assertion.",
+      "evidence": {
+        "verified_role": "Head, Advanced Expertise Common Centre, Group Research and Technology",
+        "verified_discipline": "Research and technology management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "verified_role_source_date": "2024-01-18",
+        "role_verification_status": "Dated historical role; current employment not reconfirmed",
+        "evidence_summary": "News report names him as centre head during a royal visit to the Sarawak algae nursery. A 2022 technology partner announcement independently confirms the same role.",
+        "identity_match_basis": "Exact full name and PETRONAS GR&T match in two independently published accounts, consistent with queued corporate context."
+      }
+    },
+    {
+      "email": "adamnasir.nawi@petronas.com.my",
+      "name": "Adam Nasir Nawi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "https://mit-technologies.com/news/2022/03/petronas-cto-visit/",
+        "https://my.linkedin.com/in/adam-nasir-nawi-178365b7"
+      ],
+      "notes": "Matching full name and GR&T context across both corporate records; reuse independently corroborated role.",
+      "evidence": {
+        "verified_role": "Head, Advanced Expertise Common Centre, Group Research and Technology",
+        "verified_discipline": "Research and technology management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "verified_role_source_date": "2024-01-18",
+        "role_verification_status": "Dated historical role; current employment not reconfirmed",
+        "evidence_summary": "News report names him as centre head during a royal visit to the Sarawak algae nursery. A 2022 technology partner announcement independently confirms the same role.",
+        "identity_match_basis": "Exact full name and PETRONAS GR&T match in two independently published accounts, consistent with queued corporate context."
+      }
+    },
+    {
+      "email": "adamputra.nurulfadzl@petronas.com.my",
+      "name": "Adam Putra Nurul Fadzli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with PETRONAS and engineering terms yielded no usable appointment."
+    },
+    {
+      "email": "adamthevan.abdullah@petronas.com",
+      "name": "Adam Thevan Abdullah",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adam-thevan-abdullah-41763421"
+      ],
+      "notes": "Indexed PETRONAS ICT profile does not expose an explicit appointment; direct page inaccessible. Recommendation describes a prior HP network role, not a PETRONAS title."
+    },
+    {
+      "email": "adiaizat.razali@petronas.com",
+      "name": "Adi Aizat B Razali",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ideas.repec.org/a/gam/jeners/v14y2021i20p6527-d653945.html",
+        "https://www.icheme.org/about-us/news-releases/petronas-make-their-mark-at-malaysia-chemical-engineering-awards/"
+      ],
+      "notes": "PETRONAS research affiliations and IChemE award commendation corroborate name, but no specific employment title was stated."
+    },
+    {
+      "email": "adiaswan@petronas.com",
+      "name": "Adi Aswan B Abdullah",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/mogsc_mogsc-and-petronas-is-pleased-to-invite-members-activity-6971162892721152000-v3iI",
+        "https://www.ilppg.gov.my/v3/sesi-penilaian-wqt-program-advance-pipe-fitter-vista-i-plus-petronas-jtm-sesi-1-2025-di-ilppg/"
+      ],
+      "notes": "Dated MOGSC webinar programme identifies exact title.",
+      "evidence": {
+        "verified_role": "Manager, Project - Construction",
+        "verified_discipline": "Construction project management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.linkedin.com/posts/mogsc_mogsc-and-petronas-is-pleased-to-invite-members-activity-6971162892721152000-v3iI",
+        "verified_role_source_date": "2022-09-07",
+        "role_verification_status": "Historical appointment in 2022 webinar programme; current role unconfirmed",
+        "evidence_summary": "MOGSC names him as project construction manager in PETRONAS Group Project Delivery, Construction and Fabrication, for a constructability review webinar.",
+        "identity_match_basis": "Full name including B Abdullah and PETRONAS explicitly named in programme; 2025 government training event also lists full name in PETRONAS context."
+      }
+    },
+    {
+      "email": "adirusnoor@petronas.com",
+      "name": "Adi Rusnoor B Rusli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with employer and Kerteh context did not establish a role."
+    },
+    {
+      "email": "adioth@petronas.com.my",
+      "name": "Adi Shabiri B Othman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://fliphtml5.com/znhxy/TECHNICAL---ICRF---2026/55/"
+      ],
+      "notes": "Conference abstract lists shortened Adi Shabiri in PETRONAS Downstream Business Excellence, but gives no exact title or full-name corroboration."
+    },
+    {
+      "email": "adisyahfarikh.ali@petronas.com.my",
+      "name": "Adi Syahfarikh Ali",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://mech.utm.my/alumni-bachelor-of-engineering-mechanical-industrial/"
+      ],
+      "notes": "University alumni list gives full name but no PETRONAS context or employment role."
+    },
+    {
+      "email": "adi.trianto@petronas.com",
+      "name": "Adi Trianto",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/gj.70010"
+      ],
+      "notes": "Journal article confirms exact name, PETRONAS Research affiliation and professional correspondence; geosciences research does not establish a job title."
+    },
+    {
+      "email": "adi.trianto@petronas.com.my",
+      "name": "Adi Trianto",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/gj.70010"
+      ],
+      "notes": "Unresolved alias; same name and research affiliation, second mailbox and job title not independently established.",
+      "shared_research_with": "adi.trianto@petronas.com"
+    },
+    {
+      "email": "adibah_bahriah@petronas.com",
+      "name": "Adibah Bahriah Bt Salleh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/adibah-bahriah-salleh"
+      ],
+      "notes": "Third-party unverified organisational profile, not employer confirmation.",
+      "evidence": {
+        "verified_role": "Manager (Offshore Structure)",
+        "verified_discipline": "Offshore structures",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/petronas/person/adibah-bahriah-salleh",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party profile marked unverified; current employment not independently confirmed",
+        "evidence_summary": "The organisational profile gives the offshore structures management appointment and identifies PETRONAS.",
+        "identity_match_basis": "Full distinctive name with omission of Bt and matching PETRONAS employer."
+      }
+    }
+  ]
+}
