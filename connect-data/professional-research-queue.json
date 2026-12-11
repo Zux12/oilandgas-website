@@ -1,679 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T05:01:08Z",
+  "generated_at": "2026-12-11T06:00:09Z",
   "batch_size": 40,
   "records": [
-    {
-      "email": "zulariffin@petronas.com.my",
-      "name": "Zul Ariffin B Ismail",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "zul ariffin ismail",
-      "name_variants": [
-        "Zul Ariffin B Ismail",
-        "Zul Ariffin Ismail",
-        "Zul Ariffin Bin Ismail",
-        "Z. Ariffin Ismail"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "zulkiflee_othman@petronas.com.my",
-      "name": "Zulkiflee B Othman",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "zulkiflee othman",
-      "name_variants": [
-        "Zulkiflee B Othman",
-        "Zulkiflee Othman",
-        "Zulkiflee Bin Othman"
-      ],
-      "employer_terms": [
-        "PPMSB",
-        "PETRONAS Penapisan Melaka",
-        "Melaka refinery",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adilah.shahrom@pli-petronas.com",
-      "name": "Nur Adilah Shahrom",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur adilah shahrom",
-      "name_variants": [
-        "Nur Adilah Shahrom",
-        "N. Adilah Shahrom"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "aekkorn.wa@pli-petronas.com",
-      "name": "Aekkorn Watthanawasuthorn",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "aekkorn watthanawasuthorn",
-      "name_variants": [
-        "Aekkorn Watthanawasuthorn"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "alessandro.orsini@pli-petronas.com",
-      "name": "Alessandro Orsini",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "alessandro orsini",
-      "name_variants": [
-        "Alessandro Orsini"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "alinazir.chaudhary@pli-petronas.com",
-      "name": "Ali Nazir Chaudhary",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ali nazir chaudhary",
-      "name_variants": [
-        "Ali Nazir Chaudhary",
-        "A. Nazir Chaudhary"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "amalina.anizam@pli-petronas.com",
-      "name": "Nur Amalina Binti Anizam",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur amalina anizam",
-      "name_variants": [
-        "Nur Amalina Binti Anizam",
-        "Nur Amalina Anizam",
-        "Nur Amalina Bt Anizam",
-        "N. Amalina Anizam"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "amy.abdullah@pli-petronas.com",
-      "name": "Amy Nabeela Abdullah",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "amy nabeela abdullah",
-      "name_variants": [
-        "Amy Nabeela Abdullah",
-        "A. Nabeela Abdullah"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "andrew.holmes@pli-petronas.com",
-      "name": "Andrew Holmes",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "andrew holmes",
-      "name_variants": [
-        "Andrew Holmes"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "andrew.wong@pli-petronas.com",
-      "name": "Chun Chung Wong",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Andrew",
-      "existing_discipline": "Not independently verified",
-      "search_name": "chun chung wong",
-      "name_variants": [
-        "Chun Chung Wong",
-        "C. Chung Wong"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "anuar.adn@prefchem.com",
-      "name": "Anuar Adnan",
-      "company": "PRefChem",
-      "classification": "Needs role verification",
-      "existing_role": "PETCHEM/PRPC",
-      "existing_discipline": "Not independently verified",
-      "search_name": "anuar adnan",
-      "name_variants": [
-        "Anuar Adnan"
-      ],
-      "employer_terms": [
-        "PRefChem"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "arvind.chauhan@pli-petronas.com",
-      "name": "Arvind Chauhan",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "arvind chauhan",
-      "name_variants": [
-        "Arvind Chauhan"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "arvinran.rajendran@pli-petronas.com",
-      "name": "Arvinran Rajendran",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "arvinran rajendran",
-      "name_variants": [
-        "Arvinran Rajendran"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "asrul.arifin@pli-petronas.com",
-      "name": "Mohd Asrul Sani Md Arifin",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m asrul sani md arifin",
-      "name_variants": [
-        "Mohd Asrul Sani Md Arifin",
-        "Muhammad Asrul Sani Md Arifin",
-        "M Asrul Sani Md Arifin",
-        "M. Asrul Sani Md Arifin"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "athilio.souza@pli-petronas.com",
-      "name": "Athilio Vilela de Souza",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "athilio vilela de souza",
-      "name_variants": [
-        "Athilio Vilela de Souza",
-        "A. Vilela de Souza"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "atikah.ruslan@pli-petronas.com",
-      "name": "Atikah Ruslan",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "atikah ruslan",
-      "name_variants": [
-        "Atikah Ruslan"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "audrey.low@pli-petronas.com",
-      "name": "Audrey Low",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "audrey low",
-      "name_variants": [
-        "Audrey Low"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "azlan.mydin@pli-petronas.com",
-      "name": "Azlan Shah Mohd Mydin",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "azlan shah m mydin",
-      "name_variants": [
-        "Azlan Shah Mohd Mydin",
-        "Azlan Shah Muhammad Mydin",
-        "Azlan Shah M Mydin",
-        "A. Shah Mohd Mydin"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "azli.sahran@pli-petronas.com",
-      "name": "Ahmad Azli Sahran",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad azli sahran",
-      "name_variants": [
-        "Ahmad Azli Sahran",
-        "A. Azli Sahran"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "bart.janssen@pli-petronas.com",
-      "name": "Bart Janssen",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "bart janssen",
-      "name_variants": [
-        "Bart Janssen"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "bgrant@petronascanada.com",
-      "name": "Blair Grant",
-      "company": "PETRONAS Canada",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "blair grant",
-      "name_variants": [
-        "Blair Grant"
-      ],
-      "employer_terms": [
-        "PETRONAS Canada",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "bill.campion@pli-petronas.com",
-      "name": "Bill Campion",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "bill campion",
-      "name_variants": [
-        "Bill Campion"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "carlo.razon@pli-petronas.com",
-      "name": "Carlo Razon",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "carlo razon",
-      "name_variants": [
-        "Carlo Razon"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "carlos.monferrer@pli-petronas.com",
-      "name": "Carlos Monferrer",
-      "company": "PLI PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "carlos monferrer",
-      "name_variants": [
-        "Carlos Monferrer"
-      ],
-      "employer_terms": [
-        "PLI PETRONAS",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
     {
       "email": "cathy.li@pli-petronas.com",
       "name": "Chao Li(Cathy)",
@@ -1117,6 +446,720 @@
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "flavio.teixeira@pli-petronas.com",
+      "name": "Flavio Augusto Teixeira",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "flavio augusto teixeira",
+      "name_variants": [
+        "Flavio Augusto Teixeira",
+        "F. Augusto Teixeira"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "foo.cheechew@pli-petronas.com",
+      "name": "Foo Chee Chew",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "foo chee chew",
+      "name_variants": [
+        "Foo Chee Chew",
+        "F. Chee Chew"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "francesco.beltritti@pli-petronas.com",
+      "name": "Francesco Beltritti",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "francesco beltritti",
+      "name_variants": [
+        "Francesco Beltritti"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "fuad.khadafi@pli-petronas.com",
+      "name": "Muhammad Fuad Khadafi",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "m fuad khadafi",
+      "name_variants": [
+        "Muhammad Fuad Khadafi",
+        "Mohd Fuad Khadafi",
+        "M Fuad Khadafi",
+        "M. Fuad Khadafi"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "fuiliang.soong@pli-petronas.com",
+      "name": "Fui Liang Soong",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "fui liang soong",
+      "name_variants": [
+        "Fui Liang Soong",
+        "F. Liang Soong"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "giana.he@pli-petronas.com",
+      "name": "Lianping He(Giana)",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "lianping he giana",
+      "name_variants": [
+        "Lianping He Giana",
+        "L. He Giana"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "giovanni.masseria@pli-petronas.com",
+      "name": "Giovanni Masseria",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "giovanni masseria",
+      "name_variants": [
+        "Giovanni Masseria"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "giuseppe.pedretti@pli-petronas.com",
+      "name": "Giuseppe Pedretti",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "giuseppe pedretti",
+      "name_variants": [
+        "Giuseppe Pedretti"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "guilherme.depaula@pli-petronas.com",
+      "name": "Guilherme de Paula",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "guilherme de paula",
+      "name_variants": [
+        "Guilherme de Paula",
+        "G. de Paula"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "hafizzul.sulaiman@pli-petronas.com",
+      "name": "Mohammad Hafizzul Sulaiman",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "m hafizzul sulaiman",
+      "name_variants": [
+        "Mohammad Hafizzul Sulaiman",
+        "Mohd Hafizzul Sulaiman",
+        "Muhammad Hafizzul Sulaiman",
+        "M Hafizzul Sulaiman",
+        "M. Hafizzul Sulaiman"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "haizan.shukari@pli-petronas.com",
+      "name": "Nur Haizan Azlin Binti Ahmad Shukari",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "nur haizan azlin ahmad shukari",
+      "name_variants": [
+        "Nur Haizan Azlin Binti Ahmad Shukari",
+        "Nur Haizan Azlin Ahmad Shukari",
+        "Nur Haizan Azlin Bt Ahmad Shukari",
+        "N. Haizan Azlin Ahmad Shukari"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "hang.cong@pli-petronas.com",
+      "name": "Hang Cong",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "hang cong",
+      "name_variants": [
+        "Hang Cong"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "harith.oteh@pli-petronas.com",
+      "name": "Harith Oteh",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "harith oteh",
+      "name_variants": [
+        "Harith Oteh"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "henry.wang@pli-petronas.com",
+      "name": "Huiyu Wang(Henry)",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "huiyu wang henry",
+      "name_variants": [
+        "Huiyu Wang Henry",
+        "H. Wang Henry"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "hezlinnfariss.idris@pli-petronas.com",
+      "name": "Hezlinn Fariss Idris",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "hezlinn fariss idris",
+      "name_variants": [
+        "Hezlinn Fariss Idris",
+        "H. Fariss Idris"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "iliya.ikram@pli-petronas.com",
+      "name": "Nur Iliya Fatini Mohd Ikram",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "nur iliya fatini m ikram",
+      "name_variants": [
+        "Nur Iliya Fatini Mohd Ikram",
+        "Nur Iliya Fatini Muhammad Ikram",
+        "Nur Iliya Fatini M Ikram",
+        "N. Iliya Fatini Mohd Ikram"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "irman.ibrahim@prefchem.com",
+      "name": "Irman Ibrahim",
+      "company": "PRefChem",
+      "classification": "Needs role verification",
+      "existing_role": "GPD/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "irman ibrahim",
+      "name_variants": [
+        "Irman Ibrahim"
+      ],
+      "employer_terms": [
+        "PRefChem"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "jack.wang@pli-petronas.com",
+      "name": "Tianjie Wang(Jack)",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "tianjie wang jack",
+      "name_variants": [
+        "Tianjie Wang Jack",
+        "T. Wang Jack"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "jia.guo@pli-petronas.com",
+      "name": "Jia Guo",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "jia guo",
+      "name_variants": [
+        "Jia Guo"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "jianfei.yang@pli-petronas.com",
+      "name": "Jianfei Yang",
+      "company": "PLI PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "jianfei yang",
+      "name_variants": [
+        "Jianfei Yang"
+      ],
+      "employer_terms": [
+        "PLI PETRONAS",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "balasubramaniam.msu@petronas.com.my",
+      "name": "Bala Subramaniam M Suppiah",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "bala subramaniam m suppiah",
+      "name_variants": [
+        "Bala Subramaniam M Suppiah",
+        "Bala Subramaniam Mohd Suppiah",
+        "Bala Subramaniam Muhammad Suppiah",
+        "B. Subramaniam M Suppiah"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T05:58:56Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/bala-subramaniam-m-suppiah-20856341"
+        ],
+        "previous_notes": "Indexed profile matches employer and name, but exact employer-linked title not exposed and direct retrieval unavailable. Certification alone does not establish role.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "bobina.bakli@petronas.com.my",
+      "name": "Bobina Bt Bakli",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "bobina bakli",
+      "name_variants": [
+        "Bobina Bt Bakli",
+        "Bobina Bakli",
+        "Bobina Binti Bakli"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T05:58:56Z",
+      "retry": {
+        "previous_sources": [
+          "https://www.linkedin.com/pub/dir/%2B/Bakli"
+        ],
+        "previous_notes": "Indexed directory matches MRCSB affiliation, not title; direct retrieval unavailable.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "dannel.buyong@petronas.com.my",
+      "name": "Dannel Buyong",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "dannel buyong",
+      "name_variants": [
+        "Dannel Buyong"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T05:58:56Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/dannel-buyong-895868201"
+        ],
+        "previous_notes": "Indexed profile matches name and PETRONAS, but no position displayed and direct retrieval unavailable.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "eainanahris.matezam@petronas.com.my",
+      "name": "Eaina Nahrisha Mat Ezam",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "HSSE/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "eaina nahrisha mat ezam",
+      "name_variants": [
+        "Eaina Nahrisha Mat Ezam",
+        "E. Nahrisha Mat Ezam"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T05:58:56Z",
+      "retry": {
+        "previous_sources": [
+          "https://www.signalhire.com/profiles/eaina-nahrisha-mat-ezam%27s-email/181810807"
+        ],
+        "previous_notes": "Secondary directory reports a role but the individual source could not be directly retrieved; no independently corroborated title accepted.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
       ],
       "source_leads": []
     }

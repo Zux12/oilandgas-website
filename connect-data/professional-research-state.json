@@ -8677,6 +8677,303 @@
       "sources_checked": [],
       "notes": "PETRONAS and Melaka refinery searches yielded no professional appointment; nonprofessional results excluded.",
       "research_run_id": "connect-20261211-045718Z-sarah-ptq"
+    },
+    "zulariffin@petronas.com.my": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened name with PETRONAS and MRCSB/refinery terms returned unrelated results; no matched appointment.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "zulkiflee_othman@petronas.com.my": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Zulkiflee/%2B/my-0-Malaysia"
+      ],
+      "notes": "Melaka and PPMSB/Penapisan searches found a same-name directory entry without refinery affiliation or title.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "adilah.shahrom@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name with PETRONAS and lubricants/LinkedIn did not establish a professional title.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "aekkorn.wa@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name with PETRONAS, Thai lubricants and standalone name produced no matching role.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "alessandro.orsini@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://people.equilar.com/bio/person/alessandro-orsini-petronas-lubricants-international/47287085",
+        "https://www.linkedin.com/posts/petronas-lubricants-international_petronas50homecoming-activity-7244003480749678592-0nQs",
+        "https://www.fuelsandlubes.com/podcasts/episode-50-putting-the-customer-at-the-heart-of-innovation/"
+      ],
+      "notes": "Executive listing records this appointment and an earlier PLI company event post identifies the same role. Trade interview text was indexed but direct retrieval failed.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "alinazir.chaudhary@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ali-nazir-chaudhary"
+      ],
+      "notes": "Public profile establishes full name and PLI employer but the specific experience titles are not exposed; alternative manager search did not establish title.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "amalina.anizam@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Nur%2BAmalina/%2B",
+        "https://www.linkedin.com/pub/dir/%2B/Anizam"
+      ],
+      "notes": "Shortened name matches PLI in public directory, but no specific role is stated.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "amy.abdullah@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nadiah-asyiqin-a7586a137"
+      ],
+      "notes": "Full name searches with PETRONAS, lubricants and PLI found only an incidental same-name profile suggestion without employer or role.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "andrew.holmes@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.petronas.com/bm/node/1085",
+        "https://portallubes.com.br/2018/09/centro-de-excelencia-lubrificantes-petronas/"
+      ],
+      "notes": "PETRONAS product launch release explicitly identifies Dr Andrew Holmes as Group Technology head; 2018 trade news also names him as head of group R&T.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "andrew.wong@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://hk.linkedin.com/in/chun-chung-wong-2b5786149",
+        "https://hk.linkedin.com/in/chun-chung-wong-94507a20b"
+      ],
+      "notes": "Name and employer variants yielded same-name individuals at other employers without any PLI connection.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "anuar.adn@prefchem.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/anuar-adnan-b3ab1073"
+      ],
+      "notes": "A same-name inspection professional is linked to a different employer and PETRONAS LNG site, not PRefChem; identity link insufficient.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "arvind.chauhan@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/person/arvind-chauhan",
+        "https://in.linkedin.com/in/arvind-chauhan-10977522",
+        "https://www.theofficialboard.com/biography/arvind-chauhan-9degd"
+      ],
+      "notes": "Two organizational listings give the industrial direct leadership title; personal professional profile confirms the PLI employer and sales background.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "arvinran.rajendran@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://sites.usp.br/rcgi/br/eventos/etri-2026/",
+        "https://my.linkedin.com/posts/arvinranrajendran_proud-to-be-a-part-of-the-petronas-organisation-activity-6965743489011593216-UZyc"
+      ],
+      "notes": "University of São Paulo ETRI 2026 programme lists the individual as a Formula 1 engineer for PETRONAS; his earlier public post confirms PLI affiliation.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "asrul.arifin@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Mohd%2BAsrul/%2B/my-0-Malaysia"
+      ],
+      "notes": "Full name occurs with PETRONAS in public directory, but no PLI appointment title established by finance/lubricants search.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "athilio.souza@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://br.linkedin.com/in/athilio-vilela-de-souza"
+      ],
+      "notes": "Exact-name profile has industrial automation training but shows a different employer; PLI appointment not established.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "atikah.ruslan@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://careerportal.fsktm.um.edu.my/companylist/402",
+        "https://my.linkedin.com/in/atikah-ruslan",
+        "https://theorg.com/org/petronas-lubricants-international/offices/hq"
+      ],
+      "notes": "University of Malaya career portal gives the title in the PLI company entry. Public personal profile and organizational listing corroborate learning and capability work.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "audrey.low@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/company/petronas-lubricants-international/life/",
+        "https://my.linkedin.com/in/audrey-low-892b2b23"
+      ],
+      "notes": "PLI employer testimonial confirms a same-name affiliation but does not identify a title. Personal profile lists another employer and does not expose role history.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "azlan.mydin@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://people.equilar.com/bio/org/petronas-lubricants-international/9045229",
+        "https://www.linkedin.com/posts/wkhairulanwar_professionaldevelopment-legalinsights-activity-7103638087716544513-si-A"
+      ],
+      "notes": "Executive directory reports the legal leadership title alongside a successor update; a legal training post names the full-length name in the PETRONAS legal context.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "azli.sahran@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/petronas-lubricants-international_unitedgroup-innio-kaltimexenergy-activity-6981618346911789056-PJAo"
+      ],
+      "notes": "PLI employer post identifies the person in this technical-services role at the 2022 Dhaka industrial seminar. No instrumentation-specific title stated.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "bart.janssen@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.tankstelle-magazin.de/classic-schmierstoff-vertriebsvereinbarung-mit-petronas-lubricants-international/",
+        "https://www.bmigroup.com/be/nieuws/bart-janssen/"
+      ],
+      "notes": "Trade article photo caption explicitly identifies the 2024 PLI title; subsequent BMI employer announcement confirms prior PLI lubricants general management and move to BMI.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "bgrant@petronascanada.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ca.bold.pro/my/blair-grant",
+        "https://ca.linkedin.com/in/blair-grant-5a534741"
+      ],
+      "notes": "Public CV lists PETRONAS Canada operations leadership starting in September 2022. A same-name LinkedIn profile lists another company, so the PETRONAS role is treated as historical rather than current.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "bill.campion@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://uk.linkedin.com/in/bill-campion-petronas-lubricants-404813157",
+        "https://uk.linkedin.com/in/bill-campion-21756585"
+      ],
+      "notes": "Two public profiles identify PLI or its Great Britain subsidiary, but experience titles are not exposed and the manager search found no accessible alternate role.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "carlo.razon@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/carlo-razon%27s-email/64783391"
+      ],
+      "notes": "Third-party professional listing names the PLI appointment, with a history of earlier PLI account and operations roles. No current employer confirmation or new contact details collected.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
+    },
+    "carlos.monferrer@pli-petronas.com": {
+      "attempted_at": "2026-12-11T05:58:44Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T05:58:44Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://w20argentina.com/boletin-oficial/2026/06/30/petronas-lubricants-argentina-sa-5906471"
+      ],
+      "notes": "Reproduction of Argentine official gazette records appointment of Carlos Maximiliano Monferrer as alternate director for the term ending at the assembly considering 2025 accounts.",
+      "research_run_id": "connect-20261211-055844Z-pli-role"
     }
   },
   "processed_batches": {
@@ -8706,7 +9003,8 @@
     "connect-prof-20261211-0158-nor-batch11": "826b670add232490390a6492092ae73ec0aa3e210e504fd47e54631953df94bd",
     "connect-20261211-030133Z-nur-ravin": "267372841e80dee0d2e09e0584c423fc0be694abd3fe302c81c9e21a42a61b15",
     "connect-20261211-040030Z-rizqin-akram": "05fd516d4e081926230f3e29e48b6c8f550b3e570029beb4029fcdae665a8946",
-    "connect-20261211-045718Z-sarah-ptq": "efe0a2f7f0b291d01bb29df2f428704151661e6652460a1eead0d4fcf21cd0c7"
+    "connect-20261211-045718Z-sarah-ptq": "efe0a2f7f0b291d01bb29df2f428704151661e6652460a1eead0d4fcf21cd0c7",
+    "connect-20261211-055844Z-pli-role": "7167e39f4bcaba5068f270fe3bc44df066b0d34b4ed8550d3fd31eba62ec4597"
   },
   "runs": [
     {
@@ -9059,20 +9357,33 @@
       "supported": 9,
       "ambiguous": 4,
       "source_unavailable": 5
+    },
+    {
+      "run_id": "connect-20261211-055844Z-pli-role",
+      "researched_at": "2026-12-11T05:58:44Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 24,
+      "applied": 24,
+      "queries_checked": 44,
+      "unique_source_urls_checked": 36,
+      "supported": 11,
+      "source_unavailable": 2,
+      "ambiguous": 3,
+      "no_match": 8
     }
   ],
   "last_run": {
-    "run_id": "connect-20261211-045718Z-sarah-ptq",
-    "researched_at": "2026-12-11T04:57:18Z",
+    "run_id": "connect-20261211-055844Z-pli-role",
+    "researched_at": "2026-12-11T05:58:44Z",
     "researcher": "scheduled_web_research",
-    "attempted": 40,
-    "applied": 40,
-    "queries_checked": 70,
-    "unique_source_urls_checked": 32,
-    "no_match": 22,
-    "supported": 9,
-    "ambiguous": 4,
-    "source_unavailable": 5
+    "attempted": 24,
+    "applied": 24,
+    "queries_checked": 44,
+    "unique_source_urls_checked": 36,
+    "supported": 11,
+    "source_unavailable": 2,
+    "ambiguous": 3,
+    "no_match": 8
   },
-  "updated_at": "2026-12-11T04:57:18Z"
+  "updated_at": "2026-12-11T05:58:44Z"
 }
