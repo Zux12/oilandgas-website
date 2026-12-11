@@ -4326,9 +4326,258 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "connect-prof-20261211-0158-nor-batch11",
       "first_supported_at": "2026-12-11T01:59:57Z"
+    },
+    "nuranis.sohimi@petronas.com.my": {
+      "verified_role": "Hydrocarbon Accounting (2021)",
+      "verified_discipline": "Refinery mass balance and hydrocarbon accounting",
+      "classification": "I&C-Related",
+      "role_verification_status": "Historical summit biography; current appointment not confirmed",
+      "evidence_summary": "Summit presenter was responsible for movement tracking and mass balance reconciliation at MRCSB.",
+      "identity_match_basis": "Full name and employer directly stated in presenter biography.",
+      "name": "Nur Anis Sohimi",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.sigmafine.com/petronas-case-study/",
+      "verified_role_source_date": "2021-11-09",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "nur anis sohimi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "nurezzah.hanif@petronas.com.my": {
+      "verified_role": "Corrosion Engineer",
+      "verified_discipline": "Corrosion and asset integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party title; current appointment unconfirmed",
+      "evidence_summary": "Listing places corrosion engineering at PETRONAS from 2019.",
+      "identity_match_basis": "Distinctive shortened name, Sungai Udang refinery and UiTM background match indexed profile.",
+      "name": "Nur Ezzah Hanif",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/ezzah-hanif/209724021",
+      "verified_role_source_date": "2025-09-04",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "nur ezzah hanif|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/ezzahhanif",
+          "source_date": "",
+          "summary": "Indexed employer and location match; direct profile unavailable."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "nurinaida.kamarulazm@petronas.com.my": {
+      "verified_role": "Electrical Engineer",
+      "verified_discipline": "Electrical maintenance and engineering",
+      "classification": "I&C-Related",
+      "role_verification_status": "Third-party title corroborated by indexed professional activity; current role unconfirmed",
+      "evidence_summary": "Listing identifies MRCSB electrical engineer from 2022; indexed professional activity discusses refinery electrical maintenance.",
+      "identity_match_basis": "Full distinctive name, site and electrical context match.",
+      "name": "Nurin Aida Kamarulazmi",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/nurin-aida-kamarulazmi/241285333",
+      "verified_role_source_date": "2026-10-10",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "nurin aida kamarulazmi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/nurin-aida-kamarulazmi-ts-ba420715b",
+          "source_date": "",
+          "summary": "Indexed refinery electrical maintenance activity; direct access unavailable."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "nurlaila.sepaa@petronas.com.my": {
+      "verified_role": "Technical Clerk (historical MRCSB site role)",
+      "verified_discipline": "Technical administration",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical third-party listing; direct employer and current status unconfirmed",
+      "evidence_summary": "Work history lists technical clerk at MRCSB from 2013 alongside overlapping contractor roles and later Enersea cost administration.",
+      "identity_match_basis": "Exact name and refinery work history match.",
+      "name": "Nurlaila Sepaat",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/nurlaila-sepaat/225696317",
+      "verified_role_source_date": "2024-12-26",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "nurlaila sepaat|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "nurulaqilah.abdrahma@petronas.com.my": {
+      "verified_role": "Protégé GEES (Rotating Equipment), 2022–2023",
+      "verified_discipline": "Mechanical rotating equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical third-party graduate placement, not current operator appointment",
+      "evidence_summary": "Work history specifies refinery rotating equipment placement August 2022–June 2023; later work elsewhere.",
+      "identity_match_basis": "Name with Abdul/Abd variant and explicit MRCSB placement distinguish from same-name profiles.",
+      "name": "Nurul Aqilah Abd Rahman",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/nurul-aqilah-abdul-rahman%27s-email/194356952",
+      "verified_role_source_date": "2026-09-22",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "nurul aqilah abd rahman|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "phua.yunhock@petronas.com": {
+      "verified_role": "Advanced Process Control and Optimisation Engineer (2020–2022)",
+      "verified_discipline": "Historical advanced process control and optimisation",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical APC role; more recent process technologist role listed, not current I&C appointment",
+      "evidence_summary": "Work history specifies refinery APC engineering in 2020–2022 and process technologist from 2023. Indexed peer corroborates APC title; student corroborates refinery supervision.",
+      "identity_match_basis": "Name order variant, refinery and peer corroboration; same corporate mailbox across domains for both records.",
+      "name": "Phua Yun Hock",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/yun-hock-phua%27s-email/181439919",
+      "verified_role_source_date": "2026-09-22",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "phua yun hock|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/afifahsyamimi",
+          "source_date": "",
+          "summary": "Indexed peer post states APC title at PETRONAS."
+        },
+        {
+          "url": "https://my.linkedin.com/in/anisah-safuraa-ahmad-syakirin-13328a335",
+          "source_date": "",
+          "summary": "Indexed student post identifies full name as refinery supervisor in hydrotreating/reforming."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "phua.yunhock@petronas.com.my": {
+      "verified_role": "Advanced Process Control and Optimisation Engineer (2020–2022)",
+      "verified_discipline": "Historical advanced process control and optimisation",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical APC role; more recent process technologist role listed, not current I&C appointment",
+      "evidence_summary": "Work history specifies refinery APC engineering in 2020–2022 and process technologist from 2023. Indexed peer corroborates APC title; student corroborates refinery supervision.",
+      "identity_match_basis": "Name order variant, refinery and peer corroboration; same corporate mailbox across domains for both records.",
+      "name": "Phua Yun Hock",
+      "company": "MRCSB",
+      "verified_role_source": "https://www.signalhire.com/profiles/yun-hock-phua%27s-email/181439919",
+      "verified_role_source_date": "2026-09-22",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "phua yun hock|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/afifahsyamimi",
+          "source_date": "",
+          "summary": "Indexed peer post states APC title at PETRONAS."
+        },
+        {
+          "url": "https://my.linkedin.com/in/anisah-safuraa-ahmad-syakirin-13328a335",
+          "source_date": "",
+          "summary": "Indexed student post identifies full name as refinery supervisor in hydrotreating/reforming."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "rahayam@petronas.com.my": {
+      "verified_role": "Chief Human Resource Officer, MHB (former Senior Manager HRM, MRCSB)",
+      "verified_discipline": "Human resource management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Employer leadership listing and historical annual report",
+      "evidence_summary": "Employer lists chief HR role; 2025 annual report page 198 states previous MRCSB senior HR role and MHB appointment in November 2024.",
+      "identity_match_basis": "Name without binti and explicit past MRCSB role in visually inspected annual report.",
+      "name": "Rahaya Bt Mat Ishak",
+      "company": "MRCSB",
+      "verified_role_source": "https://mhb.com.my/about-us/leadership-team/",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "rahaya mat ishak|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://newsfile.moomoo.com/public/NN-PersistNoticeAttachment/7781/20260410/MYX/MYX_3653956_250217.pdf#page=7",
+          "source_date": "",
+          "summary": "Management committee profile as at February 2026; visually checked page 198."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "ravinyap@petronas.com": {
+      "verified_role": "Production Planning (Oil Refinery Scheduling Manager)",
+      "verified_discipline": "Refinery production planning and scheduling",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party listing; appointment not independently confirmed",
+      "evidence_summary": "Company directory identifies shortened name as scheduling manager; indexed student post identifies full name as MRCSB production host supervisor.",
+      "identity_match_basis": "Full name and refinery production context corroborate shortened listing; both existing corporate mailboxes match across domains.",
+      "name": "Ravin Yap Chong Siang",
+      "company": "MRCSB",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "ravin yap chong siang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/syameer-afif",
+          "source_date": "2026-08-07",
+          "summary": "Indexed repost identifies full name as refinery production supervisor."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
+    },
+    "ravinyap@petronas.com.my": {
+      "verified_role": "Production Planning (Oil Refinery Scheduling Manager)",
+      "verified_discipline": "Refinery production planning and scheduling",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party listing; appointment not independently confirmed",
+      "evidence_summary": "Company directory identifies shortened name as scheduling manager; indexed student post identifies full name as MRCSB production host supervisor.",
+      "identity_match_basis": "Full name and refinery production context corroborate shortened listing; both existing corporate mailboxes match across domains.",
+      "name": "Ravin Yap Chong Siang",
+      "company": "MRCSB",
+      "verified_role_source": "https://contactout.com/company/malaysian-refining-company-sdn-bhd-3923644/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T03:01:33Z",
+      "person_key": "ravin yap chong siang|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-030133Z-nur-ravin",
+      "secondary_sources": [
+        {
+          "url": "https://my.linkedin.com/in/syameer-afif",
+          "source_date": "2026-08-07",
+          "summary": "Indexed repost identifies full name as refinery production supervisor."
+        }
+      ],
+      "first_supported_at": "2026-12-11T03:01:33Z"
     }
   },
-  "updated_at": "2026-12-11T01:59:57Z",
-  "total_people": 188,
-  "total_records": 206
+  "updated_at": "2026-12-11T03:01:33Z",
+  "total_people": 196,
+  "total_records": 216
 }

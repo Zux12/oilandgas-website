@@ -1,81 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T02:00:08Z",
+  "generated_at": "2026-12-11T03:01:45Z",
   "batch_size": 40,
   "records": [
     {
-      "email": "nuranis.sohimi@petronas.com.my",
-      "name": "Nur Anis Sohimi",
+      "email": "rizqinnaim.rizal@petronas.com",
+      "name": "Rizqin Naim Rizal",
       "company": "MRCSB",
       "classification": "Needs role verification",
-      "existing_role": "REF_PLN/MRCSB",
+      "existing_role": "PROD/MRCSB",
       "existing_discipline": "Not independently verified",
-      "search_name": "nur anis sohimi",
+      "search_name": "rizqin naim rizal",
       "name_variants": [
-        "Nur Anis Sohimi",
-        "N. Anis Sohimi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurezzah.hanif@petronas.com.my",
-      "name": "Nur Ezzah Hanif",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur ezzah hanif",
-      "name_variants": [
-        "Nur Ezzah Hanif",
-        "N. Ezzah Hanif"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurfathin_jabar@petronas.com.my",
-      "name": "Nur Fathin Bt A Jabar",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur fathin a jabar",
-      "name_variants": [
-        "Nur Fathin Bt A Jabar",
-        "Nur Fathin A Jabar",
-        "Nur Fathin Binti A Jabar",
-        "N. Fathin A Jabar"
+        "Rizqin Naim Rizal",
+        "R. Naim Rizal"
       ],
       "employer_terms": [
         "MRCSB",
@@ -88,8 +26,13 @@
       "previous_attempted_at": null,
       "alias_candidates": [
         {
-          "email": "nurfathin_jabar@petronas.com",
-          "in_batch": false
+          "email": "rizqinnaim.rizal@petronas.com.my",
+          "in_batch": false,
+          "previous_outcome": "source_unavailable",
+          "previous_sources": [
+            "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
+            "https://www.linkedin.com/posts/zainuddin-manan-bb83879b_petronas-utm-partnership-for-the-net-zero-activity-7302569260931784707-yhQs"
+          ]
         }
       ],
       "source_types": [
@@ -102,1112 +45,17 @@
       "source_leads": []
     },
     {
-      "email": "nurfatihah.awang@petronas.com.my",
-      "name": "Nur Fatihah Awang",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur fatihah awang",
-      "name_variants": [
-        "Nur Fatihah Awang",
-        "N. Fatihah Awang"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurfatihah.awis@petronas.com.my",
-      "name": "Nur Fatihah Awis",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur fatihah awis",
-      "name_variants": [
-        "Nur Fatihah Awis",
-        "N. Fatihah Awis"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurhusna.abdullah@petronas.com.my",
-      "name": "Nur Husna Abdullah",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur husna abdullah",
-      "name_variants": [
-        "Nur Husna Abdullah",
-        "N. Husna Abdullah"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurintanwiduri.affen@petronas.com.my",
-      "name": "Nur Intan Widuri Affendi",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur intan widuri affendi",
-      "name_variants": [
-        "Nur Intan Widuri Affendi",
-        "N. Intan Widuri Affendi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurizzatulain.rosman@petronas.com.my",
-      "name": "Nur Izzatul Ain Rosman",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur izzatul ain rosman",
-      "name_variants": [
-        "Nur Izzatul Ain Rosman",
-        "N. Izzatul Ain Rosman"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurnajihah.bakri@petronas.com.my",
-      "name": "Nur Najihah Bakri",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur najihah bakri",
-      "name_variants": [
-        "Nur Najihah Bakri",
-        "N. Najihah Bakri"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nursakinah.ismail@petronas.com.my",
-      "name": "Nur Sakinah Ismail",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "HRM/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nur sakinah ismail",
-      "name_variants": [
-        "Nur Sakinah Ismail",
-        "N. Sakinah Ismail"
-      ],
-      "employer_terms": [
-        "PPMSB",
-        "PETRONAS Penapisan Melaka",
-        "Melaka refinery",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nuraqilah.maidil@petronas.com.my",
-      "name": "Nuraqilah M Aidil",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nuraqilah m aidil",
-      "name_variants": [
-        "Nuraqilah M Aidil",
-        "Nuraqilah Mohd Aidil",
-        "Nuraqilah Muhammad Aidil",
-        "N. M Aidil"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurdina.rani@petronas.com.my",
-      "name": "Nurdina Marianna C M Rani",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurdina marianna c m rani",
-      "name_variants": [
-        "Nurdina Marianna C M Rani",
-        "Nurdina Marianna C Mohd Rani",
-        "Nurdina Marianna C Muhammad Rani",
-        "N. Marianna C M Rani"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurinaida.kamarulazm@petronas.com.my",
-      "name": "Nurin Aida Kamarulazmi",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurin aida kamarulazmi",
-      "name_variants": [
-        "Nurin Aida Kamarulazmi",
-        "N. Aida Kamarulazmi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurlaila.latif@petronas.com.my",
-      "name": "Nurlaila Latif",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurlaila latif",
-      "name_variants": [
-        "Nurlaila Latif"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurlaila.sepaa@petronas.com.my",
-      "name": "Nurlaila Sepaat",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurlaila sepaat",
-      "name_variants": [
-        "Nurlaila Sepaat"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurrunshafrynaazad.z@petronas.com.my",
-      "name": "Nurrun Shafryna Azad Zaidin",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurrun shafryna azad zaidin",
-      "name_variants": [
-        "Nurrun Shafryna Azad Zaidin",
-        "N. Shafryna Azad Zaidin"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulamanina.mtaim@petronas.com.my",
-      "name": "Nurul Amanina M Taim",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul amanina m taim",
-      "name_variants": [
-        "Nurul Amanina M Taim",
-        "Nurul Amanina Mohd Taim",
-        "Nurul Amanina Muhammad Taim",
-        "N. Amanina M Taim"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulaqilah.abdrahma@petronas.com.my",
-      "name": "Nurul Aqilah Abd Rahman",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul aqilah abd rahman",
-      "name_variants": [
-        "Nurul Aqilah Abd Rahman",
-        "Nurul Aqilah Abdul Rahman",
-        "N. Aqilah Abd Rahman"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulaqilah.ayob@petronas.com.my",
-      "name": "Nurul Aqilah Ayob",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul aqilah ayob",
-      "name_variants": [
-        "Nurul Aqilah Ayob",
-        "N. Aqilah Ayob"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulfaez.mshurkan@petronas.com.my",
-      "name": "Nurul Faez M Shurkan",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "HSSE/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul faez m shurkan",
-      "name_variants": [
-        "Nurul Faez M Shurkan",
-        "Nurul Faez Mohd Shurkan",
-        "Nurul Faez Muhammad Shurkan",
-        "N. Faez M Shurkan"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulfatihah.marzuki@petronas.com.my",
-      "name": "Nurul Fatihah Marzuki",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul fatihah marzuki",
-      "name_variants": [
-        "Nurul Fatihah Marzuki",
-        "N. Fatihah Marzuki"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulfatini.fakhrozi@petronas.com.my",
-      "name": "Nurul Fatini Fakhrozi",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul fatini fakhrozi",
-      "name_variants": [
-        "Nurul Fatini Fakhrozi",
-        "N. Fatini Fakhrozi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulhidayah.abdulla@petronas.com.my",
-      "name": "Nurul Hidayah Abdullah Zawawi",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "HRM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul hidayah abdullah zawawi",
-      "name_variants": [
-        "Nurul Hidayah Abdullah Zawawi",
-        "N. Hidayah Abdullah Zawawi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulijah.zainalabi@petronas.com.my",
-      "name": "Nurul Ijah Zainal Abidin",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul ijah zainal abidin",
-      "name_variants": [
-        "Nurul Ijah Zainal Abidin",
-        "N. Ijah Zainal Abidin"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulnajihash.nabil@petronas.com.my",
-      "name": "Nurul Najiha Shahira Nabil",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul najiha shahira nabil",
-      "name_variants": [
-        "Nurul Najiha Shahira Nabil",
-        "N. Najiha Shahira Nabil"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulsyazmimi.hamzah@petronas.com.my",
-      "name": "Nurul Syazmimi Hamzah",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurul syazmimi hamzah",
-      "name_variants": [
-        "Nurul Syazmimi Hamzah",
-        "N. Syazmimi Hamzah"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurulhamiza@petronas.com.my",
-      "name": "Nurulhamiza Bt Hudzairi",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurulhamiza hudzairi",
-      "name_variants": [
-        "Nurulhamiza Bt Hudzairi",
-        "Nurulhamiza Hudzairi",
-        "Nurulhamiza Binti Hudzairi"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nurzafirah.zaini@petronas.com.my",
-      "name": "Nurzafirah Zaini",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nurzafirah zaini",
-      "name_variants": [
-        "Nurzafirah Zaini"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "nyonya@petronas.com.my",
-      "name": "Nyonya Bt M Sani",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TECH/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "nyonya m sani",
-      "name_variants": [
-        "Nyonya Bt M Sani",
-        "Nyonya M Sani",
-        "Nyonya Binti M Sani",
-        "Nyonya Mohd Sani",
-        "Nyonya Muhammad Sani",
-        "N. M Sani"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "othman_yunus@petronas.com.my",
-      "name": "Othman B Yunus",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "ATSD/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "othman yunus",
-      "name_variants": [
-        "Othman B Yunus",
-        "Othman Yunus",
-        "Othman Bin Yunus"
-      ],
-      "employer_terms": [
-        "PPMSB",
-        "PETRONAS Penapisan Melaka",
-        "Melaka refinery",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "phua.yunhock@petronas.com",
-      "name": "Phua Yun Hock",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TECH/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "phua yun hock",
-      "name_variants": [
-        "Phua Yun Hock",
-        "P. Yun Hock"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "phua.yunhock@petronas.com.my",
-      "name": "Phua Yun Hock",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "phua yun hock",
-      "name_variants": [
-        "Phua Yun Hock",
-        "P. Yun Hock"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "puspawati_mustafah@petronas.com.my",
-      "name": "Puspa Wati Bt Mustafah",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "puspa wati mustafah",
-      "name_variants": [
-        "Puspa Wati Bt Mustafah",
-        "Puspa Wati Mustafah",
-        "Puspa Wati Binti Mustafah",
-        "P. Wati Mustafah"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "radzuan.abuzaid@petronas.com.my",
-      "name": "Radzuan Abu Zaid",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "radzuan abu zaid",
-      "name_variants": [
-        "Radzuan Abu Zaid",
-        "R. Abu Zaid"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "rahaizad_jabar@petronas.com",
-      "name": "Rahaizad B Jabar",
-      "company": "PPMSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/PPMSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "rahaizad jabar",
-      "name_variants": [
-        "Rahaizad B Jabar",
-        "Rahaizad Jabar",
-        "Rahaizad Bin Jabar"
-      ],
-      "employer_terms": [
-        "PPMSB",
-        "PETRONAS Penapisan Melaka",
-        "Melaka refinery",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "rahayam@petronas.com.my",
-      "name": "Rahaya Bt Mat Ishak",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "HRM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "rahaya mat ishak",
-      "name_variants": [
-        "Rahaya Bt Mat Ishak",
-        "Rahaya Mat Ishak",
-        "Rahaya Binti Mat Ishak",
-        "R. Mat Ishak"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "rahmat.alias@petronas.com.my",
-      "name": "Rahmat Alias",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ENG/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "rahmat alias",
-      "name_variants": [
-        "Rahmat Alias"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ravinyap@petronas.com",
-      "name": "Ravin Yap Chong Siang",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "REF_PLAN/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ravin yap chong siang",
-      "name_variants": [
-        "Ravin Yap Chong Siang",
-        "R. Yap Chong Siang"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ravinyap@petronas.com.my",
-      "name": "Ravin Yap Chong Siang",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ravin yap chong siang",
-      "name_variants": [
-        "Ravin Yap Chong Siang",
-        "R. Yap Chong Siang"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "razmin.razeman@petronas.com.my",
-      "name": "Razmin Syahmi Razeman",
+      "email": "rohanaminhat@petronas.com.my",
+      "name": "Rohana Bt Minhat",
       "company": "MRCSB",
       "classification": "Needs role verification",
       "existing_role": "FIN/MRCSB",
       "existing_discipline": "Not independently verified",
-      "search_name": "razmin syahmi razeman",
+      "search_name": "rohana minhat",
       "name_variants": [
-        "Razmin Syahmi Razeman",
-        "R. Syahmi Razeman"
+        "Rohana Bt Minhat",
+        "Rohana Minhat",
+        "Rohana Binti Minhat"
       ],
       "employer_terms": [
         "MRCSB",
@@ -1224,6 +72,1254 @@
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "rohizanusah@petronas.com.my",
+      "name": "Rohizan B Usah",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PESD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "rohizan usah",
+      "name_variants": [
+        "Rohizan B Usah",
+        "Rohizan Usah",
+        "Rohizan Bin Usah"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "rosetahibrahim@petronas.com.my",
+      "name": "Rosetah Bt Ibrahim",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "FIN/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "rosetah ibrahim",
+      "name_variants": [
+        "Rosetah Bt Ibrahim",
+        "Rosetah Ibrahim",
+        "Rosetah Binti Ibrahim"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "roshazat_abuseman@petronas.com.my",
+      "name": "Roshazat B Abu Seman",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "HRM/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "roshazat abu seman",
+      "name_variants": [
+        "Roshazat B Abu Seman",
+        "Roshazat Abu Seman",
+        "Roshazat Bin Abu Seman",
+        "R. Abu Seman"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "rosiawati@petronas.com.my",
+      "name": "Rosiawati Bt Ngah",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "rosiawati ngah",
+      "name_variants": [
+        "Rosiawati Bt Ngah",
+        "Rosiawati Ngah",
+        "Rosiawati Binti Ngah"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "roslan.abdrahma@petronas.com.my",
+      "name": "Roslan A Rahman",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "roslan a rahman",
+      "name_variants": [
+        "Roslan A Rahman",
+        "R. A Rahman"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "rufaidah.mokhtar@petronas.com.my",
+      "name": "Rufaidah Bt Mokhtar",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "TECH/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "rufaidah mokhtar",
+      "name_variants": [
+        "Rufaidah Bt Mokhtar",
+        "Rufaidah Mokhtar",
+        "Rufaidah Binti Mokhtar"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sabarudin_mazlan@petronas.com",
+      "name": "Sabarudin B Mazlan",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sabarudin mazlan",
+      "name_variants": [
+        "Sabarudin B Mazlan",
+        "Sabarudin Mazlan",
+        "Sabarudin Bin Mazlan"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "saedun_abuhasan@petronas.com.my",
+      "name": "Saedun B Abu Hassan",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "saedun abu hassan",
+      "name_variants": [
+        "Saedun B Abu Hassan",
+        "Saedun Abu Hassan",
+        "Saedun Bin Abu Hassan",
+        "S. Abu Hassan"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "saifuddin.zakaria@petronas.com.my",
+      "name": "Saifuddin Zakaria",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "saifuddin zakaria",
+      "name_variants": [
+        "Saifuddin Zakaria"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "saiful_azhar@petronas.com.my",
+      "name": "Saiful Azhar B M Rashid",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "saiful azhar m rashid",
+      "name_variants": [
+        "Saiful Azhar B M Rashid",
+        "Saiful Azhar M Rashid",
+        "Saiful Azhar Bin M Rashid",
+        "Saiful Azhar Mohd Rashid",
+        "Saiful Azhar Muhammad Rashid",
+        "S. Azhar M Rashid"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "samsolbahri_yasin@petronas.com.my",
+      "name": "Samsol Bahri B Yasin",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "samsol bahri yasin",
+      "name_variants": [
+        "Samsol Bahri B Yasin",
+        "Samsol Bahri Yasin",
+        "Samsol Bahri Bin Yasin",
+        "S. Bahri Yasin"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "saptuyah@petronas.com.my",
+      "name": "Saptuyah Bt Bolean",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "HRM/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "saptuyah bolean",
+      "name_variants": [
+        "Saptuyah Bt Bolean",
+        "Saptuyah Bolean",
+        "Saptuyah Binti Bolean"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sazlis@petronas.com",
+      "name": "Sazli B Salam",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sazli salam",
+      "name_variants": [
+        "Sazli B Salam",
+        "Sazli Salam",
+        "Sazli Bin Salam"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "sazlis@petronas.com.my",
+          "in_batch": false,
+          "previous_outcome": "no_match",
+          "previous_sources": []
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sekchinyong@petronas.com.my",
+      "name": "Sek Chin Yong",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sek chin yong",
+      "name_variants": [
+        "Sek Chin Yong",
+        "S. Chin Yong"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shbasyirah.syzainala@petronas.com.my",
+      "name": "Sh Basyirah Sy Zainal Abidin",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sh basyirah sy zainal abidin",
+      "name_variants": [
+        "Sh Basyirah Sy Zainal Abidin",
+        "S. Basyirah Sy Zainal Abidin"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shahril_amri@petronas.com.my",
+      "name": "Shahril Amri B Suliman",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "shahril amri suliman",
+      "name_variants": [
+        "Shahril Amri B Suliman",
+        "Shahril Amri Suliman",
+        "Shahril Amri Bin Suliman",
+        "S. Amri Suliman"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shahrizalsaad@petronas.com",
+      "name": "Shahrizal B Saad",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "shahrizal saad",
+      "name_variants": [
+        "Shahrizal B Saad",
+        "Shahrizal Saad",
+        "Shahrizal Bin Saad"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "shahrizalsaad@petronas.com.my",
+          "in_batch": false,
+          "previous_outcome": "ambiguous",
+          "previous_sources": []
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shahrom_ahmad@petronas.com.my",
+      "name": "Shahrom B Ahmad",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "shahrom ahmad",
+      "name_variants": [
+        "Shahrom B Ahmad",
+        "Shahrom Ahmad",
+        "Shahrom Bin Ahmad"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sharifah_s@petronas.com.my",
+      "name": "Sharifah Bt Samsudin",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sharifah samsudin",
+      "name_variants": [
+        "Sharifah Bt Samsudin",
+        "Sharifah Samsudin",
+        "Sharifah Binti Samsudin"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sharinda.yusriyeo@petronas.com.my",
+      "name": "Sharinda Yusri Yeo",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sharinda yusri yeo",
+      "name_variants": [
+        "Sharinda Yusri Yeo",
+        "S. Yusri Yeo"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sharipahzainal@petronas.com.my",
+      "name": "Sharipah Bt Zainal",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sharipah zainal",
+      "name_variants": [
+        "Sharipah Bt Zainal",
+        "Sharipah Zainal",
+        "Sharipah Binti Zainal"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sheikhmnaufal.sheik@petronas.com.my",
+      "name": "Sheikh M Naufal Sheikh M Radhuan",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PESD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "sheikh m naufal sheikh m radhuan",
+      "name_variants": [
+        "Sheikh M Naufal Sheikh M Radhuan",
+        "Sheikh Mohd Naufal Sheikh Mohd Radhuan",
+        "Sheikh Muhammad Naufal Sheikh Muhammad Radhuan",
+        "S. M Naufal Sheikh M Radhuan"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shelan.ravichantera@petronas.com.my",
+      "name": "Shelan Ravichanteran",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "OEF/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "shelan ravichanteran",
+      "name_variants": [
+        "Shelan Ravichanteran"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "shim.wenyan@petronas.com.my",
+      "name": "Shim Wen Yan",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "shim wen yan",
+      "name_variants": [
+        "Shim Wen Yan",
+        "S. Wen Yan"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "siddiq_hafiz@petronas.com.my",
+      "name": "Siddiq Hafiz B Hassan",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ATSD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siddiq hafiz hassan",
+      "name_variants": [
+        "Siddiq Hafiz B Hassan",
+        "Siddiq Hafiz Hassan",
+        "Siddiq Hafiz Bin Hassan",
+        "S. Hafiz Hassan"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitihaniffah@petronas.com.my",
+      "name": "Siti Haniffah Bt Hussain",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "FIN/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti haniffah hussain",
+      "name_variants": [
+        "Siti Haniffah Bt Hussain",
+        "Siti Haniffah Hussain",
+        "Siti Haniffah Binti Hussain",
+        "S. Haniffah Hussain"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitinaqiah.abdmalek@petronas.com.my",
+      "name": "Siti Naqiah Abd Malek",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti naqiah abd malek",
+      "name_variants": [
+        "Siti Naqiah Abd Malek",
+        "Siti Naqiah Abdul Malek",
+        "S. Naqiah Abd Malek"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "noorain.haron@petronas.com.my",
+      "name": "Siti Noor Ain Bt Haron",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "TECH/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti noor ain haron",
+      "name_variants": [
+        "Siti Noor Ain Bt Haron",
+        "Siti Noor Ain Haron",
+        "Siti Noor Ain Binti Haron",
+        "S. Noor Ain Haron"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "norhakimah_sukri@petronas.com.my",
+      "name": "Siti Nor Hakimah Bt Sukri",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti nor hakimah sukri",
+      "name_variants": [
+        "Siti Nor Hakimah Bt Sukri",
+        "Siti Nor Hakimah Sukri",
+        "Siti Nor Hakimah Binti Sukri",
+        "S. Nor Hakimah Sukri"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitinuraainaa.juhari@petronas.com.my",
+      "name": "Siti Nur Aainaa Juhari",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti nur aainaa juhari",
+      "name_variants": [
+        "Siti Nur Aainaa Juhari",
+        "S. Nur Aainaa Juhari"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "sitinurfajrina.suha@petronas.com.my",
+      "name": "Siti Nurfajrina Suhaimi",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "siti nurfajrina suhaimi",
+      "name_variants": [
+        "Siti Nurfajrina Suhaimi",
+        "S. Nurfajrina Suhaimi"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "afidiahaisyah.salleh@petronas.com.my",
+      "name": "Afidiahaisyah Salleh",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "afidiahaisyah salleh",
+      "name_variants": [
+        "Afidiahaisyah Salleh"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:05:08Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/afidiahaisyah-salleh-93257510b"
+        ],
+        "previous_notes": "Indexed profile matches distinctive name but direct page is inaccessible. Visible certification and employer text do not establish the MRCSB role.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "arahim_saeman@petronas.com.my",
+      "name": "A Rahim B Saeman",
+      "company": "PPMSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/PPMSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "a rahim saeman",
+      "name_variants": [
+        "A Rahim B Saeman",
+        "A Rahim Saeman",
+        "A Rahim Bin Saeman"
+      ],
+      "employer_terms": [
+        "PPMSB",
+        "PETRONAS Penapisan Melaka",
+        "Melaka refinery",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://www.linkedin.com/pub/dir/%2B/Saeman"
+        ],
+        "previous_notes": "An indexed directory suggests a refinery association under a shorter name but gives no title. Direct access failed; identity and role not sufficiently established.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimik@petronas.com.my",
+      "name": "Aimi Yusri B A Kudus",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimi yusri a kudus",
+      "name_variants": [
+        "Aimi Yusri B A Kudus",
+        "Aimi Yusri A Kudus",
+        "Aimi Yusri Bin A Kudus",
+        "A. Yusri A Kudus"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/azim218x",
+          "https://hds.hebis.de/fuas/EBSCO/Search?lookfor=Saad%2C+Ahmad&type=author"
+        ],
+        "previous_notes": "A public search excerpt mentions a technical professional at MRCSB, but direct access to the underlying post was unavailable. A matching author listing does not establish an employer job title or specialty. Retain the existing classification.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ainiatiqamoktar.abdu@petronas.com.my",
+      "name": "Aini Atiqa Moktar Abdullah",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PESD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aini atiqa moktar abdullah",
+      "name_variants": [
+        "Aini Atiqa Moktar Abdullah",
+        "A. Atiqa Moktar Abdullah"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/aini-atiqa-moktar-abdullah-144b311a6"
+        ],
+        "previous_notes": "Indexed profile matches the full name and refinery affiliation but does not state a role in the accessible excerpt; direct source unavailable.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aizad_abdullah@petronas.com.my",
+      "name": "Aizad B Abdullah",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aizad abdullah",
+      "name_variants": [
+        "Aizad B Abdullah",
+        "Aizad Abdullah",
+        "Aizad Bin Abdullah"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://www.linkedin.com/pub/dir/Aizad/Abdullah"
+        ],
+        "previous_notes": "Indexed directory distinguishes a PETRONAS-affiliated same-name candidate from other profiles. No role shown and direct access unavailable.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aqilah.alzakri@petronas.com.my",
+      "name": "Aqilah Alzakri",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "ENG/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aqilah alzakri",
+      "name_variants": [
+        "Aqilah Alzakri"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/aqilah-alzakri"
+        ],
+        "previous_notes": "The indexed profile matches the name and refinery employer but does not expose an exact role. Direct access failed; no specialty inferred from qualifications or publications.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "akram.azmi@petronas.com.my",
+      "name": "M Akram Safiq M Noor Azmi",
+      "company": "MRCSB",
+      "classification": "Needs role verification",
+      "existing_role": "PROD/MRCSB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "m akram safiq m noor azmi",
+      "name_variants": [
+        "M Akram Safiq M Noor Azmi",
+        "Mohd Akram Safiq Mohd Noor Azmi",
+        "Muhammad Akram Safiq Muhammad Noor Azmi"
+      ],
+      "employer_terms": [
+        "MRCSB",
+        "Malaysian Refining Company",
+        "Sungai Udang",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T02:59:29Z",
+      "retry": {
+        "previous_sources": [
+          "https://my.linkedin.com/in/akram-safiq"
+        ],
+        "previous_notes": "An indexed shorter-name PETRONAS profile describes operations and process engineering experience. Direct profile access failed; no exact appointment is accepted on the excerpt alone.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn profiles and posts"
       ],
       "source_leads": []
     }
