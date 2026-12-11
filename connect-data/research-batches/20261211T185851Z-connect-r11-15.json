@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-20261211T185851Z-r11-15",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T18:58:51Z",
+  "records": [
+    {
+      "email": "fadzli_ismail@petronas.com",
+      "name": "Ahmad Fadzli B Ismail",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amirul-ariff-harunarrrashid_i-am-thrilled-to-share-that-my-protege-gees-activity-7198581698052120576-aq41",
+        "https://www.linkedin.com/pub/dir/Ahmad%2BFadzli/%2B",
+        "https://www.linkedin.com/posts/kiran-krishnan-45796329_assetmanagement-reliability-conditionmonitoring-activity-7004664880746156032-aeDK"
+      ],
+      "notes": "Full-name match at PETRONAS GTS and mentorship references, but the informal TP prefix and event leadership do not establish an exact appointment or individual specialty. Similar Fadhli Ismail profiles excluded."
+    },
+    {
+      "email": "faeez.bakri@petronas.com",
+      "name": "Ahmad Faeez Ahmad Bakri",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name, shortened name and employer/engineering searches did not return a defensible professional match or About excerpt."
+    },
+    {
+      "email": "fahdlam_saleh@petronas.com",
+      "name": "Ahmad Fahdlam B Saleh",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-ts-ahmad-fahdlam-saleh-39394421a",
+        "https://www.iomm.org.my/wp-content/uploads/2023/08/IMM-Corrosion-Conference-2023-.pdf#page=2",
+        "https://www.linkedin.com/posts/mohamad-haiqal-abd-moin-b91b05220_internship-engineering-petronas-activity-7229469545315328000-JOlO"
+      ],
+      "notes": "LinkedIn confirms name and employer but no title or About. IMM conference programme names the individual as co-presenter on pipeline integrity, corroborated by a PETRONAS corrosion intern identifying him as supervisor. No reliable explicit job title. The conference PDF text was readable; screenshot failed. Excluded private-looking referee document.",
+      "discipline_evidence": {
+        "label": "Corrosion & Pipeline Integrity",
+        "source_type": "technical_source",
+        "source_url": "https://www.iomm.org.my/wp-content/uploads/2023/08/IMM-Corrosion-Conference-2023-.pdf#page=2",
+        "source_date": "2023-10-19",
+        "summary": "Named co-presenter on a pipeline integrity management method; independently identified as supervisor of a PETRONAS GTS corrosion engineering internship.",
+        "identity_match_basis": "Distinct full name and PETRONAS GTS affiliation in conference programme, LinkedIn employer and independent supervisor acknowledgment."
+      }
+    },
+    {
+      "email": "afairuz_mubarak@petronas.com",
+      "name": "Ahmad Fairuz B A Mubarak",
+      "company": "PETRONAS Gas",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched full and shortened names against PETRONAS Gas and Malaysian gas engineering; no usable identity or role/discipline source."
+    },
+    {
+      "email": "ahmadfaisal@petronas.com",
+      "name": "Ahmad Faisal B Bakar",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.petronas.com/media/media-releases/petronas-confirms-hydrocarbon-discovery-barokah-1-east-java-indonesia",
+        "https://icep.com.my/apgce/conference/speakers/faisal-bakar"
+      ],
+      "notes": "Official dated employer announcement and conference biography establish the exploration leadership appointment.",
+      "evidence": {
+        "verified_role": "Vice President, Exploration",
+        "verified_discipline": "Exploration & Geoscience",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.petronas.com/media/media-releases/petronas-confirms-hydrocarbon-discovery-barokah-1-east-java-indonesia",
+        "verified_role_source_date": "2026-03-12",
+        "role_verification_status": "Employer-confirmed appointment as of 12 March 2026",
+        "evidence_summary": "PETRONAS names Ahmad Faisal Bakar as its exploration vice president in the announcement about the Barokah-1 discovery. The conference bio describes leadership of global exploration.",
+        "identity_match_basis": "Name matches the Malaysian form without patronymic marker; PETRONAS upstream exploration context is consistent."
+      },
+      "discipline_evidence": {
+        "label": "Exploration & Geoscience",
+        "source_type": "professional_bio",
+        "source_url": "https://icep.com.my/apgce/conference/speakers/faisal-bakar",
+        "source_date": "",
+        "summary": "Conference biography describes a career beginning in geophysics and subsequent responsibility for global exploration, portfolio planning and international ventures.",
+        "identity_match_basis": "Name and PETRONAS exploration employer confirmed in the dated official release."
+      }
+    },
+    {
+      "email": "faisal_hamzah@petronas.com",
+      "name": "Ahmad Faisal B Hamzah",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faisal-hamzah-36a4a450"
+      ],
+      "notes": "Same-name profile lists a different employer; no accessible corroboration of PETRONAS chemicals experience or About. Do not assign role."
+    },
+    {
+      "email": "ahmadfaishal@petronas.com",
+      "name": "Ahmad Faishal B Mokhtar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches including PETRONAS chemicals and MTBE did not establish a matching public role or About."
+    },
+    {
+      "email": "ahmadfaishal@petronas.com.my",
+      "name": "Ahmad Faishal B Mokhtar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Compatible queued alias shares unresolved research; identity not independently corroborated.",
+      "shared_research_with": "ahmadfaishal@petronas.com"
+    },
+    {
+      "email": "ahmadfaiz.abdlatib@petronas.com",
+      "name": "Ahmad Faiz Abd Latib",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "https://my.linkedin.com/in/ahmad-faiz-abd-latib-6679b982",
+        "https://www.signalhire.com/profiles/ahmad-faiz-abd-latib%27s-email/157978814"
+      ],
+      "notes": "Detailed readable professional resume establishes title and duties. LinkedIn Perihal excerpt corroborates instrumentation but full page inaccessible; third-party listing corroborates employer and field.",
+      "evidence": {
+        "verified_role": "Senior Instrument Engineer, GTS, PD&T, PETRONAS",
+        "verified_discipline": "Instrumentation & Control Engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported professional experience; current appointment not employer-confirmed",
+        "evidence_summary": "The work history lists a senior instrumentation appointment starting in October 2019, with engineering design, protective-function and alarm workshops, procurement and commissioning responsibilities.",
+        "identity_match_basis": "Exact full name and PETRONAS employer in the resume and indexed LinkedIn profile; third-party experience listing independently agrees on instrumentation and employer."
+      },
+      "discipline_evidence": {
+        "label": "Instrumentation & Control Engineering",
+        "source_type": "professional_profile",
+        "source_url": "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "source_date": "",
+        "summary": "The experience description details instrument design reviews, safety function and alarm workshops, and equipment installation and commissioning.",
+        "identity_match_basis": "Exact full name and PETRONAS employer in professional resume, supported by indexed LinkedIn name and employer and self-described instrumentation specialty."
+      }
+    },
+    {
+      "email": "ahmadfaiz.abdlatib@petronas.com.my",
+      "name": "Ahmad Faiz Abd Latib",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "https://my.linkedin.com/in/ahmad-faiz-abd-latib-6679b982",
+        "https://www.signalhire.com/profiles/ahmad-faiz-abd-latib%27s-email/157978814"
+      ],
+      "notes": "Source-driven separate record: exact full name and PETRONAS employer match the same published work history; no extra query counted and email equivalence not asserted.",
+      "evidence": {
+        "verified_role": "Senior Instrument Engineer, GTS, PD&T, PETRONAS",
+        "verified_discipline": "Instrumentation & Control Engineering",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported professional experience; current appointment not employer-confirmed",
+        "evidence_summary": "The work history lists a senior instrumentation appointment starting in October 2019, with engineering design, protective-function and alarm workshops, procurement and commissioning responsibilities.",
+        "identity_match_basis": "Exact full name and PETRONAS employer in the resume and indexed LinkedIn profile; third-party experience listing independently agrees on instrumentation and employer."
+      },
+      "discipline_evidence": {
+        "label": "Instrumentation & Control Engineering",
+        "source_type": "professional_profile",
+        "source_url": "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "source_date": "",
+        "summary": "The experience description details instrument design reviews, safety function and alarm workshops, and equipment installation and commissioning.",
+        "identity_match_basis": "Exact full name and PETRONAS employer in professional resume, supported by indexed LinkedIn name and employer and self-described instrumentation specialty."
+      }
+    },
+    {
+      "email": "afaiz_azizan@petronas.com",
+      "name": "Ahmad Faiz B Azizan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://contactout.com/ahmad-faiz-azizan-18636"
+      ],
+      "notes": "Third-party profile uses shortened Ahmad Azizan and FAQ includes Ahmad Faiz Azizan, with a historical PETRONAS intellectual property appointment. Additional searches did not establish a direct matching professional or institutional profile; withheld role and specialty."
+    },
+    {
+      "email": "ahmadfaizfadzli.abdk@petronas.com.my",
+      "name": "Ahmad Faiz Fadzli Abd Karim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faiz-fadzli-bin-abdul-karim-6a2890249"
+      ],
+      "notes": "Matching name and PETRONAS association in Johor, but no job title or About description. Reposted coating content is not evidence of individual responsibilities."
+    },
+    {
+      "email": "justin.rahamut@shell.com",
+      "name": "Justin Rahamut",
+      "company": "Shell Trinidad and Tobago",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://tt.linkedin.com/pub/dir/%2B/Rahamut/tt-0-Trinidad-and-Tobago",
+        "https://tt.bold.pro/my/60c3-260103155639"
+      ],
+      "notes": "Changed search to conference, employer and public profile context. Indexed prior referee reference resurfaced but no independent accessible role source; directory alone confirms Shell association, not title. No further reliance on reference."
+    },
+    {
+      "email": "lei.jin@exxonmobil.com",
+      "name": "Lei Jin",
+      "company": "ExxonMobil Technology and Engineering",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://link.springer.com/article/10.1007/s00603-024-04124-w",
+        "https://seismosoc.secure-platform.com/a/solicitations/40/sessiongallery/1277",
+        "https://www.linkedin.com/in/leijin2"
+      ],
+      "notes": "New SSA programme names the individual and ExxonMobil but no job appointment. The 2024 publisher page explicitly assigns individual modeling, methodology, coding and analysis duties and matches the queued employer/email. Public LinkedIn About excerpt describes geomechanics but now lists a different employer; no current ExxonMobil title assumed.",
+      "discipline_evidence": {
+        "label": "Geomechanics & Poromechanics",
+        "source_type": "technical_source",
+        "source_url": "https://link.springer.com/article/10.1007/s00603-024-04124-w",
+        "source_date": "2024-08-20",
+        "summary": "Publisher contribution statement attributes research design, numerical modeling, code development, data analysis and interpretation of induced seismicity to Lei Jin.",
+        "identity_match_basis": "Publisher matches exact name, ExxonMobil Technology and Engineering affiliation and existing email; 2025 SSA programme confirms the name and employer."
+      }
+    },
+    {
+      "email": "tanethp@pttep.com",
+      "name": "Taneth Puncreobutr",
+      "company": "PTTEP",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://research.ku.ac.th/forest/Present.aspx?PresentID=23865",
+        "https://jpt.spe.org/offshore-production-gulf-thailand",
+        "https://www.researchgate.net/publication/309918332_The_Application_of_ANN_Artificial_Neural_Network_to_Pipeline_TOLC_Metal_Loss_Database"
+      ],
+      "notes": "Accessible alternative university record establishes named co-authorship; SPE coverage identifies PTTEP's work, but no job title or individual contribution is explicit. Team paper topic alone cannot establish specialty."
+    }
+  ]
+}
