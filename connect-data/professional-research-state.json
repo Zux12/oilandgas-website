@@ -1079,40 +1079,38 @@
       "research_run_id": "scheduled-20261210T055856Z"
     },
     "balasubramaniam.msu@petronas.com.my": {
-      "attempted_at": "2026-12-10T05:58:56Z",
+      "attempted_at": "2026-12-11T07:57:16Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T05:58:56Z",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T07:57:16Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/in/bala-subramaniam-m-suppiah-20856341"
       ],
-      "notes": "Indexed profile matches employer and name, but exact employer-linked title not exposed and direct retrieval unavailable. Certification alone does not establish role.",
-      "research_run_id": "scheduled-20261210T055856Z"
+      "notes": "Retry used refinery and conference terms; public profile still omits employer-specific title. Electrical certification is not a role.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
     },
     "bobina.bakli@petronas.com.my": {
-      "attempted_at": "2026-12-10T05:58:56Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T05:58:56Z",
-      "queries_checked": 3,
-      "sources_checked": [
-        "https://www.linkedin.com/pub/dir/%2B/Bakli"
-      ],
-      "notes": "Indexed directory matches MRCSB affiliation, not title; direct retrieval unavailable.",
-      "research_run_id": "scheduled-20261210T055856Z"
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Retry used Sungai Udang and full Binti variant; no alternative professional role source located.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
     },
     "dannel.buyong@petronas.com.my": {
-      "attempted_at": "2026-12-10T05:58:56Z",
+      "attempted_at": "2026-12-11T07:57:16Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T05:58:56Z",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T07:57:16Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/in/dannel-buyong-895868201"
       ],
-      "notes": "Indexed profile matches name and PETRONAS, but no position displayed and direct retrieval unavailable.",
-      "research_run_id": "scheduled-20261210T055856Z"
+      "notes": "Retry using Melaka engineer and PETRONAS presentation terms returned employer profile without title; no independent role source.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
     },
     "deeliban.jaiyarama@petronas.com.my": {
       "attempted_at": "2026-12-10T05:58:56Z",
@@ -1125,16 +1123,16 @@
       "research_run_id": "scheduled-20261210T055856Z"
     },
     "eainanahris.matezam@petronas.com.my": {
-      "attempted_at": "2026-12-10T05:58:56Z",
+      "attempted_at": "2026-12-11T07:57:16Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T05:58:56Z",
-      "queries_checked": 3,
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 1,
       "sources_checked": [
         "https://www.signalhire.com/profiles/eaina-nahrisha-mat-ezam%27s-email/181810807"
       ],
-      "notes": "Secondary directory reports a role but the individual source could not be directly retrieved; no independently corroborated title accepted.",
-      "research_run_id": "scheduled-20261210T055856Z"
+      "notes": "Safety-context search exposed prior third-party title in index, but direct retrieval again failed; no independent role corroboration.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
     },
     "eddya@petronas.com.my": {
       "attempted_at": "2026-12-10T05:58:56Z",
@@ -9242,6 +9240,430 @@
       ],
       "notes": "Giana He at PLI has a procurement role listing, but Lianping He full name not independently established; nickname only.",
       "research_run_id": "scheduled-20261211T065718Z-pli-22"
+    },
+    "giovanni.masseria@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://it.linkedin.com/in/giovanni-masseria-b2b0371b6"
+      ],
+      "notes": "Matching public profile exposes employer but not the job title; alternate search did not establish a specific appointment.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "giuseppe.pedretti@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.uominietrasporti.it/home/petronas-lubricants-international-al-transpotec-focus-su-nuova-gamma-urania-e-servizi-integrati-per-le-flotte-truck/",
+        "https://www.deutscherpresseindex.de/2023/10/26/umstrukturierung-petronas-lubricants-international-kndigt-strategische-vernderungen-in-der-emea-fhrung-an/"
+      ],
+      "notes": "Dated role evidence; subsequent appointment not reconfirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "guilherme.depaula@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.meioemensagem.com.br/gente/acontece-no-meio/petronas-promove-ceos",
+        "https://www.grupogestaorh.com.br/pt_br/gente/7067-petronas-lubricants-international-tem-novo-ceo-para-as-americas"
+      ],
+      "notes": "Historical appointment; current employment not reconfirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "hafizzul.sulaiman@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://career.reinhausen.com/10699-application-engineer-products/en/job.html?persisted_lang=en"
+      ],
+      "notes": "Reinhausen employer recruitment page has matching shortened name but no established PLI link.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "haizan.shukari@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name/employer searches did not establish a PLI appointment.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "hang.cong@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact name and PLI/lubricants variants did not return usable role evidence.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "harith.oteh@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Oteh",
+        "https://www.linkedin.com/posts/omar-hafiz-omar-farouk-ariff-master-in-hrm-hrdc-trainer-17750859_while-on-a-brief-trip-to-bangkok-thailand-activity-7354431107108392960-le0M"
+      ],
+      "notes": "LinkedIn directory identifies matching name and PLI; public colleague comment does not state title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "henry.wang@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full romanized name and PLI employer searches did not establish matching title or nickname.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "hezlinnfariss.idris@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://find-and-update.company-information.service.gov.uk/company/06695912/officers",
+        "https://asianlubricants.org/alia-active-members/"
+      ],
+      "notes": "Historical statutory directorship; not a current appointment",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "iliya.ikram@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened-name and lubricants searches produced no employer-linked role.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "irman.ibrahim@prefchem.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.apad.gov.my/index.php/direktori-apad/47-timbalan-ketua-pengarah-pembangunan/25-bahagian-aplikasi-teknologi/26-unit-pengurusan-maklumat/62-irman-bin-ibrahim"
+      ],
+      "notes": "Exact-name government IT directory result lacks a PRefChem connection; alternate Pengerang search did not establish identity.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "jack.wang@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Romanized full name and lubricants variants yielded no usable employer-linked title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "jia.guo@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and PETRONAS variants did not establish a matching PLI professional role.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "jianfei.yang@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer searches did not establish a professional title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "jose.abascal@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.deutscherpresseindex.de/2023/10/26/umstrukturierung-petronas-lubricants-international-kndigt-strategische-vernderungen-in-der-emea-fhrung-an/",
+        "https://www.posventa.com/texto-diario/mostrar/4482690/mundo-transformacion-digital-gran-influecer-nosotros-mecanico-taller"
+      ],
+      "notes": "Historical dated employer announcement; current appointment not reconfirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "julian.barila@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://ar.linkedin.com/in/julianbarila",
+        "https://www.ra-utilitariosypesados.com/pdf/RA_92_web.pdf"
+      ],
+      "notes": "Public profile supports PLI and marketing background but not exact appointment; trade magazine PDF with candidate title could not be opened.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "july.zhou@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/person/qin-zhou",
+        "https://www.linkedin.com/pub/dir/Qin/Zhou"
+      ],
+      "notes": "Third-party Qin Zhou PLI marketing listing matches romanized name, but July nickname not independently linked; common-name risk remains.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "ken.shen@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and lubricants variants yielded no employer-linked title or nickname corroboration.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "kevin.zhang@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cn.linkedin.com/pub/dir/Kevin/Zhang/cn-0-China"
+      ],
+      "notes": "Public directory lists a Kevin Zhang at PLI in Shanghai but no appointment; common-name risk remains.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "kitti.th@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://th.linkedin.com/in/sukumpun"
+      ],
+      "notes": "Name and Thai lubricants searches found a professional comment but no employer-linked appointment.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "laura.aguilar@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://es.linkedin.com/in/laura-aguilar-molinos-03476518"
+      ],
+      "notes": "Matching public profile exposes employer but not the job title; alternate search did not establish a specific appointment.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "leena.puah@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/person/lee-na-puah",
+        "https://my.linkedin.com/in/lee-na-puah-11718b6a"
+      ],
+      "notes": "Qualified third-party listing marked unverified; current appointment not employer-confirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "lynn.li@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cn.linkedin.com/in/yannan-li-a4265186",
+        "https://www.signalhire.com/companies/petronas-lubricants-international/employees"
+      ],
+      "notes": "Yannan Li profile and PLI staff listing match romanized name but do not independently tie Lynn nickname to the listed title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "madzril.abdrazak@prefchem.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and expanded Abd Razak measurement/PETRONAS searches did not establish a role.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "mahmud.muhidin@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and lubricants employer variants returned no matching title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "manuel.sanchez@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ar.linkedin.com/in/juan-manuel-sanchez-073277149",
+        "https://griffasa.com.ar/capacitacion-para-operarios-t7-newholland/"
+      ],
+      "notes": "PLI Argentina profile and regional representative source identify Juan Manuel Sanchez; reversed given-name order in queued contact remains uncorroborated.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "marcelo.silva@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://theorg.com/org/petronas-lubricants-international/person/marcelo-capanema",
+        "https://br.linkedin.com/in/alexandre-lopes-04569866"
+      ],
+      "notes": "Qualified third-party professional listing; current appointment not independently confirmed by employer",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "mariasole.signorini@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.rosefieldconferences.com/",
+        "https://lubricantexpo.com/eu/advisory-board/",
+        "https://www.adaci.it/adaci-sez-piemontevalle-daosta-invita-i-soci-all-evento-gratuito-gli-impatti-sulla-supply-chain-per-i-materiali-di-consumo-14-giugno-2024-santena-to/"
+      ],
+      "notes": "Dated conference speaker appointment; later role not reconfirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "mario.parenti@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://find-and-update.company-information.service.gov.uk/company/03831149/officers",
+        "https://arexons.it/en/news/press/arexons-announces-leadership-transition-new-ceo/"
+      ],
+      "notes": "Historical statutory directorship; resigned July 2021",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "marta.bongioanni@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://it.linkedin.com/in/marta-bongioanni-a5b39a6a/it"
+      ],
+      "notes": "Matching public profile exposes employer but not the job title; alternate search did not establish a specific appointment.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "masdar.yudding@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Variants with and without bin plus lubricants context did not establish title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "melissa.sibat@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name variants with PLI/lubricants terms did not yield an employer-linked title.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "mfadhil.aris@prefchem.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/fadhil-aris-628715169"
+      ],
+      "notes": "Shortened name profile has no PRefChem employer evidence; other similarly named results not attributable.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "nabil.hedayati@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T07:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/petronas-international-marketing-thailand-co-ltd_driving-the-next-generation-of-engine-performance-activity-7505447514817474563-nleE",
+        "https://theorg.com/org/petronas-lubricants-international/person/nabil-hedayati"
+      ],
+      "notes": "Dated employer announcement; subsequent appointment not reconfirmed",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "nadiah.saari@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/nor-nadiah-shafiqah%27s-email/181805655",
+        "https://my.linkedin.com/pub/dir/Nor/Shafiqah/my-0-Malaysia"
+      ],
+      "notes": "Shortened name and PLI listing match part of the queued name; Saari component not independently corroborated.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
+    },
+    "naquib.suhairi@pli-petronas.com": {
+      "attempted_at": "2026-12-11T07:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T07:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/masruddin-rahmat_leadership-learning-petronas-activity-7490426965481598976-Z58_"
+      ],
+      "notes": "PETRONAS leadership programme colleague post does not identify a role.",
+      "research_run_id": "scheduled-20261211T075716Z-pli-40"
     }
   },
   "processed_batches": {
@@ -9273,7 +9695,8 @@
     "connect-20261211-040030Z-rizqin-akram": "05fd516d4e081926230f3e29e48b6c8f550b3e570029beb4029fcdae665a8946",
     "connect-20261211-045718Z-sarah-ptq": "efe0a2f7f0b291d01bb29df2f428704151661e6652460a1eead0d4fcf21cd0c7",
     "connect-20261211-055844Z-pli-role": "7167e39f4bcaba5068f270fe3bc44df066b0d34b4ed8550d3fd31eba62ec4597",
-    "scheduled-20261211T065718Z-pli-22": "46fb68de3cb0a7b96fe6f8bf8b3cab91b3b7d76276a212fa398f177a5bd1bab9"
+    "scheduled-20261211T065718Z-pli-22": "46fb68de3cb0a7b96fe6f8bf8b3cab91b3b7d76276a212fa398f177a5bd1bab9",
+    "scheduled-20261211T075716Z-pli-40": "c256acf2ee14624abd444e6ff31e45b5dc416dc25371a510b88c5c7a9cbb6e59"
   },
   "runs": [
     {
@@ -9652,20 +10075,33 @@
       "supported": 9,
       "source_unavailable": 0,
       "ambiguous": 4
+    },
+    {
+      "run_id": "scheduled-20261211T075716Z-pli-40",
+      "researched_at": "2026-12-11T07:57:16Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 40,
+      "applied": 40,
+      "queries_checked": 75,
+      "unique_source_urls_checked": 42,
+      "no_match": 15,
+      "supported": 9,
+      "ambiguous": 7,
+      "source_unavailable": 9
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261211T065718Z-pli-22",
-    "researched_at": "2026-12-11T06:57:18Z",
+    "run_id": "scheduled-20261211T075716Z-pli-40",
+    "researched_at": "2026-12-11T07:57:16Z",
     "researcher": "scheduled_web_research",
-    "attempted": 22,
-    "applied": 22,
-    "queries_checked": 45,
-    "unique_source_urls_checked": 31,
-    "no_match": 9,
+    "attempted": 40,
+    "applied": 40,
+    "queries_checked": 75,
+    "unique_source_urls_checked": 42,
+    "no_match": 15,
     "supported": 9,
-    "source_unavailable": 0,
-    "ambiguous": 4
+    "ambiguous": 7,
+    "source_unavailable": 9
   },
-  "updated_at": "2026-12-11T06:57:18Z"
+  "updated_at": "2026-12-11T07:57:16Z"
 }
