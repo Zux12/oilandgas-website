@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-20261211T195813Z-21-r11",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T19:58:13Z",
+  "records": [
+    {
+      "email": "ahmadfaiz.omar@petronas.com.my",
+      "name": "Ahmad Faiz B Omar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened names searched with PETRONAS upstream and LinkedIn About; no matching role or duties surfaced."
+    },
+    {
+      "email": "faizul.osman@petronas.com",
+      "name": "Ahmad Faizul B Ahmad Osman",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faizul-ahmad-osman-42430688",
+        "https://www.idcrawl.com/ahmad-faizul"
+      ],
+      "notes": "Exact-name Carigali profile in Kerteh hides its titles. A secondary aggregation mentions metering engineer but the underlying appointment is not visible; not accepted. Seek metering conference or employer corroboration."
+    },
+    {
+      "email": "faizul.osman@petronas.com.my",
+      "name": "Ahmad Faizul B Ahmad Osman",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faizul-ahmad-osman-42430688",
+        "https://www.idcrawl.com/ahmad-faizul"
+      ],
+      "notes": "Queued alias shares the search; independent evidence of the appointment/alias identity remains insufficient.",
+      "shared_research_with": "faizul.osman@petronas.com"
+    },
+    {
+      "email": "ahmadfakrul.ramli@petronas.com",
+      "name": "Ahmad Fakrul Ramli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/cjce.25258",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202202267290432584",
+        "https://ir.upm.edu.my/find/Record/my-utm-ep.101908",
+        "https://my.linkedin.com/pub/dir/Ahmad/Ramli/my-7945-Kawasan-Sekitar-Kuala-Lumpur"
+      ],
+      "notes": "No explicit appointment found. Publisher identifies his individual contribution to validating process safety research; no title inferred from authorship.",
+      "discipline_evidence": {
+        "label": "Process Safety Research",
+        "source_type": "technical_source",
+        "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/cjce.25258",
+        "source_date": "2024-04-03",
+        "summary": "The publisher credits him with validation and manuscript review of research on predicting gas explosion pressure and duration. The Japanese research index also records his PETRONAS Research affiliation on gas detection risk research.",
+        "identity_match_basis": "Exact full name and PETRONAS Research affiliation on the publisher's author entry, corroborated by the independent JST research index."
+      }
+    },
+    {
+      "email": "farhan_hasbi@petronas.com",
+      "name": "Ahmad Farhan B Hasbi",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Hasbi/my-0-Malaysia"
+      ],
+      "notes": "Shortened name is listed at PETRONAS Gas; the directory hides titles and another full-name match exists in an unrelated profession. No employment duties established; degree project does not establish professional specialty."
+    },
+    {
+      "email": "farhan_hasbi@petronas.com.my",
+      "name": "Ahmad Farhan B Hasbi",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Hasbi/my-0-Malaysia"
+      ],
+      "notes": "Queued alias shares the search; independent evidence of the appointment/alias identity remains insufficient.",
+      "shared_research_with": "farhan_hasbi@petronas.com"
+    },
+    {
+      "email": "fauzisd@petronas.com",
+      "name": "Ahmad Fauzi B M Saad",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Sa%27ad/my-0-Malaysia",
+        "https://my.linkedin.com/pub/dir/Ahmad%2BFauzi/%2B/my-0-Malaysia"
+      ],
+      "notes": "Full expanded name and PETRONAS appear in indexed directory, but direct access failed and no title or About duties were established."
+    },
+    {
+      "email": "firdaus_yunus@petronas.com.my",
+      "name": "Ahmad Firdaus B M Yunus",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+        "https://my.linkedin.com/in/ahmadfirdausmohdyunus"
+      ],
+      "notes": "The accessible MLNG experience listing matches the historical employer context, distinguishing unrelated same-name profiles. No personal contact details used.",
+      "evidence": {
+        "verified_role": "Lead Mechanical Engineer (Process 2)",
+        "verified_discipline": "Mechanical Maintenance & Rotating Equipment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+        "verified_role_source_date": "2026-11-03",
+        "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+        "evidence_summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+        "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer."
+      },
+      "discipline_evidence": {
+        "label": "Mechanical Maintenance & Rotating Equipment",
+        "source_type": "professional_profile",
+        "source_url": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+        "source_date": "2026-11-03",
+        "summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+        "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer."
+      }
+    },
+    {
+      "email": "ahmadfitrihakim.mfad@petronas.com.my",
+      "name": "Ahmad Fitri Hakim M Fadzil",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Fitri/Hakim"
+      ],
+      "notes": "Full expanded name and shortened form with PETRONAS did not establish the identity; similar names at other employers were not accepted."
+    },
+    {
+      "email": "ahmadfuad.abdaziz@petronas.com",
+      "name": "Ahmad Fuad Abd Aziz",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-fuad-abdul-aziz-4b30a93b"
+      ],
+      "notes": "Exact expanded name and university research surfaced, but PETRONAS corporate employment not corroborated. Education and university affiliation alone do not support the directory identity."
+    },
+    {
+      "email": "fuad.jamaluddin@petronas.com.my",
+      "name": "Ahmad Fuad Jamaluddin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad%2BFuad/%2B/my-7960-Kawasan-Sekitar-Kuala-Lumpur",
+        "https://contactout.com/ahmad-fuad-jamaluddin-98941"
+      ],
+      "notes": "Indexed LinkedIn employer is PETRONAS Technical Services while another listing describes a contractor project role supporting that company. Direct LinkedIn directory access failed; direct employment and role linkage not resolved."
+    },
+    {
+      "email": "ghazam@petronas.com",
+      "name": "Ahmad Ghazali B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Ahmad%2BGhazali/%2B"
+      ],
+      "notes": "Exact name and PETRONAS visible in index, but direct directory access failed. No specific role or duties; existing alias outside batch left untouched."
+    },
+    {
+      "email": "ahmadhafidhanifah.ha@petronas.com.my",
+      "name": "Ahmad Hafid Hanifah Hashim",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Hashim/my-0-Malaysia"
+      ],
+      "notes": "Exact name and INSTEP affiliation indexed; direct access failed and no job title or individual responsibilities visible."
+    },
+    {
+      "email": "hafiz.adnan@petronas.com",
+      "name": "Ahmad Hafiz Adnan",
+      "company": "PETRONAS",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Adnan/my-0-Malaysia",
+        "https://my.linkedin.com/pub/dir/Ir/P/my-0-Malaysia"
+      ],
+      "notes": "Exact name and PETRONAS appear in index; access failed and qualifications alone do not establish discipline or title. Seek reliability conference bio."
+    },
+    {
+      "email": "hafizuddin.bahri@petronas.com",
+      "name": "Ahmad Hafizuddin Shamsul Bahri",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729"
+      ],
+      "notes": "Full name and PETRONAS match the professional history; source date taken from directly inspected page rather than fresher search excerpt.",
+      "evidence": {
+        "verified_role": "Business Planning and Performance Manager",
+        "verified_discipline": "Technology Strategy & Business Planning",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+        "verified_role_source_date": "2026-08-30",
+        "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+        "evidence_summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context."
+      },
+      "discipline_evidence": {
+        "label": "Technology Strategy & Business Planning",
+        "source_type": "professional_profile",
+        "source_url": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+        "source_date": "2026-08-30",
+        "summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context."
+      }
+    },
+    {
+      "email": "hanif.zainalabidin@petronas.com",
+      "name": "Ahmad Hanif Zainal Abidin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS PRPC and PRefChem did not return a matching professional role or About text."
+    },
+    {
+      "email": "hanif.zainalabidin@petronas.com.my",
+      "name": "Ahmad Hanif Zainal Abidin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Queued alias shares the search; independent evidence of the appointment/alias identity remains insufficient.",
+      "shared_research_with": "hanif.zainalabidin@petronas.com"
+    },
+    {
+      "email": "muiz.aziz@petronas.com.my",
+      "name": "A Muiz Aziz",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/muiz-aziz-7a8876331",
+        "https://my.linkedin.com/in/muiz-aziz-67600a128"
+      ],
+      "notes": "Changed source and site queries. Multiple profiles remain; public experience hides the role. A reference inside another individual's CV was excluded because it is not an independently published professional appointment source."
+    },
+    {
+      "email": "khalis.ismail@petronas.com.my",
+      "name": "Ahmad Khalis B Ismail",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/khalismail"
+      ],
+      "notes": "Changed approach to site-specific engineering and tank inspection research. Public profile names PPMSB but hides roles; courses alone do not establish duties."
+    },
+    {
+      "email": "zulhilmi.murshid@petronas.com.my",
+      "name": "Ahmad Zulhilmi B Ahmad Murshid",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/zulhilmi-murshid-a8132b283",
+        "https://my.linkedin.com/pub/dir/Zulhilmi/%2B/my-7954-Kawasan-Sekitar-Melaka"
+      ],
+      "notes": "Site-specific production and engineering searches yielded public MRCSB affiliation without title. Other people's posts liked by the individual do not establish own discipline."
+    },
+    {
+      "email": "rasid.saad@petronas.com.my",
+      "name": "Amir Nur Rasid Saad",
+      "company": "PPMSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/amirnurrasid",
+        "https://my.linkedin.com/pub/dir/Amir/Saad/my-0-Malaysia"
+      ],
+      "notes": "Conference and instrumentation searches returned the same employer profile; About describes education and training, not duties; experience titles remain hidden."
+    }
+  ]
+}
