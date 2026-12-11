@@ -1,0 +1,393 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-professional-20261211T175716Z-e3c9",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T17:57:16Z",
+  "records": [
+    {
+      "email": "aizat.azrai@petronas.com",
+      "name": "Ahmad Aizat B Azrai",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 4,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches, including LinkedIn About and measurement engineering context, did not yield a matched professional title or specialty."
+    },
+    {
+      "email": "ahmadameer.mohama@petronas.com",
+      "name": "Ahmad Ameer Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.thechemicalengineer.com/features/my-chemeng-career-path-ahmad-ameer-mohamad/",
+        "https://www.linkedin.com/in/ahmad-ameer-mohamad"
+      ],
+      "notes": "Dated 2025 professional interview; current title not reconfirmed",
+      "evidence": {
+        "verified_role": "Executive (Technology Delivery)",
+        "verified_discipline": "Chemical Process R&D",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.thechemicalengineer.com/features/my-chemeng-career-path-ahmad-ameer-mohamad/",
+        "verified_role_source_date": "2025-10-02",
+        "role_verification_status": "Dated 2025 professional interview; current title not reconfirmed",
+        "evidence_summary": "IChemE magazine identifies the role and describes pilot-plant scale-up, process design and reaction engineering.",
+        "identity_match_basis": "Full name, PETRONAS and Sheffield education match the public PETRONAS Research profile."
+      },
+      "discipline_evidence": {
+        "label": "Chemical Process R&D",
+        "source_type": "professional_bio",
+        "source_url": "https://www.thechemicalengineer.com/features/my-chemeng-career-path-ahmad-ameer-mohamad/",
+        "source_date": "2025-10-02",
+        "summary": "Describes using process design and reaction engineering in pilot-plant scale-up.",
+        "identity_match_basis": "Full name, PETRONAS and Sheffield education match the public PETRONAS Research profile."
+      }
+    },
+    {
+      "email": "ahmadaminuddin_hamza@petronas.com.my",
+      "name": "Ahmad Aminuddin B Hamzah",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.dailyexpress.com.my/news/248368/sports/",
+        "https://track.sabahmedia.com/2024/12/15/perkongsian-strategik-untuk-masa-depan-tenaga-sabah/",
+        "https://my.linkedin.com/in/ahmad-aminuddin-hamzah-7024b439"
+      ],
+      "notes": "Historical appointment reported December 2024; current title not reconfirmed",
+      "evidence": {
+        "verified_role": "Procurement Liaison (Sabah)",
+        "verified_discipline": "Procurement",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.dailyexpress.com.my/news/248368/sports/",
+        "verified_role_source_date": "2024-12-17",
+        "role_verification_status": "Historical appointment reported December 2024; current title not reconfirmed",
+        "evidence_summary": "News reports name him as PETRONAS procurement liaison at a Sabah industry agreement signing.",
+        "identity_match_basis": "Exact name including bin variant, PETRONAS and Sabah experience corroborated by news and LinkedIn."
+      }
+    },
+    {
+      "email": "amirhilmi.razak@petronas.com",
+      "name": "Ahmad Amirhilmi A Razak",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ahmad-Amirhilmi-A-Razak-3",
+        "https://link.springer.com/article/10.1007/s13202-023-01616-3",
+        "https://pubs.rsc.org/en/content/articlelanding/2025/ra/d5ra00177c"
+      ],
+      "notes": "Undated self-described research profile; current title not employer-confirmed",
+      "evidence": {
+        "verified_role": "Researcher",
+        "verified_discipline": "Petroleum Engineering Research",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.researchgate.net/profile/Ahmad-Amirhilmi-A-Razak-3",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-described research profile; current title not employer-confirmed",
+        "evidence_summary": "Research profile names the researcher role in petroleum engineering; journal affiliations confirm PETRONAS Research and matching name.",
+        "identity_match_basis": "Exact uncommon name, employer and corresponding corporate mailbox in journal article corroborate identity."
+      },
+      "discipline_evidence": {
+        "label": "Petroleum Engineering Research",
+        "source_type": "professional_profile",
+        "source_url": "https://www.researchgate.net/profile/Ahmad-Amirhilmi-A-Razak-3",
+        "source_date": "",
+        "summary": "The research profile describes expertise in petroleum chemistry, refining, chemical processes and modeling, with published oilfield research.",
+        "identity_match_basis": "Exact uncommon name, employer and corresponding corporate mailbox in journal article corroborate identity."
+      }
+    },
+    {
+      "email": "ahmadariffin_baharin@petronas.com",
+      "name": "Ahmad Ariffin B Baharin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-ariffin-baharin%27s-email/181503736",
+        "https://my.linkedin.com/in/ahmad-ariffin-baharin-5415074b",
+        "https://contactout.com/company/petronas-carigali-iraq-holding-b-v-1844/employees"
+      ],
+      "notes": "Third-party reported appointment; timing and current title not independently confirmed",
+      "evidence": {
+        "verified_role": "Head of Facilities (PETRONAS Carigali Iraq)",
+        "verified_discipline": "Facilities Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/ahmad-ariffin-baharin%27s-email/181503736",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party reported appointment; timing and current title not independently confirmed",
+        "evidence_summary": "Third-party profiles list Head of Facilities at PETRONAS Carigali Iraq; overlapping titles prevent treating the listing as a definitive current appointment.",
+        "identity_match_basis": "Full name, employer and Iraq facility context agree with public LinkedIn experience and both listings."
+      }
+    },
+    {
+      "email": "ahmadasfanizam_moham@petronas.com",
+      "name": "Ahmad Asfanizam B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://dev.instep.my/our-leaders/",
+        "https://pg.linkedin.com/company/instep-my"
+      ],
+      "notes": "Official leadership listing, undated; employer event dated August 2026 corroborates role",
+      "evidence": {
+        "verified_role": "Head, Campus & Asset Management, INSTEP",
+        "verified_discipline": "Asset & Facilities Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://dev.instep.my/our-leaders/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Official leadership listing, undated; employer event dated August 2026 corroborates role",
+        "evidence_summary": "INSTEP lists this leadership role and its event account recounts prior mechanical engineering, facilities and project leadership at PETRONAS.",
+        "identity_match_basis": "Full name without bin, PETRONAS group and detailed career history match both existing records."
+      },
+      "discipline_evidence": {
+        "label": "Asset & Facilities Management",
+        "source_type": "professional_bio",
+        "source_url": "https://pg.linkedin.com/company/instep-my",
+        "source_date": "",
+        "summary": "Employer career talk account describes mechanical engineering, facilities leadership and project management before the INSTEP campus asset appointment.",
+        "identity_match_basis": "Full name without bin, PETRONAS group and detailed career history match both existing records."
+      }
+    },
+    {
+      "email": "ahmadasfanizam_mohamad@petronas.com.my",
+      "name": "Ahmad Asfanizam B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://dev.instep.my/our-leaders/",
+        "https://pg.linkedin.com/company/instep-my"
+      ],
+      "notes": "Same full name and PETRONAS context independently matched to the employer leadership listing and career history; evidence reused without duplicate query.",
+      "evidence": {
+        "verified_role": "Head, Campus & Asset Management, INSTEP",
+        "verified_discipline": "Asset & Facilities Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://dev.instep.my/our-leaders/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Official leadership listing, undated; employer event dated August 2026 corroborates role",
+        "evidence_summary": "INSTEP lists this leadership role and its event account recounts prior mechanical engineering, facilities and project leadership at PETRONAS.",
+        "identity_match_basis": "Full name without bin, PETRONAS group and detailed career history match both existing records."
+      },
+      "discipline_evidence": {
+        "label": "Asset & Facilities Management",
+        "source_type": "professional_bio",
+        "source_url": "https://pg.linkedin.com/company/instep-my",
+        "source_date": "",
+        "summary": "Employer career talk account describes mechanical engineering, facilities leadership and project management before the INSTEP campus asset appointment.",
+        "identity_match_basis": "Full name without bin, PETRONAS group and detailed career history match both existing records."
+      }
+    },
+    {
+      "email": "ahmadazimirfan.hamd@petronas.com",
+      "name": "Ahmad Azim Irfan Hamdan",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azim-irfan",
+        "https://www.signalhire.com/profiles/ahmad-azim-irfan-hamdan%27s-email/194333978"
+      ],
+      "notes": "Self-described public LinkedIn About excerpt; current formal grade not confirmed",
+      "evidence": {
+        "verified_role": "Process Engineer",
+        "verified_discipline": "Process Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/azim-irfan",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-described public LinkedIn About excerpt; current formal grade not confirmed",
+        "evidence_summary": "Public Perihal excerpt states process engineering experience, and profile describes process simulation certification; third-party listing specifies process design.",
+        "identity_match_basis": "Full name including bin, PETRONAS, Sheffield and Melaka/Bintulu experience match across profiles and both queued identities."
+      },
+      "discipline_evidence": {
+        "label": "Process Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/azim-irfan",
+        "source_date": "",
+        "summary": "Visible Perihal excerpt identifies nine years of process engineering experience in oil and gas.",
+        "identity_match_basis": "Full name including bin, PETRONAS, Sheffield and Melaka/Bintulu experience match across profiles and both queued identities."
+      }
+    },
+    {
+      "email": "ahmadazimirfan.hamd@petronas.com.my",
+      "name": "Ahmad Azim Irfan Hamdan",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azim-irfan",
+        "https://www.signalhire.com/profiles/ahmad-azim-irfan-hamdan%27s-email/194333978"
+      ],
+      "notes": "Corroborated same name, PETRONAS and matching professional profile; source reused.",
+      "evidence": {
+        "verified_role": "Process Engineer",
+        "verified_discipline": "Process Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/azim-irfan",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-described public LinkedIn About excerpt; current formal grade not confirmed",
+        "evidence_summary": "Public Perihal excerpt states process engineering experience, and profile describes process simulation certification; third-party listing specifies process design.",
+        "identity_match_basis": "Full name including bin, PETRONAS, Sheffield and Melaka/Bintulu experience match across profiles and both queued identities."
+      },
+      "discipline_evidence": {
+        "label": "Process Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/azim-irfan",
+        "source_date": "",
+        "summary": "Visible Perihal excerpt identifies nine years of process engineering experience in oil and gas.",
+        "identity_match_basis": "Full name including bin, PETRONAS, Sheffield and Melaka/Bintulu experience match across profiles and both queued identities."
+      }
+    },
+    {
+      "email": "azim.pauzi@petronas.com",
+      "name": "Ahmad Azim Pauzi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-azim-pauzi%27s-email/65858122",
+        "https://journal.utp.edu.my/paje/vol5/iss2/6/"
+      ],
+      "notes": "Third-party listing updated May 2026; current employment not independently employer-confirmed",
+      "evidence": {
+        "verified_role": "Mechanical (Rotating) Engineer",
+        "verified_discipline": "Rotating Equipment & Reliability",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/ahmad-azim-pauzi%27s-email/65858122",
+        "verified_role_source_date": "2026-05-14",
+        "role_verification_status": "Third-party listing updated May 2026; current employment not independently employer-confirmed",
+        "evidence_summary": "Listing describes rotating mechanical and earlier reliability engineering appointments at PETRONAS Technical Services.",
+        "identity_match_basis": "Exact name and PETRONAS affiliation also appear in the 2021 engineering journal."
+      },
+      "discipline_evidence": {
+        "label": "Rotating Equipment & Reliability",
+        "source_type": "professional_profile",
+        "source_url": "https://www.signalhire.com/profiles/ahmad-azim-pauzi%27s-email/65858122",
+        "source_date": "2026-05-14",
+        "summary": "Experience listing describes successive rotating mechanical and reliability engineering roles.",
+        "identity_match_basis": "Exact name and PETRONAS affiliation also appear in the 2021 engineering journal."
+      }
+    },
+    {
+      "email": "ahmadazizul.ahmadna@petronas.com.my",
+      "name": "Ahmad Azizul Ahmad Nazari",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad/Nazari/my-0-Malaysia"
+      ],
+      "notes": "LinkedIn directory matches name and PETRONAS Carigali, but does not establish specific job or duties; project management query did not resolve it."
+    },
+    {
+      "email": "azmary.yassin@petronas.com",
+      "name": "Ahmad Azmary B Md Yassin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-azmary-md-yassin-4b05721ba"
+      ],
+      "notes": "LinkedIn confirms name and PETRONAS Digital; SAP course completion is not evidence of individual work duties or title."
+    },
+    {
+      "email": "ahmadazri_ahmadghaza@petronas.com",
+      "name": "Ahmad Azri B Ahmad Ghazalli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name/employer searches found no matching professional role or specialty."
+    },
+    {
+      "email": "badruddin@petronas.com",
+      "name": "Ahmad Badruddin B Amin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.petronas.com/sites/default/files/download/pdf/HRDCorp_IndSF_OGE_2ndEdition.pdf#page=6"
+      ],
+      "notes": "Indexed PETRONAS framework acknowledgement names the person among contributors but does not establish a specific title or discipline; no other matched professional source."
+    },
+    {
+      "email": "ahmaddasuki.saimi@petronas.com.my",
+      "name": "Ahmad Dasuki Saimi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and oil and gas searches did not identify a matching role or discipline."
+    },
+    {
+      "email": "dzulfikry@petronas.com",
+      "name": "Ahmad Dzulfikry B Ahmad Hayan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-dzulfikry-ahmad-hayan-6b4069404"
+      ],
+      "notes": "Public LinkedIn matches name and PETRONAS, but employment title and About duties are not visible; alternative search did not resolve title."
+    },
+    {
+      "email": "dzulfikry@petronas.com.my",
+      "name": "Ahmad Dzulfikry B Ahmad Hayan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-dzulfikry-ahmad-hayan-6b4069404"
+      ],
+      "notes": "Queued alias shares name and employer; same unresolved professional search without added queries.",
+      "shared_research_with": "dzulfikry@petronas.com"
+    },
+    {
+      "email": "ahmadfadhli.baharom@petronas.com.my",
+      "name": "Ahmad Fadhli Baharom",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Ahmad%2BFadhli/%2B/my-0-Malaysia",
+        "https://my.linkedin.com/in/mohd-syahril-mehat-50277390"
+      ],
+      "notes": "A similarly named industry professional appears with OceanMight and in a recommendation, but the source does not establish PETRONAS employment or individual role."
+    },
+    {
+      "email": "khalid.usail@aramco.com",
+      "name": "Khalid Y. Alusail",
+      "company": "Saudi Aramco",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://event14.dmsevents.net/committee/organizing-committee",
+        "https://people.bayt.com/khalid-alusail/",
+        "https://sa.linkedin.com/in/khalid-alusail-9886b64a",
+        "https://saudicon.app/en/speakers/khalid-alusail",
+        "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems"
+      ],
+      "notes": "Historical 2019 conference appointment; later profile indicates subsequent employer",
+      "evidence": {
+        "verified_role": "Engineering Specialist, Saudi Aramco (2019)",
+        "verified_discipline": "Industrial Communications & OT Networks",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://event14.dmsevents.net/committee/organizing-committee",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical 2019 conference appointment; later profile indicates subsequent employer",
+        "evidence_summary": "ISA event committee states engineering specialist and communications standards chair; independent experience profile describes telecom standards and industrial control network cybersecurity. Later speaker profile reports transition to Red Sea Global.",
+        "identity_match_basis": "Name variant, Aramco, Huawei CTO and standards committee chair match across organizer biography and professional profiles; ISA author biography links exact queued identity."
+      },
+      "discipline_evidence": {
+        "label": "Industrial Communications & OT Networks",
+        "source_type": "professional_profile",
+        "source_url": "https://people.bayt.com/khalid-alusail/",
+        "source_date": "",
+        "summary": "Describes telecommunications standards, technology evaluation and contributions to industrial control network cybersecurity procedures.",
+        "identity_match_basis": "Name variant, Aramco, Huawei CTO and standards committee chair match across organizer biography and professional profiles; ISA author biography links exact queued identity."
+      }
+    }
+  ]
+}
