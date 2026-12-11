@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261211T125717Z-gts-24",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T12:57:17Z",
+  "records": [
+    {
+      "email": "akarim@petronas.com",
+      "name": "A Karim B A Rahman A",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-karim-abdul-rahman-665b0a31",
+        "https://www.signalhire.com/profiles/abdul-karim-abdul-rahman%27s-email/181573159"
+      ],
+      "notes": "A PETRONAS project-management professional with a similar name is listed as retired in 2010, but the extra trailing name initial and GTS identity are not resolved. Do not assign the retirement or role."
+    },
+    {
+      "email": "abdkhaliq.abdsalim@petronas.com",
+      "name": "A Khaliq B A Salim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Khaliq/%2B/my-0-Malaysia",
+        "https://www.linkedin.com/pub/dir/A%2BKhaliq/%2B"
+      ],
+      "notes": "Exact abbreviated name appears in a public directory with PETRONAS Technical Services, but no appointment or discipline is exposed. Expanded names and engineering-context searches did not establish a title."
+    },
+    {
+      "email": "alatif_mohamed@petronas.com",
+      "name": "A Latif B Mohamed - Ir.",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ir-Mohamed",
+        "https://www.mmu.edu.my/2025/01/petronas-adjunct-lecture-inspires-students-across-mechanical-and-robotics-engineering-programmes/"
+      ],
+      "notes": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+      "evidence": {
+        "verified_role": "Principal Engineer (Mechanical Engineering)",
+        "verified_discipline": "Mechanical engineering; compressor technology",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.researchgate.net/profile/Ir-Mohamed",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported professional profile; 2025 employer affiliation independently corroborated",
+        "evidence_summary": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+        "identity_match_basis": "Expanded name Abdul Latif Mohamed, Ir. designation, PETRONAS and mechanical compressor context match; the university announcement independently corroborates the same professional identity across the two queued corporate aliases."
+      }
+    },
+    {
+      "email": "alatif_mohamed@petronas.com.my",
+      "name": "A Latif B Mohamed",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ir-Mohamed",
+        "https://www.mmu.edu.my/2025/01/petronas-adjunct-lecture-inspires-students-across-mechanical-and-robotics-engineering-programmes/"
+      ],
+      "notes": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+      "evidence": {
+        "verified_role": "Principal Engineer (Mechanical Engineering)",
+        "verified_discipline": "Mechanical engineering; compressor technology",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.researchgate.net/profile/Ir-Mohamed",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported professional profile; 2025 employer affiliation independently corroborated",
+        "evidence_summary": "ResearchGate identifies the engineer's title and mechanical department; MMU documents his PETRONAS compressor lecture on 7 January 2025. Current appointment not employer-confirmed.",
+        "identity_match_basis": "Expanded name Abdul Latif Mohamed, Ir. designation, PETRONAS and mechanical compressor context match; the university announcement independently corroborates the same professional identity across the two queued corporate aliases."
+      },
+      "shared_research_with": "alatif_mohamed@petronas.com"
+    },
+    {
+      "email": "abdmtasnim.abdhamid@petronas.com.my",
+      "name": "A M Tasnim A Hamid",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Expanded Tasnim/Hamid names and PETRONAS digital variants returned no matched professional role."
+    },
+    {
+      "email": "malekmo@petronas.com.my",
+      "name": "A Malek B Mohamad",
+      "company": "PETRONAS historical",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched expanded and shortened name with MRCSB, refinery and Melaka wording; no matched role evidence found."
+    },
+    {
+      "email": "matin.malek@petronas.com",
+      "name": "A Matin Al-Barr Malek",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/matinalbarr",
+        "https://theorg.com/org/petronas/person/ir-ts-abdul-matin-al-barr-malek"
+      ],
+      "notes": "Public profile explicitly describes senior mechanical engineering and team leadership; a third-party directory corroborates the mechanical specialty but uses a different grade.",
+      "evidence": {
+        "verified_role": "Senior Mechanical Engineer and Team Lead",
+        "verified_discipline": "Mechanical engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/matinalbarr",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported title; third-party staff-engineer listing; current appointment unconfirmed",
+        "evidence_summary": "Public profile explicitly describes senior mechanical engineering and team leadership; a third-party directory corroborates the mechanical specialty but uses a different grade.",
+        "identity_match_basis": "Distinctive expanded name Abdul Matin Al-Barr Malek and PETRONAS affiliation match the queued identity."
+      }
+    },
+    {
+      "email": "mumin.rahman@petronas.com",
+      "name": "A Mu'min B A Rahman",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/health-safety-and-environment",
+        "https://my.linkedin.com/in/abdullah-mu-min-ab-rahman-1971a874"
+      ],
+      "notes": "The PETRONAS HSE team directory lists the title; the matching public profile describes HSE work on Kasawari across project phases.",
+      "evidence": {
+        "verified_role": "Health Safety Environment Officer",
+        "verified_discipline": "Health, safety and environment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://theorg.com/org/petronas/teams/health-safety-and-environment",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated unverified third-party title; self-described HSE project experience corroborates discipline",
+        "evidence_summary": "The PETRONAS HSE team directory lists the title; the matching public profile describes HSE work on Kasawari across project phases.",
+        "identity_match_basis": "Abdullah Mu'min Ab Rahman, PETRONAS and HSE context correspond to the abbreviated queued name and employer; no current title confirmation."
+      }
+    },
+    {
+      "email": "ahmadmuqrisyahmi.sh@petronas.com.my",
+      "name": "A Muqri Syahmi Shamsuddin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ahmad-muqri-syahmi-shamsuddin%27s-email/181676757",
+        "https://www.linkedin.com/posts/muqrishamsuddin_petco-raya-townhall-2022-together-with-activity-6938515468706033664-eQdw"
+      ],
+      "notes": "Professional listing records the PETRONAS role for June 2020–July 2024; his own PETCO event post identifies contract management colleagues. The listing reports a later move to bp.",
+      "evidence": {
+        "verified_role": "Executive (Contract Management - Trading), PETRONAS (2020–2024)",
+        "verified_discipline": "Trading contract management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/ahmad-muqri-syahmi-shamsuddin%27s-email/181676757",
+        "verified_role_source_date": "2026-10-27",
+        "role_verification_status": "Historical third-party appointment; 2022 PETCO department context corroborated by public post",
+        "evidence_summary": "Professional listing records the PETRONAS role for June 2020–July 2024; his own PETCO event post identifies contract management colleagues. The listing reports a later move to bp.",
+        "identity_match_basis": "Full name in the profile URL, distinctive shortened public name, PETCO and contract-management context agree."
+      }
+    },
+    {
+      "email": "muradhamzah@petronas.com",
+      "name": "A Murad B Hamzah",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened Murad Hamzah and PETRONAS digital-context searches did not establish a matching title."
+    },
+    {
+      "email": "abdmutalib.ahmad@petronas.com.my",
+      "name": "A Mutalib Ahmad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abd-mutalib-ahmad-300aa394",
+        "https://www.signalhire.com/profiles/mutalib-ahmad%27s-email/181751776"
+      ],
+      "notes": "Public professional description identifies rotating mechanical supervision and inspection and gives PETRONAS Technical Services, RAPID Pengerang context; a third-party profile records mechanical/site supervision.",
+      "evidence": {
+        "verified_role": "Mechanical Rotating Supervisor & Inspector",
+        "verified_discipline": "Mechanical rotating equipment supervision",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/abd-mutalib-ahmad-300aa394",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-described role; third-party corroboration; present grade unconfirmed",
+        "evidence_summary": "Public professional description identifies rotating mechanical supervision and inspection and gives PETRONAS Technical Services, RAPID Pengerang context; a third-party profile records mechanical/site supervision.",
+        "identity_match_basis": "Name Abd Mutalib Ahmad, employer and Pengerang site context match."
+      }
+    },
+    {
+      "email": "mutalib_ismail@petronas.com",
+      "name": "A Mutalib B Ismail",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Abd%2BMutalib/%2B"
+      ],
+      "notes": "Similar names are listed with Malaysia Airports and Malakoff rather than a demonstrated PETRONAS GTS appointment. Identity not established."
+    },
+    {
+      "email": "amutalib_shafiai@petronas.com",
+      "name": "A Mutalib B Shafiai",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://doczz.net/doc/1410296/company-profile-dsesb.xlsx---dipetro-synergy-eng-sdn"
+      ],
+      "notes": "A contractor project list identifies a similar shortened name in historical project contact entries, including a PETRONAS Dagangan project. No explicit individual job title or sufficient corroboration of identity."
+    },
+    {
+      "email": "amutalib_shafiai@petronas.com.my",
+      "name": "A Mutalib B Shafiai",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://doczz.net/doc/1410296/company-profile-dsesb.xlsx---dipetro-synergy-eng-sdn"
+      ],
+      "notes": "Shared unresolved alias research; neither identity nor title independently verified.",
+      "shared_research_with": "amutalib_shafiai@petronas.com"
+    },
+    {
+      "email": "arahimbahar@petronas.com",
+      "name": "A Rahim B Baharudin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and shortened Baharudin name with PETRONAS and project context produced no matching appointment."
+    },
+    {
+      "email": "arahimbahar@petronas.com.my",
+      "name": "A Rahim B Baharudin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved research with paired corporate-domain record; no separate search counted.",
+      "shared_research_with": "arahimbahar@petronas.com"
+    },
+    {
+      "email": "rahim.norman@petronas.com.my",
+      "name": "A Rahim B Norman",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf",
+        "https://my.linkedin.com/in/rahimnorman"
+      ],
+      "notes": "PETRONAS presentation contact slide visually confirms his name, role and process simulation specialty. Public profile independently confirms employer and expanded name. No direct APC or instrument appointment inferred.",
+      "evidence": {
+        "verified_role": "Staff Engineer, Process Simulation & Optimisation (2023)",
+        "verified_discipline": "Process simulation and optimisation",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://cdn.osisoft.com/osi/presentations/2023-AVEVA-San-Francisco/UC23NA-2OGE11-Petronas-sriannim-PETRONAS-Harnessing-value-via-the-Enterprise-Optimization-Centre.pdf",
+        "verified_role_source_date": "2023-10-25",
+        "role_verification_status": "Dated historical conference evidence; current appointment unconfirmed",
+        "evidence_summary": "PETRONAS presentation contact slide visually confirms his name, role and process simulation specialty. Public profile independently confirms employer and expanded name. No direct APC or instrument appointment inferred.",
+        "identity_match_basis": "Abdul Rahim Norman and PETRONAS match; conference contact uses same corporate mailbox on alternate domain."
+      }
+    },
+    {
+      "email": "rahimoh@petronas.com",
+      "name": "A Rahim B Othman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.utp.edu.my/wp-content/uploads/2026/10/UTPAR2023_compressed.pdf",
+        "https://www.utp.edu.my/Pages/The-University/Publications/UTP-Impact/Industry-academia-collaboration-for-the-win.aspx"
+      ],
+      "notes": "UTP annual review text lists a matching name and GTS authority title, but the screenshot was inaccessible; another UTP article describes a similarly named academic. Cannot resolve identity or specialty confidently."
+    },
+    {
+      "email": "rahimoh@petronas.com.my",
+      "name": "A Rahim B Othman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.utp.edu.my/wp-content/uploads/2026/10/UTPAR2023_compressed.pdf",
+        "https://www.utp.edu.my/Pages/The-University/Publications/UTP-Impact/Industry-academia-collaboration-for-the-win.aspx"
+      ],
+      "notes": "Shared unresolved corporate alias research; no extra search or accepted title.",
+      "shared_research_with": "rahimoh@petronas.com"
+    },
+    {
+      "email": "arahman_ali@petronas.com",
+      "name": "A Rahman B Ali",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and abbreviated Rahman Ali with PETRONAS HSE and safety did not identify a matching professional appointment; unrelated fire department result excluded."
+    },
+    {
+      "email": "rahman.wmatollah@petronas.com",
+      "name": "A Rahman Waruah Matollah",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://etap.com/case-study/how-petronas-conducted-protection-and-selectivity-studies-for-the-rapid-project-using-etap-modeling",
+        "https://my.linkedin.com/in/abd-rahman-waruah-matollah-a83a93339",
+        "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12823815-20261208.html"
+      ],
+      "notes": "ETAP's RAPID case study attributes the electrical protection role to him. His public profile and PETRONAS-assigned alternator patent independently corroborate electrical context. Not classified as process I&C.",
+      "evidence": {
+        "verified_role": "Staff Engineer, Electrical Protection and Control",
+        "verified_discipline": "Electrical power systems protection and control",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://etap.com/case-study/how-petronas-conducted-protection-and-selectivity-studies-for-the-rapid-project-using-etap-modeling",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical technical case-study title; current appointment unconfirmed",
+        "evidence_summary": "ETAP's RAPID case study attributes the electrical protection role to him. His public profile and PETRONAS-assigned alternator patent independently corroborate electrical context. Not classified as process I&C.",
+        "identity_match_basis": "Distinctive full name, PETRONAS and electrical power context agree across independent sources."
+      }
+    },
+    {
+      "email": "arani_ahmad@petronas.com",
+      "name": "A Rani B Ahmad",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and abbreviated Rani Ahmad with upstream and Carigali searches produced no matched appointment."
+    },
+    {
+      "email": "abdrasyid.abdrahim@petronas.com",
+      "name": "A Rasyid A Rahim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "https://my.linkedin.com/in/rasyidrahim",
+        "https://www.linkedin.com/posts/rasyidrahim_throwback-to-2019-when-i-did-my-internship-activity-6768079802600689664-7SbJ"
+      ],
+      "notes": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+      "evidence": {
+        "verified_role": "Rotating Equipment Engineer",
+        "verified_discipline": "Mechanical rotating equipment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title; self-described mechanical engineering and GTS history corroborated; current grade unconfirmed",
+        "evidence_summary": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+        "identity_match_basis": "Expanded name Abdul Rasyid Abdul Rahim, PETRONAS, GTS and MRCSB context agree across independent sources, corroborating identity for both existing corporate-domain records."
+      }
+    },
+    {
+      "email": "abdrasyid.abdrahim@petronas.com.my",
+      "name": "A Rasyid A Rahim",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "https://my.linkedin.com/in/rasyidrahim",
+        "https://www.linkedin.com/posts/rasyidrahim_throwback-to-2019-when-i-did-my-internship-activity-6768079802600689664-7SbJ"
+      ],
+      "notes": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+      "evidence": {
+        "verified_role": "Rotating Equipment Engineer",
+        "verified_discipline": "Mechanical rotating equipment",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://deepenrich.com/profile/353f/abdul-rasyid-abdul-0011powj9",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title; self-described mechanical engineering and GTS history corroborated; current grade unconfirmed",
+        "evidence_summary": "Third-party profile headline specifies rotating equipment engineering; the public profile describes mechanical engineering and MRCSB experience, and his own post describes a 2019 GTS internship.",
+        "identity_match_basis": "Expanded name Abdul Rasyid Abdul Rahim, PETRONAS, GTS and MRCSB context agree across independent sources, corroborating identity for both existing corporate-domain records."
+      },
+      "shared_research_with": "abdrasyid.abdrahim@petronas.com"
+    }
+  ]
+}
