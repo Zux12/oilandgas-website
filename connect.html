@@ -83,6 +83,12 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
  .recent-table .data td:nth-child(2),.recent-table .data td:last-child{grid-column:1/-1}
  .recent-table .data td:last-child:not(.empty):before{content:"Checked "}
 }
+.focus-label{display:block;color:#205d49;font-weight:650;font-size:12px;line-height:1.4;overflow-wrap:anywhere}
+#people-body .focus-label{max-width:242px;margin-bottom:3px}
+.focus-note{display:block;color:var(--muted);font-size:11px;margin-top:3px;line-height:1.4}
+#professionals .filters .field{min-width:0}
+@media(min-width:1051px){#professionals .filters{grid-template-columns:minmax(202px,1.6fr) 1.15fr 1.1fr 1.2fr 1fr 1fr}}
+@media(max-width:650px){#professionals .filters .field:last-child{grid-column:auto}#professionals .filters .search{grid-column:span 2}#professionals .filters .field:nth-child(2){grid-column:span 2}}
 </style></head>
 <body>
 <header class="wrap mast"><a class="brand" href="/"><span>oil & gas<b>.</b> connect</span><small>Knowledge · Expertise · Exchange</small></a><nav aria-label="Site"><a href="/">Home</a><a href="/membership.html">Membership</a><a href="#workspace">Workspace</a></nav></header>
@@ -94,11 +100,12 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 <div class="controls"><div class="filters">
 <div class="field search"><label for="q">Search professionals</label><input id="q" type="search" autocomplete="off" placeholder="Name, company, role, specialty or email"></div>
 <div class="field"><label for="org-filter">Organisation</label><select id="org-filter"><option value="">All organisations</option></select></div>
-<div class="field"><label for="class-filter">Discipline</label><select id="class-filter"><option value="">All disciplines</option><option>Core I&amp;C</option><option>I&amp;C-Related</option><option>Other Disciplines</option><option>Needs role verification</option></select></div>
+<div class="field"><label for="class-filter">I&amp;C classification</label><select id="class-filter"><option value="">All categories</option><option>Core I&amp;C</option><option>I&amp;C-Related</option><option>Other Disciplines</option><option>Needs role verification</option></select></div>
+<div class="field"><label for="focus-filter">Discipline evidence</label><select id="focus-filter"><option value="">All records</option><option value="about">LinkedIn About</option><option value="sourced">All sourced disciplines</option><option value="discipline">Separate discipline source</option><option value="only">Discipline only</option></select></div>
 <div class="field"><label for="email-filter">Email status</label><select id="email-filter"><option value="">All records</option><option value="available">Published email</option><option value="private">Legacy private-only record</option><option value="missing">Not found</option></select></div>
 <div class="field"><label for="sort-filter">Sort by</label><select id="sort-filter"><option value="priority">Priority: I&amp;C + email</option><option value="name">Name (A–Z)</option><option value="company">Organisation (A–Z)</option></select></div>
 </div><div class="filter-foot"><span class="small" id="filter-summary">Loading…</span><button id="reset" type="button" class="btn ghost">Clear filters</button></div></div>
-<div class="tablebox"><div class="table-scroll"><table class="data"><thead><tr><th>Professional</th><th>Organisation</th><th>Position / specialty</th><th>Discipline</th><th>Contact email</th><th></th></tr></thead><tbody id="people-body"><tr><td colspan="6" class="empty">Loading professional records…</td></tr></tbody></table></div><div class="table-foot"><span id="people-page-status">—</span><div class="pager"><button class="btn ghost" id="people-prev" disabled>Previous</button><span id="people-page-number">1</span><button class="btn ghost" id="people-next" disabled>Next</button></div></div></div>
+<div class="tablebox"><div class="table-scroll"><table class="data"><thead><tr><th>Professional</th><th>Organisation</th><th>Discipline and role</th><th>I&amp;C category</th><th>Contact email</th><th></th></tr></thead><tbody id="people-body"><tr><td colspan="6" class="empty">Loading professional records…</td></tr></tbody></table></div><div class="table-foot"><span id="people-page-status">—</span><div class="pager"><button class="btn ghost" id="people-prev" disabled>Previous</button><span id="people-page-number">1</span><button class="btn ghost" id="people-next" disabled>Next</button></div></div></div>
 <p class="small">Records are for research and professional introductions only. Listing does not indicate current employment, verified inbox delivery, or permission for unsolicited invitations.</p>
 </section>
 <section id="organizations" role="tabpanel" class="panel" hidden><div class="panel-heading"><div><h2>Organisations</h2><p>Browse companies with named records and drill down to their professionals. Business units may appear separately.</p></div></div>
@@ -138,9 +145,9 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
  </div>
 </div>
 <section class="admin-section recent-profiles" aria-labelledby="recent-title">
- <div class="recent-header"><div><h3 id="recent-title">Latest profile updates</h3><p>Select a name to see the evidence. A dated role may have changed since publication.</p></div><span class="chip" id="recent-count">Loading profiles…</span></div>
- <div class="recent-table" role="region" aria-label="Recent profiles with documented roles" tabindex="0">
-  <table class="data"><thead><tr><th scope="col">Professional</th><th scope="col">Documented role</th><th scope="col">Discipline</th><th scope="col">Checked · MYT</th></tr></thead>
+ <div class="recent-header"><div><h3 id="recent-title">Latest profile updates</h3><p>Select a name to see the sources. A discipline can be identified while the job title remains open.</p></div><span class="chip" id="recent-count">Loading profiles…</span></div>
+ <div class="recent-table" role="region" aria-label="Recent roles and disciplines" tabindex="0">
+  <table class="data"><thead><tr><th scope="col">Professional</th><th scope="col">Discipline and role</th><th scope="col">I&amp;C category</th><th scope="col">Checked · MYT</th></tr></thead>
    <tbody id="recent-profiles-body"><tr><td class="empty" colspan="4">Loading supported profiles…</td></tr></tbody>
   </table>
  </div>
@@ -153,6 +160,9 @@ nav{display:flex;gap:23px;font-size:12px;color:var(--muted)}nav a:hover{color:va
 <tr><td>Awaiting first research check</td><td id="enrich-remaining">—</td></tr>
 <tr><td>People with sourced professional roles</td><td id="enrich-evidence-people">—</td></tr>
 <tr><td>Email records with sourced roles</td><td id="enrich-evidence-records">—</td></tr>
+<tr><td>Records with separate discipline evidence</td><td id="enrich-disciplines">—</td></tr>
+<tr><td>Of these, sourced from LinkedIn About</td><td id="enrich-about">—</td></tr>
+<tr><td>Discipline records awaiting a sourced title</td><td id="enrich-discipline-only">—</td></tr>
 <tr><td>Records reclassified from role evidence</td><td id="enrich-reclassified">—</td></tr>
 <tr><td>Moved out of Needs role verification</td><td id="enrich-verified">—</td></tr>
 <tr><td>Last professional research batch</td><td id="enrich-researched">—</td></tr>
@@ -193,6 +203,10 @@ let diagnostics={emailFiles:0,leadFiles:0,duplicates:0,failures:[]};
 let drafts=[];
 let enrichmentProgress=null;
 let professionalEvidence=new Map(),evidenceUpdatedAt='',evidenceLoadNote='';
+let disciplineEvidence=new Map();
+const focusSources=new Map([['linkedin_about','LinkedIn About'],['linkedin_about_excerpt','LinkedIn About excerpt'],
+ ['professional_bio','Professional biography'],['professional_profile','Professional profile'],['technical_source','Technical source']]);
+const fromAbout=p=>['linkedin_about','linkedin_about_excerpt'].includes(p.focus?.source_type);
 let hasLoadedDirectory=false,refreshInFlight=null,lastRefreshAt=0;
 let researchSourceFallbacks=new Set();
 const REFRESH_INTERVAL=5*60*1000;
@@ -222,8 +236,21 @@ function evidenceProfiles(data){
  }
  return map;
 }
+function readDisciplines(data){
+ const map=new Map();
+ for(const [email,d] of Object.entries(data?.disciplines||{})){
+  if(!d||!focusSources.has(d.source_type)||!textValue(d.label)||!safeURL(d.source_url)||!textValue(d.summary)||!textValue(d.identity_match_basis))continue;
+  map.set(norm(email),d);
+ }
+ return map;
+}
 function applyProfessionalEvidence(people,evidenceMap){
  for(const person of people){
+  const focus=person.email?disciplineEvidence.get(norm(person.email)):null;
+  if(focus){
+   person.focus=focus;
+   person.person_key=professionalPersonKey(person);
+  }
   const evidence=person.email?evidenceMap.get(norm(person.email)):null;
   if(!evidence)continue;
   const before=person.classification;
@@ -238,7 +265,10 @@ function applyProfessionalEvidence(people,evidenceMap){
   person.person_key=professionalPersonKey(person);
   person.prior_classification=CLASSIFICATIONS.includes(evidence.prior_classification)?evidence.prior_classification:before;
   if(CLASSIFICATIONS.includes(evidence.classification))person.classification=evidence.classification;
-  if(textValue(evidence.verified_discipline))person.discipline=textValue(evidence.verified_discipline);
+  if(textValue(evidence.verified_discipline)){
+   person.discipline=textValue(evidence.verified_discipline);
+   if(person.classification!=='Needs role verification'&&!/\bunsure\b/i.test(person.discipline))person.roleDiscipline=person.discipline;
+  }
   person.classification_changed=person.prior_classification!==person.classification;
   person.resolved_role_verification=person.prior_classification==='Needs role verification'&&person.classification!=='Needs role verification';
   person.secondary_sources=(Array.isArray(evidence.secondary_sources)?evidence.secondary_sources:[]).map(source=>({url:safeURL(source&&source.url),source_date:textValue(source&&source.source_date),summary:textValue(source&&source.summary)})).filter(source=>source.url);
@@ -257,9 +287,21 @@ function dayLabel(day){
  const d=new Date(day+'T00:00:00+08:00');
  return Number.isFinite(d.getTime())?d.toLocaleDateString('en-GB',{timeZone:'Asia/Kuala_Lumpur',day:'numeric',month:'short',year:'numeric'}):'';
 }
+function specialtyHTML(p){
+ const label=p.focus?.label||p.roleDiscipline;
+ if(!label)return '';
+ return '<span class="focus-label">'+esc(label)+'</span>';
+}
+function focusNote(p){
+ return p.focus?'<span class="focus-note">'+esc(focusSources.get(p.focus.source_type))+(p.verified_role?'':' · Title pending')+'</span>':'';
+}
+function categoryHTML(p){
+ const original=p.focus&&!p.verified_role&&p.classification!=='Needs role verification';
+ return '<span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span>'+(original?'<span class="focus-note">Historical category</span>':'');
+}
 function renderRecentProfiles(supported){
  // Show distinct people, while preserving each email record's own role and source.
- const byPerson=new Map(),stamp=p=>Date.parse(p.role_checked_at)||0;
+ const byPerson=new Map(),stamp=p=>Math.max(Date.parse(p.role_checked_at)||0,Date.parse(p.focus?.checked_at)||0);
  const ordered=supported.slice().sort((a,b)=>stamp(b)-stamp(a)||a.name.localeCompare(b.name,'en')||a.id.localeCompare(b.id,'en'));
  for(const p of ordered){
   if(!byPerson.has(p.person_key))byPerson.set(p.person_key,p);
@@ -268,10 +310,10 @@ function renderRecentProfiles(supported){
  const body=$('recent-profiles-body');
  const next=[...byPerson.values()].map(p=>{
   const source=p.verified_role_source_date?'Source dated '+p.verified_role_source_date:'Source undated';
-  const checked=dateLabel(p.role_checked_at).replace(/ MYT$/,'');
+  const checked=dateLabel(stamp(p)?new Date(stamp(p)).toISOString():'').replace(/ MYT$/,'');
   return '<tr><td><button type="button" class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button><div class="small">'+esc(p.company)+'</div></td>'+
-   '<td>'+esc(p.verified_role)+'<div class="small">'+esc(source)+'</div></td>'+
-   '<td><span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span></td><td>'+esc(checked)+'</td></tr>';
+   '<td>'+specialtyHTML(p)+esc(p.verified_role)+focusNote(p)+(p.verified_role?'<div class="small">'+esc(source)+'</div>':'')+'</td>'+
+   '<td>'+categoryHTML(p)+'</td><td>'+esc(checked)+'</td></tr>';
  }).join('')||'<tr><td colspan="4" class="empty">No supported profiles are available.</td></tr>';
  // Do not disrupt focus, scroll position or reading when a refresh yields identical rows.
  if(body.innerHTML!==next){
@@ -306,7 +348,7 @@ function renderDashboard(p,supported){
  set('research-auto-base',fraction(m.scheduled_supported,m.scheduled_attempts,'attempts'));
  const unresolved=[c.no_match,c.ambiguous,c.source_unavailable];
  set('research-unresolved',dashboardCount(nonNegative(m.unresolved)?m.unresolved:unresolved.every(nonNegative)?unresolved.reduce((sum,num)=>sum+num,0):null));
- set('research-outcomes',unresolved.every(nonNegative)?reportedCount(c.no_match)+' without a match · '+reportedCount(c.ambiguous)+' ambiguous · '+reportedCount(c.source_unavailable)+' source unavailable':'Research outcomes are pending.');
+ set('research-outcomes',unresolved.every(nonNegative)?reportedCount(c.no_match)+' without a role match · '+reportedCount(c.ambiguous)+' ambiguous · '+reportedCount(c.source_unavailable)+' source unavailable':'Research outcomes are pending.');
  set('research-pending-count',nonNegative(p.research_remaining)?reportedCount(p.research_remaining)+' awaiting a first check in this process':'First checks pending');
  const pending=[];
  for(const [key,label]of [['eligible_remaining','eligible'],['name_review_remaining','need name review'],['legacy_covered','already have earlier evidence']]){
@@ -323,7 +365,7 @@ function renderDashboard(p,supported){
  const warning=$('admin-research-warning');
  warning.textContent=evidenceLoadNote;
  warning.hidden=!evidenceLoadNote;
- renderRecentProfiles(supported);
+ renderRecentProfiles(records.filter(r=>r.verified_role||r.focus));
 }
 function renderResearchStatus(){
  const p=enrichmentProgress||{},supported=records.filter(r=>r.verified_role&&r.verified_role_source),batch=p.professional_research_this_run||{};
@@ -333,6 +375,10 @@ function renderResearchStatus(){
  $('enrich-remaining').textContent=reportedCount(p.research_remaining);
  $('enrich-evidence-people').textContent=new Set(supported.map(r=>r.person_key)).size.toLocaleString();
  $('enrich-evidence-records').textContent=supported.length.toLocaleString();
+ const focused=records.filter(r=>r.focus);
+ $('enrich-disciplines').textContent=focused.length.toLocaleString();
+ $('enrich-about').textContent=focused.filter(fromAbout).length.toLocaleString();
+ $('enrich-discipline-only').textContent=focused.filter(r=>!r.verified_role).length.toLocaleString();
  $('enrich-reclassified').textContent=supported.filter(r=>r.classification_changed).length.toLocaleString();
  $('enrich-verified').textContent=supported.filter(r=>r.resolved_role_verification).length.toLocaleString();
  $('enrich-researched').textContent=reportedCount(batch.attempted);
@@ -375,15 +421,18 @@ function describeType(r){
 function pillClass(type){return type==='Core I&C'?'core':type==='I&C-Related'?'related':type==='Needs role verification'?'missing':''}
 function priority(r){return (r.email?10:0)+(r.classification==='Core I&C'?8:r.classification==='I&C-Related'?4:0)}
 function personMatches(r){
+ const focus=$('focus-filter').value;
+ if(focus==='sourced'&&!r.focus&&!r.roleDiscipline)return false;
+ if(focus&&focus!=='sourced'&&(!r.focus||(focus==='about'&&!fromAbout(r))||(focus==='only'&&r.verified_role)))return false;
  const q=norm($('q').value),org=$('org-filter').value,cls=$('class-filter').value,em=$('email-filter').value;
- return (!q||[r.name,r.company,r.role,r.discipline,r.email,r.search_terms].some(v=>norm(v).includes(q))||(q.length>=4&&matchName(r.name).includes(matchName(q)))||(q.length>=4&&matchName(r.search_terms).includes(matchName(q))))&&(!org||r.company===org)&&(!cls||r.classification===cls)&&(!em||(em==='available'?!!r.email:em==='private'?(!r.email&&privateRecord(r)):(!r.email&&!privateRecord(r))));
+ return (!q||[r.name,r.company,r.role,r.focus?.label,r.discipline,r.email,r.search_terms].some(v=>norm(v).includes(q))||(q.length>=4&&matchName(r.name).includes(matchName(q)))||(q.length>=4&&matchName(r.search_terms).includes(matchName(q))))&&(!org||r.company===org)&&(!cls||r.classification===cls)&&(!em||(em==='available'?!!r.email:em==='private'?(!r.email&&privateRecord(r)):(!r.email&&!privateRecord(r))));
 }
 function renderPeople(){
  let list=records.filter(personMatches);const sort=$('sort-filter').value;
  list.sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):sort==='company'?a.company.localeCompare(b.company)||a.name.localeCompare(b.name):priority(b)-priority(a)||a.name.localeCompare(b.name));
  const count=list.length,pages=Math.max(1,Math.ceil(count/PAGE_SIZE));pPage=Math.min(pPage,pages-1);
  const sliced=list.slice(pPage*PAGE_SIZE,(pPage+1)*PAGE_SIZE);
- $('people-body').innerHTML=sliced.map(p=>'<tr><td><button class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button></td><td>'+esc(p.company)+'</td><td><span class="secondary" title="'+esc(p.role||p.discipline)+'">'+esc(p.role||p.discipline||'Role not recorded')+'</span>'+(p.verified_role?'<span class="role-evidence-note">'+esc(p.verified_role_source_date?'Source: '+p.verified_role_source_date+' · Current role not reconfirmed':'Source undated · Current role not reconfirmed')+'</span>':'')+'</td><td><span class="pill '+pillClass(p.classification)+'">'+esc(p.classification)+'</span></td><td>'+(p.email?'<span class="email-cell">'+esc(p.email)+'</span>':(privateRecord(p)?'<span class="pill related">Legacy private record</span>':'<span class="pill missing">Not found</span>'))+'</td><td><button class="btn ghost" data-person="'+esc(p.id)+'">Details</button></td></tr>').join('')||'<tr><td colspan="6" class="empty">No matching professionals. Try clearing one of the filters.</td></tr>';
+ $('people-body').innerHTML=sliced.map(p=>'<tr><td><button class="rowlink" data-person="'+esc(p.id)+'">'+esc(p.name)+'</button></td><td>'+esc(p.company)+'</td><td>'+specialtyHTML(p)+(p.focus&&!p.verified_role?'':'<span class="secondary" title="'+esc(p.role||p.discipline)+'">'+esc(p.role||p.discipline||'Role not recorded')+'</span>')+focusNote(p)+(p.verified_role?'<span class="role-evidence-note">'+esc(p.verified_role_source_date?'Source: '+p.verified_role_source_date+' · Current role not reconfirmed':'Source undated · Current role not reconfirmed')+'</span>':'')+'</td><td>'+categoryHTML(p)+'</td><td>'+(p.email?'<span class="email-cell">'+esc(p.email)+'</span>':(privateRecord(p)?'<span class="pill related">Legacy private record</span>':'<span class="pill missing">Not found</span>'))+'</td><td><button class="btn ghost" data-person="'+esc(p.id)+'">Details</button></td></tr>').join('')||'<tr><td colspan="6" class="empty">No matching professionals. Try clearing one of the filters.</td></tr>';
  $('filter-summary').textContent=count+' matching records · '+list.filter(p=>p.email).length+' publicly listed emails · '+list.filter(p=>!p.email&&privateRecord(p)).length+' private-email references';
  $('people-page-status').textContent=count?'Showing '+(pPage*PAGE_SIZE+1)+'–'+Math.min((pPage+1)*PAGE_SIZE,count)+' of '+count+' records':'No records';
  $('people-page-number').textContent=(pPage+1)+' / '+pages;$('people-prev').disabled=pPage===0;$('people-next').disabled=pPage>=pages-1;
@@ -416,10 +465,21 @@ function rebuildOrgs(){
  renderOrgs();
 }
 function detailField(label,value,allowHTML){return '<div class="detail"><div class="dlabel">'+esc(label)+'</div><div class="dvalue">'+(allowHTML?value:esc(value||'Not recorded'))+'</div></div>'}
+function disciplineDetails(p){
+ const d=p.focus;if(!d)return '';
+ return detailField('Discipline',d.label)+detailField('Basis for discipline',d.summary)+
+  detailField(p.verified_role_source===d.source_url?'Discipline and role source':'Discipline source','<a href="'+esc(safeURL(d.source_url))+'" target="_blank" rel="noopener noreferrer">'+esc(focusSources.get(d.source_type))+'</a> · '+esc(d.source_date||'Undated')+'<div class="focus-note">Checked '+esc(dateLabel(d.checked_at))+'</div>',true)+
+  (d.identity_match_basis!==p.identity_match_basis?detailField('Discipline identity match',d.identity_match_basis):'')+
+  (!p.verified_role?detailField('Job title','Awaiting a source for the appointment'):'');
+}
 function openPerson(id,focus=true){
  const p=records.find(x=>x.id===id);if(!p)return;
  activePersonId=p.id;activeEmail=p.email||null;$('detail-name').textContent=p.name;$('detail-org').textContent=p.company;
- $('detail-fields').innerHTML=detailField(p.verified_role?'Documented professional role':'Role',p.role||'Not recorded')+detailField('Technical discipline',p.discipline||'Not recorded')+detailField('I&C classification',p.classification)+detailField('Email availability',p.email||(privateRecord(p)?'Legacy private-only record, not yet linked to a published directory contact':'No verified public email recorded'))+detailField('Source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed')+
+ $('detail-fields').innerHTML=disciplineDetails(p)+
+ (!p.focus||p.verified_role?detailField(p.verified_role?'Documented professional role':'Role',p.role||'Not recorded'):'')+
+ (!p.focus?detailField('Technical discipline',p.discipline||'Not recorded'):p.verified_role&&norm(p.discipline)!==norm(p.focus.label)?detailField('Discipline in role source',p.discipline):'')+
+ detailField(p.focus&&!p.verified_role&&p.classification!=='Needs role verification'?'Historical I&C classification':'I&C classification',p.classification)+
+ (p.focus&&!p.verified_role&&p.discipline&&p.discipline!=='Not independently verified'?detailField('Earlier directory discipline',p.discipline):'')+detailField('Email availability',p.email||(privateRecord(p)?'Legacy private-only record, not yet linked to a published directory contact':'No verified public email recorded'))+detailField('Contact source date',p.source_year||'Not recorded')+detailField('Data status',p.email_status||'Research lead — employment not reconfirmed')+
  (p.historical_department?detailField('Historical department (not current position)',p.historical_department):'')+
  (p.scholarly_profile_url?detailField('Scholarly author evidence','<a href="'+esc(p.scholarly_profile_url)+'" target="_blank" rel="noopener noreferrer">OpenAlex profile</a> · '+esc(p.scholarly_match_basis||'Not current employment verification'),true):'')+
  (p.orcid_url?detailField('ORCID','<a href="'+esc(p.orcid_url)+'" target="_blank" rel="noopener noreferrer">View ORCID</a>',true):'')+
@@ -429,9 +489,9 @@ function openPerson(id,focus=true){
  (p.role_verification_status?detailField('Professional evidence status',p.role_verification_status):'')+
  (p.verified_role?detailField('Professional role source date',p.verified_role_source_date||'Undated source; current role not reconfirmed'):'')+
  (p.role_checked_at?detailField('Professional evidence checked',dateLabel(p.role_checked_at)):'')+
- (p.evidence_summary?detailField('What the source supports',p.evidence_summary):'')+
+ (p.evidence_summary&&p.evidence_summary!==p.focus?.summary?detailField('What the source supports',p.evidence_summary):'')+
  (p.identity_match_basis?detailField('Identity match',p.identity_match_basis):'')+
- (p.verified_role_source?detailField('Role evidence source','<a href="'+esc(p.verified_role_source)+'" target="_blank" rel="noopener noreferrer">Open original source</a>',true):'')+
+ (p.verified_role_source&&p.verified_role_source!==p.focus?.source_url?detailField('Role evidence source','<a href="'+esc(p.verified_role_source)+'" target="_blank" rel="noopener noreferrer">Open original source</a>',true):'')+
  ((p.secondary_sources||[]).length?detailField('Additional supporting sources',p.secondary_sources.map(source=>'<div><a href="'+esc(source.url)+'" target="_blank" rel="noopener noreferrer">Open supporting source</a>'+esc(source.source_date?' · '+source.source_date:' · Undated source')+(source.summary?'<p>'+esc(source.summary)+'</p>':'')+'</div>').join(''),true):'');
  $('detail-copy').hidden=!p.email;const u=safeURL(p.source_url);$('detail-source').hidden=!u;if(u)$('detail-source').href=u;else $('detail-source').removeAttribute('href');
  $('drawer').hidden=false;$('drawer-back').hidden=false;if(focus)$('drawer-close').focus();document.body.style.overflow='hidden';
@@ -444,8 +504,8 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('[data-person]');if(a){openPerson(a.dataset.person);return}
  const o=e.target.closest('[data-org]');if(o){$('org-filter').value=o.dataset.org;pPage=0;renderPeople();document.querySelector('[data-tab=professionals]').click();$('workspace').scrollIntoView({behavior:'smooth'});}
 });
-['q','org-filter','class-filter','email-filter','sort-filter'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',()=>{pPage=0;renderPeople()}));
-$('reset').addEventListener('click',()=>{for(const id of ['q','org-filter','class-filter','email-filter'])$(id).value='';$('sort-filter').value='priority';pPage=0;renderPeople()});
+['q','org-filter','class-filter','focus-filter','email-filter','sort-filter'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',()=>{pPage=0;renderPeople()}));
+$('reset').addEventListener('click',()=>{for(const id of ['q','org-filter','class-filter','focus-filter','email-filter'])$(id).value='';$('sort-filter').value='priority';pPage=0;renderPeople()});
 $('people-prev').addEventListener('click',()=>{pPage=Math.max(0,pPage-1);renderPeople()});$('people-next').addEventListener('click',()=>{pPage++;renderPeople()});
 ['org-search','org-kind'].forEach(id=>$(id).addEventListener(id==='org-search'?'input':'change',()=>{oPage=0;renderOrgs()}));
 $('org-prev').addEventListener('click',()=>{oPage=Math.max(0,oPage-1);renderOrgs()});$('org-next').addEventListener('click',()=>{oPage++;renderOrgs()});
@@ -514,6 +574,7 @@ async function loadDirectory(){
  const current=professionalResult.status==='fulfilled'?evidenceProfiles(professionalResult.value):null;
  const combined=new Map(legacy||[]);
  if(current){
+  disciplineEvidence=readDisciplines(professionalResult.value);
   for(const [email,evidence]of current)combined.set(email,evidence);
   professionalEvidence=combined;evidenceUpdatedAt=textValue(professionalResult.value.updated_at);evidenceLoadNote='';
  }else{

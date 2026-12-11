@@ -33,6 +33,8 @@ ENRICHMENT_PATH = "connect-data/contact-enrichment.json"
 PROGRESS_PATH = "connect-data/enrichment-progress.json"
 LEGACY_PATH = "connect-data/verified-role-evidence-2026-12-09.json"
 PUBLISHED_PATHS = [EVIDENCE_PATH, STATE_PATH, QUEUE_PATH, ENRICHMENT_PATH, PROGRESS_PATH]
+DISCIPLINE_SOURCES = {"linkedin_about", "linkedin_about_excerpt", "professional_bio",
+                      "professional_profile", "technical_source"}
 
 
 def now_utc():
@@ -183,6 +185,33 @@ def load_directory(root=ROOT):
     return merged, source_rows
 
 
+def validate_discipline(value, sources, timestamp):
+    """Keep a professional focus separate from any job or employer assertion."""
+    if not isinstance(value, dict):
+        raise ValueError("discipline_evidence must be an object")
+    detail = {}
+    for field, limit in (("label", 100), ("summary", 700), ("identity_match_basis", 700),
+                         ("source_type", 40), ("source_url", 2048)):
+        raw = value.get(field)
+        if not isinstance(raw, str) or not 0 < len(raw.strip()) <= limit:
+            raise ValueError("Invalid discipline field: " + field)
+        detail[field] = raw.strip()
+    if re.search(r"\b(?:unsure|unknown|unverified|unconfirmed|unspecified|uncertain|possibly|maybe|tbc|tbd)\b|\?",
+                 detail["label"], re.I) or not any(c.isalpha() for c in detail["label"]):
+        raise ValueError("Omit a discipline if the specialty is not supported")
+    kind, url = detail["source_type"], detail["source_url"]
+    if kind not in DISCIPLINE_SOURCES or url not in sources or not public_https(url) or re.search(r"[\s\\]", url):
+        raise ValueError("Provide a recognised discipline source and its checked public URL")
+    if kind.startswith("linkedin_about"):
+        parsed = urlsplit(url)
+        if not (re.fullmatch(r"(?:(?:www|[a-z]{2})\.)?linkedin\.com", parsed.hostname or "")
+                and re.fullmatch(r"/in/[^/]+/?", parsed.path)):
+            raise ValueError("LinkedIn About evidence requires a LinkedIn profile URL")
+    detail["source_date"] = source_date(value.get("source_date"), timestamp)
+    detail["checked_at"] = iso(timestamp)
+    return detail
+
+
 def evidence_and_state(root, directory):
     legacy = read_json(root, LEGACY_PATH, {"profiles": {}})
     evidence = read_json(root, EVIDENCE_PATH, {"schema_version": 2, "profiles": {}})
@@ -197,6 +226,13 @@ def evidence_and_state(root, directory):
         if not public_https(value.get("verified_role_source")) or not value.get("verified_role"):
             raise ValueError("Accepted evidence has no role or public source")
         combined[email] = copy.deepcopy(value)
+    disciplines = evidence.get("disciplines", {})
+    if not isinstance(disciplines, dict):
+        raise ValueError("Invalid discipline dictionary")
+    for email, value in disciplines.items():
+        if email not in directory or not isinstance(value, dict):
+            raise ValueError("Invalid discipline or unknown directory contact")
+        validate_discipline(value, [value.get("source_url")], parse_timestamp(value.get("checked_at")))
     return evidence, state, combined
 
 
@@ -257,6 +293,10 @@ def validate_report(report, directory, now):
                   "notes": str(item.get("notes") or "")[:1200]}
         if shared_email:
             record["shared_research_with"] = shared_email
+        if "discipline_evidence" in item:
+            if outcome not in {"supported", "no_match"}:
+                raise ValueError("Discipline evidence requires an accessible source and a matched identity")
+            record["discipline_evidence"] = validate_discipline(item["discipline_evidence"], sources, timestamp)
         if outcome == "supported":
             supplied = item.get("evidence") or {}
             for key in ("verified_role", "verified_discipline", "role_verification_status", "evidence_summary", "identity_match_basis"):
@@ -317,6 +357,10 @@ def apply_report(report, directory, evidence, state, now):
                  "notes": row["notes"], "research_run_id": run_id}
         if row.get("shared_research_with"):
             state["contacts"][email]["shared_research_with"] = row["shared_research_with"]
+        if "discipline_evidence" in row:
+            evidence.setdefault("disciplines", {})[email] = {
+                **row["discipline_evidence"], "research_run_id": run_id, "researcher": report["researcher"]}
+            evidence["updated_at"] = max(evidence.get("updated_at", ""), iso(timestamp))
         if outcome == "supported":
             accepted = row["evidence"]
             prior_evidence = evidence["profiles"].get(email, {})
@@ -363,7 +407,7 @@ SPECIALTIES = (
     (r"\b(?:process control|process automation|control systems?|control engineer|industrial automation|apc|dcs|plc|scada|paco|sis)\b", "process control / automation"),
     (r"\b(?:instruments?|instrumentation|i\s*&\s*c|control valves?)\b", "instrumentation and control"),
 )
-SOURCE_TYPES = ("employer biographies and project news", "public LinkedIn profiles and posts",
+SOURCE_TYPES = ("employer biographies and project news", "public LinkedIn About / Perihal, profiles and posts",
                 "conference agendas and speaker biographies", "technical papers and presentations",
                 "professional association programmes")
 
@@ -553,6 +597,7 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
     for report in reports:
         apply_report(report, directory, evidence, state, now)
     combined.update(evidence["profiles"])
+    disciplines = evidence.get("disciplines", {})
     old = read_json(root, ENRICHMENT_PATH, {"profiles": {}})
     enriched = {email: copy.deepcopy(old.get("profiles", {}).get(email, {})) for email in directory}
     for email, person in directory.items():
@@ -566,6 +611,8 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
         entry.setdefault("verification_status", "historical_unverified")
         if email in combined:
             entry.update(copy.deepcopy(combined[email]))
+        if email in disciplines:
+            entry["discipline_evidence"] = copy.deepcopy(disciplines[email])
         if email in state["contacts"]:
             attempted = state["contacts"][email]
             entry["last_professional_researched_at"] = attempted["attempted_at"]
@@ -590,6 +637,8 @@ def build_outputs(root=ROOT, now=None, import_paths=None, persist=True):
                 "indexed_linkedin_candidates": sum(bool(e.get("linkedin_candidate_url")) for e in enriched.values()),
                 "externally_sourced_role_records": len(combined), "professional_evidence_records": len(combined),
                 "professional_evidence_people": len(people), "reclassified_records": reclassified,
+                "discipline_evidence_records": len(disciplines),
+                "discipline_only_records": len(disciplines.keys() - combined.keys()),
                 "previously_needs_role_verification_resolved": resolved,
                 "research_unique_attempted": len(attempted), "research_remaining": len(directory) - len(attempted),
                 "research_eligible_records": len(directory) - len(ineligible), "research_name_review_required": len(ineligible),

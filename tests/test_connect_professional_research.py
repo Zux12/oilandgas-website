@@ -306,6 +306,80 @@ class ResearchTests(unittest.TestCase):
         self.assertEqual(last["unique_source_urls_checked"], 1)
         self.assertEqual(output[research.PROGRESS_PATH]["professional_evidence_people"], 1)
 
+    def discipline_report(self, outcome="no_match", kind="professional_bio", url=SOURCE):
+        report = self.report(outcome)
+        row = report["records"][0]
+        if url not in row["sources_checked"]:
+            row["sources_checked"].append(url)
+        row["discipline_evidence"] = {
+            "label": "Electrical & Instrumentation", "source_type": kind,
+            "source_url": url, "source_date": "2023-06",
+            "summary": "Maintained switchgear and calibrated field instruments at the refinery.",
+            "identity_match_basis": "Full name and MRCSB refinery affiliation match the contact.",
+        }
+        return report
+
+    def test_discipline_without_title_keeps_role_open_and_retry_due(self):
+        report = self.discipline_report(kind="linkedin_about", url="https://my.linkedin.com/in/alpha-engineer/")
+        self.save_report(report)
+        output = research.build_outputs(self.root, now=NOW)
+        self.assertEqual(output, research.build_outputs(self.root, now=NOW + dt.timedelta(hours=1)))
+        email = self.rows[0]["email"]
+        evidence = output[research.EVIDENCE_PATH]
+        self.assertNotIn(email, evidence["profiles"])
+        detail = evidence["disciplines"][email]
+        self.assertEqual(detail["label"], "Electrical & Instrumentation")
+        self.assertEqual(detail["checked_at"], research.iso(NOW))
+        self.assertEqual(detail["source_date"], "2023-06")
+        self.assertEqual(output[research.ENRICHMENT_PATH]["profiles"][email]["discipline_evidence"], detail)
+        self.assertEqual(output[research.STATE_PATH]["contacts"][email]["next_check_at"], research.iso(NOW + dt.timedelta(days=7)))
+        progress = output[research.PROGRESS_PATH]
+        self.assertEqual(progress["discipline_evidence_records"], 1)
+        self.assertEqual(progress["discipline_only_records"], 1)
+        self.assertEqual(progress["research_status_counts"]["no_match"], 1)
+        self.assertEqual(progress["research_dashboard"]["scheduled_supported"], 0)
+        self.assertEqual(progress["professional_evidence_records"], 0)
+        self.assertEqual(progress["previously_needs_role_verification_resolved"], 0)
+        self.assertEqual(progress["reclassified_records"], 0)
+
+    def test_no_match_preserves_independent_discipline_and_accepted_role(self):
+        self.save_report(self.discipline_report("supported", "professional_profile", "https://example.org/profile/alpha"))
+        before = research.build_outputs(self.root, now=NOW)[research.EVIDENCE_PATH]
+        later = NOW + dt.timedelta(days=90)
+        retry = self.report("no_match", "test-run-0002")
+        retry["researched_at"] = research.iso(later)
+        self.save_report(retry)
+        output = research.build_outputs(self.root, now=later)
+        for key in ("profiles", "disciplines"):
+            self.assertEqual(output[research.EVIDENCE_PATH][key], before[key])
+        profile = output[research.ENRICHMENT_PATH]["profiles"][self.rows[0]["email"]]
+        self.assertEqual(profile["classification"], "Core I&C")
+        self.assertEqual(profile["verified_discipline"], "Instrumentation and control")
+        self.assertEqual(profile["discipline_evidence"]["label"], "Electrical & Instrumentation")
+        self.assertEqual(output[research.PROGRESS_PATH]["discipline_only_records"], 0)
+
+    def test_discipline_requires_matched_identity_and_checked_evidence(self):
+        directory, _ = research.load_directory(self.root)
+        for kind in ("professional_bio", "professional_profile", "technical_source"):
+            research.validate_report(self.discipline_report(kind=kind), directory, NOW)
+        for outcome in ("ambiguous", "source_unavailable"):
+            with self.subTest(outcome=outcome), self.assertRaises(ValueError):
+                research.validate_report(self.discipline_report(outcome), directory, NOW)
+        for field, value in (("label", "unsure"), ("source_type", "guess"), ("summary", " "),
+                             ("identity_match_basis", ""), ("source_date", "2027-01"),
+                             ("source_url", "https://example.org/unchecked")):
+            report = self.discipline_report()
+            report["records"][0]["discipline_evidence"][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                research.validate_report(report, directory, NOW)
+
+    def test_linkedin_about_requires_an_actual_linkedin_profile_url(self):
+        directory, _ = research.load_directory(self.root)
+        for url in ("https://linkedin.com.example.org/in/alpha", "https://notlinkedin.com/in/alpha",
+                    "https://www.linkedin.com/posts/alpha", "https://www.linkedin.com/in/"):
+            with self.subTest(url=url), self.assertRaises(ValueError):
+                research.validate_report(self.discipline_report(kind="linkedin_about", url=url), directory, NOW)
+
 
 if __name__ == "__main__":
     unittest.main()
