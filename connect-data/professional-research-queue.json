@@ -1,91 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T22:01:30Z",
+  "generated_at": "2026-12-11T23:01:07Z",
   "batch_size": 40,
   "records": [
     {
-      "email": "shihan_shaharuddin@petronas.com.my",
-      "name": "Ahmad Shihan B Shaharuddin",
+      "email": "ahmadzaiyan_mkassim@petronas.com.my",
+      "name": "Ahmad Zaiyan B M Kassim",
       "company": "PETRONAS",
       "classification": "Needs role verification",
-      "existing_role": "GR&T/PD&T",
+      "existing_role": "Unspecified",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad shihan shaharuddin",
+      "search_name": "ahmad zaiyan m kassim",
       "name_variants": [
-        "Ahmad Shihan B Shaharuddin",
-        "Ahmad Shihan Shaharuddin",
-        "Ahmad Shihan Bin Shaharuddin",
-        "A. Shihan Shaharuddin"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "shihan_shaharuddin@petronas.com",
-          "in_batch": false,
-          "previous_outcome": "no_match",
-          "previous_sources": [
-            "https://my.linkedin.com/in/ahmad-shihan-shaharuddin-95575545",
-            "https://malaysianjournalofmicroscopy.org/ojs/index.php/mjm/article/view/917",
-            "https://www.mdpi.com/2071-1050/18/4/1795"
-          ]
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadsr@petronas.com",
-      "name": "Ahmad Shukor B Mustafar",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad shukor mustafar",
-      "name_variants": [
-        "Ahmad Shukor B Mustafar",
-        "Ahmad Shukor Mustafar",
-        "Ahmad Shukor Bin Mustafar",
-        "A. Shukor Mustafar"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "shukri.nawi@petronas.com",
-      "name": "Ahmad Shukri Nawi",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "EDX-DM/DIGITAL",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad shukri nawi",
-      "name_variants": [
-        "Ahmad Shukri Nawi",
-        "A. Shukri Nawi"
+        "Ahmad Zaiyan B M Kassim",
+        "Ahmad Zaiyan M Kassim",
+        "Ahmad Zaiyan Bin M Kassim",
+        "Ahmad Zaiyan Mohd Kassim",
+        "Ahmad Zaiyan Muhammad Kassim",
+        "A. Zaiyan M Kassim"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -103,49 +35,18 @@
       "source_leads": []
     },
     {
-      "email": "sirwan@petronas.com",
-      "name": "Ahmad Sirwan B M Tuselim",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad sirwan m tuselim",
-      "name_variants": [
-        "Ahmad Sirwan B M Tuselim",
-        "Ahmad Sirwan M Tuselim",
-        "Ahmad Sirwan Bin M Tuselim",
-        "Ahmad Sirwan Mohd Tuselim",
-        "Ahmad Sirwan Muhammad Tuselim",
-        "A. Sirwan M Tuselim"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadsolihin.masduki@petronas.com.my",
-      "name": "Ahmad Solihin Masduki",
+      "email": "zakikadir@petronas.com",
+      "name": "Ahmad Zaki B A Kadir",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "GPD/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad solihin masduki",
+      "search_name": "ahmad zaki a kadir",
       "name_variants": [
-        "Ahmad Solihin Masduki",
-        "A. Solihin Masduki"
+        "Ahmad Zaki B A Kadir",
+        "Ahmad Zaki A Kadir",
+        "Ahmad Zaki Bin A Kadir",
+        "A. Zaki A Kadir"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -163,16 +64,18 @@
       "source_leads": []
     },
     {
-      "email": "ahmadsukri.ahmad@petronas.com",
-      "name": "Ahmad Sukri Ahmad",
+      "email": "ahmadzakiabas@petronas.com",
+      "name": "Ahmad Zaki B Abas",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "GR&T/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad sukri ahmad",
+      "search_name": "ahmad zaki abas",
       "name_variants": [
-        "Ahmad Sukri Ahmad",
-        "A. Sukri Ahmad"
+        "Ahmad Zaki B Abas",
+        "Ahmad Zaki Abas",
+        "Ahmad Zaki Bin Abas",
+        "A. Zaki Abas"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -190,206 +93,16 @@
       "source_leads": []
     },
     {
-      "email": "ahmadsyadzwan.abdwa@petronas.com",
-      "name": "Ahmad Syadzwan A Wahab",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "EVP_Downstream/PETH",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syadzwan a wahab",
-      "name_variants": [
-        "Ahmad Syadzwan A Wahab",
-        "A. Syadzwan A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "ahmadsyadzwan.abdwa@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadsyadzwan.abdwa@petronas.com.my",
-      "name": "Ahmad Syadzwan A Wahab",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "EVP_Downstream/PETH",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syadzwan a wahab",
-      "name_variants": [
-        "Ahmad Syadzwan A Wahab",
-        "A. Syadzwan A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "ahmadsyadzwan.abdwa@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadsyafiq.raaid@petronas.com",
-      "name": "Ahmad Syafiq Ra\\`aid",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "MLNG/GAS",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syafiq ra aid",
-      "name_variants": [
-        "Ahmad Syafiq Ra aid",
-        "A. Syafiq Ra aid"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "syahmi.salim@petronas.com",
-      "name": "Ahmad Syahmi Salim",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPU/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syahmi salim",
-      "name_variants": [
-        "Ahmad Syahmi Salim",
-        "A. Syahmi Salim"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "syahmi.salim@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "syahmi.salim@petronas.com.my",
-      "name": "Ahmad Syahmi Salim",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPU/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syahmi salim",
-      "name_variants": [
-        "Ahmad Syahmi Salim",
-        "A. Syahmi Salim"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "syahmi.salim@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "syazreen.amin@petronas.com",
-      "name": "Ahmad Syazreen B Amin",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "IRQ/Upstream",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syazreen amin",
-      "name_variants": [
-        "Ahmad Syazreen B Amin",
-        "Ahmad Syazreen Amin",
-        "Ahmad Syazreen Bin Amin",
-        "A. Syazreen Amin"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "syukeri_zakaria@petronas.com.my",
-      "name": "Ahmad Syukeri B Zakaria",
+      "email": "zaki.zainolariff@petronas.com.my",
+      "name": "Ahmad Zaki C Zainol Ariff",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "GPD/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syukeri zakaria",
+      "search_name": "ahmad zaki c zainol ariff",
       "name_variants": [
-        "Ahmad Syukeri B Zakaria",
-        "Ahmad Syukeri Zakaria",
-        "Ahmad Syukeri Bin Zakaria",
-        "A. Syukeri Zakaria"
+        "Ahmad Zaki C Zainol Ariff",
+        "A. Zaki C Zainol Ariff"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -407,18 +120,18 @@
       "source_leads": []
     },
     {
-      "email": "syukranazhrin.m@petronas.com",
-      "name": "Ahmad Syukranazhrin B Mustafa",
+      "email": "zakida@petronas.com",
+      "name": "Ahmad Zaki B Daud",
       "company": "PETRONAS",
       "classification": "Needs role verification",
-      "existing_role": "SKG/Upstream",
+      "existing_role": "Unspecified",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syukranazhrin mustafa",
+      "search_name": "ahmad zaki daud",
       "name_variants": [
-        "Ahmad Syukranazhrin B Mustafa",
-        "Ahmad Syukranazhrin Mustafa",
-        "Ahmad Syukranazhrin Bin Mustafa",
-        "A. Syukranazhrin Mustafa"
+        "Ahmad Zaki B Daud",
+        "Ahmad Zaki Daud",
+        "Ahmad Zaki Bin Daud",
+        "A. Zaki Daud"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -436,96 +149,20 @@
       "source_leads": []
     },
     {
-      "email": "asyukri_mohamad@petronas.com",
-      "name": "Ahmad Syukri B Hj Mohamad",
+      "email": "zakidris@petronas.com",
+      "name": "Ahmad Zaki B M Idris",
       "company": "PETRONAS",
       "classification": "Needs role verification",
-      "existing_role": "MTNC/PC DERV",
+      "existing_role": "FINANCE/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syukri hj mohamad",
+      "search_name": "ahmad zaki m idris",
       "name_variants": [
-        "Ahmad Syukri B Hj Mohamad",
-        "Ahmad Syukri Mohamad",
-        "Ahmad Syukri Bin Haji Mohamad",
-        "Ahmad Syukri Mohd",
-        "Ahmad Syukri Muhammad",
-        "Ahmad Syukri M",
-        "A. Syukri Mohamad"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "asyukri_mohamad@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "asyukri_mohamad@petronas.com.my",
-      "name": "Ahmad Syukri B Hj Mohamad",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "MTNC/PC DERV",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syukri hj mohamad",
-      "name_variants": [
-        "Ahmad Syukri B Hj Mohamad",
-        "Ahmad Syukri Mohamad",
-        "Ahmad Syukri Bin Haji Mohamad",
-        "Ahmad Syukri Mohd",
-        "Ahmad Syukri Muhammad",
-        "Ahmad Syukri M",
-        "A. Syukri Mohamad"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "asyukri_mohamad@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "syukri.naim@petronas.com",
-      "name": "Ahmad Syukri Na'im B M Hanafiah",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GR&T/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad syukri na im m hanafiah",
-      "name_variants": [
-        "Ahmad Syukri Na im B M Hanafiah",
-        "Ahmad Syukri Na im M Hanafiah",
-        "Ahmad Syukri Na im Bin M Hanafiah",
-        "Ahmad Syukri Na im Mohd Hanafiah",
-        "Ahmad Syukri Na im Muhammad Hanafiah",
-        "A. Syukri Na im M Hanafiah"
+        "Ahmad Zaki B M Idris",
+        "Ahmad Zaki M Idris",
+        "Ahmad Zaki Bin M Idris",
+        "Ahmad Zaki Mohd Idris",
+        "Ahmad Zaki Muhammad Idris",
+        "A. Zaki M Idris"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -543,265 +180,18 @@
       "source_leads": []
     },
     {
-      "email": "tarmizi.wahab@petronas.com",
-      "name": "Ahmad Tarmizi A Wahab - Ts.",
+      "email": "ahmadzamri_perman@petronas.com",
+      "name": "Ahmad Zamri B Perman",
       "company": "PETRONAS",
       "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
+      "existing_role": "R&C/PRPC",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad tarmizi a wahab",
+      "search_name": "ahmad zamri perman",
       "name_variants": [
-        "Ahmad Tarmizi A Wahab",
-        "A. Tarmizi A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "tarmizi.wahab@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "tarmizi.wahab@petronas.com.my",
-      "name": "Ahmad Tarmizi A Wahab - Ts.",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad tarmizi a wahab",
-      "name_variants": [
-        "Ahmad Tarmizi A Wahab",
-        "A. Tarmizi A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "tarmizi.wahab@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "tarmizi.mohd@petronas.com",
-      "name": "Ahmad Tarmizi B Mohd",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPU/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad tarmizi m",
-      "name_variants": [
-        "Ahmad Tarmizi B Mohd",
-        "Ahmad Tarmizi Mohd",
-        "Ahmad Tarmizi Bin Mohd",
-        "Ahmad Tarmizi Muhammad",
-        "Ahmad Tarmizi M",
-        "A. Tarmizi Mohd"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "tarmizi.mohd@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "tarmizi.mohd@petronas.com.my",
-      "name": "Ahmad Tarmizi B Mohd",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPU/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad tarmizi m",
-      "name_variants": [
-        "Ahmad Tarmizi B Mohd",
-        "Ahmad Tarmizi Mohd",
-        "Ahmad Tarmizi Bin Mohd",
-        "Ahmad Tarmizi Muhammad",
-        "Ahmad Tarmizi M",
-        "A. Tarmizi Mohd"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "tarmizi.mohd@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadumair.zubir@petronas.com",
-      "name": "Ahmad Umair B Zubir",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad umair zubir",
-      "name_variants": [
-        "Ahmad Umair B Zubir",
-        "Ahmad Umair Zubir",
-        "Ahmad Umair Bin Zubir",
-        "A. Umair Zubir"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "awirafaris_wahab@petronas.com",
-      "name": "Ahmad Wira Faris B A Wahab",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTR/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad wira faris a wahab",
-      "name_variants": [
-        "Ahmad Wira Faris B A Wahab",
-        "Ahmad Wira Faris A Wahab",
-        "Ahmad Wira Faris Bin A Wahab",
-        "A. Wira Faris A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "awirafaris_wahab@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "awirafaris_wahab@petronas.com.my",
-      "name": "Ahmad Wira Faris B A Wahab",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTR/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad wira faris a wahab",
-      "name_variants": [
-        "Ahmad Wira Faris B A Wahab",
-        "Ahmad Wira Faris A Wahab",
-        "Ahmad Wira Faris Bin A Wahab",
-        "A. Wira Faris A Wahab"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "awirafaris_wahab@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadyuhan@petronas.com.my",
-      "name": "Ahmad Yuhan B M Ayub",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPU/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad yuhan m ayub",
-      "name_variants": [
-        "Ahmad Yuhan B M Ayub",
-        "Ahmad Yuhan M Ayub",
-        "Ahmad Yuhan Bin M Ayub",
-        "Ahmad Yuhan Mohd Ayub",
-        "Ahmad Yuhan Muhammad Ayub",
-        "A. Yuhan M Ayub"
+        "Ahmad Zamri B Perman",
+        "Ahmad Zamri Perman",
+        "Ahmad Zamri Bin Perman",
+        "A. Zamri Perman"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -819,142 +209,18 @@
       "source_leads": []
     },
     {
-      "email": "yusuf.hussain@petronas.com",
-      "name": "Ahmad Yusuf Hussain",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "",
-      "existing_discipline": "",
-      "search_name": "ahmad yusuf hussain",
-      "name_variants": [
-        "Ahmad Yusuf Hussain",
-        "A. Yusuf Hussain"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "yusuf.hussain@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "yusuf.hussain@petronas.com.my",
-      "name": "Ahmad Yusuf Hussain",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "",
-      "existing_discipline": "",
-      "search_name": "ahmad yusuf hussain",
-      "name_variants": [
-        "Ahmad Yusuf Hussain",
-        "A. Yusuf Hussain"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "yusuf.hussain@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "zabidima@petronas.com",
-      "name": "Ahmad Zabidi B M Aris",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GPD/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad zabidi m aris",
-      "name_variants": [
-        "Ahmad Zabidi B M Aris",
-        "Ahmad Zabidi M Aris",
-        "Ahmad Zabidi Bin M Aris",
-        "Ahmad Zabidi Mohd Aris",
-        "Ahmad Zabidi Muhammad Aris",
-        "A. Zabidi M Aris"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadzaidibhussain@petronas.com",
-      "name": "Ahmad Zaidi B Hussain",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/PCFKSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "ahmad zaidi hussain",
-      "name_variants": [
-        "Ahmad Zaidi B Hussain",
-        "Ahmad Zaidi Hussain",
-        "Ahmad Zaidi Bin Hussain",
-        "A. Zaidi Hussain"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "ahmadzaidi.jahaidi@petronas.com",
-      "name": "Ahmad Zaidi Jahaidi",
+      "email": "ahmadzamzuri_zakaria@petronas.com",
+      "name": "Ahmad Zamzuri B Zakaria",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "HSE/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad zaidi jahaidi",
+      "search_name": "ahmad zamzuri zakaria",
       "name_variants": [
-        "Ahmad Zaidi Jahaidi",
-        "A. Zaidi Jahaidi"
+        "Ahmad Zamzuri B Zakaria",
+        "Ahmad Zamzuri Zakaria",
+        "Ahmad Zamzuri Bin Zakaria",
+        "A. Zamzuri Zakaria"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -972,18 +238,596 @@
       "source_leads": []
     },
     {
-      "email": "azaidi.samsawi@petronas.com.my",
-      "name": "Ahmad Zaidi B Samsawi",
+      "email": "ahmadzayid.muhamadbo@petronas.com.my",
+      "name": "Ahmad Zayid Muhamad Bostamam",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "EXT/DIGITAL",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zayid muhamad bostamam",
+      "name_variants": [
+        "Ahmad Zayid Muhamad Bostamam",
+        "A. Zayid Muhamad Bostamam"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "zharif_abdullah@petronas.com",
+      "name": "Ahmad Zharif B Abdullah",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zharif abdullah",
+      "name_variants": [
+        "Ahmad Zharif B Abdullah",
+        "Ahmad Zharif Abdullah",
+        "Ahmad Zharif Bin Abdullah",
+        "A. Zharif Abdullah"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "zuhair.abubakar@petronas.com",
+      "name": "Ahmad Zuhair Abu Bakar",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GPU/PGB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zuhair abu bakar",
+      "name_variants": [
+        "Ahmad Zuhair Abu Bakar",
+        "A. Zuhair Abu Bakar"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "zuhair.abubakar@petronas.com.my",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "zuhair.abubakar@petronas.com.my",
+      "name": "Ahmad Zuhair Abu Bakar",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GPU/PGB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zuhair abu bakar",
+      "name_variants": [
+        "Ahmad Zuhair Abu Bakar",
+        "A. Zuhair Abu Bakar"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "zuhair.abubakar@petronas.com",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "zulfazly@petronas.com",
+      "name": "Ahmad Zulfazly B Deris",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "U&I/PRPC",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad zulfazly deris",
+      "name_variants": [
+        "Ahmad Zulfazly B Deris",
+        "Ahmad Zulfazly Deris",
+        "Ahmad Zulfazly Bin Deris",
+        "A. Zulfazly Deris"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadfikri.razali@petronas.com.my",
+      "name": "ahmadfikri.razali",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmadfikri razali",
+      "name_variants": [
+        "ahmadfikri razali"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadfirdaus.bahaud@petronas.com.my",
+      "name": "ahmadfirdaus.bahaud",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmadfirdaus bahaud",
+      "name_variants": [
+        "ahmadfirdaus bahaud"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadnaim.mohamad@petronas.com",
+      "name": "ahmadnaim mohamad",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmadnaim mohamad",
+      "name_variants": [
+        "ahmadnaim mohamad",
+        "ahmadnaim Mohd",
+        "ahmadnaim Muhammad",
+        "ahmadnaim M"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadsafwanafif.jama@petronas.com.my",
+      "name": "ahmadsafwanafif jama",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmadsafwanafif jama",
+      "name_variants": [
+        "ahmadsafwanafif jama"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmedfadzil@petronas.com",
+      "name": "Ahmed Fadzil B Mustafa Kamal",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmed fadzil mustafa kamal",
+      "name_variants": [
+        "Ahmed Fadzil B Mustafa Kamal",
+        "Ahmed Fadzil Mustafa Kamal",
+        "Ahmed Fadzil Bin Mustafa Kamal",
+        "A. Fadzil Mustafa Kamal"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "irfan.ariffin@petronas.com",
+      "name": "Ahmed Irfan Mamat Ariffin",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "IS/PCGB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmed irfan mamat ariffin",
+      "name_variants": [
+        "Ahmed Irfan Mamat Ariffin",
+        "A. Irfan Mamat Ariffin"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmedmardzukie@petronas.com",
+      "name": "Ahmed Mardzukie B Hassan",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "MPM/Upstream",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmed mardzukie hassan",
+      "name_variants": [
+        "Ahmed Mardzukie B Hassan",
+        "Ahmed Mardzukie Hassan",
+        "Ahmed Mardzukie Bin Hassan",
+        "A. Mardzukie Hassan"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "talib.saleh@petronas.com",
+      "name": "Ahmed Talib Saleh",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "IRQ/Upstream",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmed talib saleh",
+      "name_variants": [
+        "Ahmed Talib Saleh",
+        "A. Talib Saleh"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidfarh@petronas.com",
+      "name": "Aid Farhan B Maarof",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aid farhan maarof",
+      "name_variants": [
+        "Aid Farhan B Maarof",
+        "Aid Farhan Maarof",
+        "Aid Farhan Bin Maarof",
+        "A. Farhan Maarof"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aida.sabidi@petronas.com",
+      "name": "Aida Azwana Sabidi",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aida azwana sabidi",
+      "name_variants": [
+        "Aida Azwana Sabidi",
+        "A. Azwana Sabidi"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidanadira.zaila@petronas.com",
+      "name": "Aida Nadira Zailan",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aida nadira zailan",
+      "name_variants": [
+        "Aida Nadira Zailan",
+        "A. Nadira Zailan"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidi_wanzakaria@petronas.com",
+      "name": "Aidi B Wan Zakaria",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aidi wan zakaria",
+      "name_variants": [
+        "Aidi B Wan Zakaria",
+        "Aidi Wan Zakaria",
+        "Aidi Bin Wan Zakaria",
+        "A. Wan Zakaria"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "aidi_wanzakaria@petronas.com.my",
+          "in_batch": false,
+          "role_source": "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda",
+          "previous_outcome": "supported",
+          "previous_sources": [
+            "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda",
+            "https://my.linkedin.com/in/ir-aidi-wan-zakaria-9107102b"
+          ]
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": [
+        "https://www.dmsuniverse.com/event/deeiipp-malaysia-2027/agenda"
+      ]
+    },
+    {
+      "email": "aidil_anuar@petronas.com",
+      "name": "Aidil Ass'ad B Anuar",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aidil ass ad anuar",
+      "name_variants": [
+        "Aidil Ass ad B Anuar",
+        "Aidil Ass ad Anuar",
+        "Aidil Ass ad Bin Anuar",
+        "A. Ass ad Anuar"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "aidil_anuar@petronas.com.my",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidil_anuar@petronas.com.my",
+      "name": "Aidil Ass'ad B Anuar",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aidil ass ad anuar",
+      "name_variants": [
+        "Aidil Ass ad B Anuar",
+        "Aidil Ass ad Anuar",
+        "Aidil Ass ad Bin Anuar",
+        "A. Ass ad Anuar"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "aidil_anuar@petronas.com",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidilazahar.matnor@petronas.com.my",
+      "name": "Aidil Azahar Mat Nor",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "GPD/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad zaidi samsawi",
+      "search_name": "aidil azahar mat nor",
       "name_variants": [
-        "Ahmad Zaidi B Samsawi",
-        "Ahmad Zaidi Samsawi",
-        "Ahmad Zaidi Bin Samsawi",
-        "A. Zaidi Samsawi"
+        "Aidil Azahar Mat Nor",
+        "A. Azahar Mat Nor"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -1001,18 +845,300 @@
       "source_leads": []
     },
     {
-      "email": "azaidisamsawi@petronas.com",
-      "name": "Ahmad Zaidi B Samsawi",
+      "email": "aidil_mansor@petronas.com",
+      "name": "Aidil B Mansor",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "PMO/Upstream",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aidil mansor",
+      "name_variants": [
+        "Aidil B Mansor",
+        "Aidil Mansor",
+        "Aidil Bin Mansor"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aidilyunus.ismail@petronas.com.my",
+      "name": "Aidil Yunus Ismail",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "SKA/Upstream",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aidil yunus ismail",
+      "name_variants": [
+        "Aidil Yunus Ismail",
+        "A. Yunus Ismail"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aileenjulie.ihaajen@petronas.com",
+      "name": "Aileen Julie Iha @ Ajen",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aileen julie iha ajen",
+      "name_variants": [
+        "Aileen Julie Iha Ajen",
+        "A. Julie Iha Ajen"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimaduddin@petronas.com",
+      "name": "Aimaduddin B Mazli - Ts.",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimaduddin mazli",
+      "name_variants": [
+        "Aimaduddin B Mazli",
+        "Aimaduddin Mazli",
+        "Aimaduddin Bin Mazli"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aiman_hakimi@petronas.com",
+      "name": "Aiman Hakimi Wong Abdullah",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "MO/Upstream",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aiman hakimi wong abdullah",
+      "name_variants": [
+        "Aiman Hakimi Wong Abdullah",
+        "A. Hakimi Wong Abdullah"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimansafirah.chemnaz@petronas.com.my",
+      "name": "Aiman Safirah Che M Nazri",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GR&T/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aiman safirah che m nazri",
+      "name_variants": [
+        "Aiman Safirah Che M Nazri",
+        "Aiman Safirah Che Mohd Nazri",
+        "Aiman Safirah Che Muhammad Nazri",
+        "A. Safirah Che M Nazri"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimee.harun@petronas.com",
+      "name": "Aimee Shafinaz Harun",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "DE-PM/DIGITAL",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimee shafinaz harun",
+      "name_variants": [
+        "Aimee Shafinaz Harun",
+        "A. Shafinaz Harun"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "diyana_zali@petronas.com.my",
+      "name": "Aimi Diyana Bt Zali",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GP/PETH",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimi diyana zali",
+      "name_variants": [
+        "Aimi Diyana Bt Zali",
+        "Aimi Diyana Zali",
+        "Aimi Diyana Binti Zali",
+        "A. Diyana Zali"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimi_samihah@petronas.com.my",
+      "name": "Aimi Samihah Bt Azuhan",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimi samihah azuhan",
+      "name_variants": [
+        "Aimi Samihah Bt Azuhan",
+        "Aimi Samihah Azuhan",
+        "Aimi Samihah Binti Azuhan",
+        "A. Samihah Azuhan"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimisyairah.safarudd@petronas.com",
+      "name": "Aimi Syairah Safaruddin",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "aimi syairah safaruddin",
+      "name_variants": [
+        "Aimi Syairah Safaruddin",
+        "A. Syairah Safaruddin"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "aimran_hamid@petronas.com",
+      "name": "Aimran B A Hamid",
       "company": "PETRONAS",
       "classification": "Needs role verification",
       "existing_role": "GPD/PD&T",
       "existing_discipline": "Not independently verified",
-      "search_name": "ahmad zaidi samsawi",
+      "search_name": "aimran a hamid",
       "name_variants": [
-        "Ahmad Zaidi B Samsawi",
-        "Ahmad Zaidi Samsawi",
-        "Ahmad Zaidi Bin Samsawi",
-        "A. Zaidi Samsawi"
+        "Aimran B A Hamid",
+        "Aimran A Hamid",
+        "Aimran Bin A Hamid",
+        "A. A Hamid"
       ],
       "employer_terms": [
         "PETRONAS"
@@ -1030,369 +1156,32 @@
       "source_leads": []
     },
     {
-      "email": "mafiq.raza@petronas.com.my",
-      "name": "M Afiq Razali",
-      "company": "MRCSB",
+      "email": "aimulsiddiq.arzmi@petronas.com.my",
+      "name": "Aimul Siddiq B Arzmi ((TECH/MRCSB)",
+      "company": "PETRONAS historical",
       "classification": "Needs role verification",
-      "existing_role": "OEf/MRCSB",
+      "existing_role": "Unspecified",
       "existing_discipline": "Not independently verified",
-      "search_name": "m afiq razali",
+      "search_name": "aimul siddiq arzmi tech mrcsb",
       "name_variants": [
-        "M Afiq Razali",
-        "Mohd Afiq Razali",
-        "Muhammad Afiq Razali"
+        "Aimul Siddiq B Arzmi TECH MRCSB",
+        "Aimul Siddiq Arzmi TECH MRCSB",
+        "Aimul Siddiq Bin Arzmi TECH MRCSB",
+        "A. Siddiq Arzmi TECH MRCSB"
       ],
       "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
+        "PETRONAS historical",
         "PETRONAS"
       ],
       "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:01:03Z",
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/in/afiq-razali-8a8995ab/ms"
-        ],
-        "previous_notes": "Public profile matches name and refinery but the experience title is not exposed. Posts on learning and change management do not establish a formal title. Other similarly named people are not accepted.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
+      "previous_outcome": null,
+      "previous_attempted_at": null,
       "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "marief_mddan@petronas.com.my",
-      "name": "M Arief B Mad Dan",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "TSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m arief mad dan",
-      "name_variants": [
-        "M Arief B Mad Dan",
-        "M Arief Mad Dan",
-        "M Arief Bin Mad Dan",
-        "Mohd Arief Mad Dan",
-        "Muhammad Arief Mad Dan"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:01:03Z",
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/pub/dir/Mohd/Mad/my-0-Malaysia",
-          "https://www.linkedin.com/posts/m-rizal-abd-rahman-b3581065_refining-business-has-been-perceived-as-sun-set-activity-7225702077161725954-866j"
-        ],
-        "previous_notes": "PETRONAS affiliation is visible in a directory and a colleague credits the person with leading a refining discussion session. A formal employment title is not available.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mhelmi_abu@petronas.com.my",
-      "name": "M Helmi B Abu",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m helmi abu",
-      "name_variants": [
-        "M Helmi B Abu",
-        "M Helmi Abu",
-        "M Helmi Bin Abu",
-        "Mohd Helmi Abu",
-        "Muhammad Helmi Abu"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:01:03Z",
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/in/muhammad-helmi-abu-10a876134"
-        ],
-        "previous_notes": "Profile matches full name and MRCSB and describes refinery experience, but individual role titles are not exposed.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "khairoolnizam@petronas.com",
-      "name": "M Khairoolnizam B Ahmad Latib",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairoolnizam ahmad latib",
-      "name_variants": [
-        "M Khairoolnizam B Ahmad Latib",
-        "M Khairoolnizam Ahmad Latib",
-        "M Khairoolnizam Bin Ahmad Latib",
-        "Mohd Khairoolnizam Ahmad Latib",
-        "Muhammad Khairoolnizam Ahmad Latib"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:59:04Z",
-      "alias_candidates": [
-        {
-          "email": "khairoolnizam@petronas.com.my",
-          "in_batch": true,
-          "previous_outcome": "source_unavailable",
-          "previous_sources": [
-            "https://my.linkedin.com/directory/people/k-20"
-          ]
-        }
-      ],
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/directory/people/k-20"
-        ],
-        "previous_notes": "A shortened-name LinkedIn directory result lacked an employer/title; direct access failed. Alternate employer and name searches did not corroborate a role.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "khairoolnizam@petronas.com.my",
-      "name": "M Khairoolnizam B Ahmad Latib",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "AIM/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m khairoolnizam ahmad latib",
-      "name_variants": [
-        "M Khairoolnizam B Ahmad Latib",
-        "M Khairoolnizam Ahmad Latib",
-        "M Khairoolnizam Bin Ahmad Latib",
-        "Mohd Khairoolnizam Ahmad Latib",
-        "Muhammad Khairoolnizam Ahmad Latib"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:59:04Z",
-      "alias_candidates": [
-        {
-          "email": "khairoolnizam@petronas.com",
-          "in_batch": true,
-          "previous_outcome": "source_unavailable",
-          "previous_sources": [
-            "https://my.linkedin.com/directory/people/k-20"
-          ]
-        }
-      ],
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/directory/people/k-20"
-        ],
-        "previous_notes": "Shared unresolved research for same queued name and corporate context; alias identity not independently confirmed.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mmuzakkir.jailaneeh@petronas.com.my",
-      "name": "M Muzakkir Jailaneeh",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "ATSD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m muzakkir jailaneeh",
-      "name_variants": [
-        "M Muzakkir Jailaneeh",
-        "Mohd Muzakkir Jailaneeh",
-        "Muhammad Muzakkir Jailaneeh"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:59:04Z",
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/pub/dir/Muzakkir/%2B/my-0-Malaysia",
-          "https://micet.unikl.edu.my/melayu/project/2012-diploma/",
-          "https://theorg.com/people-directory/m-1685"
-        ],
-        "previous_notes": "Indexed PETRONAS Sungai Udang listing and academic record match name, but no professional title is visible; direct LinkedIn access failed and alternatives lacked title.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mohdnaguib@petronas.com",
-      "name": "M Naguib B Nor Kamal",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m naguib nor kamal",
-      "name_variants": [
-        "M Naguib B Nor Kamal",
-        "M Naguib Nor Kamal",
-        "M Naguib Bin Nor Kamal",
-        "Mohd Naguib Nor Kamal",
-        "Muhammad Naguib Nor Kamal"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:59:04Z",
-      "alias_candidates": [
-        {
-          "email": "mohdnaguib@petronas.com.my",
-          "in_batch": true,
-          "previous_outcome": "source_unavailable",
-          "previous_sources": [
-            "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
-          ]
-        }
-      ],
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
-        ],
-        "previous_notes": "Indexed exact-name PETRONAS Sungai Udang directory listing lacks title; direct access failed and alternate searches did not establish role.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "mohdnaguib@petronas.com.my",
-      "name": "M Naguib B Nor Kamal",
-      "company": "MRCSB",
-      "classification": "Needs role verification",
-      "existing_role": "PROD/MRCSB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "m naguib nor kamal",
-      "name_variants": [
-        "M Naguib B Nor Kamal",
-        "M Naguib Nor Kamal",
-        "M Naguib Bin Nor Kamal",
-        "Mohd Naguib Nor Kamal",
-        "Muhammad Naguib Nor Kamal"
-      ],
-      "employer_terms": [
-        "MRCSB",
-        "Malaysian Refining Company",
-        "Sungai Udang",
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": "source_unavailable",
-      "previous_attempted_at": "2026-12-10T21:59:04Z",
-      "alias_candidates": [
-        {
-          "email": "mohdnaguib@petronas.com",
-          "in_batch": true,
-          "previous_outcome": "source_unavailable",
-          "previous_sources": [
-            "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
-          ]
-        }
-      ],
-      "retry": {
-        "previous_sources": [
-          "https://my.linkedin.com/pub/dir/Naguib/%2B/my-0-Malaysia"
-        ],
-        "previous_notes": "Same queued name and employer context; shared unresolved search, alias identity not confirmed.",
-        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
-        "prior_attempts": 1
-      },
-      "source_types": [
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes",
-        "employer biographies and project news",
-        "public LinkedIn About / Perihal, profiles and posts"
+        "professional association programmes"
       ],
       "source_leads": []
     }
