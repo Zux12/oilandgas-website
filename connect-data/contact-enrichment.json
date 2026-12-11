@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T11:00:43Z",
+  "updated_at": "2026-12-11T12:00:03Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -608,7 +608,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Hafiz B Ibrahim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "abdhafiz@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -616,7 +619,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Hafiz B Ibrahim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "abdhakim.abdulla@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -624,7 +630,25 @@
       "historical_organisation": "PETRONAS",
       "name": "A Hakim Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Executive (Hook-Up Commissioning)",
+      "verified_discipline": "Hook-up and commissioning; mechanical engineering background",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated third-party professional listing; current appointment not employer-confirmed",
+      "evidence_summary": "The listing reports a commissioning executive appointment beginning May 2024 and earlier mechanical static maintenance work.",
+      "identity_match_basis": "Expanded Abdul Hakim Abdullah matches queued name and PETRONAS; independent public profile matches employer and university background.",
+      "verified_role_source": "https://www.signalhire.com/profiles/abdul-hakim-abdullah%27s-email/181751024",
+      "verified_role_source_date": "2026-11-05",
+      "checked_at": "2026-12-11T11:59:51Z",
+      "person_key": "a hakim abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-1158-profroles-q5876e7",
+      "first_supported_at": "2026-12-11T11:59:51Z",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T11:59:51Z"
     },
     "abdhakim.mazeli@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -648,7 +672,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Halim A Hamid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "abdhanif.abdaziz@petronas.com": {
       "historical_department": "Unspecified",
@@ -985,7 +1012,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Ghani Ismail",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T11:59:51Z"
     },
     "abid.basri@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -1641,7 +1671,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Fatah B Hussien",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "afdhal_ghazali@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -1968,7 +2001,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Halim B Awang",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "ahassan@petronas.com": {
       "historical_department": "DE-ERP/DIGITAL",
@@ -8428,7 +8464,10 @@
       "historical_organisation": "PETRONAS Gas",
       "name": "A Aziz B M Salan",
       "company": "PETRONAS Gas",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "aziz.salam@petronas.com.my": {
       "historical_department": "PROD/PPMSB",
@@ -8459,7 +8498,25 @@
       "historical_organisation": "PETRONAS",
       "name": "A Aziz B Ahmad",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Staff Engineer Instrument/ System (2004), PETRONAS Fertilizer (Kedah)",
+      "verified_discipline": "Instrumentation and systems",
+      "classification": "Core I&C",
+      "role_verification_status": "Historical academic acknowledgement; current employment not reconfirmed",
+      "evidence_summary": "The author acknowledges Abdul Aziz Ahmad in the named instrument/system staff engineering position at the Kedah fertilizer plant for project guidance.",
+      "identity_match_basis": "Expanded A Aziz Ahmad name and specific PETRONAS Fertilizer Kedah employer context match the queued PFK lead; no alias identity claimed.",
+      "verified_role_source": "https://utpedia.utp.edu.my/id/eprint/7388/1/2004%20-%20Fuzzy%20Logic%20for%20pH%20Neutralization%20Process.pdf",
+      "verified_role_source_date": "2004-01",
+      "checked_at": "2026-12-11T11:59:51Z",
+      "person_key": "a aziz ahmad|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-1158-profroles-q5876e7",
+      "first_supported_at": "2026-12-11T11:59:51Z",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T11:59:51Z"
     },
     "azizaj@petronas.com": {
       "historical_department": "GFC/PETH",
@@ -13959,7 +14016,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Fahim Ibrahim Yim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "fahim.ibrahimyim@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -15716,7 +15776,25 @@
       "historical_organisation": "PETRONAS",
       "name": "A Farid Husni B Yusof",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Senior Pipeline Engineer (third-party listing)",
+      "verified_discipline": "Pipeline engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party role listing; current title not employer-confirmed",
+      "evidence_summary": "The employer directory lists Ahmad Farid Husni Yusof as a senior pipeline engineer. His public professional profile describes pipeline engineering experience and the same Iraq operating company.",
+      "identity_match_basis": "Distinctive Farid Husni Yusof name, expanded Ahmad, matches the queued PETRONAS identity and corroborating employer and pipeline specialty.",
+      "verified_role_source": "https://contactout.com/company/petronas-carigali-iraq-holding-b-v-1844/employees",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T11:59:51Z",
+      "person_key": "a farid husni yusof|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-1158-profroles-q5876e7",
+      "first_supported_at": "2026-12-11T11:59:51Z",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T11:59:51Z"
     },
     "faridizzat.ikhwan@petronas.com": {
       "historical_department": "MLNG/GAS",
@@ -16292,7 +16370,25 @@
       "historical_organisation": "PETRONAS",
       "name": "A Fattah B Hashim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Frontline Excellence (FLEX), PETRONAS Carigali (2023)",
+      "verified_discipline": "Upstream operations and maintenance management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical dated conference biography; current employment not reconfirmed",
+      "evidence_summary": "The CERAWeek Future Energy Leaders biography identifies his frontline excellence leadership and prior asset/field management responsibilities.",
+      "identity_match_basis": "Abdul Fattah Hashim matches shortened queued name and PETRONAS employment; separate SPE author record corroborates context.",
+      "verified_role_source": "https://cdn.ihsmarkit.com/www/pdf/0923/CERAWeek23-Future-Energy-Leaders-Program-Guide.pdf",
+      "verified_role_source_date": "2023-03",
+      "checked_at": "2026-12-11T11:59:51Z",
+      "person_key": "a fattah hashim|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211-1158-profroles-q5876e7",
+      "first_supported_at": "2026-12-11T11:59:51Z",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T11:59:51Z"
     },
     "fatthyuddin.arif@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -17573,7 +17669,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Haafidz Ramli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "haafidz.ramli@petronas.com.my": {
       "historical_department": "MLNG/GAS",
@@ -17581,7 +17680,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Haafidz Ramli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "habibullah.gabriel@petronas.com.my": {
       "historical_department": "EDX-FSS/DIGITAL",
@@ -17811,7 +17913,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Hafiz B A Jamil",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "hafiz.johar@petronas.com": {
       "historical_department": "PMO/Upstream",
@@ -18062,7 +18167,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Hafiz B Mohamed",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "hafizuddin.bahri@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -18530,7 +18638,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Halim B Rosly",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T11:59:51Z"
     },
     "halim.rosly@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -18538,7 +18649,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Halim B Rosly",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T11:59:51Z"
     },
     "halim.yusof@petronas.com": {
       "historical_department": "GLYC/PC GLYC",
@@ -18546,7 +18660,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Halim B Yusof",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "halim_rahman@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -23208,7 +23325,10 @@
       "historical_organisation": "PETRONAS",
       "name": "A Jamal B Sakimah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T11:59:51Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T11:59:51Z"
     },
     "jamaludin.mustakim@petronas.com.my": {
       "historical_department": "Unspecified",
