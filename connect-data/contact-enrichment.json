@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T15:00:41Z",
+  "updated_at": "2026-12-11T15:59:06Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -1554,7 +1554,25 @@
       "scholarly_match_basis": "Exact normalized full name + matching listed institution (not current employment verification)",
       "scholarly_checked_at": "2026-12-08",
       "scholarly_works_count": 2,
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "verified_role": "Executive (Corporate Affairs)",
+      "verified_discipline": "Corporate affairs",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical role in 2020 event programme; current employment unconfirmed",
+      "evidence_summary": "The published Yayasan PETRONAS school sanitizer donation programme lists him as corporate affairs executive among the PETRONAS delegation.",
+      "identity_match_basis": "Full name including M. Yuni, matching PETRONAS Southern and Melaka context.",
+      "verified_role_source": "https://fliphtml5.com/ifrx/rfnc/basic",
+      "verified_role_source_date": "2020-07-10",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "achmad bakhtiar m yuni|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "achmed.nordin@petronas.com": {
       "historical_department": "MTNC/PC DERV",
@@ -1562,7 +1580,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Achmed Nahar B Nordin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "achmed.nordin@petronas.com.my": {
       "historical_department": "MTNC/PC DERV",
@@ -1570,7 +1591,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Achmed Nahar B Nordin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adamharris.suhaimi@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -1578,7 +1602,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Harris Suhaimi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Executive (Business Facilitation)",
+      "verified_discipline": "Business facilitation",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party profile updated October 2026; not employer-confirmed",
+      "evidence_summary": "Listing identifies the business facilitation executive appointment from November 2025, following corporate communications and administration. Public LinkedIn profile corroborates employer and location.",
+      "identity_match_basis": "Exact full name, PETRONAS and Johor Bahru match on two sources.",
+      "verified_role_source": "https://www.signalhire.com/profiles/adam-suhaimi%27s-email/172054765",
+      "verified_role_source_date": "2026-10-26",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "adam harris suhaimi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "adami_muda@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -1598,7 +1640,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam B Abdel Karim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adamnasir.nawi@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -1606,7 +1651,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Nasir Nawi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Advanced Expertise Common Centre, Group Research and Technology",
+      "verified_discipline": "Research and technology management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role; current employment not reconfirmed",
+      "evidence_summary": "News report names him as centre head during a royal visit to the Sarawak algae nursery. A 2022 technology partner announcement independently confirms the same role.",
+      "identity_match_basis": "Exact full name and PETRONAS GR&T match in two independently published accounts, consistent with queued corporate context.",
+      "verified_role_source": "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+      "verified_role_source_date": "2024-01-18",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "adam nasir nawi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "adamnasir.nawi@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -1614,7 +1677,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Nasir Nawi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head, Advanced Expertise Common Centre, Group Research and Technology",
+      "verified_discipline": "Research and technology management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical role; current employment not reconfirmed",
+      "evidence_summary": "News report names him as centre head during a royal visit to the Sarawak algae nursery. A 2022 technology partner announcement independently confirms the same role.",
+      "identity_match_basis": "Exact full name and PETRONAS GR&T match in two independently published accounts, consistent with queued corporate context.",
+      "verified_role_source": "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+      "verified_role_source_date": "2024-01-18",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "adam nasir nawi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "adamputra.nurulfadzl@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -1622,7 +1703,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Putra Nurul Fadzli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adamthevan.abdullah@petronas.com": {
       "historical_department": "DE-IS/DIGITAL",
@@ -1630,7 +1714,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Thevan Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T15:57:16Z"
     },
     "adi.trianto@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -1638,7 +1725,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Trianto",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adi.trianto@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -1646,7 +1736,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Trianto",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adiaizat.razali@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -1654,7 +1747,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Aizat B Razali",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adiana@petronas.com": {
       "historical_department": "S&C/Upstream",
@@ -1678,7 +1774,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Aswan B Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Manager, Project - Construction",
+      "verified_discipline": "Construction project management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical appointment in 2022 webinar programme; current role unconfirmed",
+      "evidence_summary": "MOGSC names him as project construction manager in PETRONAS Group Project Delivery, Construction and Fabrication, for a constructability review webinar.",
+      "identity_match_basis": "Full name including B Abdullah and PETRONAS explicitly named in programme; 2025 government training event also lists full name in PETRONAS context.",
+      "verified_role_source": "https://www.linkedin.com/posts/mogsc_mogsc-and-petronas-is-pleased-to-invite-members-activity-6971162892721152000-v3iI",
+      "verified_role_source_date": "2022-09-07",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "adi aswan abdullah|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "adibah.asani@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -1728,7 +1842,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Adibah Bahriah Bt Salleh",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Manager (Offshore Structure)",
+      "verified_discipline": "Offshore structures",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party profile marked unverified; current employment not independently confirmed",
+      "evidence_summary": "The organisational profile gives the offshore structures management appointment and identifies PETRONAS.",
+      "identity_match_basis": "Full distinctive name with omission of Bt and matching PETRONAS employer.",
+      "verified_role_source": "https://theorg.com/org/petronas/person/adibah-bahriah-salleh",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T15:57:16Z",
+      "person_key": "adibah bahriah salleh|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "first_supported_at": "2026-12-11T15:57:16Z",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T15:57:16Z"
     },
     "adidahanim_ahamid@petronas.com.my": {
       "historical_department": "TECH/MRCSB",
@@ -1807,7 +1939,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Shabiri B Othman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adirusnoor@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -1815,7 +1950,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Rusnoor B Rusli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "adisyahfarikh.ali@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -1823,7 +1961,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adi Syahfarikh Ali",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "aditya.behl@honeywell.com": {
       "historical_department": "Honeywell",
@@ -19809,7 +19950,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Adam Hareezi B A Aziz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T15:57:16Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T15:57:16Z"
     },
     "haridass.s@petronas.com": {
       "historical_department": "GTS/PD&T",

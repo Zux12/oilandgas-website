@@ -11627,6 +11627,228 @@
       ],
       "notes": "Similar expanded name appears on CEFS PIC board; source does not establish PETRONAS employment or exact identity.",
       "research_run_id": "scheduled-20261211T145718Z-petronas-40"
+    },
+    "achmadbakhtiar.myun@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fliphtml5.com/ifrx/rfnc/basic"
+      ],
+      "notes": "Historical Melaka event programme, not a current appointment.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "achmed.nordin@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Nordin/my-7951-Terengganu"
+      ],
+      "notes": "Public directory matches full name and PETRONAS Chemicals Derivatives, but no title established after alternate searches.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "achmed.nordin@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/%2B/Nordin/my-7951-Terengganu"
+      ],
+      "notes": "Unresolved alias; same queued name and corporate context, role not established.",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "shared_research_with": "achmed.nordin@petronas.com"
+    },
+    "adamkarim@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.csauthors.net/adam-abdel-karim/"
+      ],
+      "notes": "Same-name computing publications lack the PETRONAS GTS employer link; not assigned.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "hareezi.aziz@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://onepetro.org/SPEBERG/proceedings-abstract/15BERG/15BERG/SPE-173844-MS/181618",
+        "https://utpedia.utp.edu.my/id/eprint/1383/"
+      ],
+      "notes": "SPE paper and UTP repository establish a possible matching technical background and Carigali affiliation, but not an explicit appointment.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adamharris.suhaimi@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/adam-suhaimi%27s-email/172054765",
+        "https://my.linkedin.com/in/adamharrissuhaimi/ms"
+      ],
+      "notes": "Third-party title and public profile corroborate name, employer and Johor Bahru.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adamnasir.nawi@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "https://mit-technologies.com/news/2022/03/petronas-cto-visit/",
+        "https://my.linkedin.com/in/adam-nasir-nawi-178365b7"
+      ],
+      "notes": "Use dated historical appointment; public profile now lists MISC Group, so no current PETRONAS assertion.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adamnasir.nawi@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.theborneopost.com/2024/01/18/tengku-hassanal-visits-resintech-algae-nursery-site-in-demak-laut/",
+        "https://mit-technologies.com/news/2022/03/petronas-cto-visit/",
+        "https://my.linkedin.com/in/adam-nasir-nawi-178365b7"
+      ],
+      "notes": "Matching full name and GR&T context across both corporate records; reuse independently corroborated role.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adamputra.nurulfadzl@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with PETRONAS and engineering terms yielded no usable appointment.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adamthevan.abdullah@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-12T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adam-thevan-abdullah-41763421"
+      ],
+      "notes": "Indexed PETRONAS ICT profile does not expose an explicit appointment; direct page inaccessible. Recommendation describes a prior HP network role, not a PETRONAS title.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adiaizat.razali@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ideas.repec.org/a/gam/jeners/v14y2021i20p6527-d653945.html",
+        "https://www.icheme.org/about-us/news-releases/petronas-make-their-mark-at-malaysia-chemical-engineering-awards/"
+      ],
+      "notes": "PETRONAS research affiliations and IChemE award commendation corroborate name, but no specific employment title was stated.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adiaswan@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/mogsc_mogsc-and-petronas-is-pleased-to-invite-members-activity-6971162892721152000-v3iI",
+        "https://www.ilppg.gov.my/v3/sesi-penilaian-wqt-program-advance-pipe-fitter-vista-i-plus-petronas-jtm-sesi-1-2025-di-ilppg/"
+      ],
+      "notes": "Dated MOGSC webinar programme identifies exact title.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adirusnoor@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches with employer and Kerteh context did not establish a role.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adioth@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://fliphtml5.com/znhxy/TECHNICAL---ICRF---2026/55/"
+      ],
+      "notes": "Conference abstract lists shortened Adi Shabiri in PETRONAS Downstream Business Excellence, but gives no exact title or full-name corroboration.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adisyahfarikh.ali@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://mech.utm.my/alumni-bachelor-of-engineering-mechanical-industrial/"
+      ],
+      "notes": "University alumni list gives full name but no PETRONAS context or employment role.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adi.trianto@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/gj.70010"
+      ],
+      "notes": "Journal article confirms exact name, PETRONAS Research affiliation and professional correspondence; geosciences research does not establish a job title.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adi.trianto@petronas.com.my": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T15:57:16Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://onlinelibrary.wiley.com/doi/10.1002/gj.70010"
+      ],
+      "notes": "Unresolved alias; same name and research affiliation, second mailbox and job title not independently established.",
+      "research_run_id": "connect-20261211T155716Z-9c7f",
+      "shared_research_with": "adi.trianto@petronas.com"
+    },
+    "adibah_bahriah@petronas.com": {
+      "attempted_at": "2026-12-11T15:57:16Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T15:57:16Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/adibah-bahriah-salleh"
+      ],
+      "notes": "Third-party unverified organisational profile, not employer confirmation.",
+      "research_run_id": "connect-20261211T155716Z-9c7f"
     }
   },
   "processed_batches": {
@@ -11665,7 +11887,8 @@
     "connect-20261211-1158-profroles-q5876e7": "85afea8f5f253c632ccff466b40a8e61c330763a832f4115d3b4acc6cf092ac5",
     "scheduled-20261211T125717Z-gts-24": "abe10173b6066601e923e151dff43530cb06287dd4e9dec565d35d5e6c4740b5",
     "scheduled-20261211T135716Z-petronas-28": "e477aedfa81d0bc26c76b2db438a010f45bfc9f3572290224f2280f38be039af",
-    "scheduled-20261211T145718Z-petronas-40": "d025e1bb025b546eff7e997d5fcaf2bafcc6c1099d202bf5eab22e37dd25bf0b"
+    "scheduled-20261211T145718Z-petronas-40": "d025e1bb025b546eff7e997d5fcaf2bafcc6c1099d202bf5eab22e37dd25bf0b",
+    "connect-20261211T155716Z-9c7f": "7306ab4042f67e94049d596290e7f790483b6b5bb3c08fcfcd6945b9b1d6fca7"
   },
   "runs": [
     {
@@ -12135,20 +12358,33 @@
       "source_unavailable": 0,
       "supported": 10,
       "ambiguous": 16
+    },
+    {
+      "run_id": "connect-20261211T155716Z-9c7f",
+      "researched_at": "2026-12-11T15:57:16Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 18,
+      "applied": 18,
+      "queries_checked": 28,
+      "unique_source_urls_checked": 19,
+      "source_unavailable": 1,
+      "no_match": 8,
+      "ambiguous": 3,
+      "supported": 6
     }
   ],
   "last_run": {
-    "run_id": "scheduled-20261211T145718Z-petronas-40",
-    "researched_at": "2026-12-11T14:57:18Z",
+    "run_id": "connect-20261211T155716Z-9c7f",
+    "researched_at": "2026-12-11T15:57:16Z",
     "researcher": "scheduled_web_research",
-    "attempted": 40,
-    "applied": 40,
-    "queries_checked": 68,
-    "unique_source_urls_checked": 30,
-    "no_match": 14,
-    "source_unavailable": 0,
-    "supported": 10,
-    "ambiguous": 16
+    "attempted": 18,
+    "applied": 18,
+    "queries_checked": 28,
+    "unique_source_urls_checked": 19,
+    "source_unavailable": 1,
+    "no_match": 8,
+    "ambiguous": 3,
+    "supported": 6
   },
-  "updated_at": "2026-12-11T14:57:18Z"
+  "updated_at": "2026-12-11T15:57:16Z"
 }
