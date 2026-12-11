@@ -4889,29 +4889,31 @@
       "research_run_id": "scheduled-20261210T175930Z-operator14"
     },
     "justin.rahamut@shell.com": {
-      "attempted_at": "2026-12-10T17:59:30Z",
+      "attempted_at": "2026-12-11T18:58:51Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T17:59:30Z",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-12T18:58:51Z",
       "queries_checked": 2,
       "sources_checked": [
+        "https://tt.linkedin.com/pub/dir/%2B/Rahamut/tt-0-Trinidad-and-Tobago",
         "https://tt.bold.pro/my/60c3-260103155639"
       ],
-      "notes": "Indexed resume reference reports a Shell Trinidad engineering manager title and matching email, but the opened page no longer exposes the named reference. LinkedIn directory confirms only name and Shell association. Seek independent dated employer or speaker biography.",
-      "research_run_id": "scheduled-20261210T175930Z-operator14"
+      "notes": "Changed search to conference, employer and public profile context. Indexed prior referee reference resurfaced but no independent accessible role source; directory alone confirms Shell association, not title. No further reliance on reference.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
     },
     "lei.jin@exxonmobil.com": {
-      "attempted_at": "2026-12-10T17:59:30Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T17:59:30Z",
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-18T18:58:51Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://link.springer.com/article/10.1007/s00603-024-04124-w",
+        "https://seismosoc.secure-platform.com/a/solicitations/40/sessiongallery/1277",
         "https://www.linkedin.com/in/leijin2"
       ],
-      "notes": "Publisher confirms exact email and employer for 2024 geomechanics research, but does not state a professional appointment. Indexed LinkedIn describes scientific expertise, not an ExxonMobil title; direct page unavailable. Seek dated geomechanics speaker bio.",
-      "research_run_id": "scheduled-20261210T175930Z-operator14"
+      "notes": "New SSA programme names the individual and ExxonMobil but no job appointment. The 2024 publisher page explicitly assigns individual modeling, methodology, coding and analysis duties and matches the queued employer/email. Public LinkedIn About excerpt describes geomechanics but now lists a different employer; no current ExxonMobil title assumed.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
     },
     "matt.reeves@exxonmobil.com": {
       "attempted_at": "2026-12-10T17:59:30Z",
@@ -4978,16 +4980,18 @@
       "research_run_id": "scheduled-20261210T175930Z-operator14"
     },
     "tanethp@pttep.com": {
-      "attempted_at": "2026-12-10T17:59:30Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-11T17:59:30Z",
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-18T18:58:51Z",
       "queries_checked": 2,
       "sources_checked": [
-        "https://www.mtec.or.th/msat-9/files/msat-9-abstract-book-add-canclled.pdf"
+        "https://research.ku.ac.th/forest/Present.aspx?PresentID=23865",
+        "https://jpt.spe.org/offshore-production-gulf-thailand",
+        "https://www.researchgate.net/publication/309918332_The_Application_of_ANN_Artificial_Neural_Network_to_Pipeline_TOLC_Metal_Loss_Database"
       ],
-      "notes": "Conference abstract book inaccessible. Alternative indexed research results identify a co-author on offshore corrosion modelling but do not identify a job title or independently confirm appointment. Seek PTTEP or SPE biography.",
-      "research_run_id": "scheduled-20261210T175930Z-operator14"
+      "notes": "Accessible alternative university record establishes named co-authorship; SPE coverage identifies PTTEP's work, but no job title or individual contribution is explicit. Team paper topic alone cannot establish specialty.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
     },
     "yunlong.zhang@exxonmobil.com": {
       "attempted_at": "2026-12-10T17:59:30Z",
@@ -12557,6 +12561,152 @@
       ],
       "notes": "A similarly named industry professional appears with OceanMight and in a recommendation, but the source does not establish PETRONAS employment or individual role.",
       "research_run_id": "connect-professional-20261211T175716Z-e3c9"
+    },
+    "fadzli_ismail@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/amirul-ariff-harunarrrashid_i-am-thrilled-to-share-that-my-protege-gees-activity-7198581698052120576-aq41",
+        "https://www.linkedin.com/pub/dir/Ahmad%2BFadzli/%2B",
+        "https://www.linkedin.com/posts/kiran-krishnan-45796329_assetmanagement-reliability-conditionmonitoring-activity-7004664880746156032-aeDK"
+      ],
+      "notes": "Full-name match at PETRONAS GTS and mentorship references, but the informal TP prefix and event leadership do not establish an exact appointment or individual specialty. Similar Fadhli Ismail profiles excluded.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "faeez.bakri@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full name, shortened name and employer/engineering searches did not return a defensible professional match or About excerpt.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "fahdlam_saleh@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ir-ts-ahmad-fahdlam-saleh-39394421a",
+        "https://www.iomm.org.my/wp-content/uploads/2023/08/IMM-Corrosion-Conference-2023-.pdf#page=2",
+        "https://www.linkedin.com/posts/mohamad-haiqal-abd-moin-b91b05220_internship-engineering-petronas-activity-7229469545315328000-JOlO"
+      ],
+      "notes": "LinkedIn confirms name and employer but no title or About. IMM conference programme names the individual as co-presenter on pipeline integrity, corroborated by a PETRONAS corrosion intern identifying him as supervisor. No reliable explicit job title. The conference PDF text was readable; screenshot failed. Excluded private-looking referee document.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "afairuz_mubarak@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searched full and shortened names against PETRONAS Gas and Malaysian gas engineering; no usable identity or role/discipline source.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "ahmadfaisal@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T18:58:51Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.petronas.com/media/media-releases/petronas-confirms-hydrocarbon-discovery-barokah-1-east-java-indonesia",
+        "https://icep.com.my/apgce/conference/speakers/faisal-bakar"
+      ],
+      "notes": "Official dated employer announcement and conference biography establish the exploration leadership appointment.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "faisal_hamzah@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faisal-hamzah-36a4a450"
+      ],
+      "notes": "Same-name profile lists a different employer; no accessible corroboration of PETRONAS chemicals experience or About. Do not assign role.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "ahmadfaishal@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches including PETRONAS chemicals and MTBE did not establish a matching public role or About.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "ahmadfaishal@petronas.com.my": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Compatible queued alias shares unresolved research; identity not independently corroborated.",
+      "research_run_id": "connect-20261211T185851Z-r11-15",
+      "shared_research_with": "ahmadfaishal@petronas.com"
+    },
+    "ahmadfaiz.abdlatib@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T18:58:51Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "https://my.linkedin.com/in/ahmad-faiz-abd-latib-6679b982",
+        "https://www.signalhire.com/profiles/ahmad-faiz-abd-latib%27s-email/157978814"
+      ],
+      "notes": "Detailed readable professional resume establishes title and duties. LinkedIn Perihal excerpt corroborates instrumentation but full page inaccessible; third-party listing corroborates employer and field.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "ahmadfaiz.abdlatib@petronas.com.my": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T18:58:51Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.bold.pro/my/ahmadfaiz-abdlatib",
+        "https://my.linkedin.com/in/ahmad-faiz-abd-latib-6679b982",
+        "https://www.signalhire.com/profiles/ahmad-faiz-abd-latib%27s-email/157978814"
+      ],
+      "notes": "Source-driven separate record: exact full name and PETRONAS employer match the same published work history; no extra query counted and email equivalence not asserted.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "afaiz_azizan@petronas.com": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://contactout.com/ahmad-faiz-azizan-18636"
+      ],
+      "notes": "Third-party profile uses shortened Ahmad Azizan and FAQ includes Ahmad Faiz Azizan, with a historical PETRONAS intellectual property appointment. Additional searches did not establish a direct matching professional or institutional profile; withheld role and specialty.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
+    },
+    "ahmadfaizfadzli.abdk@petronas.com.my": {
+      "attempted_at": "2026-12-11T18:58:51Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T18:58:51Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ahmad-faiz-fadzli-bin-abdul-karim-6a2890249"
+      ],
+      "notes": "Matching name and PETRONAS association in Johor, but no job title or About description. Reposted coating content is not evidence of individual responsibilities.",
+      "research_run_id": "connect-20261211T185851Z-r11-15"
     }
   },
   "processed_batches": {
@@ -12599,7 +12749,8 @@
     "connect-20261211T155716Z-9c7f": "7306ab4042f67e94049d596290e7f790483b6b5bb3c08fcfcd6945b9b1d6fca7",
     "discipline-review-20261211T164358Z": "9dee7868979ba998c6371ddf5f30209e6a3233f98a0243517a2cb7989db513df",
     "connect-professional-20261211T170113Z-a71c": "41cee0d042c7a23f4075371ea830c2286cfcc4edc49890a7bf8de3cda6724c13",
-    "connect-professional-20261211T175716Z-e3c9": "69a49561ea677ca453bf142217a0a84f830c1d58892a8b859461f463189ba470"
+    "connect-professional-20261211T175716Z-e3c9": "69a49561ea677ca453bf142217a0a84f830c1d58892a8b859461f463189ba470",
+    "connect-20261211T185851Z-r11-15": "acaec4ca01b2363673100dd6be1e46f74ae29bb1983293d5794cb166b3c72b3b"
   },
   "runs": [
     {
@@ -13121,20 +13272,33 @@
       "no_match": 8,
       "supported": 10,
       "ambiguous": 1
+    },
+    {
+      "run_id": "connect-20261211T185851Z-r11-15",
+      "researched_at": "2026-12-11T18:58:51Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 15,
+      "applied": 15,
+      "queries_checked": 34,
+      "unique_source_urls_checked": 22,
+      "no_match": 9,
+      "supported": 3,
+      "ambiguous": 2,
+      "source_unavailable": 1
     }
   ],
   "last_run": {
-    "run_id": "connect-professional-20261211T175716Z-e3c9",
-    "researched_at": "2026-12-11T17:57:16Z",
+    "run_id": "connect-20261211T185851Z-r11-15",
+    "researched_at": "2026-12-11T18:58:51Z",
     "researcher": "scheduled_web_research",
-    "attempted": 19,
-    "applied": 19,
-    "queries_checked": 35,
-    "unique_source_urls_checked": 28,
-    "source_unavailable": 0,
-    "no_match": 8,
-    "supported": 10,
-    "ambiguous": 1
+    "attempted": 15,
+    "applied": 15,
+    "queries_checked": 34,
+    "unique_source_urls_checked": 22,
+    "no_match": 9,
+    "supported": 3,
+    "ambiguous": 2,
+    "source_unavailable": 1
   },
-  "updated_at": "2026-12-11T17:57:16Z"
+  "updated_at": "2026-12-11T18:58:51Z"
 }
