@@ -7189,11 +7189,49 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "connect-20261211T185851Z-r11-15",
       "first_supported_at": "2026-12-11T18:58:51Z"
+    },
+    "firdaus_yunus@petronas.com.my": {
+      "verified_role": "Lead Mechanical Engineer (Process 2)",
+      "verified_discipline": "Mechanical Maintenance & Rotating Equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+      "evidence_summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+      "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer.",
+      "name": "Ahmad Firdaus B M Yunus",
+      "company": "PETRONAS",
+      "verified_role_source": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+      "verified_role_source_date": "2026-11-03",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "person_key": "ahmad firdaus m yunus|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "first_supported_at": "2026-12-11T19:58:13Z"
+    },
+    "hafizuddin.bahri@petronas.com": {
+      "verified_role": "Business Planning and Performance Manager",
+      "verified_discipline": "Technology Strategy & Business Planning",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+      "evidence_summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+      "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context.",
+      "name": "Ahmad Hafizuddin Shamsul Bahri",
+      "company": "PETRONAS",
+      "verified_role_source": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+      "verified_role_source_date": "2026-08-30",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "person_key": "ahmad hafizuddin shamsul bahri|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "first_supported_at": "2026-12-11T19:58:13Z"
     }
   },
-  "updated_at": "2026-12-11T18:58:51Z",
-  "total_people": 318,
-  "total_records": 350,
+  "updated_at": "2026-12-11T19:58:13Z",
+  "total_people": 320,
+  "total_records": 352,
   "disciplines": {
     "adibah.s@petronas.com": {
       "label": "Instrumentation Engineering",
@@ -7534,6 +7572,39 @@
       "source_date": "2024-08-20",
       "checked_at": "2026-12-11T18:58:51Z",
       "research_run_id": "connect-20261211T185851Z-r11-15",
+      "researcher": "scheduled_web_research"
+    },
+    "ahmadfakrul.ramli@petronas.com": {
+      "label": "Process Safety Research",
+      "summary": "The publisher credits him with validation and manuscript review of research on predicting gas explosion pressure and duration. The Japanese research index also records his PETRONAS Research affiliation on gas detection risk research.",
+      "identity_match_basis": "Exact full name and PETRONAS Research affiliation on the publisher's author entry, corroborated by the independent JST research index.",
+      "source_type": "technical_source",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/cjce.25258",
+      "source_date": "2024-04-03",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "researcher": "scheduled_web_research"
+    },
+    "firdaus_yunus@petronas.com.my": {
+      "label": "Mechanical Maintenance & Rotating Equipment",
+      "summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+      "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer.",
+      "source_type": "professional_profile",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+      "source_date": "2026-11-03",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "researcher": "scheduled_web_research"
+    },
+    "hafizuddin.bahri@petronas.com": {
+      "label": "Technology Strategy & Business Planning",
+      "summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+      "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context.",
+      "source_type": "professional_profile",
+      "source_url": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+      "source_date": "2026-08-30",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
       "researcher": "scheduled_web_research"
     }
   }

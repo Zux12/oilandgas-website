@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T18:59:59Z",
+  "updated_at": "2026-12-11T19:59:52Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -142,7 +142,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Firdaus B M Yunus",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Lead Mechanical Engineer (Process 2)",
+      "verified_discipline": "Mechanical Maintenance & Rotating Equipment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+      "evidence_summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+      "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer.",
+      "verified_role_source": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+      "verified_role_source_date": "2026-11-03",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "person_key": "ahmad firdaus m yunus|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "first_supported_at": "2026-12-11T19:58:13Z",
+      "discipline_evidence": {
+        "label": "Mechanical Maintenance & Rotating Equipment",
+        "summary": "The experience listing records the lead mechanical role from October 2016 and earlier rotating equipment, area mechanical and maintenance planning appointments at Malaysia LNG.",
+        "identity_match_basis": "Expanded full name, Malaysia LNG and Bintulu match the queued MLNG context; the other namesake has a different manufacturing employer.",
+        "source_type": "professional_profile",
+        "source_url": "https://www.signalhire.com/profiles/ahmad-firdaus-mohd-yunus%27s-email/181644669",
+        "source_date": "2026-11-03",
+        "checked_at": "2026-12-11T19:58:13Z",
+        "research_run_id": "connect-20261211T195813Z-21-r11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T19:58:13Z"
     },
     "firdaus.zamrod@dwisolar.com.my": {
       "historical_department": "Dwisolar",
@@ -3665,7 +3694,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Faiz B Omar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "ahmadfaizfadzli.abdk@petronas.com.my": {
       "historical_department": "R&C/PRPC",
@@ -3684,7 +3716,21 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Fakrul Ramli",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "discipline_evidence": {
+        "label": "Process Safety Research",
+        "summary": "The publisher credits him with validation and manuscript review of research on predicting gas explosion pressure and duration. The Japanese research index also records his PETRONAS Research affiliation on gas detection risk research.",
+        "identity_match_basis": "Exact full name and PETRONAS Research affiliation on the publisher's author entry, corroborated by the independent JST research index.",
+        "source_type": "technical_source",
+        "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/cjce.25258",
+        "source_date": "2024-04-03",
+        "checked_at": "2026-12-11T19:58:13Z",
+        "research_run_id": "connect-20261211T195813Z-21-r11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "ahmadfikri.razali@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -3708,7 +3754,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Fitri Hakim M Fadzil",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "ahmadfuad.abdaziz@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -3716,7 +3765,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Fuad Abd Aziz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "ahmadhafidhanifah.ha@petronas.com.my": {
       "historical_department": "HRM/PETH",
@@ -3724,7 +3776,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Hafid Hanifah Hashim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "ahmadhakimi_mradzi@petronas.com.my": {
       "historical_department": "FINANCE/PETCO",
@@ -16292,7 +16347,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Faizul B Ahmad Osman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "faizul.osman@petronas.com.my": {
       "historical_department": "PMO/Upstream",
@@ -16300,7 +16358,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Faizul B Ahmad Osman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "faizul_nawi@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -17152,7 +17213,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Farhan B Hasbi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "farhan_hasbi@petronas.com.my": {
       "historical_department": "GTR/PGB",
@@ -17160,7 +17224,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Farhan B Hasbi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "farhan_ismail@petronas.com.my": {
       "historical_department": "ENG/PPMSB",
@@ -18021,7 +18088,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Fauzi B M Saad",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "fauzisiran@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -18747,7 +18817,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Fuad Jamaluddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "fuad.khadafi@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -18915,7 +18988,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Ghazali B Mohamad",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "ghazam@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -19394,7 +19470,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Hafiz Adnan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "source_unavailable",
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "hafiz.azaldin@petronas.com.my": {
       "historical_department": "ZLNG/GAS",
@@ -19699,7 +19778,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Hafizuddin Shamsul Bahri",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Business Planning and Performance Manager",
+      "verified_discipline": "Technology Strategy & Business Planning",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party professional experience listing; current employment not independently employer-confirmed",
+      "evidence_summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+      "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context.",
+      "verified_role_source": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+      "verified_role_source_date": "2026-08-30",
+      "checked_at": "2026-12-11T19:58:13Z",
+      "person_key": "ahmad hafizuddin shamsul bahri|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261211T195813Z-21-r11",
+      "first_supported_at": "2026-12-11T19:58:13Z",
+      "discipline_evidence": {
+        "label": "Technology Strategy & Business Planning",
+        "summary": "The experience listing records business planning and performance management from January 2026 and earlier technology portfolio, commercialisation and partnership management roles.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS match the queue; the listed technology strategy career is consistent with the historical research and technology context.",
+        "source_type": "professional_profile",
+        "source_url": "https://www.signalhire.com/profiles/ahmad-hafizuddin-shamsul-bahri/239144729",
+        "source_date": "2026-08-30",
+        "checked_at": "2026-12-11T19:58:13Z",
+        "research_run_id": "connect-20261211T195813Z-21-r11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T19:58:13Z"
     },
     "hafizul.hayazi@petronas.com.my": {
       "historical_department": "SPBD/RM&T",
@@ -20602,7 +20710,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Hanif Zainal Abidin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "hanif.zainalabidin@petronas.com.my": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -20610,7 +20721,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ahmad Hanif Zainal Abidin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T19:58:13Z"
     },
     "hanif_salim@petronas.com.my": {
       "historical_department": "MPM/Upstream",
@@ -27438,9 +27552,9 @@
       "name": "Ahmad Khalis B Ismail",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
       "professional_research_outcome": "source_unavailable",
-      "next_professional_check_at": "2026-12-11T18:58:49Z"
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "khamis@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -37462,9 +37576,9 @@
       "name": "A Muiz Aziz",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
       "professional_research_outcome": "source_unavailable",
-      "next_professional_check_at": "2026-12-11T18:58:49Z"
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "muizuddin.talib@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -47768,9 +47882,9 @@
       "name": "Amir Nur Rasid Saad",
       "company": "PPMSB",
       "verification_status": "historical_unverified",
-      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
       "professional_research_outcome": "source_unavailable",
-      "next_professional_check_at": "2026-12-11T18:58:49Z"
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "rasidi_mohamed@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -61984,9 +62098,9 @@
       "name": "Ahmad Zulhilmi B Ahmad Murshid",
       "company": "MRCSB",
       "verification_status": "historical_unverified",
-      "last_professional_researched_at": "2026-12-10T18:58:49Z",
+      "last_professional_researched_at": "2026-12-11T19:58:13Z",
       "professional_research_outcome": "source_unavailable",
-      "next_professional_check_at": "2026-12-11T18:58:49Z"
+      "next_professional_check_at": "2026-12-12T19:58:13Z"
     },
     "zulhilmi.zaid@dialogasia.com": {
       "historical_department": "Dialog",
