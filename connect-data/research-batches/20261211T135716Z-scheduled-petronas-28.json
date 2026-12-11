@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261211T135716Z-petronas-28",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T13:57:16Z",
+  "records": [
+    {
+      "email": "arazak_ajalil@petronas.com",
+      "name": "A Razak B A Jalil",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-razak-bin-abd-jalil-35a667126",
+        "https://www.linkedin.com/pub/dir/Abdul%2BRazak/Abd%2BJalil"
+      ],
+      "notes": "Public profiles corroborate a possible PCESB employer but show no appointment; multiple similar profiles. Try an ethylene plant technical conference."
+    },
+    {
+      "email": "razak_rahman@petronas.com",
+      "name": "A Razak B A Rahman G",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-razak-abdul-rahman-85a9641b9",
+        "https://my.linkedin.com/in/abdul-razak-rahman-1b42ab291",
+        "https://www.youtube.com/watch?v=SyM5pFveI5Q"
+      ],
+      "notes": "Several PETRONAS name matches, including a 2024 MRCSB head of projects. No evidence uniquely connects this record with that appointment or separates the two queued names."
+    },
+    {
+      "email": "arazak_arahmand@petronas.com",
+      "name": "A Razak B A Rahman - Ir",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.youtube.com/watch?v=SyM5pFveI5Q",
+        "https://www.utp.edu.my/Pages/The-University/Leadership/Past-Industry-Advisory-Panel/Past-Industry-Advisory-Panel-Member.aspx/1000"
+      ],
+      "notes": "A PETRONAS video documents a refinery project head with this expanded name, but multiple same-name PETRONAS identities and the GTS link remain unresolved."
+    },
+    {
+      "email": "faiz.sulaiman@petronas.com.my",
+      "name": "A Razak Faiz Sulaiman",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://f1.global.ssl.fastly.net/news/driving-the-future-a-new-era-of-f1-technology-begins-with-petronas",
+        "https://www.eni.com/en-IT/media/press-release/2026/09/eni-petronas-innovative-biofuel-solutions.html",
+        "https://theorg.com/org/petronas/person/faiz-sulaiman",
+        "https://fliphtml5.com/nhtyi/epmq/ROZIE_TIMES_4/23/"
+      ],
+      "notes": "Partner publication names the downstream finance and strategy head; Eni names the full person at a PETRONAS event.",
+      "evidence": {
+        "verified_role": "Head, Strategy, Finance & Risk, Downstream",
+        "verified_discipline": "Corporate strategy and finance",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://f1.global.ssl.fastly.net/news/driving-the-future-a-new-era-of-f1-technology-begins-with-petronas",
+        "verified_role_source_date": "",
+        "role_verification_status": "Partner-published role; current appointment not independently reconfirmed",
+        "evidence_summary": "The F1 team's technical series identifies Faiz Sulaiman as the PETRONAS downstream strategy, finance and risk head. Eni's September 2026 release names Abdul Razak Faiz Sulaiman as a PETRONAS participant.",
+        "identity_match_basis": "Distinctive shortened and full names align with PETRONAS and the same downstream commercial context."
+      }
+    },
+    {
+      "email": "abdrazak_jais@petronas.com",
+      "name": "A Razak B Jais",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Expanded and shortened name with PETRONAS Gas and transmission wording did not yield a usable matching role."
+    },
+    {
+      "email": "abdrazak_jais@petronas.com.my",
+      "name": "A Razak B Jais",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Same candidate name and gas context; identity not independently verified. Shared unsuccessful search only.",
+      "shared_research_with": "abdrazak_jais@petronas.com"
+    },
+    {
+      "email": "razakw@petronas.com",
+      "name": "A Razak B Warris",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.scribd.com/document/331932760/PCSB-MOC-Briefing-to-Key-Resources",
+        "https://my.linkedin.com/pub/dir/Razak%2BRazak/%2B/my-0-Malaysia"
+      ],
+      "notes": "A historical third-party-uploaded briefing associates A Razak Warris with control and automation technical authority; LinkedIn directory confirms a PETRONAS name match but not role. No independent public confirmation of the appointment; retain verification pending."
+    },
+    {
+      "email": "salim_basheer@petronas.com",
+      "name": "A Salim B M Basheer",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.indpet.com/about",
+        "https://www.thecompanycheck.com/people/indianoil-petronas-private-limited/U74899WB1998PTC219339",
+        "https://www.thecompanycheck.com/people/petronas-energy-india-private-limited/U74999DL2017FTC310061"
+      ],
+      "notes": "Official management profile corroborated by expanded name in corporate listings.",
+      "evidence": {
+        "verified_role": "Financial Controller, INDIANOIL PETRONAS Pvt. Ltd.",
+        "verified_discipline": "Finance and financial control",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.indpet.com/about",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated official joint-venture management listing; date of current appointment not independently reconfirmed",
+        "evidence_summary": "The joint venture management page names Ahmad Salim Basheer as financial controller; a corporate registry aggregator lists Ahmad Salim Bin Mohamed Basheer as CFO from April 2024.",
+        "identity_match_basis": "Full expanded name in corporate listings matches the abbreviated name and PETRONAS finance context."
+      }
+    },
+    {
+      "email": "salim_basheer@petronas.com.my",
+      "name": "A Salim B M Basheer",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.indpet.com/about",
+        "https://www.thecompanycheck.com/people/indianoil-petronas-private-limited/U74899WB1998PTC219339",
+        "https://www.thecompanycheck.com/people/petronas-energy-india-private-limited/U74999DL2017FTC310061"
+      ],
+      "notes": "Same full-name corporate evidence independently fits this queued record's identical name and finance context; no extra search.",
+      "evidence": {
+        "verified_role": "Financial Controller, INDIANOIL PETRONAS Pvt. Ltd.",
+        "verified_discipline": "Finance and financial control",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.indpet.com/about",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated official joint-venture management listing; date of current appointment not independently reconfirmed",
+        "evidence_summary": "The joint venture management page names Ahmad Salim Basheer as financial controller; a corporate registry aggregator lists Ahmad Salim Bin Mohamed Basheer as CFO from April 2024.",
+        "identity_match_basis": "Full expanded name in corporate listings matches the abbreviated name and PETRONAS finance context."
+      }
+    },
+    {
+      "email": "shukor_mahat@petronas.com",
+      "name": "A Shukor B Mahat",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability"
+      ],
+      "notes": "Dated public webinar identifies the process safety principal, not the separate I&C speaker.",
+      "evidence": {
+        "verified_role": "Principal, Process Safety",
+        "verified_discipline": "Process safety",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.arcweb.com/events/deploying-drones-efficiency-safety-sustainability",
+        "verified_role_source_date": "2023-03-30",
+        "role_verification_status": "Historical conference appointment; current role not reconfirmed",
+        "evidence_summary": "ARC's March 2023 event programme lists Shukor Mahat as PETRONAS Principal, Process Safety.",
+        "identity_match_basis": "Distinctive shortened name and PETRONAS technical employer match; the name is consistent with the conference abstract search."
+      }
+    },
+    {
+      "email": "syukur_rahman@petronas.com",
+      "name": "A Syukur B A Rahman",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Varied Syukur Abdul Rahman spelling and Group Technical Solutions context; no matching appointment surfaced."
+    },
+    {
+      "email": "wahab.ahamid@petronas.com.my",
+      "name": "A Wahab B A Hamid",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Abdul%2BWahab/Abdul%2BHamid",
+        "https://straits-engineers.com/teams/ir-abdul-wahab-abdul-hamid/"
+      ],
+      "notes": "Several same-name professionals, including a PETRONAS Research profile but no explicit FLNG appointment or role."
+    },
+    {
+      "email": "abdwahab.simon@petronas.com.my",
+      "name": "A Wahab Simon",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and shortened name plus PETRONAS Pengerang context yielded no matching role."
+    },
+    {
+      "email": "awahid_jafar@petronas.com",
+      "name": "A Wahid B Jafar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Wahid Jafar searches in GTS did not establish a matching role; a differently named Wahab Jaafar is not this person."
+    },
+    {
+      "email": "aadrin_azly@petronas.com",
+      "name": "Aadrin B Azly",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://corporate.celcomdigi.com/news/petronas-and-celcomdigi-collaborate-to-advance-5g-techno-digital-transformation-and-sustainability-for-the-energy-sector",
+        "https://www.petronas.com/bm/node/625",
+        "https://wdetsummit.org/speaker/mr-aadrin-azly/",
+        "https://staging.mymesra.com.my/about-us/directors-pdbs-subsidiaries",
+        "https://www.theofficialboard.com/biography/aadrin-azly-e9270"
+      ],
+      "notes": "Use dated 2024 partner announcement rather than an undated aggregator.",
+      "evidence": {
+        "verified_role": "Vice President, Group Technology and Commercialisation",
+        "verified_discipline": "Technology strategy and commercialisation",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://corporate.celcomdigi.com/news/petronas-and-celcomdigi-collaborate-to-advance-5g-techno-digital-transformation-and-sustainability-for-the-energy-sector",
+        "verified_role_source_date": "2024-04-26",
+        "role_verification_status": "Historical appointment documented in partner press release; current role not independently reconfirmed",
+        "evidence_summary": "CelcomDigi identifies Aadrin Azly as PETRONAS vice president signing the 5G collaboration memorandum.",
+        "identity_match_basis": "Distinctive name, PETRONAS and earlier official chief digital officer appointment corroborate identity."
+      }
+    },
+    {
+      "email": "aarish.netarwala@petronas.com.my",
+      "name": "Aarish Netarwala",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://sg.linkedin.com/in/aarish-netarwala",
+        "https://archives.artcenter.edu/36-rg-36-04-mt-id-120"
+      ],
+      "notes": "Matching name appears in design and consulting/founder context; no PETRONAS employment link established."
+    },
+    {
+      "email": "aaron.tan@petronas.com.my",
+      "name": "Aaron Tan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aaron-tan-chi-wu-09994116b",
+        "https://aarontan.me/"
+      ],
+      "notes": "Several similar names; neither public profile links the queued digital context with a specific PETRONAS appointment."
+    },
+    {
+      "email": "abangjimmy_abangmord@petronas.com",
+      "name": "Abang Jimmy Abang Mordian",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.bintuluport.com.my/investor-relations/overview/bursa-announcement/changes/?UniqueId=eb4369a7-476b-45ba-b88f-6ac3ff0a28e1",
+        "https://www.bintuluport.com.my/about-us/company-profile/board-of-directors/encik-abang-jimmy-bin-abang-mordian/",
+        "https://www.petronas.com/bm/node/1624"
+      ],
+      "notes": "Official board announcement supplies career history including HR and PETRONAS leadership.",
+      "evidence": {
+        "verified_role": "Managing Director & Chief Executive Officer, Malaysia LNG Group of Companies",
+        "verified_discipline": "LNG executive management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.bintuluport.com.my/investor-relations/overview/bursa-announcement/changes/?UniqueId=eb4369a7-476b-45ba-b88f-6ac3ff0a28e1",
+        "verified_role_source_date": "2026-07-31",
+        "role_verification_status": "Dated corporate announcement identifies 2026 role; as documented on announcement date",
+        "evidence_summary": "Board appointment announcement lists 2026 MLNG leadership and earlier PETRONAS human capital and technology management positions.",
+        "identity_match_basis": "Full name and previous PETRONAS human capital role corroborate queued HR context."
+      }
+    },
+    {
+      "email": "zayd_othman@petronas.com",
+      "name": "Abang M Zayd B Abang Othman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abang-mohamad-zayd-abang-othman-62860b24"
+      ],
+      "notes": "Distinctive full name and project practitioner profile at Sarawak Petchem; prior PETRONAS employer and precise role not exposed."
+    },
+    {
+      "email": "abdaziz.zainuddin@petronas.com.my",
+      "name": "Abd Aziz Zainuddin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with digital technology and PETRONAS yielded no usable matching role."
+    },
+    {
+      "email": "abdaziz.zakaria@petronas.com",
+      "name": "Abd Aziz Zakaria",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-aziz-zakaria-69778364",
+        "https://www.linkedin.com/posts/abdul-aziz-zakaria-69778364_on-29-may-2025-last-month-marked-the-end-activity-7345453698635993090-KOJO"
+      ],
+      "notes": "Same-name contractor profile attended PETRONAS Sarawak Asset training but does not establish employee identity; do not infer operator I&C role."
+    },
+    {
+      "email": "abdaziz.zakaria@petronas.com.my",
+      "name": "Abd Aziz Zakaria",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-aziz-zakaria-69778364",
+        "https://www.linkedin.com/posts/abdul-aziz-zakaria-69778364_on-29-may-2025-last-month-marked-the-end-activity-7345453698635993090-KOJO"
+      ],
+      "notes": "Shared unresolved candidate search; no independent identity confirmation.",
+      "shared_research_with": "abdaziz.zakaria@petronas.com"
+    },
+    {
+      "email": "abdfahim.fauzi@petronas.com",
+      "name": "Abd Fahim Fauzi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and shortened name in public PETRONAS professional searches did not yield a matching appointment."
+    },
+    {
+      "email": "abdhakim.mazeli@petronas.com",
+      "name": "Abd Hakim Mazeli",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.sarawaktribune.com/petronas-volunteers-spread-festive-joy-nationwide/",
+        "https://my.linkedin.com/in/abdul-hakim-mazeli-b8026014a",
+        "https://icep.com.my/apgce/conference/programme"
+      ],
+      "notes": "Public professional profile and independent article explicitly identify reservoir engineering.",
+      "evidence": {
+        "verified_role": "Reservoir Engineer",
+        "verified_discipline": "Reservoir engineering and CCUS",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.sarawaktribune.com/petronas-volunteers-spread-festive-joy-nationwide/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical news and undated self-described role; current appointment not reconfirmed",
+        "evidence_summary": "The article identifies Mazeli as a reservoir engineer participating in PETRONAS volunteer activities; his public profile describes reservoir and CCUS expertise at PETRONAS Research.",
+        "identity_match_basis": "Distinctive full name, employer and specialty agree across sources."
+      }
+    },
+    {
+      "email": "abdhakim.muhamad@petronas.com.my",
+      "name": "Abd Hakim Muhamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/abdul-hakim-muhamad/239688609",
+        "https://theorg.com/org/petronas/org-chart/faiz-sulaiman"
+      ],
+      "notes": "Independent third-party role listings agree; not employer-confirmed.",
+      "evidence": {
+        "verified_role": "Executive (Commercial Finance), Downstream Corporate Office",
+        "verified_discipline": "Commercial finance",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/abdul-hakim-muhamad/239688609",
+        "verified_role_source_date": "2026-08-18",
+        "role_verification_status": "Third-party profile last updated August 2026; current employment not independently employer-confirmed",
+        "evidence_summary": "Listing identifies commercial finance appointment and earlier PETRONAS trading finance/governance roles; The Org also lists the same executive.",
+        "identity_match_basis": "Matching expanded name, PETRONAS and trading finance history corroborate the queued finance context."
+      }
+    },
+    {
+      "email": "hakim_shafran@petronas.com.my",
+      "name": "Abd Hakim Shafran B Abd Aziz",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened names with PETRONAS engineering yielded no usable matching appointment."
+    },
+    {
+      "email": "abdhanif.abdaziz@petronas.com",
+      "name": "Abd Hanif Abd Aziz",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://engine.iium.edu.my/mme/?page_id=1062",
+        "https://my.linkedin.com/in/abdul-hanif-abd-aziz-08a72630",
+        "https://www.signalhire.com/profiles/abdul-hanif-abd-aziz/211136235"
+      ],
+      "notes": "University advisory panel gives specific historical specialty; more recent third-party project manager title is less specific.",
+      "evidence": {
+        "verified_role": "Material, Corrosion and Inspection Specialist, PETRONAS Carigali",
+        "verified_discipline": "Materials, corrosion and inspection",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://engine.iium.edu.my/mme/?page_id=1062",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical university advisory panel appointment 2021–2022; current role not reconfirmed",
+        "evidence_summary": "IIUM's industry panel lists Abdul Hanif Abd Aziz with this specialty and PETRONAS Carigali affiliation; a later public profile shows PETRONAS Research.",
+        "identity_match_basis": "Full name and PETRONAS career context align; third-party history also lists inspection engineering."
+      }
+    },
+    {
+      "email": "abdkhalid.jaafar@petronas.com.my",
+      "name": "Abd Khalid Jaafar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name plus GTS engineering context yielded no usable matching appointment."
+    }
+  ]
+}
