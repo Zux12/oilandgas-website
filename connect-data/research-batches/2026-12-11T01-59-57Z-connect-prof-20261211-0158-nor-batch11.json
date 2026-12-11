@@ -1,0 +1,517 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-prof-20261211-0158-nor-batch11",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T01:59:57Z",
+  "records": [
+    {
+      "email": "ng.chunkit@petronas.com.my",
+      "name": "Ng Chun Kit",
+      "company": "MRCSB",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ng-chun-kit-7a190419b"
+      ],
+      "notes": "Name matches unrelated property profile; no refinery employer link established."
+    },
+    {
+      "email": "nisa.mohamad@petronas.com.my",
+      "name": "Nisa Mohamad",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Nisa/Mohd/my-0-Malaysia"
+      ],
+      "notes": "Full name and shortened form with refinery context found no attributable job title."
+    },
+    {
+      "email": "nooraine.tukachil@petronas.com.my",
+      "name": "Noor Aine Tukachil",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and shortened form with refinery and engineering terms yielded no relevant role."
+    },
+    {
+      "email": "noorfaizal.mohmad@petronas.com.my",
+      "name": "Noor Faizal Mohmad",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/noor-faizal"
+      ],
+      "notes": "Exact name and PETRONAS Sungai Udang match; public experience entries omit job titles. Academic and project activities do not establish an appointment."
+    },
+    {
+      "email": "noorfarahafiqah.paai@petronas.com.my",
+      "name": "Noor Farah Afiqah Paais",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and refinery terms yielded no attributable role."
+    },
+    {
+      "email": "noorhazleen.hussin@petronas.com.my",
+      "name": "Noor Hazleen Hussin",
+      "company": "PPMSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/noor-hazleen-hussin/219204422",
+        "https://my.linkedin.com/pub/dir/Noor/Hussin/my-0-Malaysia"
+      ],
+      "notes": "Third-party title and employer corroborated by public professional directory; no process instrumentation specialty established.",
+      "evidence": {
+        "verified_role": "SAP Specialist",
+        "verified_discipline": "SAP / maintenance management systems",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://www.signalhire.com/profiles/noor-hazleen-hussin/219204422",
+        "verified_role_source_date": "2026-11-02",
+        "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+        "evidence_summary": "Listing identifies SAP Specialist at PETRONAS Penapisan (Melaka), with CMMS and materials experience.",
+        "identity_match_basis": "Exact full name, PPMSB employer and Masjid Tanah location agree with LinkedIn directory."
+      }
+    },
+    {
+      "email": "nooraini_myusof@petronas.com.my",
+      "name": "Nooraini Bt M Yusof",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.scribd.com/document/352055679/List-of-Delegates-HRDF-Conference-Exhibition-2015"
+      ],
+      "notes": "Conference delegate listing matches expanded name and PPMSB but supplies no job title."
+    },
+    {
+      "email": "nooratikah_saari@petronas.com",
+      "name": "Nooratikah Bt Saari-Awang",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+        "https://utpedia.utp.edu.my/id/eprint/1303/"
+      ],
+      "notes": "Self-announced reliability title; no direct instrumentation role established.",
+      "evidence": {
+        "verified_role": "Staff Reliability",
+        "verified_discipline": "Reliability engineering",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported prior appointment; current role not reconfirmed",
+        "evidence_summary": "Public profile includes her own announcement of the Staff Reliability appointment at PETRONAS.",
+        "identity_match_basis": "Distinctive full name, PETRONAS Melaka employment and UTP mechanical engineering research corroborate identity across corporate aliases."
+      }
+    },
+    {
+      "email": "nooratikah_saari@petronas.com.my",
+      "name": "Nooratikah Bt Saari-Awang",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+        "https://utpedia.utp.edu.my/id/eprint/1303/"
+      ],
+      "notes": "Same independently corroborated full-name and employer context as primary alias; evidence reused.",
+      "evidence": {
+        "verified_role": "Staff Reliability",
+        "verified_discipline": "Reliability engineering",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://my.linkedin.com/in/nooratikah-saari-awang-2144a6264",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported prior appointment; current role not reconfirmed",
+        "evidence_summary": "Public profile includes her own announcement of the Staff Reliability appointment at PETRONAS.",
+        "identity_match_basis": "Distinctive full name, PETRONAS Melaka employment and UTP mechanical engineering research corroborate identity across corporate aliases."
+      }
+    },
+    {
+      "email": "noorfadzli.noorhaidi@petronas.com.my",
+      "name": "Noorfadzli Noorhaidi",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+        "https://sg.linkedin.com/company/malaysian-refining-company"
+      ],
+      "notes": "Public employer page corroborates identity; job title is from third-party listing.",
+      "evidence": {
+        "verified_role": "HSSE Executive (Safety)",
+        "verified_discipline": "Occupational safety / HSSE",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+        "evidence_summary": "MRCSB listing identifies the individual as HSSE Executive (Safety).",
+        "identity_match_basis": "Exact full name appears on MRCSB public LinkedIn employer page and in the third-party employer list."
+      }
+    },
+    {
+      "email": "noorfazeera.mali@petronas.com.my",
+      "name": "Noorfazeera M Ali",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded name with PETRONAS and PPMSB yielded no attributable role."
+    },
+    {
+      "email": "noorulhuda@petronas.com",
+      "name": "Noorulhuda Bt Ismail",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/noorulhuda-ismail-4a2050130",
+        "https://baytechgroup.com.my/our-testimonial/",
+        "https://theorg.com/org/petronas/teams/engineering-department"
+      ],
+      "notes": "Broad third-party title retained; supplier evidence does not justify a specific specialty.",
+      "evidence": {
+        "verified_role": "Engineer",
+        "verified_discipline": "Engineering; specific appointment specialty not confirmed",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://theorg.com/org/petronas/teams/engineering-department",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+        "evidence_summary": "The unverified PETRONAS engineering team listing names her as Engineer; a supplier testimonial associates the full name with refinery turbine service work but does not state a specialty title.",
+        "identity_match_basis": "Shortened name and PETRONAS Melaka profile agree with supplier's full-name PPMSB reference; corporate aliases share the same documented identity and role context."
+      }
+    },
+    {
+      "email": "noorulhuda@petronas.com.my",
+      "name": "Noorulhuda Bt Ismail",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/noorulhuda-ismail-4a2050130",
+        "https://baytechgroup.com.my/our-testimonial/",
+        "https://theorg.com/org/petronas/teams/engineering-department"
+      ],
+      "notes": "Corroborated corporate alias; reused checked role evidence without another search.",
+      "evidence": {
+        "verified_role": "Engineer",
+        "verified_discipline": "Engineering; specific appointment specialty not confirmed",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://theorg.com/org/petronas/teams/engineering-department",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+        "evidence_summary": "The unverified PETRONAS engineering team listing names her as Engineer; a supplier testimonial associates the full name with refinery turbine service work but does not state a specialty title.",
+        "identity_match_basis": "Shortened name and PETRONAS Melaka profile agree with supplier's full-name PPMSB reference; corporate aliases share the same documented identity and role context."
+      }
+    },
+    {
+      "email": "norazah@petronas.com.my",
+      "name": "Nor Azah Ab Rahim",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nor-azah-bt-ab-rahim-41b992164"
+      ],
+      "notes": "Exact name and MRCSB engineering department shown, but public profile does not disclose an appointment title."
+    },
+    {
+      "email": "norazali.mamat@petronas.com.my",
+      "name": "Nor Azali B Mamat",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Nor/Mamat/my-0-Malaysia"
+      ],
+      "notes": "No attributable PPMSB title; similarly named individuals not accepted."
+    },
+    {
+      "email": "nordyanna@petronas.com.my",
+      "name": "Nor Dyanna Syarina Bt A M M Nordin",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/nor-dyanna-syarina-mohd-noordin-email/285974772",
+        "https://my.linkedin.com/in/nor-dyanna-syarina-a-m-mohd-noordin-383383382",
+        "https://www.linkedin.com/pub/dir/Syarina/Mohd"
+      ],
+      "notes": "Third-party role corroborated by name variants, shared educational institution and PETRONAS Melaka/MRCSB directory context.",
+      "evidence": {
+        "verified_role": "Executive Secretary",
+        "verified_discipline": "Executive administration",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/nor-dyanna-syarina-mohd-noordin-email/285974772",
+        "verified_role_source_date": "2026-12-04",
+        "role_verification_status": "Third-party professional listing; current appointment not independently confirmed",
+        "evidence_summary": "Listing gives Executive Secretary at PETRONAS; public professional profile and directory corroborate employer context.",
+        "identity_match_basis": "Distinctive full name and variant Noordin, PETRONAS/MRCSB employer, Melaka and identical secretarial college."
+      }
+    },
+    {
+      "email": "noraini.sama@petronas.com.my",
+      "name": "Noraini Saman",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name with PETRONAS and Melaka refinery returned no attributable role."
+    },
+    {
+      "email": "norainiregaw@petronas.com.my",
+      "name": "Noraini Teho Regaw",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No reliable public professional role; incidental historical correspondence not used."
+    },
+    {
+      "email": "norakmal_kasim@petronas.com.my",
+      "name": "Norakmal B Kasim",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and PPMSB refinery search produced no attributable professional role."
+    },
+    {
+      "email": "noransuandi_ngadi@petronas.com",
+      "name": "Noran Suandi Ngadi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and MRCSB yielded no attributable role."
+    },
+    {
+      "email": "noransuandi_ngadi@petronas.com.my",
+      "name": "Noran Suandi Ngadi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Unresolved queued alias; same search as primary record, identity not independently established.",
+      "shared_research_with": "noransuandi_ngadi@petronas.com"
+    },
+    {
+      "email": "norashikin_samah@petronas.com.my",
+      "name": "Norashikin Bt Ab Samah",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and shortened form with PETRONAS and MRCSB yielded no role."
+    },
+    {
+      "email": "norazy@petronas.com.my",
+      "name": "Norazlinda Bt Yusop",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with refinery context yielded no role."
+    },
+    {
+      "email": "norazmanshah.nordin@petronas.com.my",
+      "name": "Norazman Shah Nordin",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/norazman-shah-nordin-81317447",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees"
+      ],
+      "notes": "MRCSB identity confirmed; profile shows safety credentials but employment titles omitted. Third-party label HSEDT is not an explicit appointment title."
+    },
+    {
+      "email": "norfaraain.hamzah@petronas.com.my",
+      "name": "Norfaraain Bt Hamzah",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No public professional role attributable to name and employer."
+    },
+    {
+      "email": "norfarahamirah.paai@petronas.com",
+      "name": "Norfarah Amirah Paais",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "No attributable refinery title. Similar family names not merged."
+    },
+    {
+      "email": "norhariti@petronas.com",
+      "name": "Norhariti Bt Hassan",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.scribd.com/document/531465783/Corrosion-of-Reactor-Effluent-Air-Coolers-20180315"
+      ],
+      "notes": "MRCSB coauthor identified in corrosion presentation, but authorship and topic do not establish job title."
+    },
+    {
+      "email": "norhariti@petronas.com.my",
+      "name": "Norhariti Bt Hassan",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.scribd.com/document/531465783/Corrosion-of-Reactor-Effluent-Air-Coolers-20180315"
+      ],
+      "notes": "Unresolved queued alias; no additional queries or independent title evidence.",
+      "shared_research_with": "norhariti@petronas.com"
+    },
+    {
+      "email": "norhidayah_asobri@petronas.com.my",
+      "name": "Norhidayah Bt Ahmad Sobri",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Academic results do not establish a refinery appointment; no professional role found."
+    },
+    {
+      "email": "norizan_rabi@petronas.com.my",
+      "name": "Norizan Bt Rabi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name with refinery context yielded no role."
+    },
+    {
+      "email": "norlidah_kamilan@petronas.com.my",
+      "name": "Norlidah Bt Kamilan",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name with PETRONAS and MRCSB yielded no attributable role."
+    },
+    {
+      "email": "norlizayani@petronas.com",
+      "name": "Norlizayani Bt M Akhir",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+        "https://convocation.utm.my/wp-content/uploads/sites/471/2022/11/buku-konvokesyen-MK66-2022.pdf#page=40",
+        "https://my.linkedin.com/in/colin-choong-23175727"
+      ],
+      "notes": "Original institutional PDF indexed text corroborated by accessible flipbook; direct PDF and screenshot unavailable. Historical role only.",
+      "evidence": {
+        "verified_role": "Process Engineer",
+        "verified_discipline": "Process engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+        "verified_role_source_date": "2022-11",
+        "role_verification_status": "Historical institutional programme evidence via accessible flipbook; current appointment not reconfirmed",
+        "evidence_summary": "UTM 66th convocation programme lists her as Process Engineer at MRCSB; later UTP department announcement reproduced in a public profile confirms refinery affiliation but not current title.",
+        "identity_match_basis": "Expanded distinctive name, MRCSB and process engineering context in the institutional programme and later UTP announcement."
+      }
+    },
+    {
+      "email": "norlizayani@petronas.com.my",
+      "name": "Norlizayani Bt M Akhir",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+        "https://convocation.utm.my/wp-content/uploads/sites/471/2022/11/buku-konvokesyen-MK66-2022.pdf#page=40",
+        "https://my.linkedin.com/in/colin-choong-23175727"
+      ],
+      "notes": "Corroborated name and MRCSB role context for second corporate alias; no duplicate searches.",
+      "evidence": {
+        "verified_role": "Process Engineer",
+        "verified_discipline": "Process engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://fliphtml5.com/mxayj/xppv/buku-konvokesyen-MK66-2022/40/",
+        "verified_role_source_date": "2022-11",
+        "role_verification_status": "Historical institutional programme evidence via accessible flipbook; current appointment not reconfirmed",
+        "evidence_summary": "UTM 66th convocation programme lists her as Process Engineer at MRCSB; later UTP department announcement reproduced in a public profile confirms refinery affiliation but not current title.",
+        "identity_match_basis": "Expanded distinctive name, MRCSB and process engineering context in the institutional programme and later UTP announcement."
+      }
+    },
+    {
+      "email": "normaidah.mhashim@petronas.com.my",
+      "name": "Normaidah M Hashim",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded name with MRCSB yielded no attributable role."
+    },
+    {
+      "email": "nornisdalina.nawawi@petronas.com",
+      "name": "Nornis Dalina Nawawi",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nornisdalina"
+      ],
+      "notes": "PETRONAS Sungai Udang affiliation and self-reported calibration training established, but job titles absent; training alone cannot establish I&C appointment."
+    },
+    {
+      "email": "norulazmi.aziz@petronas.com.my",
+      "name": "Norulazmi B A Aziz",
+      "company": "PPMSB",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://polimelaka.mypolycc.edu.my/index.php/arkib-berita-2020-baru/946-program-menjulang-tvet-merintis-masa-depan-buka-cakrawala-baharu-pelajar-jke"
+      ],
+      "notes": "Institutional news identifies PPMSB speaker on power electronics and sustainable energy, without formal job title."
+    },
+    {
+      "email": "nuraisyah.marzuki@petronas.com.my",
+      "name": "Nur' Aisyah Marzuki",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer variants yielded no attributable professional role."
+    },
+    {
+      "email": "nuramaliaathira.ahm@petronas.com.my",
+      "name": "Nur Amalia Athira Ahmad Kamal",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name search and MRCSB variant did not yield an attributable job title."
+    },
+    {
+      "email": "nuramaliaathira.ahma@petronas.com.my",
+      "name": "Nur Amalia Athira Ahmad Kamal",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "Separate expanded binti name search with Sungai Udang and PETRONAS did not yield role; different mailbox and directory context not merged."
+    },
+    {
+      "email": "nuramirah.mshahar@petronas.com.my",
+      "name": "Nur Amirah M Shahar",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ejournal.unikl.edu.my/index.php/mjit/article/view/511"
+      ],
+      "notes": "Namesake paper lists academic affiliation only; no MRCSB employment or job title confirmed."
+    }
+  ]
+}
