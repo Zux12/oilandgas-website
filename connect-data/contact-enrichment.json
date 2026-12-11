@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T14:00:15Z",
+  "updated_at": "2026-12-11T15:00:41Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -538,7 +538,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abg Razali M Munir - Ir.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abangrazali.mohamad@petronas.com.my": {
       "historical_department": "SKA/Upstream",
@@ -546,7 +549,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abg Razali M Munir - Ir.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abangyusuf_abangputeh@petronas.com.my": {
       "historical_department": "SVP LNGA / GAS",
@@ -617,7 +623,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdel Aziz Hussein Izzeldin - Ts.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "TP Staff Engineer Instrumentation and Control",
+      "verified_discipline": "Instrumentation and control",
+      "classification": "Core I&C",
+      "role_verification_status": "Conference organizer's undated listing for 2027 event; appointment not independently current-confirmed",
+      "evidence_summary": "Speaker roster explicitly identifies the engineer and employer; committee roster independently repeats staff engineer I&C within same organizer.",
+      "identity_match_basis": "Exact distinctive full name and PETRONAS; matching technical specialty and prior alias source context.",
+      "verified_role_source": "https://meicaexpo.com/speakers",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdel aziz hussein izzeldin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdelaziz_izzeldin@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -799,7 +823,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdillah Nasib",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "System Engineer, PFLNG2 DCS project",
+      "verified_discipline": "DCS software development and commissioning",
+      "classification": "Core I&C",
+      "role_verification_status": "Self-reported historical project role, project entry dated June 2015; current appointment unverified",
+      "evidence_summary": "Public profile describes system engineering on PFLNG2 hull-side Yokogawa DCS software and other DCS projects.",
+      "identity_match_basis": "Exact name and PETRONAS Floating LNG 2 employer context match the queued PFLNG affiliation; both selected corporate-domain records have identical name and project context.",
+      "verified_role_source": "https://my.linkedin.com/in/abdillah-nasib-308a9a76",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdillah nasib|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdillah.nasib@petronas.com.my": {
       "historical_department": "PFLNG/GAS",
@@ -807,7 +849,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdillah Nasib",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "System Engineer, PFLNG2 DCS project",
+      "verified_discipline": "DCS software development and commissioning",
+      "classification": "Core I&C",
+      "role_verification_status": "Self-reported historical project role, project entry dated June 2015; current appointment unverified",
+      "evidence_summary": "Public profile describes system engineering on PFLNG2 hull-side Yokogawa DCS software and other DCS projects.",
+      "identity_match_basis": "Exact name and PETRONAS Floating LNG 2 employer context match the queued PFLNG affiliation; both selected corporate-domain records have identical name and project context.",
+      "verified_role_source": "https://my.linkedin.com/in/abdillah-nasib-308a9a76",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdillah nasib|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdkhalid.jaafar@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -837,7 +897,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Latif M Tobi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdmalik.kalong@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -845,7 +908,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Malik Kalong",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdmtasnim.abdhamid@petronas.com.my": {
       "historical_department": "EXT/DIGITAL",
@@ -864,7 +930,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Muhaimin Majdan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdmuiz.mnoor@petronas.com": {
       "historical_department": "CCA/MRCSB",
@@ -873,7 +942,10 @@
       "name": "Abd Muiz M Noor",
       "company": "PETRONAS",
       "verification_status": "historical_unverified",
-      "last_researched_at": "2026-12-08"
+      "last_researched_at": "2026-12-08",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdmutalib.ahmad@petronas.com.my": {
       "historical_department": "PPC/PRPC",
@@ -907,7 +979,10 @@
       "historical_organisation": "PETRONAS",
       "name": "abdrahman malia",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdrasyid.abdrahim@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -967,7 +1042,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Razak Hamin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdrazak.redzua@petronas.com": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -975,7 +1053,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Razak Redzuan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdrazak.redzua@petronas.com.my": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -983,7 +1064,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Razak Redzuan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdrazak_jais@petronas.com": {
       "historical_department": "GTR/PGB",
@@ -1013,7 +1097,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abd Samad Redzuan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abduh.yahya@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -1021,7 +1108,10 @@
       "historical_organisation": "PETRONAS",
       "name": "abduh.yahya",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdulb@petronas.com": {
       "historical_department": "DE-PM/DIGITAL",
@@ -1029,7 +1119,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah B Hj Bujang",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdulhadi@petronas.com": {
       "historical_department": "S&C/Upstream",
@@ -1037,7 +1130,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdul Hadi B Zainee",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Country Head, PETRONAS Oman",
+      "verified_discipline": "Country management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical conference organizer announcement; present employment not reconfirmed",
+      "evidence_summary": "OPES executive committee announcement identifies him as PETRONAS Oman country head.",
+      "identity_match_basis": "Full name variant and employer match; D&B identifies Abdul Hadi Bin Zainee as key principal of PC Oman Ventures.",
+      "verified_role_source": "https://www.linkedin.com/posts/opes-oman_experience-energy-opes-activity-7234869925650067456-_1NE",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdul hadi zainee|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdulhakim.kamarulba@petronas.com": {
       "historical_department": "DX-STRAT/DIGITAL",
@@ -1045,7 +1156,10 @@
       "historical_organisation": "PETRONAS",
       "name": "'Abdul Hakim Kamarul Bahrin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullah.azahari@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -1053,7 +1167,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah B Azahari",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullah.azahari@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -1061,7 +1178,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah B Azahari",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullah.azmi@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -1069,7 +1189,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Azmi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Commissioning Engineer",
+      "verified_discipline": "Systems commissioning; specific engineering discipline unspecified",
+      "classification": "Needs role verification",
+      "role_verification_status": "Undated self-reported role; current appointment not independently confirmed",
+      "evidence_summary": "Public profile self-description identifies commissioning work and describes gas terminal and upstream project involvement.",
+      "identity_match_basis": "Exact name, PETRONAS employer and project delivery context.",
+      "verified_role_source": "https://my.linkedin.com/in/abdullah-azmi-9a882041",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdullah azmi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdullah_rm@petronas.com": {
       "historical_department": "OPERATIONS/PRPC",
@@ -1077,7 +1215,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah B A Rahman A",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullah_su@petronas.com.my": {
       "historical_department": "PROD/PPMSB",
@@ -1105,7 +1246,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Azmil B Mahadzir",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullahsani.hillalu@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -1113,7 +1257,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Sani Hillaluddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abdullahside@petronas.com": {
       "historical_department": "CEO/PCFSSB",
@@ -1121,7 +1268,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah B Side",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Director, PETRONAS Chemicals Fertiliser Sabah Sdn Bhd",
+      "verified_discipline": "Corporate governance and management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated corporate directors listing for FY2025 through report date; current status not reconfirmed",
+      "evidence_summary": "Official PCG list identifies Abdullah bin Side as a director of the fertilizer subsidiary.",
+      "identity_match_basis": "Exact expanded name and specific PCFS subsidiary context.",
+      "verified_role_source": "https://www.petronas.com/assets/pcg/sites/default/files/uploads/content/2026/PCG%20Group%20List%20of%20Directors%20as%20at%20230226.pdf#page=2",
+      "verified_role_source_date": "2026-02-23",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdullah side|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abdulms@petronas.com": {
       "historical_department": "HRM/PETH",
@@ -1211,7 +1376,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abigail Harriet Goodman - Dr",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abshar_nor@petronas.com": {
       "historical_department": "COE/Upstream",
@@ -1235,7 +1403,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abubakr Elamin Abdalla",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abudzar_rashid@petronas.com": {
       "historical_department": "DX-PORTFOLIO/DIGITAL",
@@ -1243,7 +1414,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abudzar B M Rashid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Workstream Lead - Digital Solutions",
+      "verified_discipline": "Digital solutions",
+      "classification": "I&C-Related",
+      "role_verification_status": "Undated third-party organization listing; current employment not independently verified",
+      "evidence_summary": "PETRONAS workstream management listing identifies the person and digital solutions title.",
+      "identity_match_basis": "Distinctive name with Md expansion and PETRONAS digital context.",
+      "verified_role_source": "https://theorg.com/org/petronas/teams/workstream-management",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abudzar m rashid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abuhassan_daud@petronas.com": {
       "historical_department": "IVA/Upstream",
@@ -1251,7 +1440,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Hassan B Daud",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abuhassan_daud@petronas.com.my": {
       "historical_department": "IVA/Upstream",
@@ -1259,7 +1451,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Hassan B Daud",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abuhassan_sapong@petronas.com": {
       "historical_department": "MLNG/GAS",
@@ -1267,7 +1462,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Hassan B Sapong",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abulkassim@petronas.com": {
       "historical_department": "HSE/Upstream",
@@ -1275,7 +1473,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abul Kassim B Hj A Kader",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "abushahmah@petronas.com": {
       "historical_department": "FINANCE/PD&T",
@@ -1283,7 +1484,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Shahmah B Jamaluddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Finance Manager",
+      "verified_discipline": "Finance",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party professional listing; current employment not independently confirmed",
+      "evidence_summary": "The PETRONAS finance grouping explicitly lists Abu Shahmah Jamaluddin as finance manager.",
+      "identity_match_basis": "Distinctive full name without bin and matching employer/finance context.",
+      "verified_role_source": "https://aeroleads.com/c/petronas/management",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abu shahmah jamaluddin|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "abusoffian.ahmadi@petronas.com.my": {
       "historical_department": "ENG/PPMSB",
@@ -1303,7 +1522,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Sufian B Yusoff",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Project Manager, SAP EWM pilot, MRCSB (2015)",
+      "verified_discipline": "Supply chain and warehouse management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Self-reported historical project role; current appointment not confirmed",
+      "evidence_summary": "Profile explicitly describes project manager responsibility for MRCSB warehouse SAP EWM pilot and supply chain work.",
+      "identity_match_basis": "Exact name and PETRONAS employer; MRCSB and Pengerang project context.",
+      "verified_role_source": "https://my.linkedin.com/in/abusufiany",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abu sufian yusoff|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "achmadbakhtiar.myun@petronas.com.my": {
       "historical_department": "CCA/MRCSB",
@@ -2033,7 +2270,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Afiq A Malik",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Executive, Business Planning (Technology)",
+      "verified_discipline": "Technology portfolio and business planning",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated self-reported career profile; role stated from 2014, current employment not reconfirmed",
+      "evidence_summary": "Profile describes technology project reporting and planning under PETRONAS PD&T.",
+      "identity_match_basis": "Distinctive name with expanded Abd initial and PETRONAS PD&T context.",
+      "verified_role_source": "https://people.bayt.com/abdullah-afiq-abd-malik-40327382/",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T14:57:18Z",
+      "person_key": "abdullah afiq a malik|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "scheduled-20261211T145718Z-petronas-40",
+      "first_supported_at": "2026-12-11T14:57:18Z",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-11T14:57:18Z"
     },
     "afiq.suhot@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -4809,7 +5064,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Al-Mubarak B Md Jalil",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "almubarak@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -4817,7 +5075,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Al-Mubarak B Md Jalil",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "alphonsus@petronas.com": {
       "historical_department": "MAINT/PC Methanol",
@@ -10629,7 +10890,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Bakar B Osman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "bakaro@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -17317,7 +17581,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abdullah Fitri B Adnan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "fitri_adnan@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -60315,7 +60582,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Abu Zharr B Abu Hurairah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-11T14:57:18Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-18T14:57:18Z"
     },
     "zhihow.ee@petronas.com": {
       "historical_department": "GTS/PD&T",
