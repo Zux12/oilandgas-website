@@ -1,0 +1,535 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261211T145718Z-petronas-40",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-11T14:57:18Z",
+  "records": [
+    {
+      "email": "abdlatif.mtobi@petronas.com.my",
+      "name": "Abd Latif M Tobi",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dr-abd-latif-mohd-tobi-39323636",
+        "https://mest.ums.ac.id/content/10th-mechanical-engineering-science-and-technology-international-conference-mest2026?page=1"
+      ],
+      "notes": "Matching digital transformation responsibilities and affiliation, but exact PETRONAS appointment not displayed."
+    },
+    {
+      "email": "abdmalik.kalong@petronas.com.my",
+      "name": "Abd Malik Kalong",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/malikkalong"
+      ],
+      "notes": "Same name in banking; PETRONAS connection not established."
+    },
+    {
+      "email": "abdmuhaimin.majda@petronas.com",
+      "name": "Abd Muhaimin Majdan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact and expanded name searches with employer and engineering terms did not establish a role."
+    },
+    {
+      "email": "abdmuiz.mnoor@petronas.com",
+      "name": "Abd Muiz M Noor",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Refinery and expanded Malaysian name searches did not yield attributable role evidence."
+    },
+    {
+      "email": "abdrazak.hamin@petronas.com",
+      "name": "Abd Razak Hamin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Employer and engineering searches did not establish a professional appointment."
+    },
+    {
+      "email": "abdrazak.redzua@petronas.com",
+      "name": "Abd Razak Redzuan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-razak-bin-redzuan-4a2b7680"
+      ],
+      "notes": "Matching name and PETRONAS Pengerang affiliation, but employment title hidden and profile introduction inconsistent; alias identity remains unresolved."
+    },
+    {
+      "email": "abdrazak.redzua@petronas.com.my",
+      "name": "Abd Razak Redzuan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdul-razak-bin-redzuan-4a2b7680"
+      ],
+      "notes": "Shared unresolved research for corresponding corporate-domain record.",
+      "shared_research_with": "abdrazak.redzua@petronas.com"
+    },
+    {
+      "email": "abdsamad.redzuan@petronas.com.my",
+      "name": "Abd Samad Redzuan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches did not establish an appointment."
+    },
+    {
+      "email": "abdelaziz_izzeldin@petronas.com",
+      "name": "Abdel Aziz Hussein Izzeldin - Ts.",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://meicaexpo.com/speakers",
+        "https://meicaexpo.com/conference-committee"
+      ],
+      "notes": "Queued speaker source and conference committee corroborate the distinctive name, employer and specialty; only the selected record is submitted.",
+      "evidence": {
+        "verified_role": "TP Staff Engineer Instrumentation and Control",
+        "verified_discipline": "Instrumentation and control",
+        "classification": "Core I&C",
+        "verified_role_source": "https://meicaexpo.com/speakers",
+        "verified_role_source_date": "",
+        "role_verification_status": "Conference organizer's undated listing for 2027 event; appointment not independently current-confirmed",
+        "evidence_summary": "Speaker roster explicitly identifies the engineer and employer; committee roster independently repeats staff engineer I&C within same organizer.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS; matching technical specialty and prior alias source context."
+      }
+    },
+    {
+      "email": "abdillah.nasib@petronas.com",
+      "name": "Abdillah Nasib",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdillah-nasib-308a9a76"
+      ],
+      "notes": "Historical project role, not a claimed current PETRONAS job title.",
+      "evidence": {
+        "verified_role": "System Engineer, PFLNG2 DCS project",
+        "verified_discipline": "DCS software development and commissioning",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.linkedin.com/in/abdillah-nasib-308a9a76",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported historical project role, project entry dated June 2015; current appointment unverified",
+        "evidence_summary": "Public profile describes system engineering on PFLNG2 hull-side Yokogawa DCS software and other DCS projects.",
+        "identity_match_basis": "Exact name and PETRONAS Floating LNG 2 employer context match the queued PFLNG affiliation; both selected corporate-domain records have identical name and project context."
+      }
+    },
+    {
+      "email": "abdillah.nasib@petronas.com.my",
+      "name": "Abdillah Nasib",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdillah-nasib-308a9a76"
+      ],
+      "notes": "Same distinctive name, employer and PFLNG project; reuse inspected evidence without counting queries twice.",
+      "evidence": {
+        "verified_role": "System Engineer, PFLNG2 DCS project",
+        "verified_discipline": "DCS software development and commissioning",
+        "classification": "Core I&C",
+        "verified_role_source": "https://my.linkedin.com/in/abdillah-nasib-308a9a76",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported historical project role, project entry dated June 2015; current appointment unverified",
+        "evidence_summary": "Public profile describes system engineering on PFLNG2 hull-side Yokogawa DCS software and other DCS projects.",
+        "identity_match_basis": "Exact name and PETRONAS Floating LNG 2 employer context match the queued PFLNG affiliation; both selected corporate-domain records have identical name and project context."
+      }
+    },
+    {
+      "email": "abdrahman.malia@petronas.com.my",
+      "name": "abdrahman malia",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Joined and spaced name variants with employer and engineering terms yielded no supported role."
+    },
+    {
+      "email": "abduh.yahya@petronas.com.my",
+      "name": "abduh.yahya",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Abduh/%2B"
+      ],
+      "notes": "Name match associated with another employer; PETRONAS identity and title not established."
+    },
+    {
+      "email": "abdulhadi@petronas.com",
+      "name": "Abdul Hadi B Zainee",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/opes-oman_experience-energy-opes-activity-7234869925650067456-_1NE",
+        "https://www.dnb.com/business-directory/company-profiles/pc-oman-ventures-ltd.c1286033fcca996206cf6b94b150aec6"
+      ],
+      "notes": "Conference organizer gives country leadership title; corporate listing confirms expanded full name.",
+      "evidence": {
+        "verified_role": "Country Head, PETRONAS Oman",
+        "verified_discipline": "Country management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.linkedin.com/posts/opes-oman_experience-energy-opes-activity-7234869925650067456-_1NE",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical conference organizer announcement; present employment not reconfirmed",
+        "evidence_summary": "OPES executive committee announcement identifies him as PETRONAS Oman country head.",
+        "identity_match_basis": "Full name variant and employer match; D&B identifies Abdul Hadi Bin Zainee as key principal of PC Oman Ventures."
+      }
+    },
+    {
+      "email": "abdulhakim.kamarulba@petronas.com",
+      "name": "'Abdul Hakim Kamarul Bahrin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Exact and segmented name with digital and strategy context did not yield a supported role."
+    },
+    {
+      "email": "abdullah_rm@petronas.com",
+      "name": "Abdullah B A Rahman A",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdullah-abdul-rahman-7975b323",
+        "https://id.linkedin.com/in/abdullah-abdul-rahman-002453191"
+      ],
+      "notes": "Multiple similar names; trailing initial and PRPC identity not adequately corroborated."
+    },
+    {
+      "email": "afiq.malik@petronas.com",
+      "name": "Abdullah Afiq A Malik",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://people.bayt.com/abdullah-afiq-abd-malik-40327382/"
+      ],
+      "notes": "Self-described professional history with dates and PD&T context.",
+      "evidence": {
+        "verified_role": "Executive, Business Planning (Technology)",
+        "verified_discipline": "Technology portfolio and business planning",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://people.bayt.com/abdullah-afiq-abd-malik-40327382/",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported career profile; role stated from 2014, current employment not reconfirmed",
+        "evidence_summary": "Profile describes technology project reporting and planning under PETRONAS PD&T.",
+        "identity_match_basis": "Distinctive name with expanded Abd initial and PETRONAS PD&T context."
+      }
+    },
+    {
+      "email": "abdullah.azahari@petronas.com",
+      "name": "Abdullah B Azahari",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.researchgate.net/institution/PETRONAS/members/10"
+      ],
+      "notes": "Research affiliation and process engineering discipline appear, but no job appointment is stated."
+    },
+    {
+      "email": "abdullah.azahari@petronas.com.my",
+      "name": "Abdullah B Azahari",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.researchgate.net/institution/PETRONAS/members/10"
+      ],
+      "notes": "Shared unresolved corporate alias check; no extra queries.",
+      "shared_research_with": "abdullah.azahari@petronas.com"
+    },
+    {
+      "email": "abdullahazmil@petronas.com",
+      "name": "Abdullah Azmil B Mahadzir",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://patents.google.com/patent/AU2005203081A1/zh"
+      ],
+      "notes": "PETRONAS-assigned patent names the person as inventor; it does not establish employment title."
+    },
+    {
+      "email": "abdullah.azmi@petronas.com",
+      "name": "Abdullah Azmi",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abdullah-azmi-9a882041"
+      ],
+      "notes": "Profile explicitly describes commissioning engineer role; exact technical specialty not established.",
+      "evidence": {
+        "verified_role": "Commissioning Engineer",
+        "verified_discipline": "Systems commissioning; specific engineering discipline unspecified",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://my.linkedin.com/in/abdullah-azmi-9a882041",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-reported role; current appointment not independently confirmed",
+        "evidence_summary": "Public profile self-description identifies commissioning work and describes gas terminal and upstream project involvement.",
+        "identity_match_basis": "Exact name, PETRONAS employer and project delivery context."
+      }
+    },
+    {
+      "email": "fitri_adnan@petronas.com",
+      "name": "Abdullah Fitri B Adnan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened and expanded name with PETRONAS and project terms did not yield role evidence."
+    },
+    {
+      "email": "abdulb@petronas.com",
+      "name": "Abdullah B Hj Bujang",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened name with PETRONAS digital project searches did not establish role."
+    },
+    {
+      "email": "almubarak@petronas.com",
+      "name": "Abdullah Al-Mubarak B Md Jalil",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://patents.google.com/patent/US20220219115A1/en",
+        "https://proceedings.aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2021/proceeding/paper/117bk-study-and-experimental-validation-co2-blowdown-cryogenic-conditions",
+        "https://my.linkedin.com/in/abdullah-al-mubarak-md-jalil-9264ab56"
+      ],
+      "notes": "Patent and AIChE paper establish historical PETRONAS research context but not an employment title; current profile lists a different employer."
+    },
+    {
+      "email": "almubarak@petronas.com.my",
+      "name": "Abdullah Al-Mubarak B Md Jalil",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://patents.google.com/patent/US20220219115A1/en",
+        "https://proceedings.aiche.org/conferences/aiche-spring-meeting-and-global-congress-on-process-safety/2021/proceeding/paper/117bk-study-and-experimental-validation-co2-blowdown-cryogenic-conditions",
+        "https://my.linkedin.com/in/abdullah-al-mubarak-md-jalil-9264ab56"
+      ],
+      "notes": "Shared unresolved alias check, no additional query.",
+      "shared_research_with": "almubarak@petronas.com"
+    },
+    {
+      "email": "abdullahsani.hillalu@petronas.com.my",
+      "name": "Abdullah Sani Hillaluddin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Abdullah%2BSani/%2B/my-0-Malaysia"
+      ],
+      "notes": "Matching name associated with another employer; PETRONAS appointment not established."
+    },
+    {
+      "email": "abdullahside@petronas.com",
+      "name": "Abdullah B Side",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.petronas.com/assets/pcg/sites/default/files/uploads/content/2026/PCG%20Group%20List%20of%20Directors%20as%20at%20230226.pdf#page=2",
+        "https://my.linkedin.com/in/abdullahside",
+        "https://www.dnb.com/business-directory/company-profiles/petronas-chemicals-fertiliser-sabah-sdn-bhd.8203371294c37eb98469762546e01863/contacts"
+      ],
+      "notes": "Official PCG directors report page 2 visually inspected. Secondary sources also indicate management context; use official director role rather than stronger unconfirmed CEO claim.",
+      "evidence": {
+        "verified_role": "Director, PETRONAS Chemicals Fertiliser Sabah Sdn Bhd",
+        "verified_discipline": "Corporate governance and management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.petronas.com/assets/pcg/sites/default/files/uploads/content/2026/PCG%20Group%20List%20of%20Directors%20as%20at%20230226.pdf#page=2",
+        "verified_role_source_date": "2026-02-23",
+        "role_verification_status": "Dated corporate directors listing for FY2025 through report date; current status not reconfirmed",
+        "evidence_summary": "Official PCG list identifies Abdullah bin Side as a director of the fertilizer subsidiary.",
+        "identity_match_basis": "Exact expanded name and specific PCFS subsidiary context."
+      }
+    },
+    {
+      "email": "abangrazali.mohamad@petronas.com",
+      "name": "Abg Razali M Munir - Ir.",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Abang and abbreviated name variants with upstream and Sarawak terms yielded no supported appointment."
+    },
+    {
+      "email": "abangrazali.mohamad@petronas.com.my",
+      "name": "Abg Razali M Munir - Ir.",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved corporate-domain alias check.",
+      "shared_research_with": "abangrazali.mohamad@petronas.com"
+    },
+    {
+      "email": "abigail.goodman@petronas.com",
+      "name": "Abigail Harriet Goodman - Dr",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.researchgate.net/publication/364615872_Process_simulation_of_anaerobic_digestion_for_methane_production_using_aspen_plus"
+      ],
+      "notes": "Research paper confirms affiliation and research participation but no exact job title."
+    },
+    {
+      "email": "bakaro@petronas.com",
+      "name": "Abu Bakar B Osman",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "GTS and technical-context search variations produced no attributable appointment; prior external alias not submitted."
+    },
+    {
+      "email": "abuhassan_daud@petronas.com",
+      "name": "Abu Hassan B Daud",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded name and upstream context did not establish an appointment."
+    },
+    {
+      "email": "abuhassan_daud@petronas.com.my",
+      "name": "Abu Hassan B Daud",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved corporate-domain alias check.",
+      "shared_research_with": "abuhassan_daud@petronas.com"
+    },
+    {
+      "email": "abuhassan_sapong@petronas.com",
+      "name": "Abu Hassan B Sapong",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and LNG searches did not establish a role."
+    },
+    {
+      "email": "abushahmah@petronas.com",
+      "name": "Abu Shahmah B Jamaluddin",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://aeroleads.com/c/petronas/management"
+      ],
+      "notes": "Third-party professional management listing; title unconfirmed by primary source.",
+      "evidence": {
+        "verified_role": "Finance Manager",
+        "verified_discipline": "Finance",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://aeroleads.com/c/petronas/management",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party professional listing; current employment not independently confirmed",
+        "evidence_summary": "The PETRONAS finance grouping explicitly lists Abu Shahmah Jamaluddin as finance manager.",
+        "identity_match_basis": "Distinctive full name without bin and matching employer/finance context."
+      }
+    },
+    {
+      "email": "abusufian_yusoff@petronas.com.my",
+      "name": "Abu Sufian B Yusoff",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/abusufiany"
+      ],
+      "notes": "Profile identifies an historical project management role, not exact current employment title.",
+      "evidence": {
+        "verified_role": "Project Manager, SAP EWM pilot, MRCSB (2015)",
+        "verified_discipline": "Supply chain and warehouse management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/abusufiany",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-reported historical project role; current appointment not confirmed",
+        "evidence_summary": "Profile explicitly describes project manager responsibility for MRCSB warehouse SAP EWM pilot and supply chain work.",
+        "identity_match_basis": "Exact name and PETRONAS employer; MRCSB and Pengerang project context."
+      }
+    },
+    {
+      "email": "zharr_hurairah@petronas.com",
+      "name": "Abu Zharr B Abu Hurairah",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://patentsgazette.uspto.gov/week49/OG/html/1553-2/US12823815-20261208.html"
+      ],
+      "notes": "Official patent names matching inventor and PETRONAS assignee but not an appointment."
+    },
+    {
+      "email": "abubakr_abdalla@petronas.com",
+      "name": "Abubakr Elamin Abdalla",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://semarakilmu.my/index.php/spaset/article/view/36"
+      ],
+      "notes": "Journal confirms exact name and GTS affiliation on a seismic assessment article; no exact job title stated."
+    },
+    {
+      "email": "abudzar_rashid@petronas.com",
+      "name": "Abudzar B M Rashid",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/teams/workstream-management"
+      ],
+      "notes": "Third-party organization chart gives role; no primary confirmation of current employment.",
+      "evidence": {
+        "verified_role": "Workstream Lead - Digital Solutions",
+        "verified_discipline": "Digital solutions",
+        "classification": "I&C-Related",
+        "verified_role_source": "https://theorg.com/org/petronas/teams/workstream-management",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party organization listing; current employment not independently verified",
+        "evidence_summary": "PETRONAS workstream management listing identifies the person and digital solutions title.",
+        "identity_match_basis": "Distinctive name with Md expansion and PETRONAS digital context."
+      }
+    },
+    {
+      "email": "abulkassim@petronas.com",
+      "name": "Abul Kassim B Hj A Kader",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.cefspic.com.my/about-us/"
+      ],
+      "notes": "Similar expanded name appears on CEFS PIC board; source does not establish PETRONAS employment or exact identity."
+    }
+  ]
+}
