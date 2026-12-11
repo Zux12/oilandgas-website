@@ -667,18 +667,18 @@
       "research_run_id": "scheduled-20261210T025929Z"
     },
     "akram.azmi@petronas.com.my": {
-      "attempted_at": "2026-12-11T04:00:30Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 2,
-      "next_check_at": "2026-12-12T04:00:30Z",
-      "queries_checked": 2,
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 3,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 3,
       "sources_checked": [
         "https://my.linkedin.com/in/akram-safiq",
         "https://careercentre.umpsa.edu.my/index.php/li/documents/pdf/confirmation-of-placement-2023/march-2023/119-confirmation-of-placement-03032023-07032023-march-2023/file#page=58",
-        "https://utpedia.utp.edu.my/view/subjects/TP.html"
+        "https://utpedia.utp.edu.my/view/year/2013.default.html"
       ],
-      "notes": "Retry found a February 2023 placement letter addressed to the full name at PPMSB; no job title. PDF screenshot and direct profile access failed; indexed process/operations engineering self-description insufficient to verify formal appointment.",
-      "research_run_id": "connect-20261211-040030Z-rizqin-akram"
+      "notes": "The professional field is stated in the public excerpt. The specific refinery appointment and employing entity remain open.",
+      "research_run_id": "discipline-review-20261211T164358Z"
     },
     "alifadli.suhaimi@petronas.com.my": {
       "attempted_at": "2026-12-10T02:59:29Z",
@@ -701,14 +701,16 @@
       "research_run_id": "scheduled-20261210T025929Z"
     },
     "amiraiman.azizzabidi@petronas.com.my": {
-      "attempted_at": "2026-12-10T02:59:29Z",
-      "outcome": "no_match",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-17T02:59:29Z",
-      "queries_checked": 2,
-      "sources_checked": [],
-      "notes": "Full and shortened name variants with refinery context did not yield reliable employer-role evidence.",
-      "research_run_id": "scheduled-20261210T025929Z"
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "supported",
+      "attempt_count": 2,
+      "next_check_at": "2027-03-11T16:43:58Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/amiraimanaziz"
+      ],
+      "notes": "The indexed About section names a planning role. It does not identify the date of that appointment.",
+      "research_run_id": "discipline-review-20261211T164358Z"
     },
     "amirrulafiq.azizan@petronas.com": {
       "attempted_at": "2026-12-10T02:59:29Z",
@@ -1660,17 +1662,17 @@
       "research_run_id": "scheduled-20261210T075911Z"
     },
     "hanizau@petronas.com.my": {
-      "attempted_at": "2026-12-10T07:59:11Z",
-      "outcome": "ambiguous",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-17T07:59:11Z",
-      "queries_checked": 6,
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/in/ir-hanizan-mohd-husin-pepc-miem-acpe-miam-mimm-a4a238396",
-        "https://digitalcollection.utem.edu.my/30198/1/Academic%20Hand%20Book%20Session%202022-2023%20%20Faculty%20of%20Manufacturing%20Engineering.pdf#page=147"
+        "https://digitalcollection.utem.edu.my/30202/1/Academic%20Hand%20Book%20Session%202021-2022%20Faculty%20of%20Manufacturing%20Engineering.pdf#page=147"
       ],
-      "notes": "Indexed UTeM handbook lists matching name and MRCSB affiliation as an industrial advisory panel member; public indexed profile describes physical asset management practice. Exact refinery job title not established and handbook direct access unavailable; no change accepted.",
-      "research_run_id": "scheduled-20261210T075911Z"
+      "notes": "The public profile describes a practice area. The university handbook confirms the refinery affiliation but gives no internal job title.",
+      "research_run_id": "discipline-review-20261211T164358Z"
     },
     "haslina_matyunus@petronas.com.my": {
       "attempted_at": "2026-12-10T07:59:11Z",
@@ -2038,16 +2040,16 @@
       "research_run_id": "scheduled-20261210T095857Z"
     },
     "dhiyabatrisyia.rosma@petronas.com.my": {
-      "attempted_at": "2026-12-11T10:57:19Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 2,
-      "next_check_at": "2026-12-12T10:57:19Z",
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 3,
+      "next_check_at": "2026-12-18T16:43:58Z",
       "queries_checked": 2,
       "sources_checked": [
         "https://my.linkedin.com/in/dhiyabatrisyia5076"
       ],
-      "notes": "Refinery project and electrical engineering queries return the same indexed profile; direct page unavailable, appointment hidden.",
-      "research_run_id": "scheduled-20261211T105719Z-pli-queue11"
+      "notes": "The engineering background is explicit. The indexed experience section does not identify the appointment at the refinery. Preserve the earlier directory category.",
+      "research_run_id": "discipline-review-20261211T164358Z"
     },
     "faizul_suboh@petronas.com.my": {
       "attempted_at": "2026-12-10T09:58:57Z",
@@ -2199,17 +2201,17 @@
       "research_run_id": "scheduled-20261210T095857Z"
     },
     "rizqinnaim.rizal@petronas.com.my": {
-      "attempted_at": "2026-12-11T10:57:19Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 2,
-      "next_check_at": "2026-12-12T10:57:19Z",
-      "queries_checked": 1,
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 3,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 0,
       "sources_checked": [
-        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
-        "https://www.linkedin.com/posts/zainuddin-manan-bb83879b_petronas-utm-partnership-for-the-net-zero-activity-7302569260931784707-yhQs"
+        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b"
       ],
-      "notes": "UTM engineering search finds a workshop listing and energy transition self-description, but direct role page remains inaccessible.",
-      "research_run_id": "scheduled-20261211T105719Z-pli-queue11"
+      "notes": "The team description establishes a technical focus but gives no job title. Both records identify the same full name and refinery production unit.",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "shared_research_with": "rizqinnaim.rizal@petronas.com"
     },
     "sazlis@petronas.com.my": {
       "attempted_at": "2026-12-10T09:58:57Z",
@@ -7914,17 +7916,16 @@
       "research_run_id": "connect-20261211-030133Z-nur-ravin"
     },
     "rizqinnaim.rizal@petronas.com": {
-      "attempted_at": "2026-12-11T04:00:30Z",
-      "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-12T04:00:30Z",
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 2,
+      "next_check_at": "2026-12-18T16:43:58Z",
       "queries_checked": 3,
       "sources_checked": [
-        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
-        "https://www.linkedin.com/posts/zainuddin-manan-bb83879b_petronas-utm-partnership-for-the-net-zero-activity-7302569260931784707-yhQs"
+        "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b"
       ],
-      "notes": "Public workshop post corroborates PETRONAS participation but does not assign an individual appointment. Profile direct access failed; indexed team-member description is insufficient for a formal title. Earlier alias is context only.",
-      "research_run_id": "connect-20261211-040030Z-rizqin-akram"
+      "notes": "The team description establishes a technical focus but gives no job title. Both records identify the same full name and refinery production unit.",
+      "research_run_id": "discipline-review-20261211T164358Z"
     },
     "rohanaminhat@petronas.com.my": {
       "attempted_at": "2026-12-11T04:00:30Z",
@@ -11849,6 +11850,95 @@
       ],
       "notes": "Third-party unverified organisational profile, not employer confirmation.",
       "research_run_id": "connect-20261211T155716Z-9c7f"
+    },
+    "adibah.s@petronas.com": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-11T16:43:58Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adibahsalleh"
+      ],
+      "notes": "Checked the separate GTS record against the indexed profile and earlier sourced alias.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adila.zulkarnin@petronas.com.my": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adila-zulkarnin-b07ab3163"
+      ],
+      "notes": "The profile lists PETRONAS Carigali. A question about a construction project gives no personal duties or appointment.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adilahayeishaqi.zaid@petronas.com.my": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Ayeisha/%2B"
+      ],
+      "notes": "A public directory lists a shortened name and PETRONAS but does not identify a role or responsibilities.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adilah.msaufi@petronas.com.my": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/adilah-saufi%27s-email/188784882"
+      ],
+      "notes": "A third-party profile has only a first name and the employer. The individual could not be established independently.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adilhakimin.anwar@petronas.com": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/adilhakimin-anwar-b5b016b7"
+      ],
+      "notes": "PETRONAS profile describes engineering experience generally. No specific discipline or named appointment is visible.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adli_shahrul@petronas.com": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://prezi.com/ziyqwwyg0xza/student-industrial-project/",
+        "https://www.linkedin.com/pub/dir/Shahrul/Baharudin",
+        "https://de.linkedin.com/in/isyraq-farhan-bin-suffian-b02266226"
+      ],
+      "notes": "Individual supervision is credited in the project. No employment title was found. Both records have the same full name, gas transmission unit and corporate context.",
+      "research_run_id": "discipline-review-20261211T164358Z"
+    },
+    "adli_shahrul@petronas.com.my": {
+      "attempted_at": "2026-12-11T16:43:58Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-18T16:43:58Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://prezi.com/ziyqwwyg0xza/student-industrial-project/",
+        "https://www.linkedin.com/pub/dir/Shahrul/Baharudin",
+        "https://de.linkedin.com/in/isyraq-farhan-bin-suffian-b02266226"
+      ],
+      "notes": "Individual supervision is credited in the project. No employment title was found. Both records have the same full name, gas transmission unit and corporate context.",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "shared_research_with": "adli_shahrul@petronas.com"
     }
   },
   "processed_batches": {
@@ -11888,7 +11978,8 @@
     "scheduled-20261211T125717Z-gts-24": "abe10173b6066601e923e151dff43530cb06287dd4e9dec565d35d5e6c4740b5",
     "scheduled-20261211T135716Z-petronas-28": "e477aedfa81d0bc26c76b2db438a010f45bfc9f3572290224f2280f38be039af",
     "scheduled-20261211T145718Z-petronas-40": "d025e1bb025b546eff7e997d5fcaf2bafcc6c1099d202bf5eab22e37dd25bf0b",
-    "connect-20261211T155716Z-9c7f": "7306ab4042f67e94049d596290e7f790483b6b5bb3c08fcfcd6945b9b1d6fca7"
+    "connect-20261211T155716Z-9c7f": "7306ab4042f67e94049d596290e7f790483b6b5bb3c08fcfcd6945b9b1d6fca7",
+    "discipline-review-20261211T164358Z": "9dee7868979ba998c6371ddf5f30209e6a3233f98a0243517a2cb7989db513df"
   },
   "runs": [
     {
@@ -12371,20 +12462,33 @@
       "no_match": 8,
       "ambiguous": 3,
       "supported": 6
+    },
+    {
+      "run_id": "discipline-review-20261211T164358Z",
+      "researched_at": "2026-12-11T16:43:58Z",
+      "researcher": "interactive_web_research",
+      "attempted": 13,
+      "applied": 13,
+      "queries_checked": 30,
+      "unique_source_urls_checked": 16,
+      "ambiguous": 1,
+      "no_match": 10,
+      "source_unavailable": 0,
+      "supported": 2
     }
   ],
   "last_run": {
-    "run_id": "connect-20261211T155716Z-9c7f",
-    "researched_at": "2026-12-11T15:57:16Z",
-    "researcher": "scheduled_web_research",
-    "attempted": 18,
-    "applied": 18,
-    "queries_checked": 28,
-    "unique_source_urls_checked": 19,
-    "source_unavailable": 1,
-    "no_match": 8,
-    "ambiguous": 3,
-    "supported": 6
+    "run_id": "discipline-review-20261211T164358Z",
+    "researched_at": "2026-12-11T16:43:58Z",
+    "researcher": "interactive_web_research",
+    "attempted": 13,
+    "applied": 13,
+    "queries_checked": 30,
+    "unique_source_urls_checked": 16,
+    "ambiguous": 1,
+    "no_match": 10,
+    "source_unavailable": 0,
+    "supported": 2
   },
-  "updated_at": "2026-12-11T15:57:16Z"
+  "updated_at": "2026-12-11T16:43:58Z"
 }

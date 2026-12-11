@@ -1,228 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T15:59:06Z",
+  "generated_at": "2026-12-11T16:46:50Z",
   "batch_size": 40,
   "records": [
-    {
-      "email": "adibah.s@petronas.com",
-      "name": "Adibah Salleh",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adibah salleh",
-      "name_variants": [
-        "Adibah Salleh"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "adibah.s@petronas.com.my",
-          "in_batch": false,
-          "role_source": "https://my.linkedin.com/in/adibahsalleh",
-          "previous_outcome": "supported",
-          "previous_sources": [
-            "https://my.linkedin.com/in/adibahsalleh"
-          ]
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": [
-        "https://my.linkedin.com/in/adibahsalleh"
-      ]
-    },
-    {
-      "email": "adila.zulkarnin@petronas.com.my",
-      "name": "Adila Zulkarnin",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTS/PD&T",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adila zulkarnin",
-      "name_variants": [
-        "Adila Zulkarnin"
-      ],
-      "employer_terms": [
-        "PETRONAS",
-        "GTS",
-        "Group Technical Solutions"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adilahayeishaqi.zaid@petronas.com.my",
-      "name": "Adilah Ayeisha Qisteena Zaidi",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "SPV/PCGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adilah ayeisha qisteena zaidi",
-      "name_variants": [
-        "Adilah Ayeisha Qisteena Zaidi",
-        "A. Ayeisha Qisteena Zaidi"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adilah.msaufi@petronas.com.my",
-      "name": "adilah msaufi",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "Unspecified",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adilah msaufi",
-      "name_variants": [
-        "adilah msaufi"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adilhakimin.anwar@petronas.com",
-      "name": "Adilhakimin B Anwar",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "TO/Upstream",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adilhakimin anwar",
-      "name_variants": [
-        "Adilhakimin B Anwar",
-        "Adilhakimin Anwar",
-        "Adilhakimin Bin Anwar"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adli_shahrul@petronas.com",
-      "name": "Adli Shahrul B Baharudin",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTR/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adli shahrul baharudin",
-      "name_variants": [
-        "Adli Shahrul B Baharudin",
-        "Adli Shahrul Baharudin",
-        "Adli Shahrul Bin Baharudin",
-        "A. Shahrul Baharudin"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "adli_shahrul@petronas.com.my",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
-    {
-      "email": "adli_shahrul@petronas.com.my",
-      "name": "Adli Shahrul B Baharudin",
-      "company": "PETRONAS",
-      "classification": "Needs role verification",
-      "existing_role": "GTR/PGB",
-      "existing_discipline": "Not independently verified",
-      "search_name": "adli shahrul baharudin",
-      "name_variants": [
-        "Adli Shahrul B Baharudin",
-        "Adli Shahrul Baharudin",
-        "Adli Shahrul Bin Baharudin",
-        "A. Shahrul Baharudin"
-      ],
-      "employer_terms": [
-        "PETRONAS"
-      ],
-      "specialty_terms": [],
-      "previous_outcome": null,
-      "previous_attempted_at": null,
-      "alias_candidates": [
-        {
-          "email": "adli_shahrul@petronas.com",
-          "in_batch": true
-        }
-      ],
-      "source_types": [
-        "employer biographies and project news",
-        "public LinkedIn profiles and posts",
-        "conference agendas and speaker biographies",
-        "technical papers and presentations",
-        "professional association programmes"
-      ],
-      "source_leads": []
-    },
     {
       "email": "adlinafilza.mazlan@petronas.com",
       "name": "Adlina Filza M Azlan",
@@ -251,7 +31,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -286,7 +66,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -317,7 +97,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -350,7 +130,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -383,7 +163,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -414,7 +194,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -445,7 +225,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -471,7 +251,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -500,7 +280,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -526,7 +306,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -552,7 +332,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -583,7 +363,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -615,7 +395,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -647,7 +427,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -675,7 +455,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -701,7 +481,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -730,7 +510,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -757,7 +537,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -784,7 +564,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -813,7 +593,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -842,7 +622,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -869,7 +649,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -902,7 +682,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -935,7 +715,7 @@
       ],
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -962,7 +742,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -989,7 +769,7 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -1020,7 +800,162 @@
       "previous_attempted_at": null,
       "source_types": [
         "employer biographies and project news",
-        "public LinkedIn profiles and posts",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahisyam.arahman@petronas.com.my",
+      "name": "ahisyam arahman",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "Unspecified",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahisyam arahman",
+      "name_variants": [
+        "ahisyam arahman"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmad_aj@petronas.com",
+      "name": "Ahmad Abdullah B Ahmad Johari - Ir.",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "GTS/PD&T",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad abdullah ahmad johari",
+      "name_variants": [
+        "Ahmad Abdullah B Ahmad Johari",
+        "Ahmad Abdullah Ahmad Johari",
+        "Ahmad Abdullah Bin Ahmad Johari",
+        "A. Abdullah Ahmad Johari"
+      ],
+      "employer_terms": [
+        "PETRONAS",
+        "GTS",
+        "Group Technical Solutions"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadadnan@petronas.com",
+      "name": "Ahmad Adnan B Muhammad",
+      "company": "PETRONAS Gas",
+      "classification": "Needs role verification",
+      "existing_role": "GPU/PGB",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad adnan m",
+      "name_variants": [
+        "Ahmad Adnan B Muhammad",
+        "Ahmad Adnan Muhammad",
+        "Ahmad Adnan Bin Muhammad",
+        "Ahmad Adnan Mohd",
+        "Ahmad Adnan M",
+        "A. Adnan Muhammad"
+      ],
+      "employer_terms": [
+        "PETRONAS Gas",
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadaideed.zaini@petronas.com",
+      "name": "Ahmad Aideed Zaini",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "MAINT/PC Methanol",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad aideed zaini",
+      "name_variants": [
+        "Ahmad Aideed Zaini",
+        "A. Aideed Zaini"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "ahmadaideed.zaini@petronas.com.my",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "ahmadaideed.zaini@petronas.com.my",
+      "name": "Ahmad Aideed Zaini",
+      "company": "PETRONAS",
+      "classification": "Needs role verification",
+      "existing_role": "MAINT/PC Methanol",
+      "existing_discipline": "Not independently verified",
+      "search_name": "ahmad aideed zaini",
+      "name_variants": [
+        "Ahmad Aideed Zaini",
+        "A. Aideed Zaini"
+      ],
+      "employer_terms": [
+        "PETRONAS"
+      ],
+      "specialty_terms": [],
+      "previous_outcome": null,
+      "previous_attempted_at": null,
+      "alias_candidates": [
+        {
+          "email": "ahmadaideed.zaini@petronas.com",
+          "in_batch": true
+        }
+      ],
+      "source_types": [
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts",
         "conference agendas and speaker biographies",
         "technical papers and presentations",
         "professional association programmes"
@@ -1068,7 +1003,7 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     },
@@ -1114,7 +1049,7 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     },
@@ -1156,7 +1091,7 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     },
@@ -1193,7 +1128,7 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     },
@@ -1239,7 +1174,7 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     },
@@ -1284,7 +1219,80 @@
         "technical papers and presentations",
         "professional association programmes",
         "employer biographies and project news",
-        "public LinkedIn profiles and posts"
+        "public LinkedIn About / Perihal, profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "a.wittling@shell.com",
+      "name": "André Wittling",
+      "company": "Shell Energy and Chemicals Park Rheinland",
+      "classification": "Core I&C",
+      "existing_role": "Process Automation technical paper author",
+      "existing_discipline": "PID controllers, process automation, flow-control loop optimization",
+      "search_name": "andre wittling",
+      "name_variants": [
+        "André Wittling"
+      ],
+      "employer_terms": [
+        "Shell Energy and Chemicals Park Rheinland"
+      ],
+      "specialty_terms": [
+        "process control / automation"
+      ],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T16:01:17Z",
+      "retry": {
+        "previous_sources": [
+          "https://cos.bibl.th-koeln.de/frontdoor/deliver/index/docId/991/file/Koelner_Beitraege_zur_Technischen_Informatik_2022_02.pdf"
+        ],
+        "previous_notes": "Institutional PDF direct access was blocked by bot challenge. Indexed article confirms process automation department affiliation but not individual employment title; alternate search did not establish one.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts"
+      ],
+      "source_leads": []
+    },
+    {
+      "email": "turki.anezi@aramco.com",
+      "name": "Turki K. Al-Anezi",
+      "company": "Saudi Aramco",
+      "classification": "Core I&C",
+      "existing_role": "",
+      "existing_discipline": "Process automation systems, SCADA and RTUs",
+      "search_name": "turki k anezi",
+      "name_variants": [
+        "Turki K Al Anezi",
+        "T. K Al Anezi"
+      ],
+      "employer_terms": [
+        "Saudi Aramco"
+      ],
+      "specialty_terms": [
+        "process control / automation"
+      ],
+      "previous_outcome": "source_unavailable",
+      "previous_attempted_at": "2026-12-10T16:01:17Z",
+      "retry": {
+        "previous_sources": [
+          "https://www.isa.org/intech-home/2016/january-february/features/secure-industrial-automation-and-control-systems"
+        ],
+        "previous_notes": "Queued ISA article opened incompletely and attempts to locate the author biography failed; alternate full and shortened name searches did not reveal a usable explicit role.",
+        "approach": "Seek an accessible independent source. Do not repeat a blocked request.",
+        "prior_attempts": 1
+      },
+      "source_types": [
+        "conference agendas and speaker biographies",
+        "technical papers and presentations",
+        "professional association programmes",
+        "employer biographies and project news",
+        "public LinkedIn About / Perihal, profiles and posts"
       ],
       "source_leads": []
     }

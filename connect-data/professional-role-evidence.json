@@ -6695,9 +6695,148 @@
       "researcher": "scheduled_web_research",
       "research_run_id": "connect-20261211T155716Z-9c7f",
       "first_supported_at": "2026-12-11T15:57:16Z"
+    },
+    "adibah.s@petronas.com": {
+      "verified_role": "Senior Instrumentation Engineer (self-reported)",
+      "verified_discipline": "Instrumentation Engineering",
+      "classification": "Core I&C",
+      "role_verification_status": "Self-described role in an undated public LinkedIn About excerpt. Current appointment unconfirmed.",
+      "evidence_summary": "The indexed About section describes senior engineering work in instrumentation. PETRONAS is listed in the experience section.",
+      "identity_match_basis": "The exact name and PETRONAS affiliation match. The same GTS unit and a previously sourced professional profile corroborate the identity across corporate domains.",
+      "name": "Adibah Salleh",
+      "company": "PETRONAS",
+      "verified_role_source": "https://my.linkedin.com/in/adibahsalleh",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "person_key": "adibah salleh|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "first_supported_at": "2026-12-11T16:43:58Z"
+    },
+    "amiraiman.azizzabidi@petronas.com.my": {
+      "verified_role": "TA Planner, Rotating Equipment (self-reported)",
+      "verified_discipline": "Rotating Equipment & Turnaround Planning",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Self-described role in an undated public LinkedIn About excerpt. Current appointment unconfirmed.",
+      "evidence_summary": "The indexed About excerpt describes planning turnaround work for rotating equipment.",
+      "identity_match_basis": "The profile name and Amir Aiman Aziz identifier match the directory, with Malaysian Refining Company and the Sungai Udang site both listed in experience.",
+      "name": "Amir Aiman Aziz Zabidi",
+      "company": "MRCSB",
+      "verified_role_source": "https://my.linkedin.com/in/amiraimanaziz",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "person_key": "amir aiman aziz zabidi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "interactive_web_research",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "first_supported_at": "2026-12-11T16:43:58Z"
     }
   },
-  "updated_at": "2026-12-11T15:57:16Z",
-  "total_people": 297,
-  "total_records": 324
+  "updated_at": "2026-12-11T16:43:58Z",
+  "total_people": 298,
+  "total_records": 326,
+  "disciplines": {
+    "adibah.s@petronas.com": {
+      "label": "Instrumentation Engineering",
+      "summary": "The indexed About section describes senior engineering work in instrumentation. PETRONAS is listed in the experience section.",
+      "identity_match_basis": "The exact name and PETRONAS affiliation match. The same GTS unit and a previously sourced professional profile corroborate the identity across corporate domains.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/adibahsalleh",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "adli_shahrul@petronas.com": {
+      "label": "Fire & Gas Systems Project Supervision",
+      "summary": "A student project credits him with supervising work on a fire and gas system at Kuantan Compressor Station A. This identifies project experience only.",
+      "identity_match_basis": "The project names Adli Shahrul B Baharudin in the PETRONAS Gas transmission unit. A separate public acknowledgement also links his full name to PGB GTR.",
+      "source_type": "technical_source",
+      "source_url": "https://prezi.com/ziyqwwyg0xza/student-industrial-project/",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "adli_shahrul@petronas.com.my": {
+      "label": "Fire & Gas Systems Project Supervision",
+      "summary": "A student project credits him with supervising work on a fire and gas system at Kuantan Compressor Station A. This identifies project experience only.",
+      "identity_match_basis": "The project names Adli Shahrul B Baharudin in the PETRONAS Gas transmission unit. A separate public acknowledgement also links his full name to PGB GTR.",
+      "source_type": "technical_source",
+      "source_url": "https://prezi.com/ziyqwwyg0xza/student-industrial-project/",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "amiraiman.azizzabidi@petronas.com.my": {
+      "label": "Rotating Equipment & Turnaround Planning",
+      "summary": "The indexed About excerpt describes planning turnaround work for rotating equipment.",
+      "identity_match_basis": "The profile name and Amir Aiman Aziz identifier match the directory, with Malaysian Refining Company and the Sungai Udang site both listed in experience.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/amiraimanaziz",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "dhiyabatrisyia.rosma@petronas.com.my": {
+      "label": "Electrical Engineering",
+      "summary": "The About excerpt describes electrical engineering experience in plant operations and safety compliance.",
+      "identity_match_basis": "The distinctive full name, PETRONAS experience and earlier Sungai Udang, Melaka site history match the refinery record.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/dhiyabatrisyia5076",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "rizqinnaim.rizal@petronas.com": {
+      "label": "Energy Transition & Carbon Capture",
+      "summary": "The indexed About excerpt describes early concept development for carbon capture in an energy transition team.",
+      "identity_match_basis": "The exact full name, PETRONAS experience and Sungai Udang, Melaka site history match the refinery records.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "rizqinnaim.rizal@petronas.com.my": {
+      "label": "Energy Transition & Carbon Capture",
+      "summary": "The indexed About excerpt describes early concept development for carbon capture in an energy transition team.",
+      "identity_match_basis": "The exact full name, PETRONAS experience and Sungai Udang, Melaka site history match the refinery records.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/rizqin-naim-rizal-aa642012b",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "hanizau@petronas.com.my": {
+      "label": "Physical Asset Management",
+      "summary": "The About excerpt describes professional practice in physical asset management. The profile also lists work on reliability and asset integrity.",
+      "identity_match_basis": "The UTeM industrial advisory panel listing names Hanizan bin Mohd Husin with MRCSB, matching the profile and the abbreviated directory name.",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/ir-hanizan-mohd-husin-pepc-miem-acpe-miam-mimm-a4a238396",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    },
+    "akram.azmi@petronas.com.my": {
+      "label": "Process Engineering & Operations",
+      "summary": "The indexed About excerpt describes experience in operations and process engineering in oil and gas.",
+      "identity_match_basis": "The profile lists PETRONAS in Melaka and UTP through 2013. The full name appears in the 2013 UTP project index and a 2023 university letter addressed to PETRONAS Penapisan (Melaka).",
+      "source_type": "linkedin_about_excerpt",
+      "source_url": "https://my.linkedin.com/in/akram-safiq",
+      "source_date": "",
+      "checked_at": "2026-12-11T16:43:58Z",
+      "research_run_id": "discipline-review-20261211T164358Z",
+      "researcher": "interactive_web_research"
+    }
+  }
 }
