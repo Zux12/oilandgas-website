@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-prof-20261212-005932-aidil-aina",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-12T00:59:32Z",
+  "records": [
+    {
+      "email": "aidil_anuar@petronas.com",
+      "name": "Aidil Ass'ad B Anuar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches across professional profiles and GTS/engineering material yielded no attributable role or About excerpt."
+    },
+    {
+      "email": "aidil_anuar@petronas.com.my",
+      "name": "Aidil Ass'ad B Anuar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Unresolved candidate alias; same queued name and employer, no independently corroborated role or identity linkage.",
+      "shared_research_with": "aidil_anuar@petronas.com"
+    },
+    {
+      "email": "aidilazahar.matnor@petronas.com.my",
+      "name": "Aidil Azahar Mat Nor",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://contactout.com/aidil-azahar-mat-nor-66094",
+        "https://www.linkedin.com/pub/dir/%2B/Mat%2BNor"
+      ],
+      "notes": "Third-party experience history identifies the full name. LinkedIn directory lists a different employer, so only a clearly dated earlier PETRONAS role is recorded; current appointment and About unconfirmed.",
+      "evidence": {
+        "verified_role": "Construction/Maintenance Site Representative (CSR), PETRONAS (2002–2004)",
+        "verified_discipline": "Construction & Project Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://contactout.com/aidil-azahar-mat-nor-66094",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Experience listing dates the PETRONAS site representative assignment to 2002–2004 and lists subsequent construction and project management positions.",
+        "identity_match_basis": "Full Aidil Azahar Mat Nor name and explicit PETRONAS employment history; LinkedIn directory lists the same full name but a different employer."
+      },
+      "discipline_evidence": {
+        "label": "Construction & Project Management",
+        "source_type": "professional_profile",
+        "source_url": "https://contactout.com/aidil-azahar-mat-nor-66094",
+        "source_date": "",
+        "summary": "Work history includes construction management, offshore project management and site representation, with listed construction commissioning responsibilities.",
+        "identity_match_basis": "Full name and PETRONAS employment history are explicit in the listing."
+      }
+    },
+    {
+      "email": "aidil_mansor@petronas.com",
+      "name": "Aidil B Mansor",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ir-mohd-aidil-mansor%27s-email/150896125",
+        "https://journal.utp.edu.my/paje/vol9/iss3/4/"
+      ],
+      "notes": "Mohd Aidil Mansor in electrical discipline and M Aidil Mansor in the journal are plausible but not established as the queued Aidil B Mansor. No attributable About."
+    },
+    {
+      "email": "aidilyunus.ismail@petronas.com.my",
+      "name": "Aidil Yunus Ismail",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aidil/Ismail/my-0-Malaysia"
+      ],
+      "notes": "LinkedIn directory shows full name and PETRONAS Carigali, but no title or individual work description; targeted engineering search did not establish specialty."
+    },
+    {
+      "email": "aileenjulie.ihaajen@petronas.com",
+      "name": "Aileen Julie Iha @ Ajen",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/aileen-julie-anak-iha-ajen/211142235",
+        "https://utpedia.utp.edu.my/view/year/2022.html"
+      ],
+      "notes": "Third-party professional history supplies the title; no attributable public About found.",
+      "evidence": {
+        "verified_role": "Construction Engineer, PETRONAS",
+        "verified_discipline": "Construction Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/profiles/aileen-julie-anak-iha-ajen/211142235",
+        "verified_role_source_date": "2026-11-13",
+        "role_verification_status": "Third-party profile listing; current appointment not independently reconfirmed",
+        "evidence_summary": "The listing reports a construction engineering appointment starting May 2025 and an earlier inspection engineering appointment.",
+        "identity_match_basis": "Distinctive full name Aileen Julie anak Iha Ajen, PETRONAS work history, and UTP repository name variant."
+      }
+    },
+    {
+      "email": "aimaduddin@petronas.com",
+      "name": "Aimaduddin B Mazli - Ts.",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searches yielded a student dissertation only; no professional employer-linked title or specialty work was established. Education is not role evidence."
+    },
+    {
+      "email": "aiman_hakimi@petronas.com",
+      "name": "Aiman Hakimi Wong Abdullah",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aiman-hakimi-wong"
+      ],
+      "notes": "Public profile matches employer and full name in a certificate post, but no visible job title or own work description. Training and reactions to other people's posts are not a discipline."
+    },
+    {
+      "email": "aimansafirah.chemnaz@petronas.com.my",
+      "name": "Aiman Safirah Che M Nazri",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened names with employer and LinkedIn searches yielded no attributable title or About."
+    },
+    {
+      "email": "aimee.harun@petronas.com",
+      "name": "Aimee Shafinaz Harun",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer searches, including shortened form, yielded no attributable title or About."
+    },
+    {
+      "email": "diyana_zali@petronas.com.my",
+      "name": "Aimi Diyana Bt Zali",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/9672/",
+        "https://my.linkedin.com/in/aimidiyanahamid11"
+      ],
+      "notes": "Student project under matching name does not establish employment; similarly named cost controller lacks matching surname and employer. No accepted role."
+    },
+    {
+      "email": "aimi_samihah@petronas.com.my",
+      "name": "Aimi Samihah Bt Azuhan",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.iogp.org/event/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/",
+        "https://www.iogp.org/bookstore/product/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/"
+      ],
+      "notes": "Organizer identifies exact title and employer on dated webinar. No individual duties or attributable About establishing a discipline.",
+      "evidence": {
+        "verified_role": "Principal, Development Division, PETRONAS",
+        "verified_discipline": "Not independently established",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://www.iogp.org/event/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/",
+        "verified_role_source_date": "2025-11-17",
+        "role_verification_status": "Dated conference organizer evidence; current employment not reconfirmed",
+        "evidence_summary": "IOGP lists this person as Principal in the Development Division for its November 2025 energy transition webinar. The agenda does not assign individual technical duties.",
+        "identity_match_basis": "Exact full name including Bt, and PETRONAS explicitly identified by the organizer."
+      }
+    },
+    {
+      "email": "aimisyairah.safarudd@petronas.com",
+      "name": "Aimi Syairah Safaruddin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://jp.linkedin.com/in/aimi-syairah-safaruddin-9258a6124",
+        "https://mswebs.naist.jp/en/for-prospective-students/postgraduate-admissions/voice-of-international-students/"
+      ],
+      "notes": "Exact-name academic profile and university biography do not establish PETRONAS employment. No title or discipline accepted."
+    },
+    {
+      "email": "aimran_hamid@petronas.com",
+      "name": "Aimran B A Hamid",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313"
+      ],
+      "notes": "Public indexed Perihal states role; project description provides direct evidence of duties. Title self-described, not independently confirmed as current.",
+      "evidence": {
+        "verified_role": "Project Control Manager (self-described)",
+        "verified_discipline": "Project Controls",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313",
+        "verified_role_source_date": "",
+        "role_verification_status": "Self-described public profile excerpt; current appointment not independently reconfirmed",
+        "evidence_summary": "Profile identifies project control management and describes leading NC8 project control, monitoring cost, schedule, governance and quality.",
+        "identity_match_basis": "Distinctive shortened name Aimran Hamid and explicit PETRONAS affiliation align with queued Aimran B A Hamid."
+      },
+      "discipline_evidence": {
+        "label": "Project Controls",
+        "source_type": "professional_profile",
+        "source_url": "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313",
+        "source_date": "",
+        "summary": "Individual NC8 project description documents oversight of project controls, cost, schedule, governance and quality.",
+        "identity_match_basis": "Distinctive shortened name and PETRONAS affiliation match the queued record."
+      }
+    },
+    {
+      "email": "aimulsiddiq.arzmi@petronas.com.my",
+      "name": "Aimul Siddiq B Arzmi ((TECH/MRCSB)",
+      "company": "PETRONAS historical",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aimul-siddiq-arzmi-8b14b4100",
+        "https://my.linkedin.com/in/harizzainudin",
+        "https://theorg.com/org/petronas/teams/sustainability-management"
+      ],
+      "notes": "Self-reported historical process engineering and dated colleague recognition corroborate historical sustainability management. No current appointment inferred.",
+      "evidence": {
+        "verified_role": "Sustainability Manager (2023)",
+        "verified_discipline": "Process Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/harizzainudin",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical third-party professional recognition dated August 2023; current appointment not reconfirmed",
+        "evidence_summary": "A colleague's public profile attributes an August 2023 downstream sustainability recognition to Aimul Siddiq B Arzmi as Sustainability Manager; a separate listing also identifies a sustainability management role.",
+        "identity_match_basis": "Full name including B in recognition, PETRONAS context, own profile with Melaka work history and PETRONAS affiliation."
+      },
+      "discipline_evidence": {
+        "label": "Process Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/aimul-siddiq-arzmi-8b14b4100",
+        "source_date": "",
+        "summary": "Visible Perihal describes earlier process engineering work. The individual project entry documents burner management system implementation at fired heaters.",
+        "identity_match_basis": "Full distinctive name, PETRONAS and Melaka work context match the historical MRCSB record."
+      }
+    },
+    {
+      "email": "aina.abubakar@petronas.com",
+      "name": "Aina Liyana Bt Abu Bakar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://ipjournal.myipo.gov.my/ipjournal/index.cfm?bid=1293&div=pt&f=5_2025.pdf&pg=pnmb%2Foutbox%2Fdownload5#page=487"
+      ],
+      "notes": "Indexed patent identifies exact name and PETRONAS applicant, but no appointment or individual contribution; screenshot unavailable. No discipline inferred from joint invention. No matched About."
+    },
+    {
+      "email": "aina.abubakar@petronas.com.my",
+      "name": "Aina Liyana Bt Abu Bakar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://ipjournal.myipo.gov.my/ipjournal/index.cfm?bid=1293&div=pt&f=5_2025.pdf&pg=pnmb%2Foutbox%2Fdownload5#page=487"
+      ],
+      "notes": "Unresolved alias shares research; no role or discipline inferred from the patent or similar mailbox.",
+      "shared_research_with": "aina.abubakar@petronas.com"
+    },
+    {
+      "email": "ainashafyyah.abusaf@petronas.com",
+      "name": "Aina Shafyyah Abu Safian",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name employer searches yielded no attributable About or role."
+    },
+    {
+      "email": "ainasuharny.abdrahm@petronas.com",
+      "name": "Aina Suharny A Rahman",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aina-suharny-abdul-rahman-8868a55b"
+      ],
+      "notes": "Public profile identifies PETRONAS and matching expanded name, but position and work details are not visible; academic qualification not used as discipline evidence."
+    },
+    {
+      "email": "ainiharyati@petronas.com",
+      "name": "Aini Haryati Bt M Saleh",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Haryati/Mohd/my-0-Malaysia",
+        "https://www.youtube.com/watch?v=gZVRHDdC-hs"
+      ],
+      "notes": "Bernama description identifies the person as an engineer involved with PFLNG Dua in 2019, but does not establish a formal appointment or discipline. Another person's CV reference excluded as insufficient; no own About found."
+    },
+    {
+      "email": "ainiharyati@petronas.com.my",
+      "name": "Aini Haryati Bt M Saleh",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Haryati/Mohd/my-0-Malaysia",
+        "https://www.youtube.com/watch?v=gZVRHDdC-hs"
+      ],
+      "notes": "Shared unresolved alias research; generic engineering description does not establish a formal appointment.",
+      "shared_research_with": "ainiharyati@petronas.com"
+    },
+    {
+      "email": "ainimunirah_makhtar@petronas.com",
+      "name": "Aini Munirah Bt Makhtar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name employer searches yielded no attributable role or About."
+    },
+    {
+      "email": "ainol_jamarul@petronas.com",
+      "name": "Ainol Jamarul B M Jusoh",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://engine.um.edu.my/engineering-alumni-list"
+      ],
+      "notes": "Alumni listing under expanded name is not evidence of employment or individual technical work; no attributable professional title or About."
+    },
+    {
+      "email": "ainonharyani.midris@petronas.com.my",
+      "name": "Ainon Haryani M Idris",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/a-38"
+      ],
+      "notes": "Name appears in LinkedIn directory without professional details; no employer-linked title or About established."
+    },
+    {
+      "email": "ainuddinadam@petronas.com",
+      "name": "Ainuddin B Adam",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ainul-hafiz-ainuddin-408b991a3"
+      ],
+      "notes": "Search returned a different name at PETRONAS; not attributed to the queued person. No match."
+    }
+  ]
+}
