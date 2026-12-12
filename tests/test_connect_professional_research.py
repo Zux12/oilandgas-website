@@ -373,10 +373,20 @@ class ResearchTests(unittest.TestCase):
             with self.subTest(field=field), self.assertRaises(ValueError):
                 research.validate_report(report, directory, NOW)
 
+    def test_localised_linkedin_about_keeps_the_checked_url(self):
+        directory, _ = research.load_directory(self.root)
+        for suffix in ("/it", "/it/"):
+            url = "https://it.linkedin.com/in/alpha-engineer" + suffix
+            report = self.discipline_report(kind="linkedin_about_excerpt", url=url)
+            _, rows = research.validate_report(report, directory, NOW)
+            self.assertEqual(rows[0]["discipline_evidence"]["source_url"], url)
+
     def test_linkedin_about_requires_an_actual_linkedin_profile_url(self):
         directory, _ = research.load_directory(self.root)
         for url in ("https://linkedin.com.example.org/in/alpha", "https://notlinkedin.com/in/alpha",
-                    "https://www.linkedin.com/posts/alpha", "https://www.linkedin.com/in/"):
+                    "https://www.linkedin.com/posts/alpha", "https://www.linkedin.com/in/",
+                    "https://it.linkedin.com/in/alpha/it/posts", "https://it.linkedin.com/in/alpha/posts",
+                    "https://it.linkedin.com/in/alpha/12", "https://it.linkedin.com/in//it"):
             with self.subTest(url=url), self.assertRaises(ValueError):
                 research.validate_report(self.discipline_report(kind="linkedin_about", url=url), directory, NOW)
 

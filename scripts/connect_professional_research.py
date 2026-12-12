@@ -204,8 +204,10 @@ def validate_discipline(value, sources, timestamp):
         raise ValueError("Provide a recognised discipline source and its checked public URL")
     if kind.startswith("linkedin_about"):
         parsed = urlsplit(url)
+        # LinkedIn can append a two-letter language code to the public
+        # profile slug. Keep the exact URL that was checked in the report.
         if not (re.fullmatch(r"(?:(?:www|[a-z]{2})\.)?linkedin\.com", parsed.hostname or "")
-                and re.fullmatch(r"/in/[^/]+/?", parsed.path)):
+                and re.fullmatch(r"/in/[^/]+(?:/[a-z]{2})?/?", parsed.path)):
             raise ValueError("LinkedIn About evidence requires a LinkedIn profile URL")
     detail["source_date"] = source_date(value.get("source_date"), timestamp)
     detail["checked_at"] = iso(timestamp)
