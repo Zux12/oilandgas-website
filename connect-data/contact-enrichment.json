@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T00:59:45Z",
+  "updated_at": "2026-12-12T02:01:06Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -5935,7 +5935,36 @@
       "historical_organisation": "PETRONAS",
       "name": "ainul azuan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Senior Production Technologist",
+      "verified_discipline": "Production Technology",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated self-described role; employment not independently reconfirmed",
+      "evidence_summary": "Public Perihal states senior production technology experience; OTC author affiliation independently places the same expanded name at PETRONAS Carigali.",
+      "identity_match_basis": "Distinctive shortened given names and employer matched; OTC paper corroborates the expanded name and corporate context.",
+      "verified_role_source": "https://my.linkedin.com/in/ainul-azuan-masngot-24b0957a",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "ainul azuan|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Production Technology",
+        "summary": "Describes substantial hands-on production technology work.",
+        "identity_match_basis": "Distinctive given names and PETRONAS affiliation corroborated in OTC author record.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/ainul-azuan-masngot-24b0957a",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "ainulirdayu.mbadri@petronas.com": {
       "historical_department": "Unspecified",
@@ -5943,7 +5972,36 @@
       "historical_organisation": "PETRONAS",
       "name": "ainulirdayu.mbadri",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Technical Professionals - Process (PETRONAS, 2023–2026)",
+      "verified_discipline": "Process Engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical third-party employment entry; newer Woodfibre LNG affiliation shown on professional profile",
+      "evidence_summary": "Employment listing identifies process technical professional assignment ending August 2026; public profile describes senior process work and earlier PETRONAS employment.",
+      "identity_match_basis": "Distinctive full name with Mohd Badri expansion and PETRONAS experience corroborated in public profile.",
+      "verified_role_source": "https://www.signalhire.com/profiles/ainul-irdayu-mohd-badri/243318612",
+      "verified_role_source_date": "2026-12-08",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "ainulirdayu mbadri|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Process Engineering",
+        "summary": "Describes senior process specialist and technologist responsibilities across complex project workflows.",
+        "identity_match_basis": "Full name and prior PETRONAS experience match across both sources.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://ca.linkedin.com/in/ir-ainul-irdayu-mohd-badri-b67b29277",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "airiazrin_ahadi@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -5951,7 +6009,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Airi Azrin B A Hadi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head - Policy & Change Management (GTCM), 2018–2025",
+      "verified_discipline": "Policy & Change Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical third-party appointment; later learning solutions title not independently verified",
+      "evidence_summary": "Employment listing records GTCM policy and change management assignment and subsequent learning solutions role; another listing corroborates name and employer.",
+      "identity_match_basis": "Distinctive name with Abdul Hadi expansion and matching GTCM context.",
+      "verified_role_source": "https://www.signalhire.com/profiles/airi-azrin-abdul-hadi%27s-email/181463004",
+      "verified_role_source_date": "2026-10-16",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "airi azrin a hadi|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "airing.abdullah@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -5959,7 +6035,21 @@
       "historical_organisation": "PETRONAS",
       "name": "Airing Zairose Bt Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "discipline_evidence": {
+        "label": "Project Controls & Engineering",
+        "summary": "Describes senior project controls and engineering work over two decades; not process controls.",
+        "identity_match_basis": "Distinctive full name without patronymic particle and PETRONAS employer match.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/airing-zairose-abdullah-a4373960",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "airing.abdullah@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -5967,7 +6057,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Airing Zairose Bt Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aisahhamid@petronas.com": {
       "historical_department": "GPU/PGB",
@@ -5991,7 +6084,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Aishah Mastura Bt Supian",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Pipeline Integrity Engineer (2021)",
+      "verified_discipline": "Pipeline Integrity",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical conference appointment; current title not reconfirmed",
+      "evidence_summary": "RESET programme names her as a GTS pipeline integrity engineer; journal biography names her as a pipeline engineer; individual conference presentation covers pipeline incident threats.",
+      "identity_match_basis": "Full name and PETRONAS Group Technical Solutions employer match; Borneo programme includes Binti spelling.",
+      "verified_role_source": "https://s38720.pcdn.co/wp-content/uploads/2021/04/Reset-2021-Conference-Booklet.pdf#page=7",
+      "verified_role_source_date": "2021-04-05",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "aishah mastura supian|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Pipeline Integrity",
+        "summary": "Named individual technical presentation on emerging causes of onshore pipeline incidents, supported by earlier pipeline engineering appointment.",
+        "identity_match_basis": "Full name including Binti and PETRONAS in programme match the record.",
+        "source_type": "technical_source",
+        "source_url": "https://www.borneopipelineconference.com/program1",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "aishah_razak@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6007,7 +6129,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aishah Bt Hussin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aishahhussin@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -6015,7 +6140,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aishah Bt Hussin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aishahosman@petronas.com": {
       "historical_department": "MPM/Upstream",
@@ -6031,7 +6159,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aisya Amran",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aisyah_ahmad@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6039,7 +6170,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aisyah Bt Ahmad",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aisyah_ahmad@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -6047,7 +6181,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aisyah Bt Ahmad",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aisyaizni.juzilman@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6099,7 +6236,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizal Fazlan B Hamzah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizam_mansor@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -6115,7 +6255,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizuddin Aizat B A Muiz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizat.amuiz@petronas.com.my": {
       "historical_department": "GPU/PGB",
@@ -6123,7 +6266,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizuddin Aizat B A Muiz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizat.azrai@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6153,7 +6299,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizat B M Jani",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizat_mjani@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -6161,7 +6310,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizat B M Jani",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizatfarhan.rohizat@petronas.com": {
       "historical_department": "ENG/MRCSB",
@@ -6193,7 +6345,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizat Fikri B Salleh",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "HSE Manager",
+      "verified_discipline": "Health, Safety & Environment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated self-described appointment; current title not independently reconfirmed",
+      "evidence_summary": "Public Perihal explicitly describes HSE management within PETRONAS project technology and safety context.",
+      "identity_match_basis": "Full name without patronymic particle and employer match.",
+      "verified_role_source": "https://my.linkedin.com/in/aizat-fikri-salleh-63abb627",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "aizat fikri salleh|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Health, Safety & Environment",
+        "summary": "Describes HSE management in the project technology setting.",
+        "identity_match_basis": "Full name and PETRONAS employer match.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/aizat-fikri-salleh-63abb627",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "aizatrasli@petronas.com": {
       "historical_department": "ENG/MRCSB",
@@ -6285,7 +6466,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aizul Haimi B A Rahim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aizulhaimi_arahim@petronas.com.my": {
       "historical_department": "IRQ/Upstream",
@@ -6327,7 +6511,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Akash Sinha",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "akbal_abu@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -6335,7 +6522,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Akbal B Abu - Ir. Ts",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Subject Matter Expert, PETRONAS Completions Management System (2021)",
+      "verified_discipline": "Commissioning & Completions Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical employer documentation; present appointment not reconfirmed",
+      "evidence_summary": "External employer information pack explicitly names him as PCMS subject matter expert; his 2018 Ingenieur article identifies principal commissioning engineer and describes pipeline commissioning.",
+      "identity_match_basis": "Full name and PETRONAS project delivery employer match; both sources identify commissioning context.",
+      "verified_role_source": "https://www.petronas.com/sites/default/files/uploads/downloads/PDF%20Files/PCMS-Info%20-Pack-May-2021.pdf#page=5",
+      "verified_role_source_date": "2021-05",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "akbal abu|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Commissioning & Completions Management",
+        "summary": "Authored account of the Sabah-Sarawak gas pipeline commissioning methodology as principal commissioning engineer.",
+        "identity_match_basis": "Same full name and PETRONAS Group Project Delivery affiliation corroborated by official PCMS pack.",
+        "source_type": "technical_source",
+        "source_url": "https://viewer.joomag.com/ingenieur-vol-73-ingenieur-jan-march-2018/0759404001522398344/p44",
+        "source_date": "2018-03",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "akbal_abu@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -6351,7 +6567,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Akbar B Abu Seman - Ts.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "akbarsh@petronas.com": {
       "historical_department": "GR&T/PD&T",
@@ -6407,7 +6626,21 @@
       "historical_organisation": "PETRONAS",
       "name": "Akklil Aiman Othman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "discipline_evidence": {
+        "label": "Finance Process Improvement",
+        "summary": "Describes work on accrual improvement and asset sighting during a PETRONAS IRSO site visit.",
+        "identity_match_basis": "Exact distinctive full name and PETRONAS site; own group finance post corroborates context.",
+        "source_type": "professional_profile",
+        "source_url": "https://gp.linkedin.com/posts/akklilaimanothman_throwback-petronas-improvement-activity-6976879621589913600-TPwe",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "akma.berahan@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6423,7 +6656,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Akmal Abdullah - Ir.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "akmal.azamuddin@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -6431,7 +6667,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Akmal Azamuddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "akmal.myusoff@petronas.com": {
       "historical_department": "MANUFACTURING/PRPC UF",
@@ -6568,7 +6807,10 @@
       "company": "PETRONAS historical domain",
       "verification_status": "historical_unverified",
       "historical_department": "Historical source contact",
-      "historical_department_source": "existing_collected_directory"
+      "historical_department_source": "existing_collected_directory",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "alatif_mohamed@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -6628,7 +6870,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Albuin Edmund",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "alessandro.orsini@pli-petronas.com": {
       "historical_department": "Unspecified",
@@ -6662,7 +6907,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Alex Zulkarnain B Zulkarim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head of Regional Office, IRSO East Coast (2024)",
+      "verified_discipline": "Project Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical IEM speaker appointment; subsequently reports retirement from PETRONAS",
+      "evidence_summary": "IEM biography states the regional office appointment and project management custodian qualification; consultancy biography and retirement post corroborate career history.",
+      "identity_match_basis": "Distinctive full name and PETRONAS project delivery context match; IEM biography independently corroborates.",
+      "verified_role_source": "https://www.myiem.org.my/download/downloadlink.aspx?fn=29196_170824+-+PMTD.pdf&id=29196#page=2",
+      "verified_role_source_date": "2024-08-17",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "alex zulkarnain zulkarim|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Project Management",
+        "summary": "Consultancy biography describes leading large project deliveries, governance and development of project management systems.",
+        "identity_match_basis": "Full name, former PETRONAS leadership roles and IEM speaker biography match.",
+        "source_type": "professional_bio",
+        "source_url": "https://www.pxp.com.my/member/alex-zulkarnain-zulkarim/",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alexz@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -6670,7 +6944,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Alex Zulkarnain B Zulkarim",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head of Regional Office, IRSO East Coast (2024)",
+      "verified_discipline": "Project Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical IEM speaker appointment; subsequently reports retirement from PETRONAS",
+      "evidence_summary": "IEM biography states the regional office appointment and project management custodian qualification; consultancy biography and retirement post corroborate career history.",
+      "identity_match_basis": "Distinctive full name and PETRONAS project delivery context match; IEM biography independently corroborates.",
+      "verified_role_source": "https://www.myiem.org.my/download/downloadlink.aspx?fn=29196_170824+-+PMTD.pdf&id=29196#page=2",
+      "verified_role_source_date": "2024-08-17",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "alex zulkarnain zulkarim|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Project Management",
+        "summary": "Consultancy biography describes leading large project deliveries, governance and development of project management systems.",
+        "identity_match_basis": "Full name, former PETRONAS leadership roles and IEM speaker biography match.",
+        "source_type": "professional_bio",
+        "source_url": "https://www.pxp.com.my/member/alex-zulkarnain-zulkarim/",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alfa_arazak@petronas.com": {
       "historical_department": "PDH/MTBE",
@@ -6678,7 +6981,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Alfa B A Razak",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Head of Health, Safety & Environment (appointed 2023)",
+      "verified_discipline": "Health, Safety & Environment",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical corporate integrated report; current appointment not reconfirmed",
+      "evidence_summary": "PCG report states appointment from November 2023 and responsibility for group HSE, process safety and sustainability.",
+      "identity_match_basis": "Distinctive Alfa Abdul Razak expanded name and PETRONAS Chemicals employer match.",
+      "verified_role_source": "https://www.petronas.com/pcg/integrated-report-2023/assets/pdf/PCG-integrated-report-2023.pdf#page=84",
+      "verified_role_source_date": "2024-03-22",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "alfa a razak|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Health, Safety & Environment",
+        "summary": "Management committee biography assigns responsibility for group HSE performance, process safety and sustainable development.",
+        "identity_match_basis": "Full expanded name and PETRONAS Chemicals employer in company report.",
+        "source_type": "professional_bio",
+        "source_url": "https://www.petronas.com/pcg/integrated-report-2023/assets/pdf/PCG-integrated-report-2023.pdf#page=84",
+        "source_date": "2024-03-22",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alfarouq.arahaman@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -6686,7 +7018,10 @@
       "historical_organisation": "PETRONAS",
       "name": "alfarouq arahaman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "alfianfauzi@petronas.com": {
       "historical_department": "IVA/Upstream",
@@ -6694,7 +7029,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Alfian B Fauzi - Mat Rawi",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "alfianiqbal@petronas.com.my": {
       "historical_department": "COE/Upstream",
@@ -6702,7 +7040,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Alfian Iqbal B Albakri",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "General Manager - WELLS Malaysia",
+      "verified_discipline": "Wells Engineering & Drilling",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Undated third-party appointment; current formal title not independently reconfirmed",
+      "evidence_summary": "Third-party listing states wells management appointment; public profile describes wells leadership and own post describes leading a drilling team.",
+      "identity_match_basis": "Distinctive full name and PETRONAS affiliation in both profiles and own post match.",
+      "verified_role_source": "https://theorg.com/org/petronas/person/alfian-iqbal-albakri",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "alfian iqbal albakri|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Wells Engineering & Drilling",
+        "summary": "Public Perihal describes upstream wells leadership; own post corroborates drilling campaign leadership.",
+        "identity_match_basis": "Full name and PETRONAS employer in profile and own post.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/alfian-iqbal-albakri",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alfie@petronas.com.my": {
       "historical_department": "MPM/Upstream",
@@ -6718,7 +7085,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Alfishahrin 'Arafat B Aziz",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "ali.abduljaleel@petronas.com": {
       "historical_department": "IRQ/Upstream",
@@ -6726,7 +7096,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ali Abduljaleel Taha",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "ali.wahid@petronas.com": {
       "historical_department": "U&I/PRPC",
@@ -6742,7 +7115,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Alia Amalina Md Noor",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Construction Engineer, Kasawari CCS project (2024)",
+      "verified_discipline": "Offshore Structural & Construction Engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Dated historical news interview; current role not reconfirmed",
+      "evidence_summary": "Published interview explicitly names construction engineering role and describes coordination of construction activities and project quality standards.",
+      "identity_match_basis": "Exact full name and PETRONAS employer corroborated by public professional profile.",
+      "verified_role_source": "https://www.nst.com.my/amp/news/nation/2024/10/1123639/engineer-reflects-tragic-loss-husband-navy-helicopter-crash",
+      "verified_role_source_date": "2024-10-22",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "alia amalina md noor|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Offshore Structural & Construction Engineering",
+        "summary": "Interview describes offshore structural engineering background and construction coordination at Kasawari CCS.",
+        "identity_match_basis": "Exact full name, employer and project named in interview; public profile corroborates employer.",
+        "source_type": "professional_bio",
+        "source_url": "https://www.nst.com.my/amp/news/nation/2024/10/1123639/engineer-reflects-tragic-loss-husband-navy-helicopter-crash",
+        "source_date": "2024-10-22",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alia_farhana@petronas.com": {
       "historical_department": "GTCM/PD&T",
@@ -6915,7 +7317,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ali Imran Saiful Anwar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "alikhairi@petronas.com": {
       "historical_department": "CS-DO/DIGITAL",
@@ -6966,7 +7371,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ali Rahman B Matassan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "aliredza_shuib@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -6974,7 +7382,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Ali Redza B Shuib",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal Engineer, Project Management (2021 symposium)",
+      "verified_discipline": "Project Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical conference speaker appointment; current role not reconfirmed",
+      "evidence_summary": "PMI Singapore speaker listing names him principal engineer in project management; professional experience profile documents upstream/downstream project execution.",
+      "identity_match_basis": "Full name without patronymic and PETRONAS employer match across sources.",
+      "verified_role_source": "https://pmi.org.sg/presenters-symposium2021",
+      "verified_role_source_date": "2021",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "ali redza shuib|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Project & Construction Management",
+        "summary": "Describes engineering, construction, facilities project delivery and project controls responsibilities across upstream and downstream facilities.",
+        "identity_match_basis": "Full name and PETRONAS employer corroborated by PMI speaker listing.",
+        "source_type": "professional_profile",
+        "source_url": "https://people.bayt.com/ali-redza-shuib-6579991/",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "alisya@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -29835,7 +30272,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Alen Ling",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T02:00:53Z"
     },
     "ling.mingkai@petronas.com": {
       "historical_department": "MLNG/GAS",
@@ -48256,7 +48696,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Ali Rabeea Qasim Alhussein",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Instrument Supervisor",
+      "verified_discipline": "Instrumentation",
+      "classification": "Core I&C",
+      "role_verification_status": "Undated third-party role; historical self-authored team reference corroborates specialty; present appointment not confirmed",
+      "evidence_summary": "PETRONAS employee listing names Ali Rabeea Qasim as instrument supervisor; his public post shared by a PETRONAS colleague describes his instrument team at Garraf in Iraq.",
+      "identity_match_basis": "Distinctive three-part shortened name, same employer and Garraf upstream Iraq context match queued record.",
+      "verified_role_source": "https://contactout.com/company/PETRONAS-87340/employees/page/3",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T02:00:53Z",
+      "person_key": "ali rabeea qasim alhussein|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-20261212-0159-role11",
+      "first_supported_at": "2026-12-12T02:00:53Z",
+      "discipline_evidence": {
+        "label": "Instrumentation",
+        "summary": "Individual describes his instrument team at PETRONAS Garraf and congratulates team on technical competency advancement.",
+        "identity_match_basis": "Shortened distinctive name and Iraq upstream project corroborate the employer listing and queued context.",
+        "source_type": "professional_profile",
+        "source_url": "https://www.linkedin.com/posts/syed-abdullah-fahmi-syed-mohamad-03139346_congratulations-activity-7097202961235263488-fiM7",
+        "source_date": "",
+        "checked_at": "2026-12-12T02:00:53Z",
+        "research_run_id": "connect-20261212-0159-role11",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T02:00:53Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T02:00:53Z"
     },
     "rabiah.mustaffa@petronas.com": {
       "historical_department": "GTCM/PD&T",
