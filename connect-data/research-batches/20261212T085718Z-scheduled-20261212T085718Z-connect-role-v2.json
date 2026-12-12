@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "run_id": "scheduled-20261212T085718Z-connect-role-v2",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-12T08:57:18Z",
+  "records": [
+    {
+      "email": "ariffhakim@petronas.com.my",
+      "name": "Ariff Hakim B Zainuddin",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdnc.heyzine.com/flip-book/pdf/256d6aba559f8d01bb20e3ca448312745de7464c-4.pdf#page=5"
+      ],
+      "notes": "July 2026 programme explicitly identifies Ariff Hakim Zainuddin as FLNG 1 GM, visually checked, but the separate previously omitted mailbox could not be independently linked to that appointment. No evidence copied from earlier record."
+    },
+    {
+      "email": "hazimim@petronas.com",
+      "name": "Asrul Hazimin B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://valve-world-asia-event.com/steering-committee-2026/",
+        "https://www.tlv.com/symposium",
+        "https://valve-world-sea.com/conference/steering-committee-2025/"
+      ],
+      "notes": "2026 conference steering committee explicitly names the role; earlier independent speaker biography documents mechanical governance.",
+      "evidence": {
+        "verified_role": "Custodian (Piping)",
+        "verified_discipline": "Mechanical & Piping Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://valve-world-asia-event.com/steering-committee-2026/",
+        "verified_role_source_date": "2026",
+        "role_verification_status": "2026 conference listing; present appointment not independently reconfirmed",
+        "evidence_summary": "Steering committee identifies piping custodian; TLV biography describes mechanical engineering experience and technical governance across PETRONAS.",
+        "identity_match_basis": "Full name including B Mohamad and PETRONAS match the steering committee; TLV gives matching GTS context."
+      },
+      "discipline_evidence": {
+        "label": "Mechanical & Piping Engineering",
+        "source_type": "professional_bio",
+        "source_url": "https://www.tlv.com/symposium",
+        "source_date": "",
+        "summary": "Speaker biography documents mechanical engineering experience and corporate technical authority duties; conference identifies piping specialization.",
+        "identity_match_basis": "Matching full name, PETRONAS GTS and piping role across both organisers."
+      }
+    },
+    {
+      "email": "hazimim@petronas.com.my",
+      "name": "Asrul Hazimin B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://valve-world-asia-event.com/steering-committee-2026/",
+        "https://www.tlv.com/symposium",
+        "https://valve-world-sea.com/conference/steering-committee-2025/"
+      ],
+      "notes": "Same full name and corporate technical context corroborated by independent professional sources; reused checked evidence.",
+      "evidence": {
+        "verified_role": "Custodian (Piping)",
+        "verified_discipline": "Mechanical & Piping Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://valve-world-asia-event.com/steering-committee-2026/",
+        "verified_role_source_date": "2026",
+        "role_verification_status": "2026 conference listing; present appointment not independently reconfirmed",
+        "evidence_summary": "Steering committee identifies piping custodian; TLV biography describes mechanical engineering experience and technical governance across PETRONAS.",
+        "identity_match_basis": "Full name including B Mohamad and PETRONAS match the steering committee; TLV gives matching GTS context."
+      },
+      "discipline_evidence": {
+        "label": "Mechanical & Piping Engineering",
+        "source_type": "professional_bio",
+        "source_url": "https://www.tlv.com/symposium",
+        "source_date": "",
+        "summary": "Speaker biography documents mechanical engineering experience and corporate technical authority duties; conference identifies piping specialization.",
+        "identity_match_basis": "Matching full name, PETRONAS GTS and piping role across both organisers."
+      },
+      "shared_research_with": "hazimim@petronas.com"
+    },
+    {
+      "email": "aswad.masuut@petronas.com",
+      "name": "Aswad B Masu'ut",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened Masu'ut spellings with PETRONAS and MLNG yielded no matched professional source."
+    },
+    {
+      "email": "aswad.masuut@petronas.com.my",
+      "name": "Aswad B Masu'ut",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared name and employer search for queued alias; no separately corroborated title or discipline assigned.",
+      "shared_research_with": "aswad.masuut@petronas.com"
+    },
+    {
+      "email": "aswannorhairis.che@petronas.com",
+      "name": "Aswan Norhairis Che Omar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-aswan-norhairis-che-omar-ceng-b866b841",
+        "https://www.linkedin.com/posts/ts-aswan-norhairis-che-omar-ceng-b866b841_honoured-to-be-officially-registered-as-a-activity-7380748007392260096-Ew8z"
+      ],
+      "notes": "Public Perihal states telecommunications project deployment responsibility; formal title not exposed.",
+      "discipline_evidence": {
+        "label": "Telecommunications Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/ts-aswan-norhairis-che-omar-ceng-b866b841",
+        "source_date": "",
+        "summary": "Indexed Perihal describes responsibility for timely delivery of telecommunications projects.",
+        "identity_match_basis": "Exact full name and PETRONAS affiliation on profile."
+      }
+    },
+    {
+      "email": "aswannorhairis.che@petronas.com.my",
+      "name": "Aswan Norhairis Che Omar",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ts-aswan-norhairis-che-omar-ceng-b866b841",
+        "https://www.linkedin.com/posts/ts-aswan-norhairis-che-omar-ceng-b866b841_honoured-to-be-officially-registered-as-a-activity-7380748007392260096-Ew8z"
+      ],
+      "notes": "Shared name and employer search for queued alias; no separately corroborated title or discipline assigned.",
+      "shared_research_with": "aswannorhairis.che@petronas.com"
+    },
+    {
+      "email": "athirah_tamidi@petronas.com",
+      "name": "Athirah Bt M Tamidi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.mdpi.com/2227-9717/13/6/1737",
+        "https://www.mdpi.com/2227-9717/11/11/3089",
+        "https://www.mdpi.com/2071-1050/15/14/11064",
+        "https://my.linkedin.com/in/athirah-tamidi-1137283a"
+      ],
+      "notes": "Shared name and employer search for queued alias; no separately corroborated title or discipline assigned.",
+      "shared_research_with": "athirah_tamidi@petronas.com.my"
+    },
+    {
+      "email": "athirah_tamidi@petronas.com.my",
+      "name": "Athirah Bt M Tamidi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.mdpi.com/2227-9717/13/6/1737",
+        "https://www.mdpi.com/2227-9717/11/11/3089",
+        "https://www.mdpi.com/2071-1050/15/14/11064",
+        "https://my.linkedin.com/in/athirah-tamidi-1137283a"
+      ],
+      "notes": "Profile and peer-reviewed contributions establish research work, not a formal appointment. The 2025 paper individually attributes methodology, software and validation to her.",
+      "discipline_evidence": {
+        "label": "Carbon Capture & Process Modelling",
+        "source_type": "technical_source",
+        "source_url": "https://www.mdpi.com/2227-9717/13/6/1737",
+        "source_date": "2025-06-01",
+        "summary": "Author contribution statement credits her with methodology, simulation software and validation for ultrasonic CO2 absorption modelling.",
+        "identity_match_basis": "Full name variant and PETRONAS Research affiliation align with profile and earlier journal paper listing her corporate mailbox."
+      }
+    },
+    {
+      "email": "athirah.muhamadrazif@petronas.com.my",
+      "name": "athirah.muhamadrazif",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/athirah-muhamad-razif-557838113"
+      ],
+      "notes": "Indexed Perihal describes hook-up and commissioning; title not visible.",
+      "discipline_evidence": {
+        "label": "Hook-up & Commissioning",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/athirah-muhamad-razif-557838113",
+        "source_date": "",
+        "summary": "Self-described ten years of oil and gas experience, particularly hook-up and commissioning.",
+        "identity_match_basis": "Name variant matches queued name and profile lists PETRONAS."
+      }
+    },
+    {
+      "email": "atifah.asalim@petronas.com.my",
+      "name": "atifah asalim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name and employer searches did not locate a matched professional source."
+    },
+    {
+      "email": "audri.sipin@petronas.com",
+      "name": "Audri Moritz Sipin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name with PETRONAS, LinkedIn and engineering terms produced no matched role."
+    },
+    {
+      "email": "audri.sipin@petronas.com.my",
+      "name": "Audri Moritz Sipin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared name and employer search for queued alias; no separately corroborated title or discipline assigned.",
+      "shared_research_with": "audri.sipin@petronas.com"
+    },
+    {
+      "email": "awaluddin@petronas.com",
+      "name": "Awaluddin Berwanto",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cdn.asp.events/CLIENT_SPE__29FE44FF_5056_B733_49EC4D60A02A6A7D/sites/25WA08/media/featured_presentations/S4_3_Mohd-Azree-Salamat_Utilizing-Acid-Sulfamic.pdf#page=15",
+        "https://my.linkedin.com/in/awaluddin-berwanto-39b826a"
+      ],
+      "notes": "SPE presentation acknowledgement visually confirms historical appointment. Profile now lists another employer.",
+      "evidence": {
+        "verified_role": "Custodian, Subsea System, PETRONAS Carigali (2024)",
+        "verified_discipline": "Subsea Systems Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://cdn.asp.events/CLIENT_SPE__29FE44FF_5056_B733_49EC4D60A02A6A7D/sites/25WA08/media/featured_presentations/S4_3_Mohd-Azree-Salamat_Utilizing-Acid-Sulfamic.pdf#page=15",
+        "verified_role_source_date": "2024-07-30",
+        "role_verification_status": "Historical workshop evidence; profile now lists Conrad Asia Energy",
+        "evidence_summary": "Workshop presentation credits him as subsea system custodian. Profile documents subsea leadership and technical standards work.",
+        "identity_match_basis": "Exact full name and PETRONAS Carigali context in workshop and profile."
+      },
+      "discipline_evidence": {
+        "label": "Subsea Systems Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/awaluddin-berwanto-39b826a",
+        "source_date": "",
+        "summary": "Indexed Perihal describes senior subsea engineering leadership; profile documents API subsea safety standards work.",
+        "identity_match_basis": "Matching full name and PETRONAS project history corroborated by SPE presentation."
+      }
+    },
+    {
+      "email": "awangalias@petronas.com",
+      "name": "Awang Alias B Awang Masri",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Same full name appeared in an academic thesis, but no employer or professional title match; education is not role evidence."
+    },
+    {
+      "email": "awangnurrahidin.amr@petronas.com.my",
+      "name": "Awang Nur Rahidin Amran",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/awang-nur-rahidin-amran-8829687b"
+      ],
+      "notes": "Historical MLNG experience visible in Perihal; current employer shown as EJJV and no explicit formal title.",
+      "discipline_evidence": {
+        "label": "Plant Maintenance & Inspection",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/awang-nur-rahidin-amran-8829687b",
+        "source_date": "",
+        "summary": "Indexed profile describes experience in plant maintenance, services and inspection at PETRONAS MLNG.",
+        "identity_match_basis": "Full name and historical PETRONAS MLNG explicitly named."
+      }
+    },
+    {
+      "email": "amirul_zakry@petronas.com",
+      "name": "Awg Amirul Zakry B Awg Bujang",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "https://my.linkedin.com/in/awang-amirul-zakry-awang-bujang-baa31424"
+      ],
+      "notes": "Third-party staff list identifies senior geophysicist; LinkedIn corroborates full name and research employer, not title.",
+      "evidence": {
+        "verified_role": "Senior Geophysicist",
+        "verified_discipline": "Geophysics",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Third-party indexed role; current appointment not independently confirmed",
+        "evidence_summary": "Staff listing gives senior geophysicist title for the named person; public profile confirms research company.",
+        "identity_match_basis": "Expanded Awg/Awang full name and PETRONAS Research match both sources."
+      }
+    },
+    {
+      "email": "awiszarip.abrashid@petronas.com.my",
+      "name": "Awis Zarip Ab Rashid",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Awis/%2B"
+      ],
+      "notes": "A shortened-name MISC directory entry does not establish the queued PETRONAS identity or title."
+    },
+    {
+      "email": "ahassan@petronas.com",
+      "name": "Azalina Bt Hassan",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/petronas_people-of-petronas-azalina-hassan-activity-7148123525344636928-Zh9d",
+        "https://my.linkedin.com/in/azalina-hassan-a6215a97"
+      ],
+      "notes": "Official PETRONAS story names an electrical engineer with this shortened name, but the queue's historical digital context differs and no independent link to this record was found."
+    },
+    {
+      "email": "azamrahman@petronas.com",
+      "name": "Azam B A Rahman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Possible patent co-inventor shortened name without individual role or sufficient identity corroboration. No title accepted."
+    },
+    {
+      "email": "azamrahman@petronas.com.my",
+      "name": "Azam B A Rahman",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared name and employer search for queued alias; no separately corroborated title or discipline assigned.",
+      "shared_research_with": "azamrahman@petronas.com"
+    },
+    {
+      "email": "azamsyah@petronas.com",
+      "name": "Azam Syah B Jaafar",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.mmu.edu.my/2024/09/fet-hosts-petronas-adjunct-lectures-on-oil-and-gas-innovations-and-sustainability/",
+        "https://www.eitep-training.com/speaker/azam-syah-jaafar/",
+        "https://my.linkedin.com/in/azam-syah-jaafar-7b7202304"
+      ],
+      "notes": "University news and independent training biography identify the same principal pipeline engineer; indexed Perihal agrees.",
+      "evidence": {
+        "verified_role": "Principal Pipeline Engineer",
+        "verified_discipline": "Pipeline Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.mmu.edu.my/2024/09/fet-hosts-petronas-adjunct-lectures-on-oil-and-gas-innovations-and-sustainability/",
+        "verified_role_source_date": "2024-09-06",
+        "role_verification_status": "Dated university report, corroborated by undated professional biography; current appointment not assumed",
+        "evidence_summary": "University identifies him as principal pipeline engineer at a September 2024 lecture; speaker biography details offshore and onshore pipeline design and execution.",
+        "identity_match_basis": "Full name variant, PETRONAS and GTS affiliation across biography and profile."
+      },
+      "discipline_evidence": {
+        "label": "Pipeline Engineering",
+        "source_type": "professional_bio",
+        "source_url": "https://www.eitep-training.com/speaker/azam-syah-jaafar/",
+        "source_date": "",
+        "summary": "Biography details design, installation and commissioning of offshore and onshore pipelines, including standards application.",
+        "identity_match_basis": "Same full name, PETRONAS GTS and role corroborated by university and public profile."
+      }
+    },
+    {
+      "email": "azamsyah@petronas.com.my",
+      "name": "Azam Syah B Jaafar",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.mmu.edu.my/2024/09/fet-hosts-petronas-adjunct-lectures-on-oil-and-gas-innovations-and-sustainability/",
+        "https://www.eitep-training.com/speaker/azam-syah-jaafar/",
+        "https://my.linkedin.com/in/azam-syah-jaafar-7b7202304"
+      ],
+      "notes": "Same full name and corporate technical context corroborated by independent professional sources; reused checked evidence.",
+      "evidence": {
+        "verified_role": "Principal Pipeline Engineer",
+        "verified_discipline": "Pipeline Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.mmu.edu.my/2024/09/fet-hosts-petronas-adjunct-lectures-on-oil-and-gas-innovations-and-sustainability/",
+        "verified_role_source_date": "2024-09-06",
+        "role_verification_status": "Dated university report, corroborated by undated professional biography; current appointment not assumed",
+        "evidence_summary": "University identifies him as principal pipeline engineer at a September 2024 lecture; speaker biography details offshore and onshore pipeline design and execution.",
+        "identity_match_basis": "Full name variant, PETRONAS and GTS affiliation across biography and profile."
+      },
+      "discipline_evidence": {
+        "label": "Pipeline Engineering",
+        "source_type": "professional_bio",
+        "source_url": "https://www.eitep-training.com/speaker/azam-syah-jaafar/",
+        "source_date": "",
+        "summary": "Biography details design, installation and commissioning of offshore and onshore pipelines, including standards application.",
+        "identity_match_basis": "Same full name, PETRONAS GTS and role corroborated by university and public profile."
+      },
+      "shared_research_with": "azamsyah@petronas.com"
+    },
+    {
+      "email": "azami_mnoor@petronas.com",
+      "name": "Azami B M Noor",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened Mohd Noor variants did not return a matched professional appointment."
+    },
+    {
+      "email": "azamuddin.zulkipli@petronas.com.my",
+      "name": "Azamuddin Zulkipli",
+      "company": "PETRONAS historical",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azam-zulkipli"
+      ],
+      "notes": "Public Perihal identifies GEES participation at MRCSB but no individual job title or duties."
+    },
+    {
+      "email": "azarudin.abdullah@petronas.com",
+      "name": "Azarudin Abdullah",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azarudin-abdullah-13b6a0110"
+      ],
+      "notes": "Matching name at offshore contractor; no PETRONAS employment or appointment corroborated. Reactions to other people's technical posts excluded."
+    },
+    {
+      "email": "azfarshah.azmanshah@petronas.com.my",
+      "name": "Azfar Shah bin Azman Shah",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/Azfar/Azman"
+      ],
+      "notes": "Directory includes matching name without corporate context; other similar names cannot establish identity."
+    },
+    {
+      "email": "azhamshah_mohamed@petronas.com.my",
+      "name": "Azham Shah B Mohamed",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azham-shah-mohamed-938050349",
+        "https://www.linkedin.com/posts/kepimpinan-malaysia_leadership-supplychain-logistics-activity-7464211694412722178-CvRJ"
+      ],
+      "notes": "Person explicitly corrected the third-party appointment announcement to say he had left both role and organisation in late 2025. Historical only.",
+      "evidence": {
+        "verified_role": "General Manager (Logistics and Warehousing), Category Management (former)",
+        "verified_discipline": "Procurement & Supply Chain Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.linkedin.com/posts/kepimpinan-malaysia_leadership-supplychain-logistics-activity-7464211694412722178-CvRJ",
+        "verified_role_source_date": "",
+        "role_verification_status": "Historical title from third-party post acknowledged and corrected by subject; left role and employer in late 2025",
+        "evidence_summary": "Post identifies GM logistics and warehousing; subject's own response confirms departure and describes sourcing, procurement, category and material management experience.",
+        "identity_match_basis": "Full name and employer match; subject directly shared and corrected the announcement."
+      },
+      "discipline_evidence": {
+        "label": "Procurement & Supply Chain Management",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/azham-shah-mohamed-938050349",
+        "source_date": "",
+        "summary": "Indexed About describes procurement leadership; own post details sourcing, category management, warehousing and logistics.",
+        "identity_match_basis": "Exact name variant and PETRONAS experience in profile."
+      }
+    },
+    {
+      "email": "azhanmohamad@petronas.com",
+      "name": "Azhan B Mohamad",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azhan-mohamad-65845189",
+        "https://my.linkedin.com/in/azhan-mohamad-81872880"
+      ],
+      "notes": "Multiple matching names including PPTSB and freelance profiles; no identity-specific role established."
+    },
+    {
+      "email": "azhani.zulkifli@petronas.com",
+      "name": "Azhani Zulkifli",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/azhani-zulkifli-2842a245",
+        "https://fliphtml5.com/ntaos/habu/SDMMS2025_Flip_Book/64/"
+      ],
+      "notes": "Project description and RBI credential support an asset integrity lead but no specific personal technical duties or job title established."
+    },
+    {
+      "email": "balasubramaniam.msu@petronas.com.my",
+      "name": "Bala Subramaniam M Suppiah",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://my.linkedin.com/in/bala-subramaniam-m-suppiah-20856341"
+      ],
+      "notes": "Alternate refinery maintenance search exposes public About discussing supervisory role and high-voltage certification, but does not establish actual electrical duties or specific title."
+    },
+    {
+      "email": "dannel.buyong@petronas.com.my",
+      "name": "Dannel Buyong",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/dannel-buyong-895868201"
+      ],
+      "notes": "Alternate refinery and technical searches return public employer profile without appointment; location is Pengerang, not necessarily MRCSB."
+    },
+    {
+      "email": "eainanahris.matezam@petronas.com.my",
+      "name": "Eaina Nahrisha Mat Ezam",
+      "company": "MRCSB",
+      "outcome": "source_unavailable",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/eaina-nahrisha-mat-ezam%27s-email/181810807",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees"
+      ],
+      "notes": "New search exposes Executive (System & Process) in third-party index, but direct profile retrieval failed and opened employer list no longer contains named entry. No discipline or title accepted."
+    },
+    {
+      "email": "giovanni.masseria@pli-petronas.com",
+      "name": "Giovanni Masseria",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://it.linkedin.com/in/giovanni-masseria-b2b0371b6"
+      ],
+      "notes": "Italian language search yielded matching public employer profile without title or specialty."
+    },
+    {
+      "email": "harith.oteh@pli-petronas.com",
+      "name": "Harith Oteh",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/posts/omar-hafiz-omar-farouk-ariff-master-in-hrm-hrdc-trainer-17750859_while-on-a-brief-trip-to-bangkok-thailand-activity-7354431107108392960-le0M"
+      ],
+      "notes": "Alternative manager and About searches returned colleague post with comment but no individual appointment."
+    },
+    {
+      "email": "julian.barila@pli-petronas.com",
+      "name": "Julian Barila",
+      "company": "PLI PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ftp.ccsicol.com/tecnica/combustibles-y-lubricantes/12492-petronas-un-futuro-mas-sostenible",
+        "https://ar.linkedin.com/in/julianbarila",
+        "https://www.ra-utilitariosypesados.com/pdf/RA_92_web.pdf#page=36"
+      ],
+      "notes": "Accessible Spanish-language PETRONAS-sponsored trade article resolves earlier blocked PDF title. Historical appointment.",
+      "evidence": {
+        "verified_role": "Marketing Manager, PETRONAS Lubricants Argentina (2022)",
+        "verified_discipline": "Marketing",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://ftp.ccsicol.com/tecnica/combustibles-y-lubricantes/12492-petronas-un-futuro-mas-sostenible",
+        "verified_role_source_date": "2022-07-07",
+        "role_verification_status": "Historical dated trade article; current title not established",
+        "evidence_summary": "PETRONAS-presented article identifies him as marketing manager and quotes him about lubricant market transition.",
+        "identity_match_basis": "Full accented name, PLI and Argentina match public profile."
+      },
+      "discipline_evidence": {
+        "label": "Marketing",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://ar.linkedin.com/in/julianbarila",
+        "source_date": "",
+        "summary": "Indexed Acerca de states marketing as his professional focus, including anticipating trends.",
+        "identity_match_basis": "Full name and PLI Argentina experience corroborated by trade article."
+      }
+    },
+    {
+      "email": "kevin.zhang@pli-petronas.com",
+      "name": "Kevin Zhang",
+      "company": "PLI PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://cn.linkedin.com/pub/dir/Kevin/Zhang/cn-0-China"
+      ],
+      "notes": "Alternate Shanghai and China searches yield many names; one PLI directory entry has no independent identity or title."
+    },
+    {
+      "email": "laura.aguilar@pli-petronas.com",
+      "name": "Laura Aguilar Molinos",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://es.linkedin.com/in/laura-aguilar-molinos-03476518"
+      ],
+      "notes": "Spanish-language search yields indexed Acerca de supporting supply chain but no appointment.",
+      "discipline_evidence": {
+        "label": "Supply Chain Management",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://es.linkedin.com/in/laura-aguilar-molinos-03476518",
+        "source_date": "",
+        "summary": "Self-description states over twenty years of supply chain experience.",
+        "identity_match_basis": "Full name and PLI experience listed in profile."
+      }
+    },
+    {
+      "email": "marta.bongioanni@pli-petronas.com",
+      "name": "Marta Bongioanni",
+      "company": "PLI PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://it.linkedin.com/in/marta-bongioanni-a5b39a6a/it"
+      ],
+      "notes": "Italian-language search yields indexed Informazioni supporting business development; no specific formal title.",
+      "discipline_evidence": {
+        "label": "International Business Development",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://it.linkedin.com/in/marta-bongioanni-a5b39a6a/it",
+        "source_date": "",
+        "summary": "Self-description identifies international business development experience spanning Europe and Africa.",
+        "identity_match_basis": "Exact full name and PLI affiliation in profile."
+      }
+    }
+  ]
+}
