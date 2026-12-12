@@ -1,0 +1,557 @@
+{
+  "schema_version": 1,
+  "run_id": "connect-20261212-0359-role12",
+  "researcher": "scheduled_web_research",
+  "researched_at": "2026-12-12T04:00:13Z",
+  "records": [
+    {
+      "email": "alia_farhana@petronas.com",
+      "name": "Alia Farhana Bt Ahmad Rokis",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches did not yield professional role or About evidence."
+    },
+    {
+      "email": "aliaa_zakiyuddin@petronas.com",
+      "name": "Aliaa Bt Ahmad Zakiyuddin",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name variant and technical employer search yielded no matched professional appointment."
+    },
+    {
+      "email": "aliah.zulkifli@petronas.com.my",
+      "name": "Aliah Zulkifli",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://nnaandcogroup.wixsite.com/home/events"
+      ],
+      "notes": "Training organizer explicitly attributes a professional testimonial and title to the named PETRONAS LNG participant; unrelated namesake profile excluded.",
+      "evidence": {
+        "verified_role": "Fleet Management Executive, PETRONAS LNG",
+        "verified_discipline": "Fleet Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://nnaandcogroup.wixsite.com/home/events",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated historical third-party role evidence; current appointment not reconfirmed",
+        "evidence_summary": "The organizer identifies the named participant as fleet management executive in its shipping course testimonials.",
+        "identity_match_basis": "Exact name and PETRONAS LNG employer; maritime context is consistent with the queued record."
+      }
+    },
+    {
+      "email": "alias.hashim@petronas.com",
+      "name": "Alias Hashim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alias-hashim-39372344"
+      ],
+      "notes": "Public profile matches name and PETRONAS ICT but gives no individual appointment or duties; department alone insufficient."
+    },
+    {
+      "email": "alicia.cheongyanqiu@petronas.com.my",
+      "name": "Alicia Cheong Yan Qiu",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alicia-cheong-yq"
+      ],
+      "notes": "Shortened namesake profile names ExxonMobil; no independent full-name and PETRONAS context match."
+    },
+    {
+      "email": "alif.aaziz@petronas.com.my",
+      "name": "alif aaziz",
+      "company": "PETRONAS historical domain",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Public profile and engineering searches using the queued name produced no matched professional evidence."
+    },
+    {
+      "email": "alifaiman.amirhamzah@petronas.com.my",
+      "name": "Alif Aiman Amir Hamzah",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://ca.linkedin.com/in/alif-aiman-amir-hamzah-236771199"
+      ],
+      "notes": "Full name and employer match; profile omits title, and a shared recruiting post does not establish personal duties."
+    },
+    {
+      "email": "alif.faisalabdullah@petronas.com.my",
+      "name": "alif.faisalabdullah",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Searches for spaced name form and PETRONAS engineering context did not establish identity and role."
+    },
+    {
+      "email": "alifahilyana.mfaridz@petronas.com.my",
+      "name": "Alifah Ilyana M Faridz",
+      "company": "PETRONAS historical",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alifah-ilyana-mohd-faridz-181840156"
+      ],
+      "notes": "Full name variant, employer and Melaka match; visible About starts with academic background and does not establish professional duties."
+    },
+    {
+      "email": "aliff_anwar@petronas.com",
+      "name": "Aliff B Anwar",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://cm.sabah.gov.my/index.php/siaran-media/161",
+        "https://my.linkedin.com/in/aliff-anwar-76883638b",
+        "https://www.theborneopost.com/2023/02/15/another-achievement-for-sabah-govt/"
+      ],
+      "notes": "Official Sabah government release identifies historical appointment; profile identifies PETRONAS Carigali and portfolio responsibilities.",
+      "evidence": {
+        "verified_role": "Head, E&P Malaysia Venture (EPMV) (2023)",
+        "verified_discipline": "Strategy & Portfolio Management",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://cm.sabah.gov.my/index.php/siaran-media/161",
+        "verified_role_source_date": "2023-02-15",
+        "role_verification_status": "Dated official historical role evidence; current employment not reconfirmed",
+        "evidence_summary": "Government release identifies the EPMV head as a signatory to an upstream exploration participation agreement.",
+        "identity_match_basis": "Exact name without patronymic, PETRONAS Carigali context and matching upstream role; public profile corroborates."
+      },
+      "discipline_evidence": {
+        "label": "Strategy & Portfolio Management",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/aliff-anwar-76883638b",
+        "source_date": "",
+        "summary": "Visible Perihal identifies strategy and operations leadership and portfolio management.",
+        "identity_match_basis": "Exact name and PETRONAS Carigali match; Sabah government release corroborates upstream leadership."
+      }
+    },
+    {
+      "email": "aliman@petronas.com",
+      "name": "Aliman B Ibrahim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aliman/%2B/my-0-Malaysia"
+      ],
+      "notes": "Public directory identifies same name and PETRONAS; no individual profile title or duties found."
+    },
+    {
+      "email": "aliman@petronas.com.my",
+      "name": "Aliman B Ibrahim",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aliman/%2B/my-0-Malaysia"
+      ],
+      "notes": "Same queued name and corporate context; shared searches, no independent alias confirmation.",
+      "shared_research_with": "aliman@petronas.com"
+    },
+    {
+      "email": "allistairlamber.gina@petronas.com",
+      "name": "Allistair Lambert Anak Ginam",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened LNG-context searches yielded no role or accessible About evidence."
+    },
+    {
+      "email": "alphonsus@petronas.com",
+      "name": "Alphonsus Lawai Peter Jalong",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer searches yielded no professional appointment; unrelated academic result excluded."
+    },
+    {
+      "email": "alphonsus@petronas.com.my",
+      "name": "Alphonsus Lawai Peter Jalong",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 1,
+      "sources_checked": [],
+      "notes": "Separate PETRONAS Methanol and LinkedIn query yielded no corroborated appointment or duties."
+    },
+    {
+      "email": "alvinchongxun.ng@petronas.com.my",
+      "name": "Alvin Chong Xun Ng",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and alternate name searches with GTS engineering context did not establish a professional match."
+    },
+    {
+      "email": "alvin_yap@petronas.com.my",
+      "name": "Alvin Yap Eoi Shien",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened engineering-context searches yielded no professional role source; nonprofessional material excluded."
+    },
+    {
+      "email": "alvindarjit_singh@petronas.com",
+      "name": "Alvindarjit Singh AL Harjit Singh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-309822231"
+      ],
+      "notes": "Two public versions of profile corroborate electrical specialty and PETRONAS context.",
+      "evidence": {
+        "verified_role": "Electrical Engineer (self-described)",
+        "verified_discipline": "Electrical Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-described professional role; current formal appointment not reconfirmed",
+        "evidence_summary": "Visible Perihal describes electrical engineering experience exceeding 15 years in LNG and oil and gas installations.",
+        "identity_match_basis": "Distinctive full name with patronymic, PETRONAS employer and consistent professional experience across both public profile versions."
+      },
+      "discipline_evidence": {
+        "label": "Electrical Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "source_date": "",
+        "summary": "The visible Perihal describes longstanding electrical engineering work in LNG and oil and gas facilities.",
+        "identity_match_basis": "Matching distinctive name and employer corroborated by alternate public profile."
+      }
+    },
+    {
+      "email": "alvindarjit_singh@petronas.com.my",
+      "name": "Alvindarjit Singh AL Harjit Singh",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-309822231"
+      ],
+      "notes": "Matching distinctive full name, corporate context and sourced role for both queued records; source-driven reuse.",
+      "evidence": {
+        "verified_role": "Electrical Engineer (self-described)",
+        "verified_discipline": "Electrical Engineering",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated self-described professional role; current formal appointment not reconfirmed",
+        "evidence_summary": "Visible Perihal describes electrical engineering experience exceeding 15 years in LNG and oil and gas installations.",
+        "identity_match_basis": "Distinctive full name with patronymic, PETRONAS employer and consistent professional experience across both public profile versions."
+      },
+      "discipline_evidence": {
+        "label": "Electrical Engineering",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/alvindarjit-singh-harjit-singh-ceng-miet-309822231",
+        "source_date": "",
+        "summary": "The visible Perihal describes longstanding electrical engineering work in LNG and oil and gas facilities.",
+        "identity_match_basis": "Matching distinctive name and employer corroborated by alternate public profile."
+      }
+    },
+    {
+      "email": "alwynchuang@petronas.com",
+      "name": "Alwyn Chuang",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/alwyn-chuang-88b0051a",
+        "https://seg.org/wp-content/uploads/2025/10/NASI-Technical-Programme-2-Oct.pdf#page=2"
+      ],
+      "notes": "Public profile names PETRONAS but gives no title. SEG programme explicitly identifies the individual as presenter of rock-physics and petrophysical integration work. Extracted programme accessible; screenshot unavailable.",
+      "discipline_evidence": {
+        "label": "Seismic Interpretation & Rock Physics",
+        "source_type": "technical_source",
+        "source_url": "https://seg.org/wp-content/uploads/2025/10/NASI-Technical-Programme-2-Oct.pdf#page=2",
+        "source_date": "2025-10",
+        "summary": "Named presenter of regional play delineation using rock physics and integrated petrophysical and petrographic interpretation.",
+        "identity_match_basis": "Exact name and PETRONAS affiliation match both the professional profile and SEG programme."
+      }
+    },
+    {
+      "email": "alyaaamalina.mazli@petronas.com",
+      "name": "Alyaa Amalina M Azli",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "https://my.linkedin.com/in/alyaa-amalina-mohd-azli",
+        "https://www.researchgate.net/profile/Alyaa-Amalina-Mohd-Azli",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602280588321644"
+      ],
+      "notes": "Third-party staff listing gives explicit title; public LinkedIn employer and scholarly affiliation corroborate identity.",
+      "evidence": {
+        "verified_role": "Research and Development Executive",
+        "verified_discipline": "Research & Development",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title evidence; employer appointment not independently reconfirmed",
+        "evidence_summary": "The staff listing identifies a research and development executive at PETRONAS Research; the public profile independently lists that employer.",
+        "identity_match_basis": "Distinctive full name expanded from initial, matching PETRONAS Research context, and matching research affiliation in scholarly index."
+      },
+      "discipline_evidence": {
+        "label": "Materials Characterization & Nanotechnology",
+        "source_type": "professional_profile",
+        "source_url": "https://www.researchgate.net/profile/Alyaa-Amalina-Mohd-Azli",
+        "source_date": "",
+        "summary": "Research profile lists expertise in thin films, nanotechnology and material characterization and publications on polymer electrolytes. Historical research specialty, not a specific current appointment.",
+        "identity_match_basis": "Exact expanded name and University of Malaya match LinkedIn; scholarly index links same name to PETRONAS Research."
+      }
+    },
+    {
+      "email": "alyaaamalina.mazli@petronas.com.my",
+      "name": "Alyaa Amalina M Azli",
+      "company": "PETRONAS",
+      "outcome": "supported",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "https://my.linkedin.com/in/alyaa-amalina-mohd-azli",
+        "https://www.researchgate.net/profile/Alyaa-Amalina-Mohd-Azli",
+        "https://jglobal.jst.go.jp/en/detail?JGLOBAL_ID=202602280588321644"
+      ],
+      "notes": "Matching distinctive full name, corporate context and sourced role for both queued records; source-driven reuse.",
+      "evidence": {
+        "verified_role": "Research and Development Executive",
+        "verified_discipline": "Research & Development",
+        "classification": "Other Disciplines",
+        "verified_role_source": "https://www.signalhire.com/companies/petronas-research-sdn-bhd/employees",
+        "verified_role_source_date": "",
+        "role_verification_status": "Undated third-party title evidence; employer appointment not independently reconfirmed",
+        "evidence_summary": "The staff listing identifies a research and development executive at PETRONAS Research; the public profile independently lists that employer.",
+        "identity_match_basis": "Distinctive full name expanded from initial, matching PETRONAS Research context, and matching research affiliation in scholarly index."
+      },
+      "discipline_evidence": {
+        "label": "Materials Characterization & Nanotechnology",
+        "source_type": "professional_profile",
+        "source_url": "https://www.researchgate.net/profile/Alyaa-Amalina-Mohd-Azli",
+        "source_date": "",
+        "summary": "Research profile lists expertise in thin films, nanotechnology and material characterization and publications on polymer electrolytes. Historical research specialty, not a specific current appointment.",
+        "identity_match_basis": "Exact expanded name and University of Malaya match LinkedIn; scholarly index links same name to PETRONAS Research."
+      }
+    },
+    {
+      "email": "amandaalexine.enriq@petronas.com",
+      "name": "Amanda Alexine Enriquez",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened Sabah employer-context searches yielded no usable professional appointment or About evidence."
+    },
+    {
+      "email": "amandaalexine.enriq@petronas.com.my",
+      "name": "Amanda Alexine Enriquez",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Same queued name and corporate context; shared searches, no independent alias confirmation.",
+      "shared_research_with": "amandaalexine.enriq@petronas.com"
+    },
+    {
+      "email": "amarghaziah@petronas.com",
+      "name": "Amar Ghaziah B M Adnan",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://doczz.net/doc/506236/pgce.2011",
+        "https://www.researchgate.net/publication/346506243_Compensating_the_Effect_of_Shallow_Gas_Cloud_for_Seismic_Time-to-Depth_Conversion"
+      ],
+      "notes": "Coauthored geophysics papers provide leads, but no explicit job title or individual contribution; no specialty assigned from shared topic alone."
+    },
+    {
+      "email": "ameen.shareef@petronas.com",
+      "name": "Ameen Adnan Shareef Almusawi",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/in/ameenshareef"
+      ],
+      "notes": "Shortened namesake profile describes automotive employment abroad, with no corroborating PETRONAS Iraq context."
+    },
+    {
+      "email": "ameeraqif.mnoh@petronas.com",
+      "name": "Ameer Aqif M Noh",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ameer-aqif-8ba0087a"
+      ],
+      "notes": "Shortened profile names ExxonMobil but does not corroborate full name or PETRONAS role. Internal shutdown material excluded as unsuitable public evidence."
+    },
+    {
+      "email": "ameeraqif.mnoh@petronas.com.my",
+      "name": "Ameer Aqif M Noh",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ameer-aqif-8ba0087a"
+      ],
+      "notes": "Same queued name and corporate context; shared searches, no independent alias confirmation.",
+      "shared_research_with": "ameeraqif.mnoh@petronas.com"
+    },
+    {
+      "email": "ameer.mashal@petronas.com",
+      "name": "Al-Ameer B Mashal",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name forms with PETRONAS and engineering context did not establish role or identity."
+    },
+    {
+      "email": "ameliaashikin.msarmi@petronas.com.my",
+      "name": "Amelia Ashikin M Sarmidi",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Amelia/Md"
+      ],
+      "notes": "Public directory lists expanded name and PETRONAS but individual title and About are not accessible in the results."
+    },
+    {
+      "email": "amelia_liew@petronas.com",
+      "name": "Amelia Liew Yong Joo",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://www.thestar.com.my/starpicks/2024/12/09/women-leading-innovation"
+      ],
+      "notes": "Article names Amelia Liew with PETRONAS context but full-name match could not be independently corroborated."
+    },
+    {
+      "email": "amiera.zulkarnain@petronas.com",
+      "name": "amiera.zulkarnain",
+      "company": "PETRONAS",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and engineering employer searches yielded no matched professional evidence."
+    },
+    {
+      "email": "aminudb@petronas.com.my",
+      "name": "Aminnuddin B Abu Bakar",
+      "company": "PETRONAS historical",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Refinery and variant name searches yielded no corroborated role."
+    },
+    {
+      "email": "aminuddin.muhamadwir@petronas.com",
+      "name": "Aminuddin Muhamad Wirsat",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/aminuddin-bin-m-wirsat",
+        "https://theorg.com/org/petronas/teams/management"
+      ],
+      "notes": "Third-party page explicitly marked unverified gives a broad manager title; independent employer and precise identity match not established."
+    },
+    {
+      "email": "aminuddin.muhamadwir@petronas.com.my",
+      "name": "Aminuddin Muhamad Wirsat",
+      "company": "PETRONAS",
+      "outcome": "ambiguous",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://theorg.com/org/petronas/person/aminuddin-bin-m-wirsat",
+        "https://theorg.com/org/petronas/teams/management"
+      ],
+      "notes": "Same queued name and corporate context; shared searches, no independent alias confirmation.",
+      "shared_research_with": "aminuddin.muhamadwir@petronas.com"
+    },
+    {
+      "email": "muhamadhilmi.hasnan@petronas.com.my",
+      "name": "Muhamad Hilmi Hasnan",
+      "company": "MRCSB",
+      "outcome": "supported",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://repositori.mypolycc.edu.my/bitstream/123456789/6889/1/BULETIN%20CISEC%202023.pdf#page=21"
+      ],
+      "notes": "Retry resolved: institutional PDF now opened and extracted text explicitly states title and PETRONAS employer; screenshot unavailable.",
+      "evidence": {
+        "verified_role": "Executive (PPM Coordinator) (historical)",
+        "verified_discipline": "Not independently verified",
+        "classification": "Needs role verification",
+        "verified_role_source": "https://repositori.mypolycc.edu.my/bitstream/123456789/6889/1/BULETIN%20CISEC%202023.pdf#page=21",
+        "verified_role_source_date": "2024",
+        "role_verification_status": "Historical institutional alumni evidence; current role not reconfirmed",
+        "evidence_summary": "The 2023 CISEC bulletin, copyright 2024, identifies the named graduate as executive (PPM coordinator) at PETRONAS.",
+        "identity_match_basis": "Exact name with bin and PETRONAS match, consistent with previously checked refinery employment; no discipline inferred from diploma."
+      }
+    },
+    {
+      "email": "noorfaizal.mohmad@petronas.com.my",
+      "name": "Noor Faizal Mohmad",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/noor-faizal"
+      ],
+      "notes": "Retry used refinery operations and conference searches; public profile matches site but no appointment; academic project insufficient."
+    },
+    {
+      "email": "norazah@petronas.com.my",
+      "name": "Nor Azah Ab Rahim",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nor-azah-bt-ab-rahim-41b992164"
+      ],
+      "notes": "Retry used refinery name variants; profile gives department only, not appointment."
+    },
+    {
+      "email": "norazmanshah.nordin@petronas.com.my",
+      "name": "Norazman Shah Nordin",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/norazman-shah-nordin-81317447",
+        "https://www.signalhire.com/companies/malaysian-refining-company-sdn-bhd/employees"
+      ],
+      "notes": "Retry used safety conference and supervisor queries. Certifications and HSEDT label do not establish an actual appointment or documented duties."
+    },
+    {
+      "email": "nornisdalina.nawawi@petronas.com",
+      "name": "Nornis Dalina Nawawi",
+      "company": "MRCSB",
+      "outcome": "no_match",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/nornisdalina"
+      ],
+      "notes": "Retry used instrumentation and refinery engineer queries. Public posts show FAT attendance and calibration training but do not establish an appointment or sustained technical duties."
+    }
+  ]
+}
