@@ -8741,16 +8741,16 @@
       "research_run_id": "connect-20261211-055844Z-pli-role"
     },
     "alinazir.chaudhary@pli-petronas.com": {
-      "attempted_at": "2026-12-11T05:58:44Z",
+      "attempted_at": "2026-12-12T08:00:38Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-12T05:58:44Z",
-      "queries_checked": 2,
+      "attempt_count": 2,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 1,
       "sources_checked": [
         "https://my.linkedin.com/in/ali-nazir-chaudhary"
       ],
-      "notes": "Public profile establishes full name and PLI employer but the specific experience titles are not exposed; alternative manager search did not establish title.",
-      "research_run_id": "connect-20261211-055844Z-pli-role"
+      "notes": "Alternative lubricants conference search returned prior indexed profile; About excerpt mentions LEAN training but no specific duties or appointment. No new title evidence.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
     },
     "amalina.anizam@pli-petronas.com": {
       "attempted_at": "2026-12-11T05:58:44Z",
@@ -8945,17 +8945,17 @@
       "research_run_id": "connect-20261211-055844Z-pli-role"
     },
     "bill.campion@pli-petronas.com": {
-      "attempted_at": "2026-12-11T05:58:44Z",
+      "attempted_at": "2026-12-12T08:00:38Z",
       "outcome": "source_unavailable",
-      "attempt_count": 1,
-      "next_check_at": "2026-12-12T05:58:44Z",
-      "queries_checked": 2,
+      "attempt_count": 2,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 1,
       "sources_checked": [
         "https://uk.linkedin.com/in/bill-campion-petronas-lubricants-404813157",
         "https://uk.linkedin.com/in/bill-campion-21756585"
       ],
-      "notes": "Two public profiles identify PLI or its Great Britain subsidiary, but experience titles are not exposed and the manager search found no accessible alternate role.",
-      "research_run_id": "connect-20261211-055844Z-pli-role"
+      "notes": "Alternative trade-news search returned the existing two employer profiles without titles. No accessible independent title or About duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
     },
     "carlo.razon@pli-petronas.com": {
       "attempted_at": "2026-12-11T05:58:44Z",
@@ -17031,6 +17031,442 @@
       "notes": "Shared unresolved search for queued alias; identity or title not independently established.",
       "research_run_id": "connect-20261212-065716-petronas-b11",
       "shared_research_with": "arifazhan@petronas.com"
+    },
+    "ariffadhli_aaziz@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/arif-fadhli-3171a650"
+      ],
+      "notes": "Short-name MLNG profile does not establish the full identity or title; no matching About duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariffadhli_aaziz@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/in/arif-fadhli-3171a650"
+      ],
+      "notes": "Shared unresolved alias search; no independently corroborated role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect",
+      "shared_research_with": "ariffadhli_aaziz@petronas.com"
+    },
+    "arifisyraf.norafizal@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/20369/"
+      ],
+      "notes": "Exact-name university dissertation establishes academic work only; no professional employer or title corroborated.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arifisyraf.norafizal@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/20369/"
+      ],
+      "notes": "Shared unresolved alias search; academic work does not establish an appointment.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect",
+      "shared_research_with": "arifisyraf.norafizal@petronas.com"
+    },
+    "arifisyraf.rashid@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/arifisyraf",
+        "https://my.linkedin.com/in/arif-isyraf-571a38205",
+        "https://www.signalhire.com/profiles/arif-isyraf%27s-email/181889099"
+      ],
+      "notes": "Full-name profile matches PETRONAS Chemicals Ethylene but title hidden; other short-name profiles cannot safely be attributed to Rashid. Reposts are not own work.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arif_nasaruddin@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.mmu.edu.my/2024/09/fet-hosts-petronas-adjunct-lectures-on-oil-and-gas-innovations-and-sustainability/",
+        "https://www.mmu.edu.my/fist/wp-content/uploads/2024/08/Petronas%20Adjunct%20Lectures.pdf"
+      ],
+      "notes": "University news explicitly identifies staff engineer and lecture content; programme visually verified.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arifz.ariffin@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/arif-zaki-ariffin-5559747b"
+      ],
+      "notes": "Full-name PETRONAS profile exposes employer but not title or About duties; academic dissertation is not job evidence.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariffazhari@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.ums.edu.my/fkj/images/FKJNewsletter/FKJ_NL_Q1_2022.pdf",
+        "https://www.signalhire.com/profiles/ariff-azhari-ayadali%27s-email/182020354"
+      ],
+      "notes": "Prefer dated institutional evidence over conflicting third-party concurrent titles; visually checked original page.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariffhakim@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://cdnc.heyzine.com/flip-book/pdf/256d6aba559f8d01bb20e3ca448312745de7464c-4.pdf"
+      ],
+      "notes": "Visually verified tentative July 2026 programme; no direct About duties established.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariff_hakimi@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ariff-hakimi-abdul-razab-05248295",
+        "https://www.spe-events.org/workshop/gas-field/schedule"
+      ],
+      "notes": "Exact-name Carigali profile hides job titles; SPE identifies him as a session manager, not an employer appointment. No individual technical duties established.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariffirfan_zainai@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.spe-events.org/workshop/marginal-mature-field/about/committee",
+        "https://app.glueup.com/event/floaters-demobilisation-and-decommissioning-26328/speakers.html",
+        "https://www.pa.gov.bn/pa-participated-in-spe-workshop/"
+      ],
+      "notes": "SPE April 2026 committee gives newer appointment than earlier decommissioning biography.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariff.omar@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ariff-omar-6a306b310",
+        "https://my.linkedin.com/in/raveryders"
+      ],
+      "notes": "Two same-name profiles; PETRONAS profile has no title and aviation profile only has training affiliation. No safe role match.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ariffullah@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name with PETRONAS and engineer searches yielded no attributable role or About duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arifin.samat@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/mohd-arifin-samat-30aaa5118"
+      ],
+      "notes": "PRPC profile with expanded name shows employer but not title; no accessible duties or corroborating appointment.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arman.saroji@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened name with PETRONAS and GTS engineering searches did not produce attributable role evidence.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arridanial.izzuruddi@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/arridanial"
+      ],
+      "notes": "Exact-name profile identifies different employer and PETRONAS campaign volunteering only, not a PETRONAS appointment.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arslan.matyaku@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.linkedin.com/pub/dir/%2B/Matyakubov"
+      ],
+      "notes": "Public directory identifies name and Carigali Turkmenistan affiliation but no role or individual duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "arzuan.mnor@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Expanded and abbreviated name with PETRONAS project engineering searches did not establish a role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asaad.abdollahzadeh@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://eage.eventsair.com/eage-workshop-on-data-science/committees",
+        "https://zanor.ai/about.html",
+        "https://uk.linkedin.com/in/asoabdollahzadeh",
+        "https://eage.eventsair.com/eage-conference-on-digital-twins-and-artificial-intelligence/committees"
+      ],
+      "notes": "EAGE lists PETRONAS data science role; founder biography describes specialty and newer external leadership, so PETRONAS role kept historical.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asfahani_baharuddin@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/3837/"
+      ],
+      "notes": "University final-year project is academic evidence only; no professional role or individual work established.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashmadimanan@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Shortened name and PRPC site search did not establish an attributable professional appointment.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashrafazri.aziz@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ashraf-azri-aziz%27s-email/181741701",
+        "https://my.linkedin.com/in/ir-ts-ashraf-azri-aziz-ceng-miet-655b28b4"
+      ],
+      "notes": "Inspected queued role source and indexed profile; out-of-batch alias only context. No extrapolation from certifications.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashraf.abusamah@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ashraf-fazim-abu-samah-8b88355b"
+      ],
+      "notes": "About excerpt supports broad engineering design experience, but visible role titles omitted and alternative search did not establish formal appointment.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashraff.mashal@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Exact and shortened name with project search yielded no supported role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashrafimaduddin.ahm@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Queued name and compact variant searches did not establish an attributable professional identity or role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "ashwene.g@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.researchgate.net/profile/Ashwene-Gengadharan"
+      ],
+      "notes": "Research profile states application specialist and analytical chemistry instrumentation expertise; no LinkedIn About found.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "aslam@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://dayakdaily.com/petronas-contributes-flood-relief-equipment-to-apm-sarawak/",
+        "https://www.sarawaktribune.com/petronas-donates-essential-items-to-jab-centre/",
+        "https://proceedings.aiche.org/ccps/conferences/ccps-global-summit-on-process-safety/2015/proceeding/paper/breakthrough-technology-predict-process-risks-improved-reliability-and-safety-case-studies-petronas-0"
+      ],
+      "notes": "News sources explicitly identify ABF executive appointment; conference coauthorship alone does not establish personal specialty.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asma.asobri@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name plus PETRONAS Gas search returned no attributable title or duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asma.asobri@petronas.com.my": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Shared unresolved alias research; no independently corroborated title.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect",
+      "shared_research_with": "asma.asobri@petronas.com"
+    },
+    "asma.ahmadon@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and GTS search yielded no supported role or duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asmadm@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Search surfaced patent co-inventorship, not a sourced title or documented individual duties; no accepted specialty.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asman.udin@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and MLNG search did not establish a role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asmansyah.arsyad@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 1,
+      "sources_checked": [
+        "https://fliphtml5.com/asurl/Buletin-2026-Julai--Sept-compress/54/",
+        "https://my.linkedin.com/in/asmansyah-arsyad-50189aba"
+      ],
+      "notes": "Sabah government bulletin explicitly states title for September delegation; LinkedIn profile corroborates employer.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asmaraasmadi_aris@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and PETRONAS Chemicals search did not establish title or duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asmawati_ahmad@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "source_unavailable",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-13T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/asmawati-ahmad-06a9a7127"
+      ],
+      "notes": "Public profile omits role; a third-party CV reference was not relied on as appointment evidence.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asnimazura.ali@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://careerportal.fsktm.um.edu.my/companylist/1926"
+      ],
+      "notes": "University career portal identifies PETRONAS Digital enterprise data contact and role.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
+    },
+    "asnor.sabuti@petronas.com": {
+      "attempted_at": "2026-12-12T08:00:38Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T08:00:38Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full name with digital employer context did not produce attributable role or duties.",
+      "research_run_id": "scheduled-20261212-080038-arif-connect"
     }
   },
   "processed_batches": {
@@ -17085,7 +17521,8 @@
     "connect-20261212-0359-role12": "2f9d3c3b76baa1c0ae9d756b3bae899d77ba58a1318122613e9e60f65e02c756",
     "scheduled-20261212T045717Z-connect-role": "cb82ead42524a7be848eec2fb6e3424982f1645d833b3f976b6b5eed62ad32a2",
     "connect-20261212-060058-professional": "d1a611e1e954c1322cd646f714f4653e74ac098e3674aec8bdec7b4f438bf778",
-    "connect-20261212-065716-petronas-b11": "30642ab840f43684fb927cf881330d4a6b99251cf880c80fc5a4d942c1291f22"
+    "connect-20261212-065716-petronas-b11": "30642ab840f43684fb927cf881330d4a6b99251cf880c80fc5a4d942c1291f22",
+    "scheduled-20261212-080038-arif-connect": "eaf7dbd13b8d8f8f1b2b1fb26db1842696404eea5efa2e28553e22e88de71267"
   },
   "runs": [
     {
@@ -17763,20 +18200,33 @@
       "ambiguous": 9,
       "source_unavailable": 0,
       "no_match": 20
+    },
+    {
+      "run_id": "scheduled-20261212-080038-arif-connect",
+      "researched_at": "2026-12-12T08:00:38Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 39,
+      "applied": 39,
+      "queries_checked": 73,
+      "unique_source_urls_checked": 40,
+      "source_unavailable": 8,
+      "supported": 10,
+      "ambiguous": 4,
+      "no_match": 17
     }
   ],
   "last_run": {
-    "run_id": "connect-20261212-065716-petronas-b11",
-    "researched_at": "2026-12-12T06:57:16Z",
+    "run_id": "scheduled-20261212-080038-arif-connect",
+    "researched_at": "2026-12-12T08:00:38Z",
     "researcher": "scheduled_web_research",
-    "attempted": 38,
-    "applied": 38,
-    "queries_checked": 66,
-    "unique_source_urls_checked": 41,
-    "supported": 9,
-    "ambiguous": 9,
-    "source_unavailable": 0,
-    "no_match": 20
+    "attempted": 39,
+    "applied": 39,
+    "queries_checked": 73,
+    "unique_source_urls_checked": 40,
+    "source_unavailable": 8,
+    "supported": 10,
+    "ambiguous": 4,
+    "no_match": 17
   },
-  "updated_at": "2026-12-12T06:57:16Z"
+  "updated_at": "2026-12-12T08:00:38Z"
 }
