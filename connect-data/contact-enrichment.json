@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T00:00:13Z",
+  "updated_at": "2026-12-12T00:59:45Z",
   "profiles": {
     "jerry.lee@emerson.com": {
       "historical_department": "Gas Analytical vendor correspondence (January 2023)",
@@ -5403,7 +5403,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aidil Ass'ad B Anuar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aidil_anuar@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -5411,7 +5414,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aidil Ass'ad B Anuar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aidil_mansor@petronas.com": {
       "historical_department": "PMO/Upstream",
@@ -5419,7 +5425,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aidil B Mansor",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aidilazahar.matnor@petronas.com.my": {
       "historical_department": "GPD/PD&T",
@@ -5427,7 +5436,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Aidil Azahar Mat Nor",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Construction/Maintenance Site Representative (CSR), PETRONAS (2002–2004)",
+      "verified_discipline": "Construction & Project Management",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party historical role evidence; current employment not reconfirmed",
+      "evidence_summary": "Experience listing dates the PETRONAS site representative assignment to 2002–2004 and lists subsequent construction and project management positions.",
+      "identity_match_basis": "Full Aidil Azahar Mat Nor name and explicit PETRONAS employment history; LinkedIn directory lists the same full name but a different employer.",
+      "verified_role_source": "https://contactout.com/aidil-azahar-mat-nor-66094",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T00:59:32Z",
+      "person_key": "aidil azahar mat nor|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "first_supported_at": "2026-12-12T00:59:32Z",
+      "discipline_evidence": {
+        "label": "Construction & Project Management",
+        "summary": "Work history includes construction management, offshore project management and site representation, with listed construction commissioning responsibilities.",
+        "identity_match_basis": "Full name and PETRONAS employment history are explicit in the listing.",
+        "source_type": "professional_profile",
+        "source_url": "https://contactout.com/aidil-azahar-mat-nor-66094",
+        "source_date": "",
+        "checked_at": "2026-12-12T00:59:32Z",
+        "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T00:59:32Z"
     },
     "aidilmansor-1@petronas.com": {
       "historical_department": "MTNC/PC DERV",
@@ -5443,7 +5481,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aidil Yunus Ismail",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aikamisan@gmail.com": {
       "historical_department": "Unspecified",
@@ -5459,7 +5500,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Aileen Julie Iha @ Ajen",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Construction Engineer, PETRONAS",
+      "verified_discipline": "Construction Engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Third-party profile listing; current appointment not independently reconfirmed",
+      "evidence_summary": "The listing reports a construction engineering appointment starting May 2025 and an earlier inspection engineering appointment.",
+      "identity_match_basis": "Distinctive full name Aileen Julie anak Iha Ajen, PETRONAS work history, and UTP repository name variant.",
+      "verified_role_source": "https://www.signalhire.com/profiles/aileen-julie-anak-iha-ajen/211142235",
+      "verified_role_source_date": "2026-11-13",
+      "checked_at": "2026-12-12T00:59:32Z",
+      "person_key": "aileen julie iha ajen|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "first_supported_at": "2026-12-12T00:59:32Z",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T00:59:32Z"
     },
     "aimaduddin@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -5467,7 +5526,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimaduddin B Mazli - Ts.",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aiman.hanan@my.abb.com": {
       "historical_department": "Unspecified",
@@ -5526,7 +5588,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aiman Hakimi Wong Abdullah",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aimansafirah.chemnaz@petronas.com.my": {
       "historical_department": "GR&T/PD&T",
@@ -5534,7 +5599,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aiman Safirah Che M Nazri",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aimee.harun@petronas.com": {
       "historical_department": "DE-PM/DIGITAL",
@@ -5542,7 +5610,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimee Shafinaz Harun",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aimi_samihah@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -5550,7 +5621,25 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimi Samihah Bt Azuhan",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Principal, Development Division, PETRONAS",
+      "verified_discipline": "Not independently established",
+      "classification": "Needs role verification",
+      "role_verification_status": "Dated conference organizer evidence; current employment not reconfirmed",
+      "evidence_summary": "IOGP lists this person as Principal in the Development Division for its November 2025 energy transition webinar. The agenda does not assign individual technical duties.",
+      "identity_match_basis": "Exact full name including Bt, and PETRONAS explicitly identified by the organizer.",
+      "verified_role_source": "https://www.iogp.org/event/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/",
+      "verified_role_source_date": "2025-11-17",
+      "checked_at": "2026-12-12T00:59:32Z",
+      "person_key": "aimi samihah azuhan|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": false,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "first_supported_at": "2026-12-12T00:59:32Z",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T00:59:32Z"
     },
     "aimik@petronas.com.my": {
       "historical_department": "ENG/MRCSB",
@@ -5570,7 +5659,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimi Syairah Safaruddin",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aimran_hamid@petronas.com": {
       "historical_department": "GPD/PD&T",
@@ -5578,7 +5670,36 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimran B A Hamid",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Project Control Manager (self-described)",
+      "verified_discipline": "Project Controls",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Self-described public profile excerpt; current appointment not independently reconfirmed",
+      "evidence_summary": "Profile identifies project control management and describes leading NC8 project control, monitoring cost, schedule, governance and quality.",
+      "identity_match_basis": "Distinctive shortened name Aimran Hamid and explicit PETRONAS affiliation align with queued Aimran B A Hamid.",
+      "verified_role_source": "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T00:59:32Z",
+      "person_key": "aimran a hamid|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "first_supported_at": "2026-12-12T00:59:32Z",
+      "discipline_evidence": {
+        "label": "Project Controls",
+        "summary": "Individual NC8 project description documents oversight of project controls, cost, schedule, governance and quality.",
+        "identity_match_basis": "Distinctive shortened name and PETRONAS affiliation match the queued record.",
+        "source_type": "professional_profile",
+        "source_url": "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313",
+        "source_date": "",
+        "checked_at": "2026-12-12T00:59:32Z",
+        "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T00:59:32Z"
     },
     "aimulsiddiq.arzmi@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -5586,7 +5707,36 @@
       "historical_organisation": "PETRONAS historical",
       "name": "Aimul Siddiq B Arzmi ((TECH/MRCSB)",
       "company": "PETRONAS historical",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "verified_role": "Sustainability Manager (2023)",
+      "verified_discipline": "Process Engineering",
+      "classification": "Other Disciplines",
+      "role_verification_status": "Historical third-party professional recognition dated August 2023; current appointment not reconfirmed",
+      "evidence_summary": "A colleague's public profile attributes an August 2023 downstream sustainability recognition to Aimul Siddiq B Arzmi as Sustainability Manager; a separate listing also identifies a sustainability management role.",
+      "identity_match_basis": "Full name including B in recognition, PETRONAS context, own profile with Melaka work history and PETRONAS affiliation.",
+      "verified_role_source": "https://my.linkedin.com/in/harizzainudin",
+      "verified_role_source_date": "",
+      "checked_at": "2026-12-12T00:59:32Z",
+      "person_key": "aimul siddiq arzmi tech mrcsb|petronas",
+      "prior_classification": "Needs role verification",
+      "classification_changed": true,
+      "researcher": "scheduled_web_research",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "first_supported_at": "2026-12-12T00:59:32Z",
+      "discipline_evidence": {
+        "label": "Process Engineering",
+        "summary": "Visible Perihal describes earlier process engineering work. The individual project entry documents burner management system implementation at fired heaters.",
+        "identity_match_basis": "Full distinctive name, PETRONAS and Melaka work context match the historical MRCSB record.",
+        "source_type": "linkedin_about_excerpt",
+        "source_url": "https://my.linkedin.com/in/aimul-siddiq-arzmi-8b14b4100",
+        "source_date": "",
+        "checked_at": "2026-12-12T00:59:32Z",
+        "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+        "researcher": "scheduled_web_research"
+      },
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "supported",
+      "next_professional_check_at": "2027-03-12T00:59:32Z"
     },
     "aimyzairin_mohamed@petronas.com.my": {
       "historical_department": "USC/UPSTREAM",
@@ -5647,7 +5797,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aina Liyana Bt Abu Bakar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "aina.abubakar@petronas.com.my": {
       "historical_department": "GTS/PD&T",
@@ -5655,7 +5808,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aina Liyana Bt Abu Bakar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainashafyyah.abusaf@petronas.com": {
       "historical_department": "GTS/PD&T",
@@ -5663,7 +5819,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aina Shafyyah Abu Safian",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainasuharny.abdrahm@petronas.com": {
       "historical_department": "GTS/PETH",
@@ -5671,7 +5830,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aina Suharny A Rahman",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainiatiqamoktar.abdu@petronas.com.my": {
       "historical_department": "PESD/MRCSB",
@@ -5691,7 +5853,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aini Haryati Bt M Saleh",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainiharyati@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -5699,7 +5864,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aini Haryati Bt M Saleh",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainij@petronas.com.my": {
       "historical_department": "HRM/PETH",
@@ -5715,7 +5883,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aini Munirah Bt Makhtar",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainol_jamarul@petronas.com": {
       "historical_department": "HSE/PD&T",
@@ -5723,7 +5894,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ainol Jamarul B M Jusoh",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainonharyani.midris@petronas.com.my": {
       "historical_department": "HRM/PETH",
@@ -5731,7 +5905,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ainon Haryani M Idris",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainoob@petronas.com": {
       "historical_department": "IRQ/Upstream",
@@ -5747,7 +5924,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Ainuddin B Adam",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "no_match",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "ainul_azuan@petronas.com.my": {
       "historical_department": "Unspecified",
@@ -14969,7 +15149,10 @@
       "historical_organisation": "PETRONAS",
       "name": "Aimi Diyana Bt Zali",
       "company": "PETRONAS",
-      "verification_status": "historical_unverified"
+      "verification_status": "historical_unverified",
+      "last_professional_researched_at": "2026-12-12T00:59:32Z",
+      "professional_research_outcome": "ambiguous",
+      "next_professional_check_at": "2026-12-19T00:59:32Z"
     },
     "dksitiruzainah.arzal@petronas.com.my": {
       "historical_department": "L&C/PETCO",

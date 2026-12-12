@@ -14569,6 +14569,305 @@
       ],
       "notes": "Queued conference agenda returned no readable lines. Public profile matches name and PETRONAS but accessible excerpt does not establish title or personal specialty; outside-batch evidence not copied.",
       "research_run_id": "connect-20261212T000000Z-q1200-25"
+    },
+    "aidil_anuar@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Full and shortened name searches across professional profiles and GTS/engineering material yielded no attributable role or About excerpt.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aidil_anuar@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 0,
+      "sources_checked": [],
+      "notes": "Unresolved candidate alias; same queued name and employer, no independently corroborated role or identity linkage.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "shared_research_with": "aidil_anuar@petronas.com"
+    },
+    "aidilazahar.matnor@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://contactout.com/aidil-azahar-mat-nor-66094",
+        "https://www.linkedin.com/pub/dir/%2B/Mat%2BNor"
+      ],
+      "notes": "Third-party experience history identifies the full name. LinkedIn directory lists a different employer, so only a clearly dated earlier PETRONAS role is recorded; current appointment and About unconfirmed.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aidil_mansor@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/ir-mohd-aidil-mansor%27s-email/150896125",
+        "https://journal.utp.edu.my/paje/vol9/iss3/4/"
+      ],
+      "notes": "Mohd Aidil Mansor in electrical discipline and M Aidil Mansor in the journal are plausible but not established as the queued Aidil B Mansor. No attributable About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aidilyunus.ismail@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Aidil/Ismail/my-0-Malaysia"
+      ],
+      "notes": "LinkedIn directory shows full name and PETRONAS Carigali, but no title or individual work description; targeted engineering search did not establish specialty.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aileenjulie.ihaajen@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.signalhire.com/profiles/aileen-julie-anak-iha-ajen/211142235",
+        "https://utpedia.utp.edu.my/view/year/2022.html"
+      ],
+      "notes": "Third-party professional history supplies the title; no attributable public About found.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimaduddin@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [],
+      "notes": "Searches yielded a student dissertation only; no professional employer-linked title or specialty work was established. Education is not role evidence.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aiman_hakimi@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aiman-hakimi-wong"
+      ],
+      "notes": "Public profile matches employer and full name in a certificate post, but no visible job title or own work description. Training and reactions to other people's posts are not a discipline.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimansafirah.chemnaz@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened names with employer and LinkedIn searches yielded no attributable title or About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimee.harun@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Name and employer searches, including shortened form, yielded no attributable title or About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "diyana_zali@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://utpedia.utp.edu.my/id/eprint/9672/",
+        "https://my.linkedin.com/in/aimidiyanahamid11"
+      ],
+      "notes": "Student project under matching name does not establish employment; similarly named cost controller lacks matching surname and employer. No accepted role.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimi_samihah@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://www.iogp.org/event/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/",
+        "https://www.iogp.org/bookstore/product/iogp-energy-transition-integrated-framework-and-energy-efficiency-case-studies/"
+      ],
+      "notes": "Organizer identifies exact title and employer on dated webinar. No individual duties or attributable About establishing a discipline.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimisyairah.safarudd@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "ambiguous",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://jp.linkedin.com/in/aimi-syairah-safaruddin-9258a6124",
+        "https://mswebs.naist.jp/en/for-prospective-students/postgraduate-admissions/voice-of-international-students/"
+      ],
+      "notes": "Exact-name academic profile and university biography do not establish PETRONAS employment. No title or discipline accepted.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimran_hamid@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T00:59:32Z",
+      "queries_checked": 5,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aimran-hamid-pmp-65b6b5313"
+      ],
+      "notes": "Public indexed Perihal states role; project description provides direct evidence of duties. Title self-described, not independently confirmed as current.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aimulsiddiq.arzmi@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "supported",
+      "attempt_count": 1,
+      "next_check_at": "2027-03-12T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aimul-siddiq-arzmi-8b14b4100",
+        "https://my.linkedin.com/in/harizzainudin",
+        "https://theorg.com/org/petronas/teams/sustainability-management"
+      ],
+      "notes": "Self-reported historical process engineering and dated colleague recognition corroborate historical sustainability management. No current appointment inferred.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aina.abubakar@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 3,
+      "sources_checked": [
+        "https://ipjournal.myipo.gov.my/ipjournal/index.cfm?bid=1293&div=pt&f=5_2025.pdf&pg=pnmb%2Foutbox%2Fdownload5#page=487"
+      ],
+      "notes": "Indexed patent identifies exact name and PETRONAS applicant, but no appointment or individual contribution; screenshot unavailable. No discipline inferred from joint invention. No matched About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "aina.abubakar@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://ipjournal.myipo.gov.my/ipjournal/index.cfm?bid=1293&div=pt&f=5_2025.pdf&pg=pnmb%2Foutbox%2Fdownload5#page=487"
+      ],
+      "notes": "Unresolved alias shares research; no role or discipline inferred from the patent or similar mailbox.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "shared_research_with": "aina.abubakar@petronas.com"
+    },
+    "ainashafyyah.abusaf@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name employer searches yielded no attributable About or role.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainasuharny.abdrahm@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/aina-suharny-abdul-rahman-8868a55b"
+      ],
+      "notes": "Public profile identifies PETRONAS and matching expanded name, but position and work details are not visible; academic qualification not used as discipline evidence.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainiharyati@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 4,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Haryati/Mohd/my-0-Malaysia",
+        "https://www.youtube.com/watch?v=gZVRHDdC-hs"
+      ],
+      "notes": "Bernama description identifies the person as an engineer involved with PFLNG Dua in 2019, but does not establish a formal appointment or discipline. Another person's CV reference excluded as insufficient; no own About found.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainiharyati@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 0,
+      "sources_checked": [
+        "https://my.linkedin.com/pub/dir/Haryati/Mohd/my-0-Malaysia",
+        "https://www.youtube.com/watch?v=gZVRHDdC-hs"
+      ],
+      "notes": "Shared unresolved alias research; generic engineering description does not establish a formal appointment.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina",
+      "shared_research_with": "ainiharyati@petronas.com"
+    },
+    "ainimunirah_makhtar@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [],
+      "notes": "Full and shortened name employer searches yielded no attributable role or About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainol_jamarul@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://engine.um.edu.my/engineering-alumni-list"
+      ],
+      "notes": "Alumni listing under expanded name is not evidence of employment or individual technical work; no attributable professional title or About.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainonharyani.midris@petronas.com.my": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/directory/people/a-38"
+      ],
+      "notes": "Name appears in LinkedIn directory without professional details; no employer-linked title or About established.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
+    },
+    "ainuddinadam@petronas.com": {
+      "attempted_at": "2026-12-12T00:59:32Z",
+      "outcome": "no_match",
+      "attempt_count": 1,
+      "next_check_at": "2026-12-19T00:59:32Z",
+      "queries_checked": 2,
+      "sources_checked": [
+        "https://my.linkedin.com/in/ainul-hafiz-ainuddin-408b991a3"
+      ],
+      "notes": "Search returned a different name at PETRONAS; not attributed to the queued person. No match.",
+      "research_run_id": "connect-prof-20261212-005932-aidil-aina"
     }
   },
   "processed_batches": {
@@ -14617,7 +14916,8 @@
     "scheduled-20261211-205829-6c2d8f": "75658210ce882aef70d1596cec508792500d6f9d65365c9e9ab4ea0dd9c2c2fa",
     "scheduled-20261211-220116z-nazri-shihan": "521651f146b5803b88858370a932e6fb729258c55b5d7f8a2bde81da5dda6ef7",
     "connect-20261211-230056-sirwan-raaid": "6971269697a8dcdfd9eb58b423777507dcc49fdfa2cedb2bb9af8d6efaebd6dc",
-    "connect-20261212T000000Z-q1200-25": "6771169c5245c66fcc630399edb9557c2d3286d3d7ebdac515f52a4410af05e6"
+    "connect-20261212T000000Z-q1200-25": "6771169c5245c66fcc630399edb9557c2d3286d3d7ebdac515f52a4410af05e6",
+    "connect-prof-20261212-005932-aidil-aina": "7166c8426e5679c67b2be7f4845c2157e4d7b44d3a16e8e9e7546f528eb471bf"
   },
   "runs": [
     {
@@ -15217,20 +15517,33 @@
       "source_unavailable": 1,
       "no_match": 14,
       "ambiguous": 4
+    },
+    {
+      "run_id": "connect-prof-20261212-005932-aidil-aina",
+      "researched_at": "2026-12-12T00:59:32Z",
+      "researcher": "scheduled_web_research",
+      "attempted": 25,
+      "applied": 25,
+      "queries_checked": 57,
+      "unique_source_urls_checked": 25,
+      "source_unavailable": 0,
+      "no_match": 17,
+      "supported": 5,
+      "ambiguous": 3
     }
   ],
   "last_run": {
-    "run_id": "connect-20261212T000000Z-q1200-25",
-    "researched_at": "2026-12-12T00:00:00Z",
+    "run_id": "connect-prof-20261212-005932-aidil-aina",
+    "researched_at": "2026-12-12T00:59:32Z",
     "researcher": "scheduled_web_research",
     "attempted": 25,
     "applied": 25,
-    "queries_checked": 49,
-    "unique_source_urls_checked": 35,
-    "supported": 6,
-    "source_unavailable": 1,
-    "no_match": 14,
-    "ambiguous": 4
+    "queries_checked": 57,
+    "unique_source_urls_checked": 25,
+    "source_unavailable": 0,
+    "no_match": 17,
+    "supported": 5,
+    "ambiguous": 3
   },
-  "updated_at": "2026-12-12T00:00:00Z"
+  "updated_at": "2026-12-12T00:59:32Z"
 }
