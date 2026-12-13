@@ -1,0 +1,25 @@
+{
+  "edition": "2026-12-07",
+  "region": "Sarawak, Malaysia",
+  "headline": "Four Sarawak gas fields get investment go-ahead",
+  "news": "On 3 December 2026, Sarawak Shell Berhad announced a final investment decision for Teja-Pepulut and Temu-Inai, about 150 km northwest of Bintulu. The integrated development plans three unmanned wellhead platforms and subsea pipelines connected to the existing F23 hub, with gas destined for the PETRONAS LNG Complex. Partner TotalEnergies expects production from the Teja-Pepulut portion to start in 2029. These are investment and development announcements, not confirmation of completed installations or first gas.",
+  "engineering": "Practical engineering question: when new gas streams are tied into an existing hub, what evidence shows that the receiving equipment, inspection coverage and risk assessments remain suitable for the changed operating conditions? The accompanying readings offer general lessons on inspection coverage and risk review; neither assesses this project.",
+  "sources": [
+    {
+      "label": "Shell integrated-development announcement · 3 December 2026",
+      "url": "https://www.shell.com.my/about-us/media/2026-press-releases/shell-invests-in-malaysias-teja-pepulut-and-temu-inai-development.html"
+    },
+    {
+      "label": "TotalEnergies Teja-Pepulut schedule · 3 December 2026",
+      "url": "https://totalenergies.com/newsroom/malaysia-totalenergies-approves-teja-and-pepulut-gas-development-to-supply-malaysia-lng/?lang=eng"
+    }
+  ],
+  "field": {
+    "reference": "OG-A-348D55A5B542EE5B",
+    "teaser": "The Chevron Richmond fire illustrates why inspection coverage matters as much as inspection frequency. Individual components can deteriorate differently within the same piping circuit."
+  },
+  "research": {
+    "reference": "OG-P-3AE732FCA78824E5",
+    "teaser": "The authors present a quantitative risk assessment interface for fixed offshore oil and gas platforms."
+  }
+}

@@ -1,0 +1,17 @@
+# Keep Connect data and processing files out of the public Pages build.
+# Repository visibility and Git history are managed separately.
+# Retain Jekyll's standard exclusions while preserving vendor/qrcode.min.js.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle
+  - vendor/cache
+  - vendor/gems
+  - vendor/ruby
+  - connect-data
+  - connect-backend
+  - scripts
+  - docs
+  - tests
+

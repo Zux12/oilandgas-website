@@ -1,2 +1,2 @@
-# oilandgas-site-public
-Public Oil &amp; Gas website with independently initialized history.
+# oilandgas-website
+Oil &amp; Gas — Knowledge • Expertise • Exchange
