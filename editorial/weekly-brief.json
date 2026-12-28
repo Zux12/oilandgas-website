@@ -1,13 +1,17 @@
 {
-  "edition": "2026-12-21",
-  "region": "Sarawak, Malaysia",
-  "headline": "Three Sarawak gas fields advance toward development",
-  "news": "On 17 December 2026, PTTEP reported that Babadon, Nangka and Paprika had reached final investment decisions and were moving into development. It expects Babadon to begin production in 2028, followed by Nangka and Paprika in 2029, with each field projected to produce about 60 million standard cubic feet of gas per day. The announced development programme includes remotely operated wellhead platforms and subsea pipelines. These are investment milestones and production forecasts; the release does not report completed facilities or first gas from these fields.",
-  "engineering": "Practical engineering question: for remotely operated platforms, how will the design provide access to inspect vulnerable components, verify protective systems and intervene when weather delays offshore visits? Inspection coverage and the assumptions used in risk assessments should be reviewed together. The accompanying readings offer general lessons; neither evaluates these three developments.",
+  "edition": "2026-12-28",
+  "region": "Hà Tĩnh, Vietnam",
+  "headline": "Vũng Áng LNG terminal reaches groundbreaking milestone",
+  "news": "PV GAS held a groundbreaking ceremony for the Vũng Áng LNG terminal in Hà Tĩnh on 27 December 2026, according to the provincial government. The planned first phase has capacity for 3 million tonnes of LNG annually and two storage tanks totalling 400,000 cubic metres. The terminal is intended to supply regional power plants and industrial users, with completion and operation targeted for the first quarter of 2030. The ceremony marks a project milestone; the capacity and start-up date remain planned, rather than delivered operating capability.",
+  "engineering": "Practical engineering question: how will the terminal team connect inspection coverage, credible leak scenarios and emergency isolation requirements across the jetty, storage tanks, regasification equipment and export pipeline before commissioning? The selected refinery article and offshore risk-assessment paper offer general lessons on coverage and assumptions; neither validates an LNG-terminal design or assesses Vũng Áng.",
   "sources": [
     {
-      "label": "PTTEP development update · 17 December 2026",
-      "url": "https://www.pttep.com/en/newsroom/press-releases/1252/pttep-prepares-to-develop-five-more-greenfield-projects-in-malaysia-building-on-exploration-success-to-strengthen-long-term-growth"
+      "label": "Hà Tĩnh provincial government: groundbreaking report · 27 December 2026",
+      "url": "https://hatinh.gov.vn/vi/bai-viet/khoi-cong-kho-cang-lng-vung-ang-tao-dong-luc-phat-trien-cong-nghiep--nang-luong-ha-tinh"
+    },
+    {
+      "label": "PV GAS: project preparation update · 25 December 2026",
+      "url": "https://www.pvgas.com.vn/tin-tuc/pv-gas-nam-2026-05-dau-an-noi-bat-tren-hanh-trinh-vung-vang-va-but-pha"
     }
   ],
   "field": {
